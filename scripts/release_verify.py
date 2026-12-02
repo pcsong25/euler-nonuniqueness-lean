@@ -114,6 +114,15 @@ def fresh_replays_complete(records):
     return len(observed) == 1 and observed[0].get('exit') == 0
 
 
+def validate_module_command(project, name, command):
+    relative = name.replace('.', '/')
+    source = project / (relative + '.lean')
+    target = project / '.lake/build/lib/lean' / (relative + '.olean')
+    expected = ['lake', 'env', 'lean', '-j1', '-DautoImplicit=false', '-DrelaxedAutoImplicit=false',
+                '-R', str(project), '-o', str(target), str(source)]
+    require(command == expected, f'Unexpected module build command source/output/options for {name}')
+
+
 def validate_build(project, path):
     data = json.loads(path.read_text())
     require(data.get('status') == 'PASS', 'A successful fresh project-source build is required')
@@ -132,8 +141,7 @@ def validate_build(project, path):
         require(record['exit'] == 0 and record['log_sha256'] == build_tools.digest(log), f'Failed or changed build log for {name}')
         require(object_path.is_file() and record['object_sha256'] == build_tools.digest(object_path), f'Changed/missing object for {name}')
         require(record['source_sha256'] == build_tools.digest(source), f'Changed source for {name}')
-        require(record['command'][:3] == ['lake', 'env', 'lean'] and '-j1' in record['command'],
-                f'Unexpected project build command for {name}')
+        validate_module_command(project, name, record['command'])
     require(data['packages'] == build_tools.verify_packages(project, project / '.lake/packages'), 'Pinned public package sources differ')
     return data
 

@@ -88,6 +88,20 @@ class ReleaseVerifyTests(unittest.TestCase):
         observed[-1]['fresh_imports'] = False
         self.assertFalse(v.fresh_replays_complete(observed))
 
+    def test_mutated_build_source_or_output_command_is_rejected(self):
+        v = verifier()
+        self.assertTrue(hasattr(v, 'validate_module_command'), 'Exact module-command receipt validation is not implemented')
+        project = Path('/private/tmp/checked-project')
+        command = ['lake', 'env', 'lean', '-j1', '-DautoImplicit=false', '-DrelaxedAutoImplicit=false',
+                   '-R', '/private/tmp/checked-project', '-o', '/private/tmp/checked-project/.lake/build/lib/lean/EulerLean/A.olean',
+                   '/private/tmp/checked-project/EulerLean/A.lean']
+        v.validate_module_command(project, 'EulerLean.A', command)
+        for index in [-1, command.index('-o') + 1, command.index('-R') + 1]:
+            changed = list(command)
+            changed[index] = '/private/tmp/other-source-or-output'
+            with self.subTest(argument=index), self.assertRaisesRegex(ValueError, 'command'):
+                v.validate_module_command(project, 'EulerLean.A', changed)
+
     def test_partial_build_produces_partial_verification(self):
         v = verifier()
         with tempfile.TemporaryDirectory() as temp:

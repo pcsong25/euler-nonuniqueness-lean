@@ -2,7 +2,7 @@
 
 The release uses Lean `leanprover/lean4:v4.33.0` and the nine exact public Git revisions in `lake-manifest.json`. Mathlib is pinned to `db584cd6d46c92f209a44c0f1c829460d327499d`. The original proof source is `be1e0bd72a02c235be7976cf669f308792eea52a`; the public export has its own Git revision. A new build certificate records the export revision and every production Lean/configuration file hash.
 
-Use Python 3.9 or later, Git, Elan and the pinned Lean toolchain. Prepare the public dependency caches before starting the project verification. The verification does not need the author's private library: its required adaptations are ordinary source files in this release, with their provenance and license notices.
+Use Python 3.11 or later for the complete release tooling (the standalone build/verifier also support Python 3.9), Git, Elan and the pinned Lean toolchain. Prepare the public dependency caches before starting the project verification. The verification does not need the author's private library: its required adaptations are ordinary source files in this release, with their provenance and license notices.
 
 ## Prepare public dependencies
 
