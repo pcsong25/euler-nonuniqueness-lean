@@ -20,6 +20,31 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 1
+      - name: Reclaim unrelated SDKs on this disposable hosted runner
+        shell: bash
+        run: |
+          mkdir -p certificates/runs
+          python3 - <<'PY'
+          import json, os, pathlib, shutil, subprocess
+          if (os.environ.get('GITHUB_ACTIONS') != 'true' or
+              os.environ.get('RUNNER_ENVIRONMENT') != 'github-hosted' or
+              os.environ.get('RUNNER_OS') != 'Linux'):
+              raise SystemExit('SDK cleanup is restricted to disposable GitHub-hosted Linux runners')
+          targets = ['/usr/share/dotnet', '/usr/local/lib/android',
+                     '/usr/local/.ghcup', '/opt/hostedtoolcache/CodeQL']
+          report = {'scope': 'unrelated preinstalled SDKs only', 'targets': targets,
+                    'free_disk_bytes_before': shutil.disk_usage('.').free, 'status': 'STARTED'}
+          evidence = pathlib.Path('certificates/runs/ci-runner-cleanup.json')
+          evidence.write_text(json.dumps(report, indent=2) + '\n')
+          try:
+              subprocess.run(['sudo', 'rm', '-rf', '--', *targets], check=True)
+              report['status'] = 'COMPLETED'
+          finally:
+              report['free_disk_bytes_after'] = shutil.disk_usage('.').free
+              report['bytes_reclaimed'] = report['free_disk_bytes_after'] - report['free_disk_bytes_before']
+              evidence.write_text(json.dumps(report, indent=2) + '\n')
+              print(json.dumps(report, indent=2))
+          PY
       - name: Record and enforce resource preflight
         shell: bash
         run: |
