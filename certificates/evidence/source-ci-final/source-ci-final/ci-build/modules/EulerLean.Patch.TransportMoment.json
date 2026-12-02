@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "04220958446075ca3d9664fb25394e1305c0a7bd076efcacbf98b430ee64e075",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/TransportMoment.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/TransportMoment.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.TransportMoment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TransportMoment",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "90d44bddf77869e1b90684024057eb0eae0f086c190a2378244fe638cebaf291"
+  },
+  "object_sha256": "90d44bddf77869e1b90684024057eb0eae0f086c190a2378244fe638cebaf291",
+  "seconds": 18.433786,
+  "source_sha256": "06258c81f4298fea0c3530bfb632ef40815a9f2cde0eceda4a7b1bd96a130dd8",
+  "started_utc": "2026-12-02T19:32:23.671963+00:00"
+}

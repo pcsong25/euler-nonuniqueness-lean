@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7304b8d2477c15908683ec537f0d82a15ebae50accd5ab48844dfac7090000af",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/LocalParameterScalarTransport.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/LocalParameterScalarTransport.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.LocalParameterScalarTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LocalParameterScalarTransport",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "22ad2e5f243cb670a05e3102d5a8c2a2784f9bc9ccac0efd0b0dc75a6509f966"
+  },
+  "object_sha256": "22ad2e5f243cb670a05e3102d5a8c2a2784f9bc9ccac0efd0b0dc75a6509f966",
+  "seconds": 2.696128,
+  "source_sha256": "e6b81d6039742b132ccc36fa27b8575c855beb050c74c142572ee9ebb9b822c1",
+  "started_utc": "2026-12-02T19:49:42.258893+00:00"
+}

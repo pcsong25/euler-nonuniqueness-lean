@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0984aebec30246d31c37b39ed03a4b6799980d2aba73aec8f5353c327a26237e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapPrefixForcingPrice.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapPrefixForcingPrice.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapPrefixForcingPrice.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPrefixForcingPrice",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2e987d175280d5809b00f243db4a49e39be10854d80960e3c1cc9c51f85df96d"
+  },
+  "object_sha256": "2e987d175280d5809b00f243db4a49e39be10854d80960e3c1cc9c51f85df96d",
+  "seconds": 3.177704,
+  "source_sha256": "fc8d4a0e8bd4ff64dc051f4fda8cf3cf93ba618b4f73699d83dc98b27d2c9ed4",
+  "started_utc": "2026-12-02T21:50:12.470726+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "19ca55b2a205b86a401fa7b0aa50ccf90ecaa6746abeaf3e6b474fedd769afdd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/KernelCancellation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/KernelCancellation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.KernelCancellation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelCancellation",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "faf3c0ca02dae6cddcea7207f5bc9e6f544e9f57e76646c2b00116b2bb23d00e"
+  },
+  "object_sha256": "faf3c0ca02dae6cddcea7207f5bc9e6f544e9f57e76646c2b00116b2bb23d00e",
+  "seconds": 2.095603,
+  "source_sha256": "f692ef5fa3df65b9b67c90774668b20b2552143f39e76d6d253a6eec8b8059fe",
+  "started_utc": "2026-12-02T19:14:23.247105+00:00"
+}

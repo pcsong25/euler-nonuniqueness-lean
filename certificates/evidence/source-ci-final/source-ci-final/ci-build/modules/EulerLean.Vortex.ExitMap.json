@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6e6cb8ace13835a9ecfcb008ef972cdd461329cdc98261fa558a8324ae8b9cae",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/ExitMap.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/ExitMap.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.ExitMap.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ExitMap",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "77c5168f322163b935b2db0bd21694808be8a18dcee58cc418a222e852687a90"
+  },
+  "object_sha256": "77c5168f322163b935b2db0bd21694808be8a18dcee58cc418a222e852687a90",
+  "seconds": 7.526525,
+  "source_sha256": "364f5b9e0ff09ef06b3aba0e40799af870443d1cc47c682b2fed3958c8c5fe94",
+  "started_utc": "2026-12-02T20:28:36.298255+00:00"
+}

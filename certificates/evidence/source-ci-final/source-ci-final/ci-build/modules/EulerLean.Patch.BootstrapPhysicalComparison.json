@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d9a254a105b090047dc61ca153d304a2383ec3658698fa32f5a6cd0349cadb34",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapPhysicalComparison.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapPhysicalComparison.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapPhysicalComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPhysicalComparison",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4e32efa7b1f0f637901269b0463d6c11e4fc15db704388575fcfcfb7f524734a"
+  },
+  "object_sha256": "4e32efa7b1f0f637901269b0463d6c11e4fc15db704388575fcfcfb7f524734a",
+  "seconds": 3.616709,
+  "source_sha256": "ec6e80a267ff8560aac9ff6a6dbd6548004cbbb0622678db9c1b1967ce6fb87e",
+  "started_utc": "2026-12-02T21:43:50.826070+00:00"
+}

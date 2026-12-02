@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0eeca165618014d194c348a443de4edd23eb3ccd6e4cbbad2071381c3808ff8b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RegularLogLinearCoefficient.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RegularLogLinearCoefficient.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RegularLogLinearCoefficient.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RegularLogLinearCoefficient",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "fd5c1b9846bfd6b0da7274c3477ebd04803c76c2c8e05b2d6e5c7feaee55a47c"
+  },
+  "object_sha256": "fd5c1b9846bfd6b0da7274c3477ebd04803c76c2c8e05b2d6e5c7feaee55a47c",
+  "seconds": 2.100342,
+  "source_sha256": "0bec20b1fc221c00f863c32ab47e2358d2c2e39073823e8081ec99daee2ca02a",
+  "started_utc": "2026-12-02T19:24:55.897687+00:00"
+}

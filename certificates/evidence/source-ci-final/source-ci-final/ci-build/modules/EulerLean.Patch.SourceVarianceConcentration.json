@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2f1c480853f2ed9f9c3101ff581bc8505c060d4ac9a183dc065d32e790d70d5b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceVarianceConcentration.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceVarianceConcentration.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceVarianceConcentration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceVarianceConcentration",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9d9d993660ccf15ddb9848666631ff9d510caa27422e087e65e591c4149d8a6e"
+  },
+  "object_sha256": "9d9d993660ccf15ddb9848666631ff9d510caa27422e087e65e591c4149d8a6e",
+  "seconds": 2.586606,
+  "source_sha256": "a8992da7a25395a5373b9257a56c3349e44b7f9eb7d50bbce6bb656d00db7ac4",
+  "started_utc": "2026-12-02T20:02:38.622129+00:00"
+}

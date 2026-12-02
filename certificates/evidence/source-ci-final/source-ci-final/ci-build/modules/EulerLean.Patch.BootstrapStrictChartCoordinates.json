@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1aa63dd89f640f7d1830392462dcb3ada06c164ddd9153abc504c7c0b4477ba9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapStrictChartCoordinates.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapStrictChartCoordinates.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapStrictChartCoordinates.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapStrictChartCoordinates",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7930fcaa5576285fff12c906c96354cd88e670ce049d1dde6cd169310d8f28fc"
+  },
+  "object_sha256": "7930fcaa5576285fff12c906c96354cd88e670ce049d1dde6cd169310d8f28fc",
+  "seconds": 3.056593,
+  "source_sha256": "fe6539ad08977cede3df3d63d8e4640a3dbc9d1cb9dd10960c395df6e4a9a63e",
+  "started_utc": "2026-12-02T21:46:32.888184+00:00"
+}

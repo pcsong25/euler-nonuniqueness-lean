@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "abbb0759296fb773c53f42eacf71bd3b20285f6abb838d7b0c3c0abd67798974",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapArcContact.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapArcContact.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapArcContact.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapArcContact",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "dd240551e7f4986b60e83acc9c2b61dafec0123eaff0220fafee39cb89d7e2ac"
+  },
+  "object_sha256": "dd240551e7f4986b60e83acc9c2b61dafec0123eaff0220fafee39cb89d7e2ac",
+  "seconds": 3.063036,
+  "source_sha256": "b259e61238612dd3f0ace405e1d3f257a07cf968293c56040719b781a30691a4",
+  "started_utc": "2026-12-02T21:43:43.988755+00:00"
+}

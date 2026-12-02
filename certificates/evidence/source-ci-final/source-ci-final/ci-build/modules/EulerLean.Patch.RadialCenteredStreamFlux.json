@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7089c718ec211b56099504bf25c235d42359fb209437b1c7f7f2a3f3cd7b0f6d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialCenteredStreamFlux.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialCenteredStreamFlux.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialCenteredStreamFlux.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialCenteredStreamFlux",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "270e017a641cffe3faec294201ad81e357d8d3f79496a6dde2a06c38a16a5881"
+  },
+  "object_sha256": "270e017a641cffe3faec294201ad81e357d8d3f79496a6dde2a06c38a16a5881",
+  "seconds": 3.01004,
+  "source_sha256": "d19214e0844477dde0800af5d0b9ef9886a01f454c44c98a5535850a3432ab8c",
+  "started_utc": "2026-12-02T20:09:33.406677+00:00"
+}

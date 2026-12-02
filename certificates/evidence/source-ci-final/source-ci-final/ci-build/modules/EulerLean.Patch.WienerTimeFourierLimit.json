@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a7ec1a90aeb4a743c4f7cbbcd3f09e84da91bf485a87d70bfed0b7a51bab494c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerTimeFourierLimit.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerTimeFourierLimit.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerTimeFourierLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerTimeFourierLimit",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "1949d848457cc87c8058febbd420f6d444aa2a3c9391bac89f23eeb0868dfd16"
+  },
+  "object_sha256": "1949d848457cc87c8058febbd420f6d444aa2a3c9391bac89f23eeb0868dfd16",
+  "seconds": 2.991096,
+  "source_sha256": "7cc41b9aa668c294eaeeb7e3105560fc4f9c3f9fb71321e1e8e16ec717c8664f",
+  "started_utc": "2026-12-02T19:27:35.012460+00:00"
+}

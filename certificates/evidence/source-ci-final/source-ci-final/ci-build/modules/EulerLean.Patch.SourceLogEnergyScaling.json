@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4fa84ba564e8d4801f4d2a298e81c9fed5dffe396606a7cde29e1b97de7fb6ea",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceLogEnergyScaling.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceLogEnergyScaling.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceLogEnergyScaling.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceLogEnergyScaling",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "49f0b02afb3e2f7632914ec19fc42cc9a524e09223ccfc55cbb5fe5df8560471"
+  },
+  "object_sha256": "49f0b02afb3e2f7632914ec19fc42cc9a524e09223ccfc55cbb5fe5df8560471",
+  "seconds": 2.548144,
+  "source_sha256": "c81aeb528d6dbc074f257de194229299a4911535e9a3a4bff3afdcdee5579205",
+  "started_utc": "2026-12-02T19:49:06.340340+00:00"
+}

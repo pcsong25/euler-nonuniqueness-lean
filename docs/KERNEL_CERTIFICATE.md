@@ -6,10 +6,10 @@ The certified mathematical roots are:
 | --- | --- |
 | `EulerLean.Euler.theorem12` | The exact `Theorem12Target` for every finite real exponent greater than one |
 | `EulerLean.Euler.definition11_iff_distribution_momentum` | Definition 1.1 with unrestricted distributional pressure |
-| `EulerLean.Patch.proposition_4_6` | The separately quantified simultaneous finite-step continuation |
+| `EulerLean.Patch.proposition_4_6` | Simultaneous finite-step continuation for the prepared Section 6.2 family, with the inherited measured-phase admission conditions |
 | `EulerLean.Patch.Proposition46.realize` | Its finite-family realization |
 
-The historical release has 82,189, 59,092, 79,970 and 71,669 reachable declarations at these roots, respectively. Its reachable opaque-value counts are 52, 48, 52 and 52. These counts describe the frozen proof revision, not an unobserved new verification run.
+The completed Mac and Linux audits recover 82,189, 59,092, 79,970 and 71,669 reachable declarations at these roots, respectively, matching the historical frozen counts. Reachable opaque-value counts are 52, 48, 52 and 52. The actual certificates bind each observed run and its input snapshots; the all-result union contains 85,904 declarations.
 
 ## Observed checks
 
@@ -36,6 +36,8 @@ The default command `leanchecker -v ExactModule` replays that module's newly def
 With `--kernel-mode fresh`, the verifier runs `leanchecker --fresh -v EulerLean` once, followed by the three named defining-module checks. It checks safe definitions, theorems, opaque values and inductive declarations from imported and project modules in an empty environment; the upstream unsafe/partial skip behavior remains subject to the separate closure rejection. Only after that aggregate replay succeeds does the certificate set `imported_bodies_independently_replayed: true`. A request or a failed replay leaves it false. This stronger check addresses the imported opaque bodies, all 52 of which in the theorem's frozen inventory belong to Init or mathlib. It does not compile dependency sources. Both modes use Lean's own kernel; neither is an independent external kernel implementation.
 
 The current primary certificate records the completed Intel Mac Pro fresh-mode audit. The separately retained [laptop certificate](../certificates/MACBOOK_NAMED_KERNEL_CERTIFICATE.json) records its successful named-mode audit and its narrower imported-environment trust scope. Both use the same frozen mathematical source and nine public dependency pins.
+
+The [hosted Linux source/named CI evidence](../certificates/evidence/source-ci-final/README.md) records a third complete source build and successful named-mode audit at `90ff2ec4334788c18f7ee5185a701a06c328d0f4`. Its 2,744 compilation receipts bind all 2,746 emitted project kernel parts, including the module-format companions. The earlier Mac builds retain their main-only compilation classification; their complete verification-time snapshots remain separate evidence. Linux checked all 2,749 included Lean files, including the supplemental 50-declaration blueprint checker. Its elaborated-type transcript is byte-identical to both Mac runs.
 
 ## Semantic scope
 

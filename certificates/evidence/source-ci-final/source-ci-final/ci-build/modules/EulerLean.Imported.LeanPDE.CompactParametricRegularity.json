@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f0ff707aac2fa3016059f255d0b9b2b1103f7202605e868c380be6d1436a08a7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/CompactParametricRegularity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Imported/LeanPDE/CompactParametricRegularity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Imported.LeanPDE.CompactParametricRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.CompactParametricRegularity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "31a6f5d8f5d977a79e10153595658d170592d8305f6b39486972261682ff04bc"
+  },
+  "object_sha256": "31a6f5d8f5d977a79e10153595658d170592d8305f6b39486972261682ff04bc",
+  "seconds": 2.462512,
+  "source_sha256": "179a759f6bfe317c1293344812c5a9a9f0d37679f9f2e67a66db10995f4ce279",
+  "started_utc": "2026-12-02T19:16:41.136972+00:00"
+}

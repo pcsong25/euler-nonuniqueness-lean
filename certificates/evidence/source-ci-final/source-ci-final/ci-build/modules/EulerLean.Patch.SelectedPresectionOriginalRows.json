@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2a42800cae3f2b5140d34f6b5549808f5e7dbc2e6f3ecf8e4fd16cddd98166db",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SelectedPresectionOriginalRows.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SelectedPresectionOriginalRows.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SelectedPresectionOriginalRows.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedPresectionOriginalRows",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9306d104e48d5332442c057e035175dd247ee6cfb94adc924fc933627b27d5f9"
+  },
+  "object_sha256": "9306d104e48d5332442c057e035175dd247ee6cfb94adc924fc933627b27d5f9",
+  "seconds": 3.689962,
+  "source_sha256": "afff4b49f93f3558c2604f8a32b7fc2eb03798b1f16b3628c6deb75140078f7c",
+  "started_utc": "2026-12-02T21:19:23.118873+00:00"
+}

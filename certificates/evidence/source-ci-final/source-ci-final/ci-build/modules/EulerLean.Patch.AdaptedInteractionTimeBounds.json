@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "461afd018921529feae49df03b01b7ddec981a2b460f317ba2ae2554465b0ca4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/AdaptedInteractionTimeBounds.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/AdaptedInteractionTimeBounds.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.AdaptedInteractionTimeBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedInteractionTimeBounds",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e9a7c601b58db33a91bf8fb1dabfab5d9cfe946314d4ca16cfaf2d984ba29758"
+  },
+  "object_sha256": "e9a7c601b58db33a91bf8fb1dabfab5d9cfe946314d4ca16cfaf2d984ba29758",
+  "seconds": 2.988404,
+  "source_sha256": "b9ba8d3620660451ade00d3cf185c9aa85557b4d0a556c5239214f3be01b6513",
+  "started_utc": "2026-12-02T19:45:08.705214+00:00"
+}

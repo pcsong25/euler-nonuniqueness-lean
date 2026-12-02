@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "823bb44ee52106c9dc5bff28e3ba448788849216e82f161dd54dc34a85222fce",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/LocalStreamFunction.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/LocalStreamFunction.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.LocalStreamFunction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.LocalStreamFunction",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2e6caad9b67eeb82f2fcdddd20f2b116bb0595d45ef10e71e8ccdfee008c7739"
+  },
+  "object_sha256": "2e6caad9b67eeb82f2fcdddd20f2b116bb0595d45ef10e71e8ccdfee008c7739",
+  "seconds": 4.958546,
+  "source_sha256": "2ed30f4f31f43de41cd66f2e4caf63ac166210170fe053239306296554dd75c0",
+  "started_utc": "2026-12-02T19:09:24.571197+00:00"
+}

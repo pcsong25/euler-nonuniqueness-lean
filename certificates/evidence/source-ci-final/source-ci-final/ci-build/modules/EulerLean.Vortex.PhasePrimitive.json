@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fafcc09a078e39d6f28dff3bb6141f2ea5f16550cbf71b230b4d39a3b138c645",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/PhasePrimitive.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/PhasePrimitive.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.PhasePrimitive.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.PhasePrimitive",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "89fb7b9b16c820e5e650b02271f6b6f6223a773060330d895c022548e9cfdd55"
+  },
+  "object_sha256": "89fb7b9b16c820e5e650b02271f6b6f6223a773060330d895c022548e9cfdd55",
+  "seconds": 4.157952,
+  "source_sha256": "0e4dc72510d3eba01e1dbe2d8be5373edfe8d9cb8b7af0a9606d7e906afeb1a7",
+  "started_utc": "2026-12-02T20:35:22.876165+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9a9f4a4603fc2f101872e259e16dce3058e0d1e4e24bb78f2633ab1985ed3ac8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/JointL1TimeSubsequence.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/JointL1TimeSubsequence.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.JointL1TimeSubsequence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.JointL1TimeSubsequence",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "74973e385f5f229d4c33d68ac05c9f3b79eb1459f38fc0f4ad53bc32fe81df2b"
+  },
+  "object_sha256": "74973e385f5f229d4c33d68ac05c9f3b79eb1459f38fc0f4ad53bc32fe81df2b",
+  "seconds": 2.182761,
+  "source_sha256": "b2b4cba0860cc50938ab0d32563a55bbfa1832499104f9631f45257d876d0446",
+  "started_utc": "2026-12-02T19:10:41.540753+00:00"
+}

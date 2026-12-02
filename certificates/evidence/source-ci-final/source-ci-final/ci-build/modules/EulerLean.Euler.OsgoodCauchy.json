@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "690d7a35714e1626f904b307cf5a51030753dabd5abfa028ae9a76981463ac10",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/OsgoodCauchy.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/OsgoodCauchy.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.OsgoodCauchy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.OsgoodCauchy",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "99f3a45e4b4b0358f8d545d172d4dbdb876bd05a4647327b689c7601470768d4"
+  },
+  "object_sha256": "99f3a45e4b4b0358f8d545d172d4dbdb876bd05a4647327b689c7601470768d4",
+  "seconds": 2.433976,
+  "source_sha256": "9022f07da7813e679c3f21b9ec3f65ffeca9629563832627f1ec4701fe19c414",
+  "started_utc": "2026-12-02T19:06:23.906689+00:00"
+}

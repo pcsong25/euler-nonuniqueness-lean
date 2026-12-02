@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "eb4c09c39ab476130fbf671e428c681befc8073f7ecfa3c205e15619d71cdcd8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PrescribedPatchC0RelativeEnergy.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PrescribedPatchC0RelativeEnergy.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PrescribedPatchC0RelativeEnergy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PrescribedPatchC0RelativeEnergy",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ba448ef9ccf717c053a78b75be4d35ed3a2cf9d64ae968b05e98cfc63deafbb9"
+  },
+  "object_sha256": "ba448ef9ccf717c053a78b75be4d35ed3a2cf9d64ae968b05e98cfc63deafbb9",
+  "seconds": 2.267956,
+  "source_sha256": "024d14c2ecbe0b05fa27de430ade2af2a5da502ff65e10c59089bcf2dd0301e4",
+  "started_utc": "2026-12-02T19:43:20.944281+00:00"
+}

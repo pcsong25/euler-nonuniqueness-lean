@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0c0184ef81669b1930f8de7d012574b59bdddaaad32958f98063691f990148e6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BoundedEulerTimeAverages.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BoundedEulerTimeAverages.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BoundedEulerTimeAverages.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedEulerTimeAverages",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "edfa4eb64e90e422ddb6958258e2aabfb3af846864ae20fedfb8170d58c3e70f"
+  },
+  "object_sha256": "edfa4eb64e90e422ddb6958258e2aabfb3af846864ae20fedfb8170d58c3e70f",
+  "seconds": 3.01234,
+  "source_sha256": "0edbcc421359284149ebc77b338618f899ea741ae75ed950f063bbec47927fcf",
+  "started_utc": "2026-12-02T19:31:05.017742+00:00"
+}

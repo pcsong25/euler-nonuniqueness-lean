@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c309ad563ed068b915e53c3c1ce3bccd2cdea0079b139571850b582a9d59ad60",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/PlanarTimeSpaceDerivative.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/PlanarTimeSpaceDerivative.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.PlanarTimeSpaceDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PlanarTimeSpaceDerivative",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "74febccc329a11b108655f6fd3eede5c9f84c910250c5898d514342d10922813"
+  },
+  "object_sha256": "74febccc329a11b108655f6fd3eede5c9f84c910250c5898d514342d10922813",
+  "seconds": 4.145508,
+  "source_sha256": "06ab4d67853f27d531c9b69c744f16241cbb84ce477821652803ffd3b13045fe",
+  "started_utc": "2026-12-02T19:18:28.557390+00:00"
+}

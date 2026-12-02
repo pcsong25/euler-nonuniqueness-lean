@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6c40c03f7514eefd0c6e8236d6e1bee2922ee4ef8d074db796191a88e8c47e03",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerSourceHistoryFields.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerSourceHistoryFields.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerSourceHistoryFields.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerSourceHistoryFields",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a5bdee7f9e391f35ac6f40c983ff266264a3908395f1f25c140418d85962bd67"
+  },
+  "object_sha256": "a5bdee7f9e391f35ac6f40c983ff266264a3908395f1f25c140418d85962bd67",
+  "seconds": 3.349713,
+  "source_sha256": "96df6c9f7f414bc3500b10dc8bb8d863d1f73ac401a1820b49e9f0d81aa2ad98",
+  "started_utc": "2026-12-02T20:22:01.607035+00:00"
+}

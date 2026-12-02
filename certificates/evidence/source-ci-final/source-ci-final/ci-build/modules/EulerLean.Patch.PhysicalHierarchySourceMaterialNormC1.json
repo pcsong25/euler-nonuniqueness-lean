@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "593530c830cd042969a3ba37997d4052e5220c76e5076607ca1619a314c795cf",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PhysicalHierarchySourceMaterialNormC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PhysicalHierarchySourceMaterialNormC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PhysicalHierarchySourceMaterialNormC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalHierarchySourceMaterialNormC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "3096c033f444f0ca8432a9e53042c0256c957912f965bb53feaa4eef7e22bd5d"
+  },
+  "object_sha256": "3096c033f444f0ca8432a9e53042c0256c957912f965bb53feaa4eef7e22bd5d",
+  "seconds": 2.730384,
+  "source_sha256": "d403d2ed9b2526abac6fb85e0d1e8977213e8cf46bb75c2cc97ddcd0700cc39c",
+  "started_utc": "2026-12-02T19:58:49.545067+00:00"
+}

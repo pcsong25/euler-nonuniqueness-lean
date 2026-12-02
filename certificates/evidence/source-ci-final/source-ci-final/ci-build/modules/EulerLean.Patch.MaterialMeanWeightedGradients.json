@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "64cdc3a9bceeb7f7c4db3a75e92f01f61751f6dbd13e05a066b4f7db0d55e8ee",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MaterialMeanWeightedGradients.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MaterialMeanWeightedGradients.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MaterialMeanWeightedGradients.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialMeanWeightedGradients",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7b0a659336e1743fa6788bf8cc9c12fcde43ad74cd87f439b5bd79e390f875c0"
+  },
+  "object_sha256": "7b0a659336e1743fa6788bf8cc9c12fcde43ad74cd87f439b5bd79e390f875c0",
+  "seconds": 3.325489,
+  "source_sha256": "c2365c0f18d3198d6945aafccd9e32a963ef8f549936a04b17fc26305ef4c6ad",
+  "started_utc": "2026-12-02T21:13:15.519940+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4e198024fad7b582eea227c0f463e9409a53de2eda8b884ef8cbfa9812920405",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/InteriorIntervalAE.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/InteriorIntervalAE.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.InteriorIntervalAE.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.InteriorIntervalAE",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6d518925f1803e98c2b724c16ba6ed19fbfd99434d204ecf61832562c4b9b4a7"
+  },
+  "object_sha256": "6d518925f1803e98c2b724c16ba6ed19fbfd99434d204ecf61832562c4b9b4a7",
+  "seconds": 1.938456,
+  "source_sha256": "7e077ec86e1fdaf96dbb2b40f178eb36e1af965f3be931093fe1e57e04e90e34",
+  "started_utc": "2026-12-02T19:08:03.855814+00:00"
+}

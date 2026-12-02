@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5aadc205ad6e175327ba87a8f8be6733f50fcaa4c3f514d3b7d85dd1c7eaedd3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceArcTransverseCrossing.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceArcTransverseCrossing.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceArcTransverseCrossing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceArcTransverseCrossing",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d40f14d4d73518918fbb1c53c89d6aa1f97d59efa7358c72e50f93a71e90a458"
+  },
+  "object_sha256": "d40f14d4d73518918fbb1c53c89d6aa1f97d59efa7358c72e50f93a71e90a458",
+  "seconds": 2.794483,
+  "source_sha256": "7dd71fd44c77ce912cc93cd176a195ff98ea235afa640521f913e464b4f73241",
+  "started_utc": "2026-12-02T20:47:38.464602+00:00"
+}

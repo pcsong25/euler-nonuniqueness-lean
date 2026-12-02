@@ -1,0 +1,942 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bda3e07e92a150bcf217dea9c339715ab11a1ddaf27f99367bc030f8cdafdc10",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "accepted_scope": {
+    "OS_filesystem_denial_claimed": false,
+    "compiled_modules": 2744,
+    "contemporaneously_bound_project_object_parts": 2746,
+    "dependency_source_rebuild_claimed": false,
+    "fresh_imported_body_replay_claimed": false,
+    "fresh_project_source_build": true,
+    "included_Lean_sources": 2749,
+    "named_kernel_replays": 3,
+    "negative_controls": 4,
+    "semantic_statement_review": "Separate; not inferred from source CI."
+  },
+  "actual_ci_reports": {
+    "ci-artifact-privacy.json": {
+      "report": {
+        "checked_utc": "2026-12-02T22:00:36.194694+00:00",
+        "files": 5534,
+        "scope": "artifact privacy scan",
+        "status": "PASS"
+      },
+      "sha256": "5e35cd5a8d67fdbeab574f0edd49f4547a81024b5c9895b5d511b6fce05d7064"
+    },
+    "ci-resources.json": {
+      "report": {
+        "free_disk_bytes": 36796342272,
+        "lean_workers": 1,
+        "memory_bytes": 8317911040,
+        "minimum_free_disk_bytes": 23622320128,
+        "minimum_memory_bytes": 6442450944,
+        "runner": "ubuntu-24.04"
+      },
+      "sha256": "68daf9b46889b4f8d0a75582889ee52838270193fe87e0f8aeb0293b8e645e54"
+    },
+    "ci-static.json": {
+      "report": {
+        "checked_utc": "2026-12-02T19:02:48.386693+00:00",
+        "credited_modules": 46,
+        "frozen_local_modules": 2744,
+        "full_source_inventory_modules": 8120,
+        "kernel_certificate_status": "PARTIAL",
+        "local_document_links": 287,
+        "manuscript_results": 36,
+        "mapped_declarations": 50,
+        "public_packages": 9,
+        "scope": "source receipts, public locks, attribution, source/result mapping and local document links only",
+        "semantic_completion": "Not certified by this static checker",
+        "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+        "status": "PASS"
+      },
+      "sha256": "abe2c678b9a9fd750943e673360b54a457cbe6b742b4c33114e765aa0e190443"
+    }
+  },
+  "actual_ci_tests": 66,
+  "actual_job_result": {
+    "completedAt": "2026-12-02T22:00:44Z",
+    "conclusion": "success",
+    "file_sha256": "23db8eb0db5c7b2c4ae0ccb09ace213086545332b2c8b84cbbdf69f66b06be7a",
+    "headSha": "90ff2ec4334788c18f7ee5185a701a06c328d0f4",
+    "job": "source-and-kernel",
+    "startedAt": "2026-12-02T19:00:19Z",
+    "successful_steps": 14,
+    "url": "https://github.com/pcsong25/euler-nonuniqueness-lean/actions/runs/46946168843"
+  },
+  "artifact_hashes_verified": {
+    "ELABORATED_TYPES.txt": "846320981566f36e1809080af0c1a5aabda220c6192424c9d6cd25b805ba29f5",
+    "ExpandedPredicates.lean": "ed7b8a4cfd2a1d9c3b25deb46f7973feb74e6848fca4438cea46454eb2f596d6",
+    "Negative-custom-axiom.lean": "a5cd42b7857a40a68381609bac024e725da7f32bbfcfc4ae41ffb9841f11afa5",
+    "Negative-sorry.lean": "f75e8fac3a5348d575075e0b3fd810d5afa41da1b7cbb817a90bb7022c352024",
+    "NegativeType.lean": "f662a87b56451acea7af73a067105d9efabb9dab3fd22d7aa3e393d23c6b45fe",
+    "NegativeUnsafe.lean": "2f6bb97fb366563b4fefd68933e731b89f56b5df80b8fe5e814aef3bafa0d1ca",
+    "ReleaseClosures.lean": "39385a6a2d3e066da9bbb6cc37410b2880f911b36f0745f4b0c6c6d98850a1cf",
+    "ReleaseTypes.lean": "4cf0c519c4b56e029e46804844e92c55449b2b511c2d7e165af1ff447e80f4bf",
+    "all-result-types-and-axioms.log": "dc205f8024e7c79bad5d8e90ea49550579e24058034592f71082dac1d462ec48",
+    "canonical-theorem-closure.log": "97846c481d71942202678f64717fc59ce307fa78a48c5fa84d6d2f4aa89eaacd",
+    "checked-body-traversal.log": "4ee6967c2f95dfa7cbbfc70305345e9b3599df37d183677d9425105c9a2a6422",
+    "exact-theorem-type.log": "d79d01c198487ca9a6146a28d400ac872fe16ce640bb17f9db75e55e5635cea7",
+    "expanded-custom-predicates.log": "ddce0a59eb1e132da4cdfc86e245c588a22b02a2859a1056c0e917a80f511b61",
+    "inventories/all36-union.tsv": "f4e33a46f35d6106bad957ef7f225d43472c88ceab6a2f7a6103f5d61cbdc32e",
+    "inventories/definition11.tsv": "85f681f77315362d009e1f3138365673bf31a84f95aa761f7578b18bc117e4ad",
+    "inventories/proposition46.tsv": "42528cd23103b38fb0eeb34bde0274af90a1ccbb862b1741b88c21168b0ecc24",
+    "inventories/realize46.tsv": "d9b7da97d511bc1aa34db68f79dfabe8876b17fd32086ca129cc4f7912ab807b",
+    "inventories/theorem12.tsv": "22f5b219df51c8f45fbc40e04fefbfabb77e3f0e01a4a1c8fef9e664ff7b2457",
+    "kernel-inputs-after.json": "b3ed46d0fb2ae86b0ae587e64a3716d14bab63a6a55a48b72b7ce231a53e050f",
+    "kernel-inputs-before.json": "b3ed46d0fb2ae86b0ae587e64a3716d14bab63a6a55a48b72b7ce231a53e050f",
+    "kernel-named-EulerLean.Euler.Definition11Distribution.log": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
+    "kernel-named-EulerLean.Euler.Theorem12Actual.log": "bad488063b20af5a3a3cab69b20fdc4608def54538cfd8e3c27ac8d6202c8390",
+    "kernel-named-EulerLean.Patch.Proposition46.log": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
+    "negative-custom-axiom.log": "3b9a50e11916e192110de680086cec9cb91154b1f1503b6ab5391ddfaa528b63",
+    "negative-sorry.log": "cac26c759d398165c82dbdd5cf2bc27bcf4f813b8008484847c691580ebcc024",
+    "negative-type-mismatch.log": "24bdecea05714c389d230ad4611487750c5ab747e1f902ba0ef989c3a526c930",
+    "negative-unsafe-body.log": "9f257428c5c7aa5a83e1a3b27ef26e827ec7d0c946d5f446a49951aafd3ff45e",
+    "pinned-toolchain-prefix.log": "d8b7f6a9356d8b61eaf8d2254ea60b8727fda9e6b24fd6fc319358bb70ce9a85",
+    "production-source-scan.log": "0a97b448a28fe1678c9621751c19db1d69a4747b1aabd4605809ee165e5e4195",
+    "public-axioms.log": "d9fd27d215dc750d004a612c8aaa2caa550c8195629d1750af2e48709d50dac4",
+    "supplemental-lean-0.log": "ac3ac19633c5ebbc112a0bb3082166aeeea47bcb3d34749956c77ce856b42284",
+    "supplemental-lean-2.log": "ab16970a57f81a566f86c67979cacccb7bae5a2a9b8c293d402ed775f9620247",
+    "theorem12-canonical.tsv": "c572bf7cd9e6b4574c103cd7b259045aeee1e82138c6c9fb8fdfe5404e838076",
+    "theorem12-module-relocations.json": "94dcb4f573d3d38786ee919b069dc44b0dbdc502ff7980905dc43b50437c48b2"
+  },
+  "build_certificate_sha256": "496dc071a282062fd3c96d5a668127a75d2ce4bb91ed20816ca2d4281254996c",
+  "certificate_sha256": "7632a705f98f12ca0696d82efb943eaa028dbdac5b1c556f768cc957d423c0b8",
+  "ci_build_path": ".lake/ci/46946168843/source-and-kernel-46946168843-1/ci-build",
+  "ci_report_scope_qualification": "The initial static report sees the then-committed PARTIAL certificate before this CI build; the newly executed ci-verify certificate is independently PASS. The blueprint wrapper additionally reports actual 50-name elaboration; this CI named replay does not claim imported-body fresh replay.",
+  "ci_verification_path": ".lake/ci/46946168843/source-and-kernel-46946168843-1/ci-verify",
+  "commands": [
+    {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/private/tmp/euler-source-ci-46946168843-review.py"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "seconds": 1.899259,
+      "source_sha256": "8802b798c43823f4940510c2cb15bca7e035f596374125bb9b767485100b3cec"
+    },
+    {
+      "argv": [
+        "git",
+        "ls-files",
+        "--",
+        "*.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "d6087a7fc0a8dfa1050ee074e18dbed1e3e02aa58b84ba817a527057124a35b9"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_release.py",
+        "--check-artifacts",
+        ".lake/ci/46946168843/source-and-kernel-46946168843-1"
+      ],
+      "context": "Default local policy with no hosted-runner provenance",
+      "cwd": "$PROJECT",
+      "exit": 1,
+      "expected_exit": 1,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f5890a07f766d8d99d041dcc0b29af8f7e2ddd7e5d8eeaaa967c3a4ac427bde8"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_release.py",
+        "--check-artifacts",
+        ".lake/ci/46946168843/source-and-kernel-46946168843-1"
+      ],
+      "context": "Exact documented hosted-Linux policy; repository/job/source identity independently checked above",
+      "cwd": "$PROJECT",
+      "environment_updates": {
+        "GITHUB_ACTIONS": "true",
+        "GITHUB_REPOSITORY": "pcsong25/euler-nonuniqueness-lean",
+        "GITHUB_WORKSPACE": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+        "RUNNER_ENVIRONMENT": "github-hosted",
+        "RUNNER_OS": "Linux"
+      },
+      "exit": 0,
+      "expected_exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "cc7849ecf7eaa184aff9936a533b3d6c4d12fd597d43efb768f44a7fc4d2a173"
+    }
+  ],
+  "compile_and_snapshot_binding": {
+    "all_project_part_hashes_bound_at_compile_time": true,
+    "compile_receipt_coverage": {
+      "all_emitted_parts_modules": 2744,
+      "legacy_main_only_modules": 0,
+      "qualification": "New receipts bind every emitted project kernel object part immediately after compilation. Legacy receipts bind only main .olean bytes; split-part hashes first captured at verification are not retrospective compilation receipts."
+    },
+    "input_parts": 36277,
+    "module_logs_verified": 2744,
+    "module_source_hashes_and_exact_commands_verified": true,
+    "module_stamp_map_sha256": "b9e77724c22b52541327053c93a6e2902dde81e805c90f8e06d8b1363293dfce",
+    "module_stamps_verified": 2744,
+    "owners": {
+      "package:Cli": 0,
+      "package:LeanSearchClient": 12,
+      "package:Qq": 42,
+      "package:aesop": 396,
+      "package:batteries": 576,
+      "package:importGraph": 30,
+      "package:mathlib": 24946,
+      "package:plausible": 39,
+      "package:proofwidgets": 39,
+      "project": 2746,
+      "toolchain": 7451
+    },
+    "project_object_parts": 2746,
+    "recorded_input_bytes": 9165678584,
+    "scope": "All downloaded source-build receipts and every project part agree with both actual downloaded verification snapshots. Physical runner object files are not downloaded or rehashed in this offline review. Public cache/toolchain bytes were first bound at verification time.",
+    "split_format_modules": [
+      "EulerLean.Imported.LeanPDE.MaximalContinuation"
+    ],
+    "unchanged_snapshot_sha256": "b3ed46d0fb2ae86b0ae587e64a3716d14bab63a6a55a48b72b7ce231a53e050f"
+  },
+  "complete_artifact_tree": {
+    "files": 5535,
+    "ordered_path_hash_map_sha256": "e3711726b37c128bf272bf7b61056d89d5c4a7e2bc7e264d8ae850f57c0d5da4"
+  },
+  "coverage": {
+    "all_2749_included_sources_checked": true,
+    "all_50_named_axiom_sets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "axiom_free_public_declarations": 6,
+    "canonical_byte_exact_to_reviewed": true,
+    "canonical_bytes": 7090707,
+    "canonical_sha256": "c572bf7cd9e6b4574c103cd7b259045aeee1e82138c6c9fb8fdfe5404e838076",
+    "closures": {
+      "all36-union": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declarations": 85904,
+        "kinds": {
+          "axiom": 3,
+          "constructor": 1276,
+          "definition": 14681,
+          "inductive": 1164,
+          "opaque-with-value": 53,
+          "quotient": 4,
+          "recursor": 318,
+          "theorem": 68405
+        },
+        "modules": 4558,
+        "project_modules": 2454,
+        "sha256": "f4e33a46f35d6106bad957ef7f225d43472c88ceab6a2f7a6103f5d61cbdc32e"
+      },
+      "definition11": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declarations": 59092,
+        "kinds": {
+          "axiom": 3,
+          "constructor": 1133,
+          "definition": 10921,
+          "inductive": 1034,
+          "opaque-with-value": 48,
+          "quotient": 4,
+          "recursor": 280,
+          "theorem": 45669
+        },
+        "modules": 1922,
+        "project_modules": 101,
+        "sha256": "85f681f77315362d009e1f3138365673bf31a84f95aa761f7578b18bc117e4ad"
+      },
+      "proposition46": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declarations": 79970,
+        "kinds": {
+          "axiom": 3,
+          "constructor": 1236,
+          "definition": 13878,
+          "inductive": 1128,
+          "opaque-with-value": 52,
+          "quotient": 4,
+          "recursor": 311,
+          "theorem": 63358
+        },
+        "modules": 3941,
+        "project_modules": 1866,
+        "sha256": "42528cd23103b38fb0eeb34bde0274af90a1ccbb862b1741b88c21168b0ecc24"
+      },
+      "realize46": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declarations": 71669,
+        "kinds": {
+          "axiom": 3,
+          "constructor": 1183,
+          "definition": 12766,
+          "inductive": 1079,
+          "opaque-with-value": 52,
+          "quotient": 4,
+          "recursor": 302,
+          "theorem": 56280
+        },
+        "modules": 2977,
+        "project_modules": 964,
+        "sha256": "d9b7da97d511bc1aa34db68f79dfabe8876b17fd32086ca129cc4f7912ab807b"
+      },
+      "theorem12": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declarations": 82189,
+        "kinds": {
+          "axiom": 3,
+          "constructor": 1241,
+          "definition": 14112,
+          "inductive": 1131,
+          "opaque-with-value": 52,
+          "quotient": 4,
+          "recursor": 315,
+          "theorem": 65331
+        },
+        "modules": 3971,
+        "project_modules": 1872,
+        "sha256": "22f5b219df51c8f45fbc40e04fefbfabb77e3f0e01a4a1c8fef9e664ff7b2457"
+      }
+    },
+    "complete_module_relocations": [
+      {
+        "aggregate_module": "EulerLean.Euler.CanonicalSpatialFlowScaling",
+        "canonical_module": "EulerLean.Patch.SpatialDensityMoments",
+        "declaration": "EulerLean.Euler.CanonicalSpatialRescaling.density.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Euler.QuadraticConvectionConvergence",
+        "canonical_module": "EulerLean.Euler.LocalDriftL1Convergence",
+        "declaration": "EulerLean.Euler.LocalSpacetimeVelocityConvergence.localMeasure.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.PairVariance",
+        "canonical_module": "EulerLean.Patch.ClusterSourceEnergyRate",
+        "declaration": "EulerLean.Patch.CorrectedEnergyStatic.center.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.SourceExteriorNormRegularity",
+        "canonical_module": "EulerLean.Patch.SourceNormalizationFrame",
+        "declaration": "EulerLean.Patch.PrescribedExteriorTransport.sourcePointVelocity.congr_simp",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.DiskExteriorMean",
+        "canonical_module": "EulerLean.Patch.RadialMomentDifference",
+        "declaration": "EulerLean.Patch.RadialMonomialMean.momentCoefficient.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.RegularLogRemainderIntegral",
+        "canonical_module": "EulerLean.Patch.RegularLogRemainderDifference",
+        "declaration": "EulerLean.Patch.RegularLogRemainderVelocity.tangent.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.RegularLogRemainderIntegral",
+        "canonical_module": "EulerLean.Patch.RegularLogRemainderDifference",
+        "declaration": "EulerLean.Patch.RegularLogRemainderVelocity.velocityCoefficients.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.NeutralPairSourceNorms",
+        "canonical_module": "EulerLean.Patch.PhysicalHierarchySourceMaterialNormC1",
+        "declaration": "EulerLean.Patch.SourceExteriorNormIdentification.materialNorm.congr_simp",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.SourceCoefficientMeasurability",
+        "canonical_module": "EulerLean.Patch.SourceNormalizationFrame",
+        "declaration": "EulerLean.Patch.SourceMeanCenter.mean.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.SourceNormalizationExteriorC1",
+        "canonical_module": "EulerLean.Patch.SourceNormalizationFrame",
+        "declaration": "EulerLean.Patch.SourceNormalizationJetsC1.time.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.FiniteDiskBounds",
+        "canonical_module": "EulerLean.Patch.TransportedDiskSupport",
+        "declaration": "EulerLean.Patch.TranslatedDiskLp.density.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.WienerLogEvaluation",
+        "canonical_module": "EulerLean.Patch.WienerAngularEvaluation",
+        "declaration": "EulerLean.Patch.WienerLogSeries.coefficientPower.eq_2",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.HierarchyPhysicalConcentrationC1",
+        "canonical_module": "EulerLean.Patch.QuietHierarchyInitialNonUPrefixC1",
+        "declaration": "EulerLean.Scales.a.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Scales.HierarchyNeutralTailClock",
+        "canonical_module": "EulerLean.Patch.TriggeredFixedArcEntryImpulseC1",
+        "declaration": "EulerLean.Scales.positionRatio.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Patch.TransportedHierarchyCentroidSpeed",
+        "canonical_module": "EulerLean.Patch.TriggeredFixedArcEntryImpulseC1",
+        "declaration": "EulerLean.Scales.tau.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Euler.Incompressibility",
+        "canonical_module": "EulerLean.Euler.FlowSupport",
+        "declaration": "EulerLean.WeakEquation.spacetimeSlab.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Euler.Incompressibility",
+        "canonical_module": "EulerLean.Euler.FlowSupport",
+        "declaration": "EulerLean.WeakEquation.spacetimeVolume.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "EulerLean.Euler.WeakIntegrability",
+        "canonical_module": "EulerLean.Euler.StreamTestDerivatives",
+        "declaration": "EulerLean.WeakEquation.timeTestDerivative.eq_1",
+        "kind": "theorem"
+      },
+      {
+        "aggregate_module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+        "canonical_module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic",
+        "declaration": "Function.Periodic.lift.congr_simp",
+        "kind": "theorem"
+      }
+    ],
+    "manuscript_results": 36,
+    "named_declarations": 50,
+    "public_declarations": 12377,
+    "relocation_reconstructs_aggregate_hash": true,
+    "supplemental_50_checker_all_actual_outputs_verified": true
+  },
+  "cross_platform_comparison": {
+    "all_five_closure_TSVs_identical_to_M4": true,
+    "files": {
+      "ELABORATED_TYPES.txt": {
+        "byte_identical_to_M4_and_remote": true,
+        "bytes": 2474519,
+        "sha256": "846320981566f36e1809080af0c1a5aabda220c6192424c9d6cd25b805ba29f5"
+      },
+      "all-result-types-and-axioms.log": {
+        "byte_identical_to_M4_and_remote": true,
+        "bytes": 1970519,
+        "sha256": "dc205f8024e7c79bad5d8e90ea49550579e24058034592f71082dac1d462ec48"
+      },
+      "exact-theorem-type.log": {
+        "byte_identical_to_M4_and_remote": true,
+        "bytes": 6148,
+        "sha256": "d79d01c198487ca9a6146a28d400ac872fe16ce640bb17f9db75e55e5635cea7"
+      },
+      "expanded-custom-predicates.log": {
+        "byte_identical_to_M4_and_remote": true,
+        "bytes": 497718,
+        "sha256": "ddce0a59eb1e132da4cdfc86e245c588a22b02a2859a1056c0e917a80f511b61"
+      },
+      "theorem12-canonical.tsv": {
+        "byte_identical_to_M4_and_remote": true,
+        "bytes": 7090707,
+        "sha256": "c572bf7cd9e6b4574c103cd7b259045aeee1e82138c6c9fb8fdfe5404e838076"
+      },
+      "theorem12-module-relocations.json": {
+        "byte_identical_to_M4_and_remote": true,
+        "bytes": 5432,
+        "sha256": "94dcb4f573d3d38786ee919b069dc44b0dbdc502ff7980905dc43b50437c48b2"
+      }
+    },
+    "type_differences": []
+  },
+  "current_audit_tool_sha256": {
+    "declaration_inventory.py": "761adab0038adbada09d331257ea7824599aa1b9d7633767d06e8d6090be353e",
+    "release_build.py": "a087eb75e1f6e76c23a1ee1d8ac2bca9d7bdf06f3ce1e9108c85b20d18e28068",
+    "release_verify.py": "e416c2ad304d5c18043529e4d1331e91a9ebdaa0a293dba2029cc1c5f560beba",
+    "trust_scan.py": "3b0c61bce668c62b0ed818c7fdc06c93595c2fa0c3c9837fdb7a1df5259acfcc"
+  },
+  "errors": [],
+  "evidence_discrepancies": [],
+  "finished_utc": "2026-12-02T22:09:04.569447+00:00",
+  "independent_artifact_privacy_scan": {
+    "checked_utc": "2026-12-02T22:09:04.392388+00:00",
+    "files": 5535,
+    "scope": "artifact privacy scan",
+    "status": "PASS"
+  },
+  "kernel_replays": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "EulerLean.Euler.Theorem12Actual"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "fresh_imports": false,
+      "label": "kernel-named-EulerLean.Euler.Theorem12Actual",
+      "log": "$EVIDENCE/kernel-named-EulerLean.Euler.Theorem12Actual.log",
+      "log_sha256": "bad488063b20af5a3a3cab69b20fdc4608def54538cfd8e3c27ac8d6202c8390",
+      "module": "EulerLean.Euler.Theorem12Actual",
+      "seconds": 7.181865,
+      "started_utc": "2026-12-02T21:59:41.700083+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "EulerLean.Euler.Definition11Distribution"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "fresh_imports": false,
+      "label": "kernel-named-EulerLean.Euler.Definition11Distribution",
+      "log": "$EVIDENCE/kernel-named-EulerLean.Euler.Definition11Distribution.log",
+      "log_sha256": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
+      "module": "EulerLean.Euler.Definition11Distribution",
+      "seconds": 6.298425,
+      "started_utc": "2026-12-02T21:59:48.882204+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "EulerLean.Patch.Proposition46"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "fresh_imports": false,
+      "label": "kernel-named-EulerLean.Patch.Proposition46",
+      "log": "$EVIDENCE/kernel-named-EulerLean.Patch.Proposition46.log",
+      "log_sha256": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
+      "module": "EulerLean.Patch.Proposition46",
+      "seconds": 6.79288,
+      "started_utc": "2026-12-02T21:59:55.180868+00:00"
+    }
+  ],
+  "m4_named_verification_path": ".lake/reproductions/macbook/verification-v4",
+  "negative_controls_verified": {
+    "custom-axiom": true,
+    "sorry": true,
+    "type_mismatch": true,
+    "unsafe_body": true
+  },
+  "observed_resources": {
+    "build_largest_child_maxrss_bytes": 6546661376,
+    "build_seconds": 10203.765356,
+    "machine": {
+      "logical_cpus": 2,
+      "machine": "x86_64",
+      "physical_memory_bytes": 8317911040,
+      "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+      "python": "3.12.3"
+    },
+    "memory_scope": "largest child high-water mark, not simultaneous aggregate memory",
+    "named_replay_seconds": {
+      "EulerLean.Euler.Definition11Distribution": 6.298425,
+      "EulerLean.Euler.Theorem12Actual": 7.181865,
+      "EulerLean.Patch.Proposition46": 6.79288
+    },
+    "verification_largest_child_maxrss_bytes": 5973475328,
+    "verification_seconds": 263.965274,
+    "workers": 1
+  },
+  "observed_verifier_commands": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--print-prefix"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "pinned-toolchain-prefix",
+      "log": "$EVIDENCE/pinned-toolchain-prefix.log",
+      "log_sha256": "d8b7f6a9356d8b61eaf8d2254ea60b8727fda9e6b24fd6fc319358bb70ce9a85",
+      "seconds": 0.496686,
+      "started_utc": "2026-12-02T21:56:13.591348+00:00"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "$PROJECT/scripts/trust_scan.py"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "production-source-scan",
+      "log": "$EVIDENCE/production-source-scan.log",
+      "log_sha256": "0a97b448a28fe1678c9621751c19db1d69a4747b1aabd4605809ee165e5e4195",
+      "seconds": 4.453985,
+      "started_utc": "2026-12-02T21:56:38.349839+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "EulerLean/Audit/Leaves.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "public-axioms",
+      "log": "$EVIDENCE/public-axioms.log",
+      "log_sha256": "d9fd27d215dc750d004a612c8aaa2caa550c8195629d1750af2e48709d50dac4",
+      "seconds": 13.775657,
+      "started_utc": "2026-12-02T21:56:47.263248+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "Scratch/FinalManuscriptDependencyAudit.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "supplemental-lean-0",
+      "log": "$EVIDENCE/supplemental-lean-0.log",
+      "log_sha256": "ac3ac19633c5ebbc112a0bb3082166aeeea47bcb3d34749956c77ce856b42284",
+      "seconds": 56.265235,
+      "started_utc": "2026-12-02T21:57:05.176757+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "Scratch/FinalTheoremDependencyAudit.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "canonical-theorem-closure",
+      "log": "$EVIDENCE/canonical-theorem-closure.log",
+      "log_sha256": "97846c481d71942202678f64717fc59ce307fa78a48c5fa84d6d2f4aa89eaacd",
+      "seconds": 18.665626,
+      "started_utc": "2026-12-02T21:58:01.442645+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "blueprint/CheckDeclarations.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "supplemental-lean-2",
+      "log": "$EVIDENCE/supplemental-lean-2.log",
+      "log_sha256": "ab16970a57f81a566f86c67979cacccb7bae5a2a9b8c293d402ed775f9620247",
+      "seconds": 2.93496,
+      "started_utc": "2026-12-02T21:58:20.108581+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "EulerLean/Audit/Main.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "exact-theorem-type",
+      "log": "$EVIDENCE/exact-theorem-type.log",
+      "log_sha256": "d79d01c198487ca9a6146a28d400ac872fe16ce640bb17f9db75e55e5635cea7",
+      "seconds": 2.639068,
+      "started_utc": "2026-12-02T21:58:23.044477+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "certificates/runs/ci-verify/ReleaseTypes.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "all-result-types-and-axioms",
+      "log": "$EVIDENCE/all-result-types-and-axioms.log",
+      "log_sha256": "dc205f8024e7c79bad5d8e90ea49550579e24058034592f71082dac1d462ec48",
+      "seconds": 3.959765,
+      "started_utc": "2026-12-02T21:58:25.684108+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "certificates/runs/ci-verify/ExpandedPredicates.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "expanded-custom-predicates",
+      "log": "$EVIDENCE/expanded-custom-predicates.log",
+      "log_sha256": "ddce0a59eb1e132da4cdfc86e245c588a22b02a2859a1056c0e917a80f511b61",
+      "seconds": 3.217889,
+      "started_utc": "2026-12-02T21:58:29.646568+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "certificates/runs/ci-verify/ReleaseClosures.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "checked-body-traversal",
+      "log": "$EVIDENCE/checked-body-traversal.log",
+      "log_sha256": "4ee6967c2f95dfa7cbbfc70305345e9b3599df37d183677d9425105c9a2a6422",
+      "seconds": 67.414776,
+      "started_utc": "2026-12-02T21:58:32.886543+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "EulerLean.Euler.Theorem12Actual"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "kernel-named-EulerLean.Euler.Theorem12Actual",
+      "log": "$EVIDENCE/kernel-named-EulerLean.Euler.Theorem12Actual.log",
+      "log_sha256": "bad488063b20af5a3a3cab69b20fdc4608def54538cfd8e3c27ac8d6202c8390",
+      "seconds": 7.181865,
+      "started_utc": "2026-12-02T21:59:41.700083+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "EulerLean.Euler.Definition11Distribution"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "kernel-named-EulerLean.Euler.Definition11Distribution",
+      "log": "$EVIDENCE/kernel-named-EulerLean.Euler.Definition11Distribution.log",
+      "log_sha256": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
+      "seconds": 6.298425,
+      "started_utc": "2026-12-02T21:59:48.882204+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "EulerLean.Patch.Proposition46"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "kernel-named-EulerLean.Patch.Proposition46",
+      "log": "$EVIDENCE/kernel-named-EulerLean.Patch.Proposition46.log",
+      "log_sha256": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
+      "seconds": 6.79288,
+      "started_utc": "2026-12-02T21:59:55.180868+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "certificates/runs/ci-verify/NegativeType.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 1,
+      "label": "negative-type-mismatch",
+      "log": "$EVIDENCE/negative-type-mismatch.log",
+      "log_sha256": "24bdecea05714c389d230ad4611487750c5ab747e1f902ba0ef989c3a526c930",
+      "seconds": 2.676093,
+      "started_utc": "2026-12-02T22:00:01.974157+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "certificates/runs/ci-verify/Negative-sorry.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "negative-sorry",
+      "log": "$EVIDENCE/negative-sorry.log",
+      "log_sha256": "cac26c759d398165c82dbdd5cf2bc27bcf4f813b8008484847c691580ebcc024",
+      "seconds": 0.681714,
+      "started_utc": "2026-12-02T22:00:04.650627+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "certificates/runs/ci-verify/Negative-custom-axiom.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "negative-custom-axiom",
+      "log": "$EVIDENCE/negative-custom-axiom.log",
+      "log_sha256": "3b9a50e11916e192110de680086cec9cb91154b1f1503b6ab5391ddfaa528b63",
+      "seconds": 0.676066,
+      "started_utc": "2026-12-02T22:00:05.332760+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        ".",
+        "certificates/runs/ci-verify/NegativeUnsafe.lean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 1,
+      "label": "negative-unsafe-body",
+      "log": "$EVIDENCE/negative-unsafe-body.log",
+      "log_sha256": "9f257428c5c7aa5a83e1a3b27ef26e827ec7d0c946d5f446a49951aafd3ff45e",
+      "seconds": 3.009597,
+      "started_utc": "2026-12-02T22:00:06.009297+00:00"
+    }
+  ],
+  "privacy_context_qualification": {
+    "default_local_report": {
+      "checked_utc": "2026-12-02T22:09:04.038681+00:00",
+      "error": "Personal absolute path in artifact: ci-blueprint-declarations.log",
+      "status": "FAIL"
+    },
+    "explanation": "The default local scanner intentionally rejects absolute Linux home paths without hosted provenance. With the exact documented GitHub-hosted workspace, public toolchain and public mathlib-cache roots, the same unchanged artifact passes. This contextual result agrees with the actual CI PASS report; it is not a claim that the raw artifact contains no absolute runner paths.",
+    "hosted_environment_policy_report": {
+      "checked_utc": "2026-12-02T22:09:04.392388+00:00",
+      "files": 5535,
+      "scope": "artifact privacy scan",
+      "status": "PASS"
+    }
+  },
+  "schema_version": 1,
+  "scope": "Independent offline consistency review of actual downloaded Linux source CI build/verifier evidence. No new Lean execution, SSH, source edit or commit. This review checks downloaded receipts and snapshots, not current remote files or an OS filesystem-denial policy.",
+  "source_identity": {
+    "build_configuration_identical_to_M4_and_current": true,
+    "build_configuration_sources": 2749,
+    "build_inputs_sha256": "c3eb899fbd4e697b47872ce8b4af650896df27f74a3fee9b3353c6826ff672bb",
+    "checker_now_covered_in_CI_supplemental_sources": true,
+    "ci_commit": "90ff2ec4334788c18f7ee5185a701a06c328d0f4",
+    "current_all_2749_Lean_sources_hash_identical": true,
+    "frozen_2748_Lean_sources_hash_identical": true,
+    "frozen_proof_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+    "frozen_sources_identical_to_M4": true,
+    "included_source_map_sha256": "d5ae83ea8ae8f75b39845a4e70da48ceb3463017d30def014ed90536eaf92831",
+    "package_pins": {
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
+    },
+    "source_manifest_sha256": "c9d5134d42af498eb410863d633355e1000a92920a98de0b1c76dd46355c9d02"
+  },
+  "started_utc": "2026-12-02T22:09:02.670186+00:00",
+  "status": "PASS"
+}

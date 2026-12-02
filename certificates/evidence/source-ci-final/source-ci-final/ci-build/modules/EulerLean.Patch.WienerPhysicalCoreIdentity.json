@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "32e9c82f4b8a009e61db8052c671c4cf074a48220928dd00b0f92e9e6d1ffd7c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerPhysicalCoreIdentity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerPhysicalCoreIdentity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerPhysicalCoreIdentity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerPhysicalCoreIdentity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e393a613ea1823ba1c995748b2284eb39578e1d462ffb2005f9f512740d17d7d"
+  },
+  "object_sha256": "e393a613ea1823ba1c995748b2284eb39578e1d462ffb2005f9f512740d17d7d",
+  "seconds": 2.628085,
+  "source_sha256": "388b790a71923a20b99f0f36393c0147b01e9c6ba0a30beb43f898c4ebf3ceb0",
+  "started_utc": "2026-12-02T20:11:51.338748+00:00"
+}

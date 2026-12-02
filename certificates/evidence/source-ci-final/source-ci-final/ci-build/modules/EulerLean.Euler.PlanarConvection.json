@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bfc8aa0cec99a25f40ce345903996d44528f3a1ffc986fa9b9ebb166a42d6458",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/PlanarConvection.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/PlanarConvection.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.PlanarConvection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PlanarConvection",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "947264072051cddd5db234bf762b122c0cf0f5e2ad2d8e48bafce110173981ea"
+  },
+  "object_sha256": "947264072051cddd5db234bf762b122c0cf0f5e2ad2d8e48bafce110173981ea",
+  "seconds": 3.667729,
+  "source_sha256": "9a0eab9294df20846d62e285ac64bcb0cd6abb612d64c5871432e5489a2a9240",
+  "started_utc": "2026-12-02T19:09:29.531766+00:00"
+}

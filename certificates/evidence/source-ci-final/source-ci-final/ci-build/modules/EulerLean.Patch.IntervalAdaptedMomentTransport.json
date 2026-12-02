@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1bd7b4426374ff8a0d28d57867f53c3e11d05bec7bbdbb3a3571955e336e8376",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/IntervalAdaptedMomentTransport.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/IntervalAdaptedMomentTransport.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.IntervalAdaptedMomentTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalAdaptedMomentTransport",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a8b460db342e6d48ab59adac427dfa2af6e4963261991add084f9eb8128074fc"
+  },
+  "object_sha256": "a8b460db342e6d48ab59adac427dfa2af6e4963261991add084f9eb8128074fc",
+  "seconds": 2.404524,
+  "source_sha256": "e89bb3ec6a526853d817a4ad90b45102313afe80b241b8dc134648ce4bd256b1",
+  "started_utc": "2026-12-02T19:49:52.015749+00:00"
+}

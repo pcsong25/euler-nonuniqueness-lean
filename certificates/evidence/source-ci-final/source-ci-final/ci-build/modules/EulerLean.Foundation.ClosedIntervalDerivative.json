@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "42d19f0736195a427c63a03ff6e5bb809020b2e3a3491164c41f8aaf035b2f6b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/ClosedIntervalDerivative.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/ClosedIntervalDerivative.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.ClosedIntervalDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ClosedIntervalDerivative",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "826ac1429b971f4a0b0c6ed716a2873061a9e3725026d005d7db1441c2aba086"
+  },
+  "object_sha256": "826ac1429b971f4a0b0c6ed716a2873061a9e3725026d005d7db1441c2aba086",
+  "seconds": 2.425633,
+  "source_sha256": "6bceb12e2ef750545bca2429f300b22c0087f8d688b636d6263fb0d35dbc7241",
+  "started_utc": "2026-12-02T19:07:01.076348+00:00"
+}

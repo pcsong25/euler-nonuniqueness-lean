@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7d5a975bb4d3a44a01d2a3bba9f322180d4322a5eef8c01425bca6acb8352b67",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/OsgoodPicard.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/OsgoodPicard.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.OsgoodPicard.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.OsgoodPicard",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9261f5abdb20e76efd0b5d60a9b2298ec2a27057ae2256d22fc5bf03dd381301"
+  },
+  "object_sha256": "9261f5abdb20e76efd0b5d60a9b2298ec2a27057ae2256d22fc5bf03dd381301",
+  "seconds": 2.606948,
+  "source_sha256": "4d54fcb6583063a03d5d0fa5707e215305840b3c47fa4e192df70584c90a1e08",
+  "started_utc": "2026-12-02T19:13:28.623148+00:00"
+}

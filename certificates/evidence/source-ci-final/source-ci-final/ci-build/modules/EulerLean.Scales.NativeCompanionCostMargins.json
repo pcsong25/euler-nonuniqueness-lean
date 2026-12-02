@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8acd7bc8876679cee77f1222f59f43f39205529482073734d2af90c311b668e2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/NativeCompanionCostMargins.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/NativeCompanionCostMargins.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.NativeCompanionCostMargins.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.NativeCompanionCostMargins",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8d6c66cd98ae1b9a6b9a2a8472286d3c423f3211a3a3c36953ed2aff1a59db41"
+  },
+  "object_sha256": "8d6c66cd98ae1b9a6b9a2a8472286d3c423f3211a3a3c36953ed2aff1a59db41",
+  "seconds": 2.877805,
+  "source_sha256": "b7b0291ef3a880591cbc5e261d580b3b72476c7f401f1ebb05381876ff5c0693",
+  "started_utc": "2026-12-02T19:28:50.434307+00:00"
+}

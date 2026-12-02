@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3836340a415ef8b320aa257abcb32bb6388e62c8aa6664ea65d708a566255be2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/L2DivCurlRigidity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/L2DivCurlRigidity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.L2DivCurlRigidity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.L2DivCurlRigidity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "092cef1c3c8ba25cc22d5d7e695ba04e208b98130f5206d483be60acbe704292"
+  },
+  "object_sha256": "092cef1c3c8ba25cc22d5d7e695ba04e208b98130f5206d483be60acbe704292",
+  "seconds": 2.792619,
+  "source_sha256": "20bd7108310f82c80de5047a9a494f6a1352d1ac95bec11898a8384d9c39fa58",
+  "started_utc": "2026-12-02T19:32:11.335756+00:00"
+}

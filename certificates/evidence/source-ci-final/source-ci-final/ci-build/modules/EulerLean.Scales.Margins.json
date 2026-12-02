@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ae75a92d4e89333f32207d09e18e094d55ef58198d7f575739e82ce9ea0a808c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/Margins.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/Margins.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.Margins.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.Margins",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4da4d6884366716dcc76702ed57c657a6c2b546493425f06485c9e0ee35f4e75"
+  },
+  "object_sha256": "4da4d6884366716dcc76702ed57c657a6c2b546493425f06485c9e0ee35f4e75",
+  "seconds": 4.297064,
+  "source_sha256": "7b5443f376667e469e10460a6029b319acbfa483ce1e0df28d49b09018398f71",
+  "started_utc": "2026-12-02T19:27:47.849434+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e7b6837cd8e3bfb95b7001de4ba9d2eb5dd9390cdcd1e8e03ef2f94e222fb461",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/NormalizedSourceOrbit.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/NormalizedSourceOrbit.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.NormalizedSourceOrbit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.NormalizedSourceOrbit",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "1074b7f279b79b4bc3dc7eb49aef53129cc33ce7e6d9c0626e6cd494e9fb991e"
+  },
+  "object_sha256": "1074b7f279b79b4bc3dc7eb49aef53129cc33ce7e6d9c0626e6cd494e9fb991e",
+  "seconds": 2.867602,
+  "source_sha256": "9dd91c57c7d3ed68102c176f5987af84b995f0f16907e6bc1592969a46636177",
+  "started_utc": "2026-12-02T20:34:34.944541+00:00"
+}

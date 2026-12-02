@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b8cad3685a64cb174602dfdb690a0bcdf1d9f6d5ec1bc19be660f98e293864a1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/KernelThirdDerivative.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/KernelThirdDerivative.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.KernelThirdDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelThirdDerivative",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "cd1e848a28b20fa42e1a3f91526028d353d42a2e565049aec0afeeefb2e5a316"
+  },
+  "object_sha256": "cd1e848a28b20fa42e1a3f91526028d353d42a2e565049aec0afeeefb2e5a316",
+  "seconds": 2.588654,
+  "source_sha256": "e53372367d2268251785d1f299f2a124bf04aa7865d429999ef64d763cc6e54a",
+  "started_utc": "2026-12-02T19:41:35.556997+00:00"
+}

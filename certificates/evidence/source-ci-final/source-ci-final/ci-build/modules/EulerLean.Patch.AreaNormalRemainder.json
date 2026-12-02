@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "23ddd03b85959190c2df37df9b5b5cb19a635b6d733b16378bbd2bb5d3798653",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/AreaNormalRemainder.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/AreaNormalRemainder.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.AreaNormalRemainder.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AreaNormalRemainder",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2f576601387a9c8c2c991ec3bab6a12374358bc300d2315e82b15e90a47d418b"
+  },
+  "object_sha256": "2f576601387a9c8c2c991ec3bab6a12374358bc300d2315e82b15e90a47d418b",
+  "seconds": 2.831351,
+  "source_sha256": "5e0a7d8f493125c1bacbca8cdd9970a1dad68ab53d0d95f8c54d178b9e7a766c",
+  "started_utc": "2026-12-02T19:48:35.754378+00:00"
+}

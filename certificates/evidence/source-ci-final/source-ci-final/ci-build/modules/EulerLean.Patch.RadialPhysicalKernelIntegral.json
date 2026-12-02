@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9e8d947a0147124d0828717a6e14968aee030d1c76f1670a71f4cbaf673d99c9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialPhysicalKernelIntegral.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialPhysicalKernelIntegral.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialPhysicalKernelIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialPhysicalKernelIntegral",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "571c6efe2d3c688b08a76af4c793348c193c55656aa812961c7e79f71f0f3fe7"
+  },
+  "object_sha256": "571c6efe2d3c688b08a76af4c793348c193c55656aa812961c7e79f71f0f3fe7",
+  "seconds": 2.570732,
+  "source_sha256": "59c6859ed4adea753a0639f3e362971b93ee1239928500fc1a1ea04f81b8fb33",
+  "started_utc": "2026-12-02T20:10:58.675751+00:00"
+}

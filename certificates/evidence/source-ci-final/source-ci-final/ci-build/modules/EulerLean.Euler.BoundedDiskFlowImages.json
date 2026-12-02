@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "87663cea0e6ae6d2550c324a97d99cb53ef3c99ba9ccaaea18c6d26049a9db82",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BoundedDiskFlowImages.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BoundedDiskFlowImages.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BoundedDiskFlowImages.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedDiskFlowImages",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "c01c34a7fd381d796f67ceafc17a3221f7aca828b39bddb2a6f868067d814967"
+  },
+  "object_sha256": "c01c34a7fd381d796f67ceafc17a3221f7aca828b39bddb2a6f868067d814967",
+  "seconds": 2.762218,
+  "source_sha256": "43c187012950f52e8cbaea205e8a898df83bd43f76c1f685a1ee1ba98b98f373",
+  "started_utc": "2026-12-02T19:40:36.331964+00:00"
+}

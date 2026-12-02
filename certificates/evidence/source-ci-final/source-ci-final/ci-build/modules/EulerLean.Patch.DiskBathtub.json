@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ba31b6266e653abdacd2ebd74290029875548b3a851e885be3149436c932dd4c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/DiskBathtub.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/DiskBathtub.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.DiskBathtub.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DiskBathtub",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "06481d2fa2e4e4bf2fb75c32f89b178d47928b217e45c432767dc7d19741d642"
+  },
+  "object_sha256": "06481d2fa2e4e4bf2fb75c32f89b178d47928b217e45c432767dc7d19741d642",
+  "seconds": 2.346859,
+  "source_sha256": "e11f52ce576c4060f7c06ac7bf6bb8c6fd943914804696d9120dff141ebbf463",
+  "started_utc": "2026-12-02T19:21:18.375843+00:00"
+}

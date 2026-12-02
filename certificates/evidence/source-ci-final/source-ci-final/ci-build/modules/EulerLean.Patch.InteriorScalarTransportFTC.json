@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "88598d1c8a500bbeea6b569f6e1f5b0ba2544bef49a855e857dcd88c5587d1db",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/InteriorScalarTransportFTC.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/InteriorScalarTransportFTC.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.InteriorScalarTransportFTC.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.InteriorScalarTransportFTC",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9f742c13aedd7b7fe5f08ef566106b82843fae4232735000cb32e62300c5c39f"
+  },
+  "object_sha256": "9f742c13aedd7b7fe5f08ef566106b82843fae4232735000cb32e62300c5c39f",
+  "seconds": 2.296172,
+  "source_sha256": "31e42479f0c9536137a19517ef2e9a8b26df8369cb6bd2341ad94e10cd06011b",
+  "started_utc": "2026-12-02T19:32:58.199471+00:00"
+}

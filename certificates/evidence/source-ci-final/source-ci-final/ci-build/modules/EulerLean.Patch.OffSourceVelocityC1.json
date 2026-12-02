@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4398e1b353efb7aa922cd1c9d545ea9577957df17ce9af0fee4f9c0ec6c82dc7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OffSourceVelocityC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OffSourceVelocityC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OffSourceVelocityC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OffSourceVelocityC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "1da7db5136aa4c54ec79b7c9b053ec99450b9ea9e3cc8b2e4aceae9a5154a5a7"
+  },
+  "object_sha256": "1da7db5136aa4c54ec79b7c9b053ec99450b9ea9e3cc8b2e4aceae9a5154a5a7",
+  "seconds": 2.958263,
+  "source_sha256": "764536995331c1cdbfc7a0e22bac312f8543e29ceb0d256e1c4f5b95b172f3e6",
+  "started_utc": "2026-12-02T19:52:10.486682+00:00"
+}

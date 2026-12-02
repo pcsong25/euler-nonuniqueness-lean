@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0887e5e8612151d9d5a43a54f4b90109107a40e5f21b9b08d467b0c362da357e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/FiniteEulerFlowCauchy.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/FiniteEulerFlowCauchy.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.FiniteEulerFlowCauchy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FiniteEulerFlowCauchy",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e85eebe08b33d731964e0345ace23d3a5514e2e9d68f724f5d50ac86862e38ec"
+  },
+  "object_sha256": "e85eebe08b33d731964e0345ace23d3a5514e2e9d68f724f5d50ac86862e38ec",
+  "seconds": 3.118643,
+  "source_sha256": "547ffe021521ab7e99535aff49d820f0bfde0ed75c9639a02021bf24ce7bc0b8",
+  "started_utc": "2026-12-02T19:39:41.213508+00:00"
+}

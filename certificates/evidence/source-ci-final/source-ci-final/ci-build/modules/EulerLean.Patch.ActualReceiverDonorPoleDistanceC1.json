@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c525ae2e5b1e8ef14385cc5eeade2f545a2f1955be41eea4b17760d14151488f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ActualReceiverDonorPoleDistanceC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ActualReceiverDonorPoleDistanceC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ActualReceiverDonorPoleDistanceC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualReceiverDonorPoleDistanceC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7e9547d77b504f5ddac22ffec3680732b2523bfd2ad2c383eea5d1fd4be60f6d"
+  },
+  "object_sha256": "7e9547d77b504f5ddac22ffec3680732b2523bfd2ad2c383eea5d1fd4be60f6d",
+  "seconds": 2.743666,
+  "source_sha256": "a6eb120cb40b504244f2f09d68a3fdb565b9b2aad16d93f05420b9f41095dd73",
+  "started_utc": "2026-12-02T20:25:53.479811+00:00"
+}

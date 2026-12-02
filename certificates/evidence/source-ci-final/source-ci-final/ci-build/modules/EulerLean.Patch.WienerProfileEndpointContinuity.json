@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "11600f8434602f9e6a391b0c05898506b428dd18488eba3e7be1ad1010b663b1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerProfileEndpointContinuity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerProfileEndpointContinuity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerProfileEndpointContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerProfileEndpointContinuity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "249ca9f5e1dd85f1174462d5d6bb493e168dedf65d2d37e77534b697461750d1"
+  },
+  "object_sha256": "249ca9f5e1dd85f1174462d5d6bb493e168dedf65d2d37e77534b697461750d1",
+  "seconds": 2.583946,
+  "source_sha256": "794e2eb75c5e0365eddc3ddf1a8e0a293739cc8c2b2862ec3ccd292ce1a39536",
+  "started_utc": "2026-12-02T20:17:15.720984+00:00"
+}

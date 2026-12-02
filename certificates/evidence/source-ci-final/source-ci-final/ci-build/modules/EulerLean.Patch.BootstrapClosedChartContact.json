@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d4cc34b306fb24553b1702fa32d89b00128435181dda750142b88fe84f1427d4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapClosedChartContact.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapClosedChartContact.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapClosedChartContact.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapClosedChartContact",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ae7cef4f0d47af77148328b85c04482bd4e485b6a8e0a94305b8d5a9bb34f7d3"
+  },
+  "object_sha256": "ae7cef4f0d47af77148328b85c04482bd4e485b6a8e0a94305b8d5a9bb34f7d3",
+  "seconds": 4.213575,
+  "source_sha256": "030a50953d7d98297a750092b89b60b528ec97156ad9d36e3828e57b047b1328",
+  "started_utc": "2026-12-02T21:46:42.114971+00:00"
+}

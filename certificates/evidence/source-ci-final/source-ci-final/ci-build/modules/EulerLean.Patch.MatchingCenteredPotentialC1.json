@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "932d49c6796a03bc54de83bf7afb44996e9baf13e296f9a21318e87e3c60bdc9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MatchingCenteredPotentialC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MatchingCenteredPotentialC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MatchingCenteredPotentialC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchingCenteredPotentialC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5843c9deb77619576eeb068e8824cebf1c523037756dd81a647814e62860154d"
+  },
+  "object_sha256": "5843c9deb77619576eeb068e8824cebf1c523037756dd81a647814e62860154d",
+  "seconds": 2.397784,
+  "source_sha256": "d100065d7444639185c0125b2e72d716c656cf6ae01748233654054fa4f11982",
+  "started_utc": "2026-12-02T19:45:47.823848+00:00"
+}

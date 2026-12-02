@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9cd438953f1994f097e7b3e271c09b64ee5b0cd734b5d22cde8dd7984e687200",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairNativeSpatialUniformBoundC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalPairNativeSpatialUniformBoundC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalPairNativeSpatialUniformBoundC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairNativeSpatialUniformBoundC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8b8f41dc2b36a82bf6ec5f50728a586f8afbe9da31b3d5829c09593a74b6a5a2"
+  },
+  "object_sha256": "8b8f41dc2b36a82bf6ec5f50728a586f8afbe9da31b3d5829c09593a74b6a5a2",
+  "seconds": 2.478474,
+  "source_sha256": "1fb304441340ea36538de371cc3f84ca6be08d45e15c97078dfc2527e65c024f",
+  "started_utc": "2026-12-02T20:38:52.660358+00:00"
+}

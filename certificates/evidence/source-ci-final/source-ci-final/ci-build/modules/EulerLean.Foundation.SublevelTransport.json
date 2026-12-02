@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c89aa62bed08f2cbdb6c70e15ff851956010e2fb620d654d968de91db0b138a7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/SublevelTransport.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/SublevelTransport.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.SublevelTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SublevelTransport",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2599107fb4eb894559181e612c035a8e048da65ff5a88b30f0a54e63cd578ee4"
+  },
+  "object_sha256": "2599107fb4eb894559181e612c035a8e048da65ff5a88b30f0a54e63cd578ee4",
+  "seconds": 1.623411,
+  "source_sha256": "a3aef34ab70a842fcdbe2ba98aec451c536793f5668e2fe00854244af6bf866e",
+  "started_utc": "2026-12-02T19:15:10.424113+00:00"
+}

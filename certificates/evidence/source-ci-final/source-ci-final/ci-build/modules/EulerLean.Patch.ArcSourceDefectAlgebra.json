@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3555df51e53e67c98c4efc23fea0a7dc51fb816a369f6cce8f87f6f3adc37c1d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ArcSourceDefectAlgebra.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ArcSourceDefectAlgebra.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ArcSourceDefectAlgebra.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ArcSourceDefectAlgebra",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "275726938ff74473e0cad3a7322257f6808008eb4b0a45c0c6bf55ceccb06b1b"
+  },
+  "object_sha256": "275726938ff74473e0cad3a7322257f6808008eb4b0a45c0c6bf55ceccb06b1b",
+  "seconds": 2.666492,
+  "source_sha256": "26a6008f585e898ff78308595b0ec3fd7d918a61b6c94d2c317f27475f3b306e",
+  "started_utc": "2026-12-02T20:44:19.768854+00:00"
+}

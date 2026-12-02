@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3d7aef15aef2ef4fa9ac77b31e223b6ccdbaf29fda0cb1d699781cf4c7ef7c78",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HighMoment.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HighMoment.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HighMoment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HighMoment",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "0bb0233594696bd111cd6495f7f08d046c40a839832fcfda89ccd569ef5fc8b2"
+  },
+  "object_sha256": "0bb0233594696bd111cd6495f7f08d046c40a839832fcfda89ccd569ef5fc8b2",
+  "seconds": 2.369081,
+  "source_sha256": "4f8e965b6f82d8266df6e2992d13150b16b7140b108ae88b3c472a7230863f83",
+  "started_utc": "2026-12-02T19:32:21.301292+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3fa329782c963415f6dd358d60cb30c0c965163a70b9a2987202635079133e76",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PositiveScalarMaximum.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PositiveScalarMaximum.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PositiveScalarMaximum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PositiveScalarMaximum",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "31fb769ded21385efce89df580f1b81a85ccf4079c5401bc4f42e192eb42730b"
+  },
+  "object_sha256": "31fb769ded21385efce89df580f1b81a85ccf4079c5401bc4f42e192eb42730b",
+  "seconds": 2.360895,
+  "source_sha256": "dd938fbfa8ecd14c3d7f414231b463cf5519599cfbb257cda1e672e0a57c3cf9",
+  "started_utc": "2026-12-02T19:47:39.993120+00:00"
+}

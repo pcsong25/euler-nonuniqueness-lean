@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e2cc818d92f222fc152b3eff154f05d0bc1d1e705da7d552a074de27e78df5bc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CanonicalContinuity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CanonicalContinuity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CanonicalContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalContinuity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e105070584c265d2f0683b02fa10b90081f4591a973d8881bb27ebbd8f58cb80"
+  },
+  "object_sha256": "e105070584c265d2f0683b02fa10b90081f4591a973d8881bb27ebbd8f58cb80",
+  "seconds": 2.422803,
+  "source_sha256": "26f7f14558b2acb17dd14b0ca7ee33b86b31078dea7a42fdbf9bcb45ee6232c3",
+  "started_utc": "2026-12-02T19:11:00.119383+00:00"
+}

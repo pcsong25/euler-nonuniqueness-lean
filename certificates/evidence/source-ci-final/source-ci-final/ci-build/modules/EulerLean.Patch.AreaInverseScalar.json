@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bf17a694178ccda254197f4bf6a394aef21f8597e9a4ef6f55453093066aa994",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/AreaInverseScalar.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/AreaInverseScalar.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.AreaInverseScalar.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AreaInverseScalar",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "df307960b0fe7a374c5a9e41d48ab7082fcd2ee9728061adf607c6b0864fa888"
+  },
+  "object_sha256": "df307960b0fe7a374c5a9e41d48ab7082fcd2ee9728061adf607c6b0864fa888",
+  "seconds": 2.844747,
+  "source_sha256": "e630442ee190e5d457dcc11d54fb3a42a3b3cb305d14e37363397ae308323d0d",
+  "started_utc": "2026-12-02T19:27:03.261253+00:00"
+}

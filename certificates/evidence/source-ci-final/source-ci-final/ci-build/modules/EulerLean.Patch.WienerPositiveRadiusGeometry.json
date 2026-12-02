@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "62edba643b62f1813427dde72ba737d937f65ef482f04e1c463fde9dedf3fadb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerPositiveRadiusGeometry.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerPositiveRadiusGeometry.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerPositiveRadiusGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerPositiveRadiusGeometry",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2c43541d504d11a5096d51d9b85f2dcd9a8bfdf85b919fafcb80dd3520047c0d"
+  },
+  "object_sha256": "2c43541d504d11a5096d51d9b85f2dcd9a8bfdf85b919fafcb80dd3520047c0d",
+  "seconds": 2.64029,
+  "source_sha256": "2759de68d0b205d574a36bf3076df4cba3d68094aafb3292e95e8ae1dc180883",
+  "started_utc": "2026-12-02T20:08:07.726033+00:00"
+}

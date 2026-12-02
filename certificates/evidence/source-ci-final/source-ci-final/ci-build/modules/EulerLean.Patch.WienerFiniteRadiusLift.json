@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "76dfccef8cbfb9e84dfe6e96d3df6247845ec2de35a0cbec572df54e11c5a60a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerFiniteRadiusLift.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerFiniteRadiusLift.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerFiniteRadiusLift.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerFiniteRadiusLift",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "cb8045846945754e0d36bfbe3739a8564fcfcd5353bb748d60537dc9a47ea168"
+  },
+  "object_sha256": "cb8045846945754e0d36bfbe3739a8564fcfcd5353bb748d60537dc9a47ea168",
+  "seconds": 2.402964,
+  "source_sha256": "5e2384aa64a92c67ef7409affe8280cf23e6b3beaa7f7374d3b242874f869b9d",
+  "started_utc": "2026-12-02T20:05:08.038964+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8ba1d7c5426fab47f1dfa3a1f69591ac63284bafe4f38948c636e851170bc047",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceRotationBudget.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceRotationBudget.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceRotationBudget.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceRotationBudget",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f8133e5adda8f09991d26c851625b78b6172e75b0562c9a080f33c722609b929"
+  },
+  "object_sha256": "f8133e5adda8f09991d26c851625b78b6172e75b0562c9a080f33c722609b929",
+  "seconds": 2.311789,
+  "source_sha256": "8ca34c6e943dc5f766178e5505ee1f60a398b1a6c5b71feeb28b0d6c84e39f51",
+  "started_utc": "2026-12-02T20:32:23.581697+00:00"
+}

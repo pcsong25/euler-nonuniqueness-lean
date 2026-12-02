@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4db0072b04db62a940d1732a2990e4f6283279c5c7037c95bb5fd0d45431c1f9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyRelativeCoefficientSums.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyRelativeCoefficientSums.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyRelativeCoefficientSums.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyRelativeCoefficientSums",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7d5dc2429b3a3373c5a757a77e78fcbf63de88a1552940350b8e848bd4becfd3"
+  },
+  "object_sha256": "7d5dc2429b3a3373c5a757a77e78fcbf63de88a1552940350b8e848bd4becfd3",
+  "seconds": 2.312513,
+  "source_sha256": "dacc9339aa8504320327cce26be95561e94f675818d83f392873a7704108646a",
+  "started_utc": "2026-12-02T19:42:56.598093+00:00"
+}

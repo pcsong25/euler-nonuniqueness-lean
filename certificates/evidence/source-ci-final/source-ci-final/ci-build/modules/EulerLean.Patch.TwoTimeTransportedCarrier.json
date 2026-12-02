@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fb2c86231f668670a20d15261231660f99e15f3cabbb493463c25e32c72bd84a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/TwoTimeTransportedCarrier.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/TwoTimeTransportedCarrier.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.TwoTimeTransportedCarrier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TwoTimeTransportedCarrier",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "3503e1010b43f52d8740118fe1248226588efd85c69e97c368017f3d8374d5f7"
+  },
+  "object_sha256": "3503e1010b43f52d8740118fe1248226588efd85c69e97c368017f3d8374d5f7",
+  "seconds": 2.356909,
+  "source_sha256": "6bd5cd1b7a13d8e3013aa3beab0b5465b902bd20e70031cd1e31d009e8eb97c9",
+  "started_utc": "2026-12-02T19:44:59.857887+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f580d90b0b16e346e446624624d5c9e39bc6626966c737930c432e691c4c0cef",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SelectedInheritedReceiverEstimate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SelectedInheritedReceiverEstimate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SelectedInheritedReceiverEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedInheritedReceiverEstimate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "87157898f674f05d481a25fc1cc7d2239bdfbee41fc2567e188c762596e0febc"
+  },
+  "object_sha256": "87157898f674f05d481a25fc1cc7d2239bdfbee41fc2567e188c762596e0febc",
+  "seconds": 3.424863,
+  "source_sha256": "7f70d7f0bc8b0f16280b4906846f4b2be969c707441d9e9b0df1f917691b32f4",
+  "started_utc": "2026-12-02T21:21:22.534794+00:00"
+}

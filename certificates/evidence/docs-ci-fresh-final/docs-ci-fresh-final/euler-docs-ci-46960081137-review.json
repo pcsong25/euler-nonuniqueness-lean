@@ -1,0 +1,948 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9979db1841046aa8621cf09e76da2b534885bf1fcfdcd91ee5f587831ca985eb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "artifact_files": [
+    {
+      "bytes": 4294,
+      "path": "blueprint/print/print.aux",
+      "sha256": "c885bd7b85ba91e863ce3914a263255cf9aea3b63f34a499ac3539aec84a5123"
+    },
+    {
+      "bytes": 12547,
+      "path": "blueprint/print/print.fdb_latexmk",
+      "sha256": "f449b1ed0fc3f38adc5e35e360281b7262855c7f9b902ec196f725c94477acd6"
+    },
+    {
+      "bytes": 14434,
+      "path": "blueprint/print/print.fls",
+      "sha256": "8e47b4449332b347cd3d0b8ce66b839cecf24763bc9b3e4a50749ac418f18bf3"
+    },
+    {
+      "bytes": 20072,
+      "path": "blueprint/print/print.log",
+      "sha256": "782ac6c31a5daeef83e24c4cc59f802cc39c9ce641825267fef5e593ec22f91b"
+    },
+    {
+      "bytes": 2262,
+      "path": "blueprint/print/print.out",
+      "sha256": "1c111b0d491d1bd5a7f9ccbce6e040edf0126d347fd8eb8a68cd43630127c8de"
+    },
+    {
+      "bytes": 106502,
+      "path": "blueprint/print/print.pdf",
+      "sha256": "ddb9f34db413ab83b3d2eea46f48a10860d8fae0685f6a7699917e7880a2569d"
+    },
+    {
+      "bytes": 50575,
+      "path": "blueprint/print/print.synctex.gz",
+      "sha256": "de450a5bef148bb3b41712d701500f5d61fae44b025c7d5d5e837b774ae23569"
+    },
+    {
+      "bytes": 857,
+      "path": "blueprint/print/print.toc",
+      "sha256": "7f66eda12141b3a0ffd430938ad04fec2d018706a2629be142b21eaee0f11f1b"
+    },
+    {
+      "bytes": 71081,
+      "path": "blueprint/web/dep_graph_document.html",
+      "sha256": "4b96e476746641e1a3b611d8aeec0a1321e24c59d22e75f856ee313a114299b1"
+    },
+    {
+      "bytes": 4962,
+      "path": "blueprint/web/index.html",
+      "sha256": "1e29eaa8bb0215517095e4751547cea026065030734b2f0e6a75aade58075884"
+    },
+    {
+      "bytes": 80111,
+      "path": "blueprint/web/js/d3-graphviz.js",
+      "sha256": "e268e178923f808d8af3d3bb1c523a1ba6361e5bae5f80998382ee8bca2f755f"
+    },
+    {
+      "bytes": 247829,
+      "path": "blueprint/web/js/d3.min.js",
+      "sha256": "9b442622c05770e322113466a53dea836210fe2d2a6b3240da68821f33a64b56"
+    },
+    {
+      "bytes": 100896,
+      "path": "blueprint/web/js/expatlib.wasm",
+      "sha256": "3a97493daaa71c38c02f7b67b2d79a93845b0f8824403ae0c15dadb27cef1893"
+    },
+    {
+      "bytes": 1099314,
+      "path": "blueprint/web/js/graphvizlib.wasm",
+      "sha256": "d0b94b72100d77383de7e2f2afc344c3f613d1cd453e9cbf264759d7d2c62d86"
+    },
+    {
+      "bytes": 117436,
+      "path": "blueprint/web/js/hpcc.min.js",
+      "sha256": "5b89eaba7e26acaf24e50279dde60ef33a1833e037ea18dd3b465ba49456c369"
+    },
+    {
+      "bytes": 95821,
+      "path": "blueprint/web/js/jquery.min.js",
+      "sha256": "4b940065e2a67c37e3bd02b23c651f4744a3c219aba2d4fb99a631113494d376"
+    },
+    {
+      "bytes": 2179,
+      "path": "blueprint/web/js/plastex.js",
+      "sha256": "50906c5f6f4f2a5a908a8d4d239d0c7ba63efc672227c02a1c7295ae3d112a3e"
+    },
+    {
+      "bytes": 9062,
+      "path": "blueprint/web/js/svgxuse.js",
+      "sha256": "0babbf27b9a172566e74d8e3e282760dbeb4974240510a501cc7cf29ed720e80"
+    },
+    {
+      "bytes": 5804,
+      "path": "blueprint/web/sect0001.html",
+      "sha256": "91b4621d4457bd8a877bb86cbdf3a79c85f380cbcb95f92e0f966a3e5d0c5851"
+    },
+    {
+      "bytes": 9503,
+      "path": "blueprint/web/sect0002.html",
+      "sha256": "2cd116a59ac530bce6468497ff71f9430f4ed2f6c9389b22b661bd97476da152"
+    },
+    {
+      "bytes": 15531,
+      "path": "blueprint/web/sect0003.html",
+      "sha256": "9818246d027752a9b128c11d1be04c00aa22566a0d32c5941bdd5017ec5ed64b"
+    },
+    {
+      "bytes": 6550,
+      "path": "blueprint/web/sect0004.html",
+      "sha256": "db71459ee98f33e259ed90897a26b7d8bf42707b575f4ccd1a9bddd9e68b4d15"
+    },
+    {
+      "bytes": 11914,
+      "path": "blueprint/web/sect0005.html",
+      "sha256": "73db03ee01d6d20e3ec1a118fa3d08306068255e3e1b9c3c879864d1bf455d1e"
+    },
+    {
+      "bytes": 23851,
+      "path": "blueprint/web/sect0006.html",
+      "sha256": "951053823d76425e131a018c55574b6685cef404b6e435c8bbd64c75728880b5"
+    },
+    {
+      "bytes": 24621,
+      "path": "blueprint/web/sect0007.html",
+      "sha256": "1f9a64816280041e956d06fede53f2a17eb59e5b4d34c2189e304e9071bc367f"
+    },
+    {
+      "bytes": 17150,
+      "path": "blueprint/web/sect0008.html",
+      "sha256": "005219626d254aad1ff856ea5485056babbdce76c485eba676ef0df2a1af7fa2"
+    },
+    {
+      "bytes": 23711,
+      "path": "blueprint/web/sect0009.html",
+      "sha256": "b6bdf5a4767fe81bb49847f62c325e383e49e055725bc6c9b3ac3341d46d83cf"
+    },
+    {
+      "bytes": 18815,
+      "path": "blueprint/web/sect0010.html",
+      "sha256": "acf0783efb2c3756382efa054b5563b2335c5b0b0bc64b7f04d9a82a404f8f53"
+    },
+    {
+      "bytes": 4520,
+      "path": "blueprint/web/source/files/EulerLean/Euler/Definition11Distribution.lean.html",
+      "sha256": "9fff4647ab30021686e73d3c7eef6cc9f9e5319ed677ef76d5a6ae520a7bcadb"
+    },
+    {
+      "bytes": 16871,
+      "path": "blueprint/web/source/files/EulerLean/Euler/FiniteDiskCrossingNeighborhood.lean.html",
+      "sha256": "6a4928c281a61ed90da4cedba6e718db2df5799c38320ce7154dd03bb779619b"
+    },
+    {
+      "bytes": 25041,
+      "path": "blueprint/web/source/files/EulerLean/Euler/FiniteDiskEulerContinuity.lean.html",
+      "sha256": "6cdde353d44e19c92216f632b2a06a9e22c58b4d756ba4f8fc6581effd12d72b"
+    },
+    {
+      "bytes": 14912,
+      "path": "blueprint/web/source/files/EulerLean/Euler/FiniteDiskParameterContinuity.lean.html",
+      "sha256": "fed7c27ae398c19abb734660ffebbb88163c7081c83a64c4ca89a228e3ed07a6"
+    },
+    {
+      "bytes": 16834,
+      "path": "blueprint/web/source/files/EulerLean/Euler/Lemma62.lean.html",
+      "sha256": "72c8bc34a61043dee47525bb35ed21b6f119f9a87ba4ffa457bf67403549064e"
+    },
+    {
+      "bytes": 14787,
+      "path": "blueprint/web/source/files/EulerLean/Euler/Lemma64.lean.html",
+      "sha256": "1d7e0dbe19aa2c20d2a759298bd0364bd504b2952edd495b5925c894108fe276"
+    },
+    {
+      "bytes": 11326,
+      "path": "blueprint/web/source/files/EulerLean/Euler/Lemma65.lean.html",
+      "sha256": "9d9e78d328a8e4f8adf90168c89a7de540ac475ca44e5fd81fbd63d9c0de908d"
+    },
+    {
+      "bytes": 13359,
+      "path": "blueprint/web/source/files/EulerLean/Euler/Proposition61.lean.html",
+      "sha256": "d277f389588c98129271caa0ce7f51309ff0f49508b7ce429290777deee67392"
+    },
+    {
+      "bytes": 20358,
+      "path": "blueprint/web/source/files/EulerLean/Euler/SourceVelocityCompactness.lean.html",
+      "sha256": "dfd3639f97a79b4eb6b382da169bd39dcc6be1223ac6c58d50751abac6164caa"
+    },
+    {
+      "bytes": 5164,
+      "path": "blueprint/web/source/files/EulerLean/Euler/Theorem12Actual.lean.html",
+      "sha256": "e018bb245e45485b9ef769000e285510a62d9fc1b23cafb80f611d070bc02e83"
+    },
+    {
+      "bytes": 16073,
+      "path": "blueprint/web/source/files/EulerLean/Patch/BootstrapContinuousScattering.lean.html",
+      "sha256": "c8d2987946947a5eee2c30529bcdaad6ee07a5961018267c147ca30749f41f23"
+    },
+    {
+      "bytes": 12020,
+      "path": "blueprint/web/source/files/EulerLean/Patch/BootstrapFinitePair.lean.html",
+      "sha256": "cd6e01630b74e941c23ad932048e342ca1f4323fba4596629d0f3311f765886b"
+    },
+    {
+      "bytes": 14873,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Definition41.lean.html",
+      "sha256": "50f6de69972bdbeddff65aeba95d46bbfdce3f6781827703fc437f3c90e63f6b"
+    },
+    {
+      "bytes": 17469,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma32.lean.html",
+      "sha256": "91dfa71f32b07d579391de5888abcce2aec694885f1f4031432f02d9c2bff36b"
+    },
+    {
+      "bytes": 16054,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma33.lean.html",
+      "sha256": "b09bed73e86f5b82104e1d737f556e0ec1fcea78d185022d49931f786283cc36"
+    },
+    {
+      "bytes": 11579,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma33FiniteBudget.lean.html",
+      "sha256": "9e23521073b8a0ed46e94bcbdfdfe5a306a0d7eb81980ace6c9cf25c44fc2b06"
+    },
+    {
+      "bytes": 25884,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma42Definition41.lean.html",
+      "sha256": "63e5812bb76df6ad533805fe941f362e093fdf6efd8eccd2ba50c9ced5de5a0c"
+    },
+    {
+      "bytes": 8410,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma510.lean.html",
+      "sha256": "ed184b6707e70571b5224bce76f5d68457ca82eafab582df20d82f0c54516d81"
+    },
+    {
+      "bytes": 7641,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma510AtPhase.lean.html",
+      "sha256": "b818626c63450f2783fa4b7e84d77ba4ce3f498e5bd2db04fe604a181405a6d1"
+    },
+    {
+      "bytes": 10114,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma53.lean.html",
+      "sha256": "65cf69a818b586813848ae9254640e66351b074e5e676ab4978c6eb9fd123d2c"
+    },
+    {
+      "bytes": 16358,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma54.lean.html",
+      "sha256": "a4cd78bb7d52d2a1299e10fabab911ebf0d9d129250f42a36fc049c19e2375f5"
+    },
+    {
+      "bytes": 20359,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma57.lean.html",
+      "sha256": "e9f7a1b3cbdfbdb76757bf510ea0b6f639fa27f5047a25bc570e630d3a2261f7"
+    },
+    {
+      "bytes": 19031,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma58.lean.html",
+      "sha256": "442044258745387e7a7cee2d3fa04fc59c9ac2efc67aaa89dd2def9a1f154430"
+    },
+    {
+      "bytes": 13801,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Lemma59.lean.html",
+      "sha256": "28e4e70ee6604094dc6ddbb966811bd8e4c16d08c0378cd03f1b134fdfb29729"
+    },
+    {
+      "bytes": 5502,
+      "path": "blueprint/web/source/files/EulerLean/Patch/OriginalCommonEulerLimit.lean.html",
+      "sha256": "cf35f61a347b873918f21c5c98f5fd740dd38f2d94d8870323d4c391fdf77e86"
+    },
+    {
+      "bytes": 8621,
+      "path": "blueprint/web/source/files/EulerLean/Patch/OriginalFixedEulerObservable.lean.html",
+      "sha256": "5b212abe3f040148f3ad28a6f6ef5f19d9af13b40c2cfa8db8503e5f2d8e5ead"
+    },
+    {
+      "bytes": 14771,
+      "path": "blueprint/web/source/files/EulerLean/Patch/OriginalProposition67Global.lean.html",
+      "sha256": "6735b8c82a5ce74e2b3c3923148e350bb0e761930e897b125c2a2611e7de320e"
+    },
+    {
+      "bytes": 9923,
+      "path": "blueprint/web/source/files/EulerLean/Patch/OriginalProposition67ScaleChoice.lean.html",
+      "sha256": "281595ea85095660de9589007e7ccd6fce2390b6a574cc8076e7ebf9f06c3c56"
+    },
+    {
+      "bytes": 5331,
+      "path": "blueprint/web/source/files/EulerLean/Patch/OriginalProposition68.lean.html",
+      "sha256": "213bf6f94054085bdae14c7affd3d6ebb3beb3439ad74bd053982ba2e1793dda"
+    },
+    {
+      "bytes": 10548,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Proposition43.lean.html",
+      "sha256": "d104e0e8bdc3732bed5cc1f44401d784449a6c02ed5b1d74e72a8a507ca4a35b"
+    },
+    {
+      "bytes": 20022,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Proposition44OnRegime.lean.html",
+      "sha256": "d30fcffb339328ae01e849acf88fe99cb02a6d0c790cf9875390d14419879654"
+    },
+    {
+      "bytes": 4242,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Proposition45.lean.html",
+      "sha256": "3605e3111fa7dd06e30135e7cd39f371850f217fad3434e2263b1df42c69aed4"
+    },
+    {
+      "bytes": 11542,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Proposition46.lean.html",
+      "sha256": "d7e1c4f119ece733142ee119db0405af21261d670b3b41e70e8426b8ead654d4"
+    },
+    {
+      "bytes": 15207,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Proposition51.lean.html",
+      "sha256": "9194fcad5f33fcf29c3c646a1567ba42e2c29c52ab71576803dc99fb75251cc1"
+    },
+    {
+      "bytes": 13277,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Proposition52Measured.lean.html",
+      "sha256": "f9dbd858ebe307fc9cce70e5ffb9731100a2f658a9ad066423792aacb2490ec7"
+    },
+    {
+      "bytes": 18727,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Proposition55.lean.html",
+      "sha256": "b4336891515ae601de687df6f4913f71e84068a3cb4ec7e64c835f2cbbeacd2f"
+    },
+    {
+      "bytes": 14200,
+      "path": "blueprint/web/source/files/EulerLean/Patch/Proposition56.lean.html",
+      "sha256": "5010011fc7ae47ec3a24a345385467aea29f190a5457032b317df5daf4204391"
+    },
+    {
+      "bytes": 19282,
+      "path": "blueprint/web/source/files/EulerLean/Patch/ShapeStatistic.lean.html",
+      "sha256": "a333af388233c66c86db08043a85b89eddada056a207d1627a0e214e3c3449e6"
+    },
+    {
+      "bytes": 31989,
+      "path": "blueprint/web/source/files/EulerLean/Patch/ShapeStatisticBounds.lean.html",
+      "sha256": "58dd289a895ff8a81e89840f9db035aacf18cb8b466362fb22ffb3adde0cbece"
+    },
+    {
+      "bytes": 14176,
+      "path": "blueprint/web/source/files/EulerLean/Patch/SourceDifferenceEstimate.lean.html",
+      "sha256": "f35f2b3fdb91e36be1706dbd65c61ea24032f7799c25a7c3315d67001fa126a6"
+    },
+    {
+      "bytes": 26505,
+      "path": "blueprint/web/source/files/EulerLean/Patch/SourceOutgoingPairComparison.lean.html",
+      "sha256": "54732913be070d19ab2031b1e231ea3bfa3f39770d4eb4807bd5af1c21cb2994"
+    },
+    {
+      "bytes": 11873,
+      "path": "blueprint/web/source/files/EulerLean/Scales/Lemma31.lean.html",
+      "sha256": "5bf74f7a3a046c2e5c642c970b1506788701fd4f32bfe15cfa901b0273c3249b"
+    },
+    {
+      "bytes": 11668,
+      "path": "blueprint/web/source/files/EulerLean/Vortex/Lemma23.lean.html",
+      "sha256": "bac4547b2bbd0854f11bee675508b2f1ea0f11804daf1bb0d6b7be097d7ddf69"
+    },
+    {
+      "bytes": 6868,
+      "path": "blueprint/web/source/files/EulerLean/Vortex/Proposition21.lean.html",
+      "sha256": "53705b0f0a1df92d77b615ff30561f543293d1e94ba75ab8578907649be28f32"
+    },
+    {
+      "bytes": 31119,
+      "path": "blueprint/web/source/files/EulerLean/Vortex/Proposition22.lean.html",
+      "sha256": "76d41c1458f1f5c301b2e988cc052af2100fec86760bda08f8eae460a01a44da"
+    },
+    {
+      "bytes": 27841,
+      "path": "blueprint/web/source/files/EulerLean/Vortex/Proposition24.lean.html",
+      "sha256": "b5a2b85a38bdfe84c95ce31d5ed01f7e1ac876f06a3d3e063a4a3ce358ec25df"
+    },
+    {
+      "bytes": 5651,
+      "path": "blueprint/web/source/find/index.html",
+      "sha256": "f7b670b85b39440530ea4f0672a5066dbc9260d63c83566ddf1f52fad22370da"
+    },
+    {
+      "bytes": 1318,
+      "path": "blueprint/web/styles/amsthm.css",
+      "sha256": "0f673aad2c52db8c76a321b550dbdd24adf6badb1d4822a04a9b6a0257cf6ba1"
+    },
+    {
+      "bytes": 103,
+      "path": "blueprint/web/styles/blueprint.css",
+      "sha256": "515a7d9e0f37cb3a7ee974f9a003efd172b64144dc1b0c074f68bdd34a79a580"
+    },
+    {
+      "bytes": 2950,
+      "path": "blueprint/web/styles/dep_graph.css",
+      "sha256": "80625482aec24cfa4d93e59aa278e3e6f39ba7dbf5efdeefac9b866a8b5763d0"
+    },
+    {
+      "bytes": 712,
+      "path": "blueprint/web/styles/extra_styles.css",
+      "sha256": "7367ae5b93d82b0a9cf8888d6ff6b0e3978224bbf0bd034850aec4e17fe3e308"
+    },
+    {
+      "bytes": 11088,
+      "path": "blueprint/web/styles/theme-blue.css",
+      "sha256": "0971a0d82a77340b3224577d7a1a436a9823a2ffb55388d15c38df7b17a5ae54"
+    },
+    {
+      "bytes": 11052,
+      "path": "blueprint/web/styles/theme-green.css",
+      "sha256": "8ee1e7f7058175497cab53acf2d3eaf949f8f7627fdd69655c01c8d531368886"
+    },
+    {
+      "bytes": 10940,
+      "path": "blueprint/web/styles/theme-white.css",
+      "sha256": "c6296062b86c41fd8ece73838d319bedba0bacf5c59e0036b90d34c9d8e6592e"
+    },
+    {
+      "bytes": 11977,
+      "path": "blueprint/web/symbol-defs.svg",
+      "sha256": "4c67d8eee1e29b8faaec6b44685dc89d06a682a5b0107e7aadde087f2c7ebb3a"
+    },
+    {
+      "bytes": 21781,
+      "path": "blueprint/web/third_party/ASSET_MANIFEST.json",
+      "sha256": "4a8303de6767cb5edb4e94affeb73d1bbf8eb6996e17e27476770f1682b8032f"
+    },
+    {
+      "bytes": 8899,
+      "path": "blueprint/web/third_party/LICENSE_FILE_PROVENANCE.json",
+      "sha256": "3193193db95d132fd43b67415e31668ad79840b7298ec94c7df775fa141a7d36"
+    },
+    {
+      "bytes": 6626,
+      "path": "blueprint/web/third_party/NOTICE.html",
+      "sha256": "c4cf07eb0024e62f11655746150da60a0049adcd744bb6ab0b2bbd12fab7db7b"
+    },
+    {
+      "bytes": 8568,
+      "path": "blueprint/web/third_party/README.md",
+      "sha256": "4178992aea42ab34046a769b3708c2938ac85d91f869bffac53dd58a71325bb1"
+    },
+    {
+      "bytes": 22799,
+      "path": "blueprint/web/third_party/SOURCE_COMPARISONS.json",
+      "sha256": "c7d7bcefc6701e70c49510304dc2e84694c4f1bd8ea0b66b46d05d660317f291"
+    },
+    {
+      "bytes": 3562,
+      "path": "blueprint/web/third_party/index.html",
+      "sha256": "55362435eaa825089f5901fb5b8adcca1b74f1957b175c63da0639ae5d128e24"
+    },
+    {
+      "bytes": 18657,
+      "path": "blueprint/web/third_party/licenses/CC-BY-4.0.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "bytes": 11613,
+      "path": "blueprint/web/third_party/licenses/CPL-1.0.txt",
+      "sha256": "7b47225a5b77cb7825efc6a4d7e0ac57864c790542cf92f5080ec2bf310c00e5"
+    },
+    {
+      "bytes": 1475,
+      "path": "blueprint/web/third_party/licenses/D3-5.15.0-BSD-3-Clause.txt",
+      "sha256": "7a3cb0e5055874e67db9aa2d5fe26de23204fa994ffbad198901ffe9c812a717"
+    },
+    {
+      "bytes": 21739,
+      "path": "blueprint/web/third_party/licenses/Emscripten-1.39.8-AUTHORS.txt",
+      "sha256": "2c88afbc7d65c0dedc8cd74372107f1835d4b047de9f9e61e33a291eed1f3d52"
+    },
+    {
+      "bytes": 5093,
+      "path": "blueprint/web/third_party/licenses/Emscripten-1.39.8-LICENSE.txt",
+      "sha256": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86"
+    },
+    {
+      "bytes": 1144,
+      "path": "blueprint/web/third_party/licenses/Expat-2.2.9-MIT.txt",
+      "sha256": "46336ab2fec900803e2f1a4253e325ac01d998efb09bc6906651f7259e636f76"
+    },
+    {
+      "bytes": 11514,
+      "path": "blueprint/web/third_party/licenses/Graphviz-2.44.0-EPL-1.0.txt",
+      "sha256": "cc07bd2bd6ba843a9a2865ed891d5a3b5835a64bab6fa90945403ee53965d46f"
+    },
+    {
+      "bytes": 797,
+      "path": "blueprint/web/third_party/licenses/Graphviz-PairingHeap-NOTICE.txt",
+      "sha256": "80efa7d5b21d31c6b0da3bfc2db43d746218b9146244a477fda18e574e673723"
+    },
+    {
+      "bytes": 3133,
+      "path": "blueprint/web/third_party/licenses/Graphviz-Randomkit-NOTICE.txt",
+      "sha256": "63690f47ffd8bd800fe4a87fd7c2c3e641d35a95c3d982e50053474689e30e9f"
+    },
+    {
+      "bytes": 716,
+      "path": "blueprint/web/third_party/licenses/Graphviz-VPSC-NOTICE.txt",
+      "sha256": "3faab4636f8bf45e9ef2ebecc9ebbdf579f9cfb3bf7b3d9866efba2d9a6294ef"
+    },
+    {
+      "bytes": 1048,
+      "path": "blueprint/web/third_party/licenses/Graphviz-rbtree-LICENSE.txt",
+      "sha256": "fcb423209a3a3909f41e629a4973eab3995ceb93136dd72485fb12ad3de29dfc"
+    },
+    {
+      "bytes": 157,
+      "path": "blueprint/web/third_party/licenses/IcoMoon-Free-license-choice.txt",
+      "sha256": "c968bcba0160bc24a97ff4644ef8fb23e82dfeb50c502cfc8cc4e2a1c895da8f"
+    },
+    {
+      "bytes": 11357,
+      "path": "blueprint/web/third_party/licenses/LeanBlueprint-Apache-2.0.txt",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "bytes": 36,
+      "path": "blueprint/web/third_party/licenses/LeanBlueprint-NOTICE.txt",
+      "sha256": "c9fa60b939bcab7a3ef341bfa8aeafb21e8d4412f99daeed1e6780ac89b340b6"
+    },
+    {
+      "bytes": 16708,
+      "path": "blueprint/web/third_party/licenses/compiler-rt-LICENSE.txt",
+      "sha256": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d"
+    },
+    {
+      "bytes": 1475,
+      "path": "blueprint/web/third_party/licenses/d3-graphviz-BSD-3-Clause.txt",
+      "sha256": "a947ac7373ed178e084036e186132eb919f740760db74f0944eb08285f78578f"
+    },
+    {
+      "bytes": 11357,
+      "path": "blueprint/web/third_party/licenses/hpcc-js-wasm-0.3.13-Apache-2.0.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "bytes": 1099,
+      "path": "blueprint/web/third_party/licenses/jQuery-1.11.1-MIT.txt",
+      "sha256": "44254c9a91a4647b9192584f17b2d27bf43696ba1ea16b0e88ac7bd6bf0780f1"
+    },
+    {
+      "bytes": 3173,
+      "path": "blueprint/web/third_party/licenses/libcxx-CREDITS.txt",
+      "sha256": "20c25563258c0e4c7dde6aa0c55ab74dfaf5f2bae4fbc3372ec92127a3e7f2ff"
+    },
+    {
+      "bytes": 3493,
+      "path": "blueprint/web/third_party/licenses/libcxx-LICENSE.txt",
+      "sha256": "c3b21ee90de785b9e45590253fd08fb22b269abccaadb175c4d96d7f420340cd"
+    },
+    {
+      "bytes": 1660,
+      "path": "blueprint/web/third_party/licenses/libcxxabi-CREDITS.txt",
+      "sha256": "a259fff28a51623f14917dd68f97f3af7804984087ddc1bfd8196d08ebb75b83"
+    },
+    {
+      "bytes": 3499,
+      "path": "blueprint/web/third_party/licenses/libcxxabi-LICENSE.txt",
+      "sha256": "4ce86cf966c41a381f04ae1c82e22ea13043cd693fd726e26872620d49e94580"
+    },
+    {
+      "bytes": 5927,
+      "path": "blueprint/web/third_party/licenses/musl-COPYRIGHT.txt",
+      "sha256": "70ca142d257e2690a1f8eda8a296e64a6d1b16d8aee6784f8ddcf67f3163635d"
+    },
+    {
+      "bytes": 1247,
+      "path": "blueprint/web/third_party/licenses/plasTeX-3.1-MIT.txt",
+      "sha256": "1422601f6b190f33382e66e3c11a79edaecbe70fe4a6b1122d87476d73ba74e2"
+    },
+    {
+      "bytes": 11357,
+      "path": "blueprint/web/third_party/licenses/plastexdepgraph-0.0.5-Apache-2.0.txt",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "bytes": 36,
+      "path": "blueprint/web/third_party/licenses/plastexdepgraph-0.0.5-NOTICE.txt",
+      "sha256": "c9fa60b939bcab7a3ef341bfa8aeafb21e8d4412f99daeed1e6780ac89b340b6"
+    },
+    {
+      "bytes": 1082,
+      "path": "blueprint/web/third_party/licenses/svgxuse-1.1.20-MIT.txt",
+      "sha256": "3b94433da99215db73f1fafd56ce28f14d7c7267e2ee3c6c46029fe6069205c8"
+    },
+    {
+      "bytes": 34708772,
+      "path": "blueprint/web/third_party/source/graphviz-2.44.0-6b0de802-source.tar.gz",
+      "sha256": "e9263387b4d589bf6081cbcf187d5e22aa4c0de2cd24eef4701dab4ea80f8eab"
+    },
+    {
+      "bytes": 89646,
+      "path": "blueprint/web/third_party/source/hpcc-js-wasm-0.3.13-421e9a16-source.tar.gz",
+      "sha256": "43872c7f52ef2f4985f1400b985cbbaf02e7773f258b9bdf7e89defbd483e105"
+    },
+    {
+      "bytes": 126,
+      "path": "certificates/runs/ci-docs-artifact-privacy.json",
+      "sha256": "95f355ef53130ebde67b6c12c8de7f3122a6b1381f9ffdd8734c4b6210053604"
+    },
+    {
+      "bytes": 18373,
+      "path": "certificates/runs/ci-docs-pdf.log",
+      "sha256": "2bb3cb655d192c7e8715069c6acf465b2ccf184297126f354a214fef7d18292d"
+    },
+    {
+      "bytes": 566,
+      "path": "certificates/runs/ci-docs-static.json",
+      "sha256": "f70076e9a525ca3afd6958d912fe8651155f34c33075d2c3763e4f0c5f84226c"
+    },
+    {
+      "bytes": 10560,
+      "path": "certificates/runs/ci-docs-tests.log",
+      "sha256": "94b6c49b357c24093ed0fe38cc714970717262742d0db95f7072155561d15077"
+    },
+    {
+      "bytes": 2187,
+      "path": "certificates/runs/ci-docs-web.log",
+      "sha256": "9d1bef818bbb2fc7a103f1deeebad3959bc2191bb4fd0b802a6aadbc466f0b59"
+    }
+  ],
+  "artifact_root": ".lake/ci/46960081137",
+  "citation_validation": {
+    "citation_sha256": "12061b0931ce231fc9d7e101b87246b0fa68b7e5eead00bf2b04abe3a27676ca",
+    "repository-code": "https://github.com/pcsong25/euler-nonuniqueness-lean",
+    "schema_bytes": 63763,
+    "schema_provenance": "Cached bytes were compared exactly with a fresh read of the official HTTPS URL during the preceding same-session metadata audit; this artifact review reuses those same checked bytes.",
+    "schema_sha256": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b",
+    "schema_url": "https://citation-file-format.github.io/1.2.0/schema.json",
+    "source_commit": "e0645c9e48c8036dfcdbb2ccb23f81f8dd615a0a",
+    "status": "PASS",
+    "validation": "PyYAML SafeLoader with native scalar types preserved and ISO dates converted to JSON strings; jsonschema Draft7Validator plus FormatChecker."
+  },
+  "commands": [
+    {
+      "argv": [
+        "/private/tmp/euler-metadata-check-venv/bin/python",
+        "/private/tmp/euler-docs-ci-46960081137-review.py"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "seconds": 0.39119,
+      "source_sha256": "94854657933fd4800b120d72428ec0231f0d56cf9414b4b3066ebc2c4e851988"
+    },
+    {
+      "argv": [
+        "git",
+        "show",
+        "e0645c9e48c8036dfcdbb2ccb23f81f8dd615a0a:blueprint/NODES.json"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "seconds": 0.005402,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "4fbad3d13687acb83431220ff5704bb83f144e93dc2580c62bf24659746e02a3"
+    },
+    {
+      "argv": [
+        "git",
+        "show",
+        "e0645c9e48c8036dfcdbb2ccb23f81f8dd615a0a:certificates/KERNEL_CERTIFICATE.json"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "seconds": 0.005318,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "a78c8427ff3a45fcfc86ea0ea480ec6ea4d841d4d93a84822326718d2caf6d5d"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_release.py",
+        "--check-artifacts",
+        ".lake/ci/46960081137/blueprint/web"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "seconds": 0.242934,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "047558072166d0635811bc6c746181ec22972d59e5caaad6d109b7a6d9f35d17"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_release.py",
+        "--check-artifacts",
+        ".lake/ci/46960081137/blueprint/print"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "seconds": 0.039002,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "d5bda4299dc06f361669c946b826816cef83b9e81a831a352c9bc067522ae4f6"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_release.py",
+        "--check-artifacts",
+        ".lake/ci/46960081137/certificates/runs"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "seconds": 0.033606,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "a2ec779a64003c7590d3993c306b26c7d914b1766797e8f5e79b0412b7341f35"
+    },
+    {
+      "argv": [
+        "git",
+        "show",
+        "e0645c9e48c8036dfcdbb2ccb23f81f8dd615a0a:CITATION.cff"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "seconds": 0.005687,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "12061b0931ce231fc9d7e101b87246b0fa68b7e5eead00bf2b04abe3a27676ca"
+    }
+  ],
+  "committed_kernel_receipt": {
+    "all_observed_verifier_fields_identical_to_raw_remote_receipt": true,
+    "certificate_sha256": "a78c8427ff3a45fcfc86ea0ea480ec6ea4d841d4d93a84822326718d2caf6d5d",
+    "fresh_aggregate_exit": 0,
+    "fresh_aggregate_seconds": 1176.918574,
+    "imported_bodies_independently_replayed": true,
+    "kernel_replay_mode": "fresh",
+    "raw_remote_receipt_sha256": "a6280cb7de0b03324fef61fb69307253a190ede251f39e8b9d7ebf46554c30a8",
+    "scope": "The Docs CI renderer carries this committed actual fresh-replay receipt; this documentation review does not perform a new Lean replay.",
+    "source_commit": "e0645c9e48c8036dfcdbb2ccb23f81f8dd615a0a",
+    "status": "PASS"
+  },
+  "errors": [],
+  "independent_local_privacy_scans": [
+    {
+      "path": "blueprint/web",
+      "report": {
+        "checked_utc": "2026-12-02T20:18:53.770290+00:00",
+        "files": 110,
+        "scope": "artifact privacy scan",
+        "status": "PASS"
+      }
+    },
+    {
+      "path": "blueprint/print",
+      "report": {
+        "checked_utc": "2026-12-02T20:18:53.812116+00:00",
+        "files": 8,
+        "scope": "artifact privacy scan",
+        "status": "PASS"
+      }
+    },
+    {
+      "path": "certificates/runs",
+      "report": {
+        "checked_utc": "2026-12-02T20:18:53.845910+00:00",
+        "files": 5,
+        "scope": "artifact privacy scan",
+        "status": "PASS"
+      }
+    }
+  ],
+  "pdf": {
+    "bytes": 106502,
+    "page_count_method": "Installed CoreGraphics CGPDFDocumentGetNumberOfPages; independently agrees with actual CI XeTeX log.",
+    "pages": 14,
+    "sha256": "ddb9f34db413ab83b3d2eea46f48a10860d8fae0685f6a7699917e7880a2569d"
+  },
+  "recorded_ci_python_tests": 66,
+  "recorded_ci_reports": {
+    "ci-docs-artifact-privacy.json": {
+      "bytes": 126,
+      "report": {
+        "checked_utc": "2026-12-02T20:11:17.286822+00:00",
+        "files": 4,
+        "scope": "artifact privacy scan",
+        "status": "PASS"
+      },
+      "sha256": "95f355ef53130ebde67b6c12c8de7f3122a6b1381f9ffdd8734c4b6210053604"
+    },
+    "ci-docs-static.json": {
+      "bytes": 566,
+      "report": {
+        "checked_utc": "2026-12-02T20:09:33.547313+00:00",
+        "credited_modules": 46,
+        "frozen_local_modules": 2744,
+        "full_source_inventory_modules": 8120,
+        "kernel_certificate_status": "PASS",
+        "local_document_links": 301,
+        "manuscript_results": 36,
+        "mapped_declarations": 50,
+        "public_packages": 9,
+        "scope": "source receipts, public locks, attribution, source/result mapping and local document links only",
+        "semantic_completion": "Not certified by this static checker",
+        "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+        "status": "PASS"
+      },
+      "sha256": "f70076e9a525ca3afd6958d912fe8651155f34c33075d2c3763e4f0c5f84226c"
+    }
+  },
+  "rendered_coverage": {
+    "approved_statement_texts": 36,
+    "browser_execution_tested": false,
+    "distinct_expected_statement_ids": 36,
+    "embedded_dot_sha256": "771c0bce614ffd24fc44d5bef447f6f639a7e92299df2b8364363e16c77aa5b9",
+    "fresh_scope_disclosure_present": true,
+    "graph_green_borders": 36,
+    "graph_green_fills": 36,
+    "graph_nodes": 36,
+    "imported_bodies_independently_replayed_disclosed": true,
+    "imported_body_replay_disclosure": "Imported bodies were independently replayed in the fresh aggregate run.",
+    "manual_proof_rereading_disclaimer_present": true,
+    "proof_environments": 34,
+    "proof_environments_with_fresh_scope": 34,
+    "scope": "Observed generated HTML and embedded DOT plus supplied runtime assets; no browser rendering execution or new Lean proof replay.",
+    "stale_named_scope_disclosures": 0,
+    "statement_heading_checkmarks": 36
+  },
+  "review_finished_utc": "2026-12-02T20:18:53.880419+00:00",
+  "review_platform": {
+    "machine": "arm64",
+    "system": "Darwin"
+  },
+  "review_started_utc": "2026-12-02T20:18:53.489228+00:00",
+  "runtime_license_integrity": {
+    "full_committed_notice_tree_byte_identical": true,
+    "known_provenance_qualifications": "d3-graphviz source-identical release ambiguity, separate mindmap original artist unidentified, externally requested MathJax major-version selector; retained notices do not erase these qualifications.",
+    "license_notice_files_verified": 27,
+    "license_provenance": {
+      "bytes": 8899,
+      "sha256": "3193193db95d132fd43b67415e31668ad79840b7298ec94c7df775fa141a7d36"
+    },
+    "main_html_notice_footers": 12,
+    "manifest": {
+      "bytes": 21781,
+      "sha256": "4a8303de6767cb5edb4e94affeb73d1bbf8eb6996e17e27476770f1682b8032f"
+    },
+    "resolved_local_notice_index_links": 67,
+    "source_archives": [
+      {
+        "bytes": 34708772,
+        "path": "source/graphviz-2.44.0-6b0de802-source.tar.gz",
+        "sha256": "e9263387b4d589bf6081cbcf187d5e22aa4c0de2cd24eef4701dab4ea80f8eab"
+      },
+      {
+        "bytes": 89646,
+        "path": "source/hpcc-js-wasm-0.3.13-421e9a16-source.tar.gz",
+        "sha256": "43872c7f52ef2f4985f1400b985cbbaf02e7773f258b9bdf7e89defbd483e105"
+      }
+    ],
+    "static_assets": [
+      {
+        "bytes": 80111,
+        "path": "js/d3-graphviz.js",
+        "sha256": "e268e178923f808d8af3d3bb1c523a1ba6361e5bae5f80998382ee8bca2f755f"
+      },
+      {
+        "bytes": 247829,
+        "path": "js/d3.min.js",
+        "sha256": "9b442622c05770e322113466a53dea836210fe2d2a6b3240da68821f33a64b56"
+      },
+      {
+        "bytes": 100896,
+        "path": "js/expatlib.wasm",
+        "sha256": "3a97493daaa71c38c02f7b67b2d79a93845b0f8824403ae0c15dadb27cef1893"
+      },
+      {
+        "bytes": 1099314,
+        "path": "js/graphvizlib.wasm",
+        "sha256": "d0b94b72100d77383de7e2f2afc344c3f613d1cd453e9cbf264759d7d2c62d86"
+      },
+      {
+        "bytes": 117436,
+        "path": "js/hpcc.min.js",
+        "sha256": "5b89eaba7e26acaf24e50279dde60ef33a1833e037ea18dd3b465ba49456c369"
+      },
+      {
+        "bytes": 95821,
+        "path": "js/jquery.min.js",
+        "sha256": "4b940065e2a67c37e3bd02b23c651f4744a3c219aba2d4fb99a631113494d376"
+      },
+      {
+        "bytes": 2179,
+        "path": "js/plastex.js",
+        "sha256": "50906c5f6f4f2a5a908a8d4d239d0c7ba63efc672227c02a1c7295ae3d112a3e"
+      },
+      {
+        "bytes": 9062,
+        "path": "js/svgxuse.js",
+        "sha256": "0babbf27b9a172566e74d8e3e282760dbeb4974240510a501cc7cf29ed720e80"
+      },
+      {
+        "bytes": 1318,
+        "path": "styles/amsthm.css",
+        "sha256": "0f673aad2c52db8c76a321b550dbdd24adf6badb1d4822a04a9b6a0257cf6ba1"
+      },
+      {
+        "bytes": 103,
+        "path": "styles/blueprint.css",
+        "sha256": "515a7d9e0f37cb3a7ee974f9a003efd172b64144dc1b0c074f68bdd34a79a580"
+      },
+      {
+        "bytes": 2950,
+        "path": "styles/dep_graph.css",
+        "sha256": "80625482aec24cfa4d93e59aa278e3e6f39ba7dbf5efdeefac9b866a8b5763d0"
+      },
+      {
+        "bytes": 712,
+        "path": "styles/extra_styles.css",
+        "sha256": "7367ae5b93d82b0a9cf8888d6ff6b0e3978224bbf0bd034850aec4e17fe3e308"
+      },
+      {
+        "bytes": 11088,
+        "path": "styles/theme-blue.css",
+        "sha256": "0971a0d82a77340b3224577d7a1a436a9823a2ffb55388d15c38df7b17a5ae54"
+      },
+      {
+        "bytes": 11052,
+        "path": "styles/theme-green.css",
+        "sha256": "8ee1e7f7058175497cab53acf2d3eaf949f8f7627fdd69655c01c8d531368886"
+      },
+      {
+        "bytes": 10940,
+        "path": "styles/theme-white.css",
+        "sha256": "c6296062b86c41fd8ece73838d319bedba0bacf5c59e0036b90d34c9d8e6592e"
+      },
+      {
+        "bytes": 11977,
+        "path": "symbol-defs.svg",
+        "sha256": "4c67d8eee1e29b8faaec6b44685dc89d06a682a5b0107e7aadde087f2c7ebb3a"
+      }
+    ],
+    "status": "PASS",
+    "symlinks": 0
+  },
+  "schema_version": 1,
+  "scope": "Read-only inspection of actual downloaded Linux Docs CI PDF/web artifacts and recorded reports; no Lean compilation, proof replay, SSH or source edits.",
+  "status": "PASS",
+  "workflow_run": {
+    "id": 46960081137,
+    "identity_provenance": "Run identity and successful download supplied by parent; no separate GitHub API request made in this review.",
+    "reported_conclusion": "success",
+    "source_commit": "e0645c9e48c8036dfcdbb2ccb23f81f8dd615a0a"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e177b5448f35bf2e7a9afc92f60e1ae00ad7bd8e40437b1c1838827506a3eda7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapCoarserClock.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapCoarserClock.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapCoarserClock.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapCoarserClock",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e9a2950b793040a69863838ff6506cb1dffddcac4f4f8c9b2f2551aa914a8e7a"
+  },
+  "object_sha256": "e9a2950b793040a69863838ff6506cb1dffddcac4f4f8c9b2f2551aa914a8e7a",
+  "seconds": 3.206354,
+  "source_sha256": "7910bad4136e1dc14f1a965d032923ab964f2a2bfa6949112599ab5b2ee78827",
+  "started_utc": "2026-12-02T21:32:59.279203+00:00"
+}

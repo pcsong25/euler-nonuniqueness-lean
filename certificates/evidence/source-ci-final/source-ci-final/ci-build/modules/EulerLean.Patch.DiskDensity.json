@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "69731245333fc11d889b0abe4b648ad617a2acb0b3fa4b0671c41877f4ecc59f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/DiskDensity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/DiskDensity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.DiskDensity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DiskDensity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d135b4500d916ed37fc5496063602d877ef69a6d98b3649fb492b63ef905f36c"
+  },
+  "object_sha256": "d135b4500d916ed37fc5496063602d877ef69a6d98b3649fb492b63ef905f36c",
+  "seconds": 3.069036,
+  "source_sha256": "9e7069e8f38222ae400740452f0e1900613c83ceeafab50a2e294cafe214192a",
+  "started_utc": "2026-12-02T19:21:15.304936+00:00"
+}

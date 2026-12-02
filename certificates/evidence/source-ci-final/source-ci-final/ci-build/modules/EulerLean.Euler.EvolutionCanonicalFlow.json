@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d474ffe704c100a42a871bfd2624229330caf9a85826d53feab4ea368d5b3ccd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/EvolutionCanonicalFlow.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/EvolutionCanonicalFlow.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.EvolutionCanonicalFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.EvolutionCanonicalFlow",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "0192b66b18b7966bb5f27f9dc5a71635ea6c153046628ff3095b941cfe725cb5"
+  },
+  "object_sha256": "0192b66b18b7966bb5f27f9dc5a71635ea6c153046628ff3095b941cfe725cb5",
+  "seconds": 2.369633,
+  "source_sha256": "6744568a84530ace7606b7c525dcf37dda36ab721039d91733a00266b72ca013",
+  "started_utc": "2026-12-02T19:19:20.725785+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5232b265c792a296f405afa650955115366e4bd4479b653c8fa70f45f18aa190",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerOrderRestriction.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerOrderRestriction.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerOrderRestriction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerOrderRestriction",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ee1ea1217aeaf98a4ba14e917b166957a18c213c38f13eb1a018370857315ce4"
+  },
+  "object_sha256": "ee1ea1217aeaf98a4ba14e917b166957a18c213c38f13eb1a018370857315ce4",
+  "seconds": 2.492607,
+  "source_sha256": "f270a9f40e69bde1c9028fad4756932a319a0f31c6f00d8666837fefae8358ed",
+  "started_utc": "2026-12-02T20:07:58.390982+00:00"
+}

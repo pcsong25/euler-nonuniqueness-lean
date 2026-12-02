@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "976d73a86b0d49cb6026285b2b7fc08210cc9cb0ca9b83506b29741720aecc84",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/EvolutionExponentConversion.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/EvolutionExponentConversion.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.EvolutionExponentConversion.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.EvolutionExponentConversion",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "306958b929e39836bb425ca0ae2f9f338aeecf919c005a746797271119c7b22b"
+  },
+  "object_sha256": "306958b929e39836bb425ca0ae2f9f338aeecf919c005a746797271119c7b22b",
+  "seconds": 1.993564,
+  "source_sha256": "908cb2f4b74bcf6d9c17345825af6c6702d4a0fa1f81c97ed6c4ab28136150db",
+  "started_utc": "2026-12-02T19:12:39.827784+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f0caf3dc57efbd5ca574f4642b7894dd5bcb2cf2f07b83673e02a89c16089586",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CofinalOriginalObservableSelection.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CofinalOriginalObservableSelection.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CofinalOriginalObservableSelection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalOriginalObservableSelection",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "39b80cd058ec18da1949b392fef487c1e21e9ab6bc6466f5c953823effe812a8"
+  },
+  "object_sha256": "39b80cd058ec18da1949b392fef487c1e21e9ab6bc6466f5c953823effe812a8",
+  "seconds": 3.029145,
+  "source_sha256": "4bcdd913d2f67d846d7c88a6a1883ea48ee3a75e6bd709d6f8f15f4901f20323",
+  "started_utc": "2026-12-02T21:39:57.076807+00:00"
+}

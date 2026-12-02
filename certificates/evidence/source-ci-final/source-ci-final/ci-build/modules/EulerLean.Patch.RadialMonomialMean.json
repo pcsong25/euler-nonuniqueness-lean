@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b0fb1d7210755fb9338d3646ffc8018d1f280c058e7f65a0b6a16b1aa979165e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialMonomialMean.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialMonomialMean.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialMonomialMean.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialMonomialMean",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "c621b34afb526591420b76276664d84287babe488d04286cde19973bdaedf727"
+  },
+  "object_sha256": "c621b34afb526591420b76276664d84287babe488d04286cde19973bdaedf727",
+  "seconds": 3.112958,
+  "source_sha256": "915c97a868b53c15f2ae840af7a560b3c8804bb3795b39cf6e164095984c037b",
+  "started_utc": "2026-12-02T20:03:05.989212+00:00"
+}

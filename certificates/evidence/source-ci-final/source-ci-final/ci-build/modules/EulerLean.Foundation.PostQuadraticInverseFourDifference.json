@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4154a33a13853b4d6c4b279eb127742d9a016894279cc20c0de0d158062d6926",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/PostQuadraticInverseFourDifference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/PostQuadraticInverseFourDifference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.PostQuadraticInverseFourDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PostQuadraticInverseFourDifference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8f9a1e4237ce596bd574237e5d5f3e24f14ed74505b76d82cca91dbfb27cdfd4"
+  },
+  "object_sha256": "8f9a1e4237ce596bd574237e5d5f3e24f14ed74505b76d82cca91dbfb27cdfd4",
+  "seconds": 2.364433,
+  "source_sha256": "43fec8b0afe2885a9ba80bd85a6138ac156331ad4aafcb023812b599295b6ce7",
+  "started_utc": "2026-12-02T19:41:58.360423+00:00"
+}

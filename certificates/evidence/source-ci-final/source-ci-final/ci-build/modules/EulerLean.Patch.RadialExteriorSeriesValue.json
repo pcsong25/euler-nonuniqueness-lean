@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "261614bed742612c5a1f74f66116db3ffd8388b2fa4e7bc39ffee5680541b006",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialExteriorSeriesValue.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialExteriorSeriesValue.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialExteriorSeriesValue.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialExteriorSeriesValue",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "79c5a055ad2a1c42130d359db74268c9e48b8a64ca1e11683a9bdf24050ce579"
+  },
+  "object_sha256": "79c5a055ad2a1c42130d359db74268c9e48b8a64ca1e11683a9bdf24050ce579",
+  "seconds": 3.084085,
+  "source_sha256": "7a2051958efc8278184c60ff91c7469e82c3927db7fc450cc7334c5cab2edc67",
+  "started_utc": "2026-12-02T20:04:50.131739+00:00"
+}

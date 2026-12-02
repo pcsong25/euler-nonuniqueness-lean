@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b084a15ed824b0ba6c6ed0eddd07eff8dd27c6e00a9ed6b1779ce454004e59b2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CurveFlowRealization.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CurveFlowRealization.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CurveFlowRealization.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CurveFlowRealization",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5199928b0fc41d96112d5e6d58b57d1c6087126790f5920aa3bfda735cb4c5bc"
+  },
+  "object_sha256": "5199928b0fc41d96112d5e6d58b57d1c6087126790f5920aa3bfda735cb4c5bc",
+  "seconds": 2.5788,
+  "source_sha256": "93f77b4766ceebdc79c4d775e3f9f4333f7b90b8c131cf10c5268cf7693cbda5",
+  "started_utc": "2026-12-02T19:38:17.190123+00:00"
+}

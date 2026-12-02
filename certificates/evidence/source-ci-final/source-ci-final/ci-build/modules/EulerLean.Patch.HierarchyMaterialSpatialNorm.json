@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b9d9be7d5c4dedeba96ba9f2a3f50b720a27048a1f7684d765f5f9f89c286323",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyMaterialSpatialNorm.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyMaterialSpatialNorm.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyMaterialSpatialNorm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMaterialSpatialNorm",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "efc63573c75004bb16d4137d405f5dded75e379a6b6d4c301ee78de9ad858fe9"
+  },
+  "object_sha256": "efc63573c75004bb16d4137d405f5dded75e379a6b6d4c301ee78de9ad858fe9",
+  "seconds": 9.239607,
+  "source_sha256": "1426201a53dd4ad585cc0f07ed48894ad9cdf8b08ada68d506a4225cd414a5b9",
+  "started_utc": "2026-12-02T19:44:38.466119+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fb343e4856b0e880df3d80b373a79414c5cd1891d2ee8bb70762135212b1d55a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BanachOsgoodStability.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BanachOsgoodStability.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BanachOsgoodStability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BanachOsgoodStability",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2417bdf2c45abe8c8ac7849aceaf2e30d26aabab9cf65c02b7fc8552d342a09c"
+  },
+  "object_sha256": "2417bdf2c45abe8c8ac7849aceaf2e30d26aabab9cf65c02b7fc8552d342a09c",
+  "seconds": 2.171992,
+  "source_sha256": "9e3e61a49b3c25073d150c955a390e480d91b2ebef2f8b6e3402a05f9afceba7",
+  "started_utc": "2026-12-02T19:13:56.006274+00:00"
+}

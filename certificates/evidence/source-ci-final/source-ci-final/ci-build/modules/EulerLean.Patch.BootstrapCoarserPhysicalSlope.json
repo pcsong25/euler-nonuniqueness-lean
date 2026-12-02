@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "58df0f7f4dd65917f5a1edaae0ccd9b5766165ede91185622d57e664ecff18c0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapCoarserPhysicalSlope.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapCoarserPhysicalSlope.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapCoarserPhysicalSlope.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapCoarserPhysicalSlope",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "daee81556f30f42ea43d9671bd4a37560f1f112832caff4e0bcca2abd7dd18f8"
+  },
+  "object_sha256": "daee81556f30f42ea43d9671bd4a37560f1f112832caff4e0bcca2abd7dd18f8",
+  "seconds": 7.987232,
+  "source_sha256": "af8b2175fc749121f5c3b3f1c0de54d577adb8a2ea4b88948a7a6f614bf02be8",
+  "started_utc": "2026-12-02T21:06:08.744092+00:00"
+}

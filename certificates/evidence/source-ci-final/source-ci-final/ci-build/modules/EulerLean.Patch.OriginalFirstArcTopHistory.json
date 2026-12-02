@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fa71bdc22328e69ab59ef2623c941e101818fd48196bb2dcfe386170e5836c3b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalFirstArcTopHistory.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalFirstArcTopHistory.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalFirstArcTopHistory.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFirstArcTopHistory",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "87a57afce9550f5877474dba400b18666a0703fe2b1587e8e06f2fea045b86ac"
+  },
+  "object_sha256": "87a57afce9550f5877474dba400b18666a0703fe2b1587e8e06f2fea045b86ac",
+  "seconds": 3.13031,
+  "source_sha256": "720fc47417a1d5617ce991e25654fb685a9e1bc4dd778c621a0a80eb95c3eca1",
+  "started_utc": "2026-12-02T21:25:56.939572+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6a2f173606a1bfe6a9ae631b079d2f28ad8d698a272c3938847d945cf6e383eb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/TimeSpaceIteratedDerivative.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/TimeSpaceIteratedDerivative.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.TimeSpaceIteratedDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.TimeSpaceIteratedDerivative",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ab911d1f14dc459e42e1b751ab526d03c87e011b5f4c1b83316e38ad180449b0"
+  },
+  "object_sha256": "ab911d1f14dc459e42e1b751ab526d03c87e011b5f4c1b83316e38ad180449b0",
+  "seconds": 2.633754,
+  "source_sha256": "b22135447eae3189963f588175f7ee39cc7547672f32eadf160de23e7a5b1a6c",
+  "started_utc": "2026-12-02T19:16:31.213007+00:00"
+}

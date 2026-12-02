@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "538093b09c7b03c3e34727b0d2f3be00bb557e1f429d435a509c035a8fabfa17",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceRigidResidual.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceRigidResidual.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceRigidResidual.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceRigidResidual",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d489ad89c5601ad21fe92c2fb7dda1a0388de916e03400bddd3bfb8bf632bb36"
+  },
+  "object_sha256": "d489ad89c5601ad21fe92c2fb7dda1a0388de916e03400bddd3bfb8bf632bb36",
+  "seconds": 4.914064,
+  "source_sha256": "75d8c84b0d1e8d83cb62ac7d30a17709dbdb9ee1305fc44748ab5e54ff76fa8c",
+  "started_utc": "2026-12-02T20:41:16.227298+00:00"
+}

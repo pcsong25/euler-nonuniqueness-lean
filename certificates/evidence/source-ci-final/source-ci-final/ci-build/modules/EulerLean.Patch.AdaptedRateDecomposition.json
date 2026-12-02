@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4fa77ea94f7ac6b98b9783296ba83e9d5ba4302ad9ce46b2c5d5007e6a7b3f6f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/AdaptedRateDecomposition.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/AdaptedRateDecomposition.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.AdaptedRateDecomposition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedRateDecomposition",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "be8523de7c849271200889ec744c63684e1af068e1868d2e9390dda9cded13df"
+  },
+  "object_sha256": "be8523de7c849271200889ec744c63684e1af068e1868d2e9390dda9cded13df",
+  "seconds": 4.173995,
+  "source_sha256": "1e05e622e8d926cb58655c769cc15ec76aa0f968809850a6607dbe7f09301d40",
+  "started_utc": "2026-12-02T20:29:02.172784+00:00"
+}

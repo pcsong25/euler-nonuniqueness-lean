@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5e6dfbcac1ec62dc31d283740e5e7b9c1e4e5d64d35ee046fe7c8aa3b81017e6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/PowerOsgoodEnvelope.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/PowerOsgoodEnvelope.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.PowerOsgoodEnvelope.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PowerOsgoodEnvelope",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6c5d03f3a3df9f9ce89294bcea009fa50c4a3173003920d499155273088d9892"
+  },
+  "object_sha256": "6c5d03f3a3df9f9ce89294bcea009fa50c4a3173003920d499155273088d9892",
+  "seconds": 2.465992,
+  "source_sha256": "473c34ec880b45dc73cc48f5e9d53d54e8c0a34fc092ab4740d30809fdfe3e55",
+  "started_utc": "2026-12-02T19:41:00.562763+00:00"
+}

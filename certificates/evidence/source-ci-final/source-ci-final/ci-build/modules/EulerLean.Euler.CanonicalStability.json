@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d59364277313a8d2e796e99ac30c1313a1b69e13b0957e1d91fadf5f01d87c1c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CanonicalStability.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CanonicalStability.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CanonicalStability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalStability",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "face4c4eca10b56b4bdd0c07d58b69e76d0580b7b86b648e37e98d8a0c428816"
+  },
+  "object_sha256": "face4c4eca10b56b4bdd0c07d58b69e76d0580b7b86b648e37e98d8a0c428816",
+  "seconds": 2.183865,
+  "source_sha256": "6b0faf461e50b20eb016c1dd4f076587921d5b6e98793e585dc9a5fa76260d4a",
+  "started_utc": "2026-12-02T19:10:57.933878+00:00"
+}

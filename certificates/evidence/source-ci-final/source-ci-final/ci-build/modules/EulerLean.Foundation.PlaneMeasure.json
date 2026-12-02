@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b720a428ff6b956453798e31b89839a6686d2d0a42459e2a2cd599d91093e454",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/PlaneMeasure.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/PlaneMeasure.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.PlaneMeasure.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PlaneMeasure",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "62c5b931af6b3828af4daa033fb6bbd94e73a95298bc0d91f061ea03d7584032"
+  },
+  "object_sha256": "62c5b931af6b3828af4daa033fb6bbd94e73a95298bc0d91f061ea03d7584032",
+  "seconds": 2.420184,
+  "source_sha256": "332bf8d29c84b29808d71c4db59ff960293cef70961e83794969b9bef17f0d7d",
+  "started_utc": "2026-12-02T19:10:24.372965+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3ab0527382868afbdd95b28e64840c4dbe77a6246698adee18c854cbdd056019",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyQuietSelectedAdjacentLineC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyQuietSelectedAdjacentLineC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyQuietSelectedAdjacentLineC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyQuietSelectedAdjacentLineC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5526f3540ddcb7c9e9f6035981d4312166f8570cb7a6ae60dcad4422596368b1"
+  },
+  "object_sha256": "5526f3540ddcb7c9e9f6035981d4312166f8570cb7a6ae60dcad4422596368b1",
+  "seconds": 4.123066,
+  "source_sha256": "a1562f9cce72d867d94b7634299c66d97acdd4a7944b1bee452ad203b9ff575b",
+  "started_utc": "2026-12-02T20:58:27.982754+00:00"
+}

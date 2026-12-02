@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "021bce992e03fc34e23db22976edf430f62d67941391295fe8971d6c2414ef37",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapQuietRigidTrack.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapQuietRigidTrack.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapQuietRigidTrack.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapQuietRigidTrack",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "414f79ffbcdc1495608f754d28d4a99fd412970e8574fd182b0a606db3da4e99"
+  },
+  "object_sha256": "414f79ffbcdc1495608f754d28d4a99fd412970e8574fd182b0a606db3da4e99",
+  "seconds": 5.036485,
+  "source_sha256": "2dd4f03f7f1b40ddc88ac5a9390d4a1f8a96be1f04ce60714874f72478f71548",
+  "started_utc": "2026-12-02T21:44:44.365801+00:00"
+}

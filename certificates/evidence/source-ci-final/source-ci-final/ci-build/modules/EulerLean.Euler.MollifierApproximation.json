@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8e01db5fbc2962e50bec0c8aaa52639f19d20b99fed6e1a78996d83dbbecb22f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/MollifierApproximation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/MollifierApproximation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.MollifierApproximation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MollifierApproximation",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e2cd528ed788480014b6c3918d82ae75e37a54d83e1477fec00aede8c330b91a"
+  },
+  "object_sha256": "e2cd528ed788480014b6c3918d82ae75e37a54d83e1477fec00aede8c330b91a",
+  "seconds": 2.870792,
+  "source_sha256": "4513842587c22ece456f5c7651ee8bf5aed2bffc4b3bb245d5b8fbb9e558d452",
+  "started_utc": "2026-12-02T19:19:06.213893+00:00"
+}

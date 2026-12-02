@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d3a7ae610a11061a6ab2b19ae17313b46106005896562e6eb76df0e119a8d7e4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/OffsetErrors.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/OffsetErrors.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.OffsetErrors.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.OffsetErrors",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "94f7c93833f870a2a9f693f446c5f5ca2cb1e01374b62fcd9ae0aca115d6d460"
+  },
+  "object_sha256": "94f7c93833f870a2a9f693f446c5f5ca2cb1e01374b62fcd9ae0aca115d6d460",
+  "seconds": 5.390422,
+  "source_sha256": "123d61b30b132d80e6b1c3cb78371ec0bff65847c2af13e14b927992d32a2d5b",
+  "started_utc": "2026-12-02T20:34:40.373836+00:00"
+}

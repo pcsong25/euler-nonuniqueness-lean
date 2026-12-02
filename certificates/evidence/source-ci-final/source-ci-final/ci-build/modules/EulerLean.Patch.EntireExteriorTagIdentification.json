@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "48d9a18579ded47ed1d05f5fe5fe89cffe7bc10433331892ccb86833969f8e11",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/EntireExteriorTagIdentification.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/EntireExteriorTagIdentification.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.EntireExteriorTagIdentification.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.EntireExteriorTagIdentification",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b99f6724c2e496f9bed1c381c18bc2d27fb918d1a0d959c4f63150b45376de70"
+  },
+  "object_sha256": "b99f6724c2e496f9bed1c381c18bc2d27fb918d1a0d959c4f63150b45376de70",
+  "seconds": 2.852839,
+  "source_sha256": "23779b705bb2aabe2606cff47ab6749af6fd8a422cb3d6e739a4ca91ad2d0078",
+  "started_utc": "2026-12-02T20:10:50.286251+00:00"
+}

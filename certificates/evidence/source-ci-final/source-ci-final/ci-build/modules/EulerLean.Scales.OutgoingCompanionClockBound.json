@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "56925433cbd2c4594cbdba6cf5acfa9c3d18ccaa53f28162795792151b37d049",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/OutgoingCompanionClockBound.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/OutgoingCompanionClockBound.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.OutgoingCompanionClockBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.OutgoingCompanionClockBound",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a6d856f931d0c17ab2da2c363171ac7e3505876904800521f3cb170bbd6de335"
+  },
+  "object_sha256": "a6d856f931d0c17ab2da2c363171ac7e3505876904800521f3cb170bbd6de335",
+  "seconds": 2.213419,
+  "source_sha256": "d32719a85e1aff1b551e12804e9feba5036eba2066ef8595350ba62f3cabacef",
+  "started_utc": "2026-12-02T19:28:14.948138+00:00"
+}

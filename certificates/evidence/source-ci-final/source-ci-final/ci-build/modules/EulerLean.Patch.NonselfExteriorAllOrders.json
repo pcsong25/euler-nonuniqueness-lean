@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "92d08bc815bf024822f9812d47f4c2fb5da433bdc91e51a594a48a8779e8cab1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/NonselfExteriorAllOrders.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/NonselfExteriorAllOrders.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.NonselfExteriorAllOrders.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfExteriorAllOrders",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ce76f3379d02d6c287fed2b2bc742956a71b6044c958753e41fb578872141e01"
+  },
+  "object_sha256": "ce76f3379d02d6c287fed2b2bc742956a71b6044c958753e41fb578872141e01",
+  "seconds": 2.860401,
+  "source_sha256": "cb24f196eee7a6137ffabf5d0b426c5b446e2c5d873ee96bcdbae88ba6274d6d",
+  "started_utc": "2026-12-02T19:55:08.363608+00:00"
+}

@@ -1,0 +1,38 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3a0f297a44110c156b855625e9c24ea567e9c56a98f8ccb251fc97ab0fd68eed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "browser": "Google Chrome headless",
+  "graph": {
+    "graphviz_wasm_requested": true,
+    "svg_elements": 37,
+    "svg_nodes": 36
+  },
+  "hosting": "Loopback-only HTTP, restricted to generated blueprint/web; stopped after checking",
+  "isolation": "Fresh temporary profiles; no existing user profile or cookies accessed; no sandbox-disabling flags",
+  "lean_button": {
+    "actual_redirect_observed": true,
+    "declaration": "EulerLean.Euler.theorem12",
+    "target": "/source/files/EulerLean/Euler/Theorem12Actual.lean.html"
+  },
+  "local_requests": [
+    "/dep_graph_document.html",
+    "/favicon.ico",
+    "/js/d3-graphviz.js",
+    "/js/d3.min.js",
+    "/js/graphvizlib.wasm",
+    "/js/hpcc.min.js",
+    "/js/jquery.min.js",
+    "/source/files/EulerLean/Euler/Theorem12Actual.lean.html",
+    "/source/find/",
+    "/styles/dep_graph.css",
+    "/styles/extra_styles.css",
+    "/styles/theme-white.css",
+    "/symbol-defs.svg"
+  ],
+  "site": "blueprint/web",
+  "status": "PASS"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "dabd25faa75489c758794a17ffbe29d26fa30f7644941d5fbc121170da946db4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MatchingAdaptedPointTimeBoundsC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MatchingAdaptedPointTimeBoundsC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MatchingAdaptedPointTimeBoundsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchingAdaptedPointTimeBoundsC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2e6e121282569a9a56ef0731c5bb6d3e0ea6a7981fb2a6bafd7e13a40bfac007"
+  },
+  "object_sha256": "2e6e121282569a9a56ef0731c5bb6d3e0ea6a7981fb2a6bafd7e13a40bfac007",
+  "seconds": 2.292842,
+  "source_sha256": "dc3e7381d2212f0ff1f6343c9de8d01f8138fb8af2956d6eff656ebbf39ca97e",
+  "started_utc": "2026-12-02T19:45:43.222105+00:00"
+}

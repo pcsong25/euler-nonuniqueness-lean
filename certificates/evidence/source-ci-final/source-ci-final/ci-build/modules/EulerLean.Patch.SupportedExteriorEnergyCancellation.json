@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "606806cbba42fe5f15f971d0b2a50e4e152d2e741982d3c0951b754a9ac9dcfc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SupportedExteriorEnergyCancellation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SupportedExteriorEnergyCancellation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SupportedExteriorEnergyCancellation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SupportedExteriorEnergyCancellation",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ec647818d38640c1619f47f2954a380f9a114fd5ac1aed8d3f1493a13fd9e196"
+  },
+  "object_sha256": "ec647818d38640c1619f47f2954a380f9a114fd5ac1aed8d3f1493a13fd9e196",
+  "seconds": 2.944564,
+  "source_sha256": "94a26c9c7bed62bcea206d261e5acb6cf816d1e945d02be64a6a39ad79d6004d",
+  "started_utc": "2026-12-02T19:49:28.916974+00:00"
+}

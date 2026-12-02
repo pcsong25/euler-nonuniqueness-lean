@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "43a27c8545270fe00f151f96db76d1c825429e23649a28087c71e2dcbb4027fa",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/TranslatedDiskInitialConcentration.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/TranslatedDiskInitialConcentration.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.TranslatedDiskInitialConcentration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TranslatedDiskInitialConcentration",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "c797163af9a951a9e094f98bd2b3d29492083d5c0cb289c3c09dc6b291e60b1a"
+  },
+  "object_sha256": "c797163af9a951a9e094f98bd2b3d29492083d5c0cb289c3c09dc6b291e60b1a",
+  "seconds": 2.530212,
+  "source_sha256": "deca2f7538ef7cf8c72a77f3c08ca46be6fcb5edc553503b0013881daaa534cd",
+  "started_utc": "2026-12-02T20:01:29.594863+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9c70374a3175c2d43241bf49c5558d473e7f9630503ae10629daf0bff98ae978",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/UnstableACIntegralBound.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/UnstableACIntegralBound.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.UnstableACIntegralBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.UnstableACIntegralBound",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "c42d3154182a5b5b23d66fef6b7dc9373b0e6a5ac97de33e050eb4a40987ee7f"
+  },
+  "object_sha256": "c42d3154182a5b5b23d66fef6b7dc9373b0e6a5ac97de33e050eb4a40987ee7f",
+  "seconds": 2.983964,
+  "source_sha256": "0f6e7f57d1c8fcbc25ec10ee5e6d94a88b0994d1f2d77dd8ecc52fce2c4d323f",
+  "started_utc": "2026-12-02T19:15:53.852937+00:00"
+}

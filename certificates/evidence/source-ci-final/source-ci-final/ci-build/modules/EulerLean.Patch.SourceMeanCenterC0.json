@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fa4f13c11c8cd07ad17c828622d505a904ad05d818c4df7b32051b258bfdd8f9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceMeanCenterC0.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceMeanCenterC0.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceMeanCenterC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceMeanCenterC0",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "98ec105fcae9dd85a56ee93f1b24c40d3cec00e3e88637c59fd0169eaf1f887f"
+  },
+  "object_sha256": "98ec105fcae9dd85a56ee93f1b24c40d3cec00e3e88637c59fd0169eaf1f887f",
+  "seconds": 2.517345,
+  "source_sha256": "cd67c4d0855065e1f21b514c0b4786f653c5f57db9890dc963a2c703c00507d8",
+  "started_utc": "2026-12-02T19:58:30.008991+00:00"
+}

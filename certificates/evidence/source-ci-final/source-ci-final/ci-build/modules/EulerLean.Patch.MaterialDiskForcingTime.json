@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0a2cefd50bc2db7bc05cb10b4d5b6a60a967f71632031a0d075ec897ffb60c8c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MaterialDiskForcingTime.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MaterialDiskForcingTime.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MaterialDiskForcingTime.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialDiskForcingTime",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "efd2bfdc97a2be7a48a9a875f4a4427f2e889a2f55bcd1adad3e63f191525cb0"
+  },
+  "object_sha256": "efd2bfdc97a2be7a48a9a875f4a4427f2e889a2f55bcd1adad3e63f191525cb0",
+  "seconds": 2.930948,
+  "source_sha256": "afb76f4e9fd7f62bfcb8f69bdd7d81a58de022884080c669b97d79f498c0c971",
+  "started_utc": "2026-12-02T20:13:15.502812+00:00"
+}

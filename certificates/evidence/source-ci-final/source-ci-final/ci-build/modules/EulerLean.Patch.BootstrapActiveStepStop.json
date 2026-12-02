@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "433e76a3303d6d0f4183fe4bf60061a92f3980e585a860d6a47602e432528992",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapActiveStepStop.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapActiveStepStop.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapActiveStepStop.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapActiveStepStop",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4315dd33f86541b160b291766e81a56cb2e677d42127eb9e4f0991375042a14a"
+  },
+  "object_sha256": "4315dd33f86541b160b291766e81a56cb2e677d42127eb9e4f0991375042a14a",
+  "seconds": 3.056358,
+  "source_sha256": "af45aab8bb86942e20e7b49872f56a7e45e24eaa5894a7f23886b334e8f4b80b",
+  "started_utc": "2026-12-02T21:54:30.647070+00:00"
+}

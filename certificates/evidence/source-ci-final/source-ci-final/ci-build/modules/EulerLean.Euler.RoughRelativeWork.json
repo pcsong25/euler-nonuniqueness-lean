@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9ce7d3dc838a20efd601e819e2133d50f001566dc98ebacc5bea94e024613764",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/RoughRelativeWork.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/RoughRelativeWork.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.RoughRelativeWork.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RoughRelativeWork",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9e768d7f1b43dc19604dd70ab11223aba5d5b2243b7bcaee986da854a3cc5382"
+  },
+  "object_sha256": "9e768d7f1b43dc19604dd70ab11223aba5d5b2243b7bcaee986da854a3cc5382",
+  "seconds": 3.03843,
+  "source_sha256": "54559bd36d0f0f51ce5b03de06eebdbe5e49b896b0db6edeeef4613de2caf0cd",
+  "started_utc": "2026-12-02T19:41:03.030433+00:00"
+}

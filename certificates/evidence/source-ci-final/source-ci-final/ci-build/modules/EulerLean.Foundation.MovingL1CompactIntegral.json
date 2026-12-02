@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d755b1934d7f4ebae408d4916bb755b396788df1aea1e6d700d7641b037b8f63",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/MovingL1CompactIntegral.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/MovingL1CompactIntegral.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.MovingL1CompactIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.MovingL1CompactIntegral",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ac863bcae3073161d2065e3f85057259b38464290c4bf6607517a7828a8d1cc1"
+  },
+  "object_sha256": "ac863bcae3073161d2065e3f85057259b38464290c4bf6607517a7828a8d1cc1",
+  "seconds": 2.522896,
+  "source_sha256": "000b4f4026661602ee761930d7825c722964c7a3581ce0aadb01fe395136ed49",
+  "started_utc": "2026-12-02T19:08:47.978464+00:00"
+}

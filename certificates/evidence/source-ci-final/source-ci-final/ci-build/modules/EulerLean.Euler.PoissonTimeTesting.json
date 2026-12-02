@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6c6901c24abae204727e865099c44f7377e6e6861ec74639ec388d53b8d3de76",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/PoissonTimeTesting.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/PoissonTimeTesting.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.PoissonTimeTesting.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PoissonTimeTesting",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f112a1b9979fbe24207504572a6cfd2bcd2f914d78ab82373905796fa1e47dca"
+  },
+  "object_sha256": "f112a1b9979fbe24207504572a6cfd2bcd2f914d78ab82373905796fa1e47dca",
+  "seconds": 4.231527,
+  "source_sha256": "03ed78daaa4645a4ca0e5e7c482e81d18bb2d0c360ba28476d1010330e575c44",
+  "started_utc": "2026-12-02T19:31:10.540352+00:00"
+}

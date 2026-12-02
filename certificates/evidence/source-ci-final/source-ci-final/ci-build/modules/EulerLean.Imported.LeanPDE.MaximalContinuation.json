@@ -1,0 +1,36 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4cc14d9ce014a1e21ec30bee7e9e82a4f15d55f02dbaea594ceb8020ed1d8396",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/MaximalContinuation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Imported/LeanPDE/MaximalContinuation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Imported.LeanPDE.MaximalContinuation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.MaximalContinuation",
+  "object_format_expected": "module-split",
+  "object_parts_sha256": {
+    "main": "b20cddccb28bdd544979cbd55bd24ff163c48a3e04bc1f28393bd979c34f2b04",
+    "private": "fedf3d07bb3a0894141c1807b20b611559493a0ed2f86b1d1ca987ed8f6bbcd9",
+    "server": "ffa707dfdffb28aabd954fada3d1a954615215529bdd06bc8eff03a7ac1208d6"
+  },
+  "object_sha256": "b20cddccb28bdd544979cbd55bd24ff163c48a3e04bc1f28393bd979c34f2b04",
+  "seconds": 2.097473,
+  "source_sha256": "2115f17e896587150efa9505f6da2af674b251f79e31e8ff1f256e859f811985",
+  "started_utc": "2026-12-02T19:18:19.472182+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6feb9bf3c5e55de4f66170d668ac30664edb11120c08c781c42896ce73429bb9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CompactScalarRegularity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CompactScalarRegularity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CompactScalarRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CompactScalarRegularity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "c3adc8f69a7b0d945aacc403f644f000bf4c720603f236dca61b69008468d9fc"
+  },
+  "object_sha256": "c3adc8f69a7b0d945aacc403f644f000bf4c720603f236dca61b69008468d9fc",
+  "seconds": 2.204313,
+  "source_sha256": "e9fa2df9434982d79e1fe4420f5eda849a509de1f6eb2a67fbd7d48bddf498ec",
+  "started_utc": "2026-12-02T19:21:04.149605+00:00"
+}

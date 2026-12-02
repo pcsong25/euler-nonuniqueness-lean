@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cfe70d6e2ae7066387dfbc3395318197cfe46f7334ae90fcc80f2b4d9054730e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HighMomentInterpolation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HighMomentInterpolation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HighMomentInterpolation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HighMomentInterpolation",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5990ceca39342925dbcf0dc91c5319e02319d2ef35fd271521d625975bfa0550"
+  },
+  "object_sha256": "5990ceca39342925dbcf0dc91c5319e02319d2ef35fd271521d625975bfa0550",
+  "seconds": 3.027505,
+  "source_sha256": "412d5ff3da156c80afec13ece456064a4d568fa9f9748999042afd31b307e90f",
+  "started_utc": "2026-12-02T19:47:19.352148+00:00"
+}

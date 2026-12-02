@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "21bc06abcc296ed74362d946f4d97a001b47a82657358b9162ff8168b5bdce1b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyOutgoingPairConcentrationCostC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyOutgoingPairConcentrationCostC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyOutgoingPairConcentrationCostC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyOutgoingPairConcentrationCostC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "08366797fb1626d6163ac0dbff9d389a6db6a03cad75decd2b2f0c143f1b133f"
+  },
+  "object_sha256": "08366797fb1626d6163ac0dbff9d389a6db6a03cad75decd2b2f0c143f1b133f",
+  "seconds": 2.808991,
+  "source_sha256": "215912acc37c400834ec2967504521b967fdd90d73b37bb2e2174396037c2818",
+  "started_utc": "2026-12-02T20:38:43.366932+00:00"
+}

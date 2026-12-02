@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "06b969059bf6b9f17808f40c29cbe0a30e4c30e20c685bd8406f8804899df7fa",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MovingReceiverProjection.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MovingReceiverProjection.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MovingReceiverProjection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MovingReceiverProjection",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6b91b22416a317cfe823b29f20ce6cfb8e1207d7dbf8a703b8c739a6a3981cec"
+  },
+  "object_sha256": "6b91b22416a317cfe823b29f20ce6cfb8e1207d7dbf8a703b8c739a6a3981cec",
+  "seconds": 6.017292,
+  "source_sha256": "afc30d24ff6b86661ef2b4e8686ff890971aaa36963c7e9eb3e5ecd4a0d8f325",
+  "started_utc": "2026-12-02T21:16:07.715572+00:00"
+}

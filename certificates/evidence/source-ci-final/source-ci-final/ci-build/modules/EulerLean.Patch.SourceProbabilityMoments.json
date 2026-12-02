@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b2af26108bae5f8c5d2520cca170d0cffcace262f1247b55db7f245d4d96b38d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceProbabilityMoments.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceProbabilityMoments.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceProbabilityMoments.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceProbabilityMoments",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7adfaaf0336f94810251a47196dde96811637dcffe57036df64e5200a254d3b2"
+  },
+  "object_sha256": "7adfaaf0336f94810251a47196dde96811637dcffe57036df64e5200a254d3b2",
+  "seconds": 2.398387,
+  "source_sha256": "a9744109ce82f7471625904e55237d5c666d03dc8690419a78972e911f997809",
+  "started_utc": "2026-12-02T19:49:18.365337+00:00"
+}

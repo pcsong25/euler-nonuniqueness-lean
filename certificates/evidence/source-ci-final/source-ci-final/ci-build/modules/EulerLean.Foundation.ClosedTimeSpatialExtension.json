@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "922d99ec534e9b0137856fc8e35c2724f2f9987af7d7b06dbec38dec7b5a3c2f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/ClosedTimeSpatialExtension.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/ClosedTimeSpatialExtension.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.ClosedTimeSpatialExtension.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ClosedTimeSpatialExtension",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5e8cc7116976c16aead2cffb9c9a0f169e790a38229c276f68cbb54eb9ba46cd"
+  },
+  "object_sha256": "5e8cc7116976c16aead2cffb9c9a0f169e790a38229c276f68cbb54eb9ba46cd",
+  "seconds": 2.226473,
+  "source_sha256": "f13ce07ba64f138febc701fc9d9ea66cb377a72ead387678df79e3d1a0dca213",
+  "started_utc": "2026-12-02T19:07:03.503893+00:00"
+}

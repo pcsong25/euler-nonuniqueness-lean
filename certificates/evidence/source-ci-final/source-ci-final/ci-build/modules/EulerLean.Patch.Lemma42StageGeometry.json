@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4e52cd0c65e83592fb7d8cff0fe7876bc8192e7e81e3dd47e15851831ef6dc45",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/Lemma42StageGeometry.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/Lemma42StageGeometry.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.Lemma42StageGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.Lemma42StageGeometry",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "00d8f1013857cc66fc97455f87dfe5a10c8a7b4f0182a2c1e469f98cb672d7c3"
+  },
+  "object_sha256": "00d8f1013857cc66fc97455f87dfe5a10c8a7b4f0182a2c1e469f98cb672d7c3",
+  "seconds": 4.001913,
+  "source_sha256": "416ef071979e082a262b636402587ab74e843aa5f287d66dc7305a901df8c916",
+  "started_utc": "2026-12-02T21:34:45.601772+00:00"
+}

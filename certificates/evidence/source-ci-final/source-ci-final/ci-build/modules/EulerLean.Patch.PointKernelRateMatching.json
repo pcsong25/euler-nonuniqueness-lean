@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "81871f068e740bf62a62303e56068fca40409ee5f20aeecfc82ccc910b4e3459",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PointKernelRateMatching.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PointKernelRateMatching.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PointKernelRateMatching.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PointKernelRateMatching",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5e58432df350ff0f77e0a8371c11b6206bd16de0f0824f95b32facf3cf8496ff"
+  },
+  "object_sha256": "5e58432df350ff0f77e0a8371c11b6206bd16de0f0824f95b32facf3cf8496ff",
+  "seconds": 2.167812,
+  "source_sha256": "3c6392246effcf677abb9d0e17fc00c4bb83de02603245c86589b9cf20555313",
+  "started_utc": "2026-12-02T19:46:56.564132+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c16184ea573e4567bf9c107adc3b26868464e58280100e9cb6df3dcbf5ef0677",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalMeasuredDirectionPayment.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalMeasuredDirectionPayment.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalMeasuredDirectionPayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalMeasuredDirectionPayment",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8cb785bcc164c93d54e3e1c6658f3250bd9c58266dfec341c72f2d3bf3ec1581"
+  },
+  "object_sha256": "8cb785bcc164c93d54e3e1c6658f3250bd9c58266dfec341c72f2d3bf3ec1581",
+  "seconds": 4.051265,
+  "source_sha256": "036f496098518b358fa5b96f7cbb076f8410dd809635c09d3a35ca920aabf37e",
+  "started_utc": "2026-12-02T21:17:52.683707+00:00"
+}

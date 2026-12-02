@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "233a566d054a5bbd4ba06aecaeb51c1a67708572561b1a4781b94d9199a232cc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/FullChartSmooth.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/FullChartSmooth.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.FullChartSmooth.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.FullChartSmooth",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "90e7f99b08e254c688aeb916c2801003177cfe9e57b41cb90148bf00a6c4e908"
+  },
+  "object_sha256": "90e7f99b08e254c688aeb916c2801003177cfe9e57b41cb90148bf00a6c4e908",
+  "seconds": 6.497926,
+  "source_sha256": "26c1d15ca406f24b2e9e3737ff0e2eea073623bfbf64a9fdb6f48966c775c197",
+  "started_utc": "2026-12-02T20:25:11.687368+00:00"
+}

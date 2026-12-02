@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "308aff38a82841b23c22e5989ecb8ce7e8764d00cedeff36e03e3c036c2f3e10",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/NeutralClusterVelocityTaylor.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/NeutralClusterVelocityTaylor.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.NeutralClusterVelocityTaylor.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralClusterVelocityTaylor",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "0cee0f3500fbdd14aac0427efea28d20fe0d4429f8c206087b4c97b3e12a0352"
+  },
+  "object_sha256": "0cee0f3500fbdd14aac0427efea28d20fe0d4429f8c206087b4c97b3e12a0352",
+  "seconds": 4.813053,
+  "source_sha256": "e7b2301139750dcf7e3e5f5a1f32c1301ed2bc3e43b5abc19f3090d486cf83cd",
+  "started_utc": "2026-12-02T20:23:39.084954+00:00"
+}

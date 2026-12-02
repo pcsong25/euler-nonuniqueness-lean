@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-12-02T20:09:30.314551+00:00",
+  "excluded": [],
+  "export_completed": true,
+  "exporter_sha256": "d82a61649cd7edfe6622a7418235295fa23e22b7acb139f024ba4c87f3b7717a",
+  "files": [
+    {
+      "bytes_changed": false,
+      "exported_bytes": 116546,
+      "exported_sha256": "a5dffa21fd81bcfb650dac9ed15d52027c4f154006aaf6922ad268005079d99a",
+      "original_bytes": 116546,
+      "original_sha256": "a5dffa21fd81bcfb650dac9ed15d52027c4f154006aaf6922ad268005079d99a",
+      "path": "browser-check/graph.html.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 1198,
+      "exported_sha256": "ef85e13152ad526f98fcc278db1b9ee74a76d0a5db55bf7acbd0a00b6ec41a06",
+      "original_bytes": 1198,
+      "original_sha256": "ef85e13152ad526f98fcc278db1b9ee74a76d0a5db55bf7acbd0a00b6ec41a06",
+      "path": "browser-check/graph.stderr.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 1283,
+      "exported_sha256": "db0b1652aac4a3bc80b2d0a3441968130e85920b303942675244379023367869",
+      "original_bytes": 986,
+      "original_sha256": "3a0f297a44110c156b855625e9c24ea567e9c56a98f8ccb251fc97ab0fd68eed",
+      "path": "browser-check/receipt.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 5205,
+      "exported_sha256": "cf6d27cfc06a87a58525dbfce51555cd6911515c528a7d3ccf03563978f91c61",
+      "original_bytes": 5205,
+      "original_sha256": "cf6d27cfc06a87a58525dbfce51555cd6911515c528a7d3ccf03563978f91c61",
+      "path": "browser-check/source.html.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 1485,
+      "exported_sha256": "3ffbc4f9a21f300f6b14c0ae005b9e4dbb52ff606ed0cd25f3b118858d030857",
+      "original_bytes": 1485,
+      "original_sha256": "3ffbc4f9a21f300f6b14c0ae005b9e4dbb52ff606ed0cd25f3b118858d030857",
+      "path": "browser-check/source.stderr.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    }
+  ],
+  "hash_reference": "Each original_sha256 hashes the unmodified source bytes; each exported_sha256 hashes the actual published bytes",
+  "operation": "sanitized_evidence_export",
+  "redaction_tokens": [
+    "$PATH_1",
+    "$PATH_2",
+    "$SOURCE_browser-check"
+  ],
+  "schema_version": 1,
+  "scope": "Artifact redaction/provenance only; embedded verification statuses are copied unchanged",
+  "sources": [
+    "browser-check"
+  ]
+}

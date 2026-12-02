@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "793a6a7dd18a409ad7f3902353d5a6a108e985b14a8e3bf016ac28ce6af87e0d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/PlanarVorticityConvection.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/PlanarVorticityConvection.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.PlanarVorticityConvection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PlanarVorticityConvection",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "771e88b00a87acf044edf782878ded2fc9258195a0a000e5ba306bc0288188f2"
+  },
+  "object_sha256": "771e88b00a87acf044edf782878ded2fc9258195a0a000e5ba306bc0288188f2",
+  "seconds": 3.77224,
+  "source_sha256": "45cbc149cfc5c370c943396df34320ebf98d8127ad39789fae1547b5d3fa3130",
+  "started_utc": "2026-12-02T19:31:18.278191+00:00"
+}

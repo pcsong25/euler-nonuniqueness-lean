@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "92970c6f629165dae47dae6954a024a3cc789642a546f90b72553d27ce860a25",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PresectionDonorCoverage.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PresectionDonorCoverage.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PresectionDonorCoverage.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PresectionDonorCoverage",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "3a5cc758e48a99cb65b9ec05d1f38119a47d88365d4d9aa9e2d82d72bacc0c31"
+  },
+  "object_sha256": "3a5cc758e48a99cb65b9ec05d1f38119a47d88365d4d9aa9e2d82d72bacc0c31",
+  "seconds": 3.152086,
+  "source_sha256": "2bdf394d48ccdd57b0cd649631aca83bf5787fac9c32315d9cd14424652ac136",
+  "started_utc": "2026-12-02T21:10:01.974467+00:00"
+}

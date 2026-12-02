@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9e4016c54d56cb957b1adc2c8b26094bdd9b0b25a0d57b3ae06f68468b766dee",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalRotatingDensity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalRotatingDensity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalRotatingDensity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalRotatingDensity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4d240ef3bf26d3c7bc84629dbaf88d8d31cdc02b1feabdfaf3aef1c0897de890"
+  },
+  "object_sha256": "4d240ef3bf26d3c7bc84629dbaf88d8d31cdc02b1feabdfaf3aef1c0897de890",
+  "seconds": 2.584689,
+  "source_sha256": "90a37c58d7dd087e27324d61e182206afb28638816691f21d8e33da91c7d5aad",
+  "started_utc": "2026-12-02T20:28:59.586763+00:00"
+}

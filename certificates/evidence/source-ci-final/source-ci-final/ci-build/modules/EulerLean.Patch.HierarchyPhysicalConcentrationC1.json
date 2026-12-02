@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b16bdfba2087a364d9870bdeee4395a3ed12ba6710cdad9f33960f92b455a76a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyPhysicalConcentrationC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyPhysicalConcentrationC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyPhysicalConcentrationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyPhysicalConcentrationC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9e158aae0bf206baf8573945e091bf0db57db924ebd4b71707769f6cedec2aba"
+  },
+  "object_sha256": "9e158aae0bf206baf8573945e091bf0db57db924ebd4b71707769f6cedec2aba",
+  "seconds": 2.919006,
+  "source_sha256": "8820ce07dc77376e7c9ea62ef16a0c15bd07634254f5e44898da80b807bcd4bc",
+  "started_utc": "2026-12-02T20:52:08.663289+00:00"
+}

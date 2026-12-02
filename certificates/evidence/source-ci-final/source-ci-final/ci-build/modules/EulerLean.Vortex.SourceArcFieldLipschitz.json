@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "72cf4dddda80b15f577062728669bc6e4efbb367cb69ba226e742a55825706a6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceArcFieldLipschitz.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceArcFieldLipschitz.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceArcFieldLipschitz.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceArcFieldLipschitz",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6cd610014bc59d4d0ed5ada24279b599ca3d247f6c1851e37963d8142ef4919c"
+  },
+  "object_sha256": "6cd610014bc59d4d0ed5ada24279b599ca3d247f6c1851e37963d8142ef4919c",
+  "seconds": 2.649986,
+  "source_sha256": "2c26a0d8fe9efacb75d5bf8b9afd9cc41825a05ebc46797dfb931793a13d242e",
+  "started_utc": "2026-12-02T20:42:54.926160+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "13bc82103cc4164e84b1522fb3a8e7c8f5cef788c9fdf54b06fc32531ed44d81",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerDividedDifference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerDividedDifference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerDividedDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerDividedDifference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "c01332f7c415aaaa3fdaa486608ad81196d6fe0a669fe905d9a0d40e5e3e8048"
+  },
+  "object_sha256": "c01332f7c415aaaa3fdaa486608ad81196d6fe0a669fe905d9a0d40e5e3e8048",
+  "seconds": 2.732564,
+  "source_sha256": "23b0054e15fc9029675160c09a2b16a20f763d7cdb03392e26b1903ae8078d10",
+  "started_utc": "2026-12-02T19:24:53.163192+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ed01c0023992a09d95cac6b9a1426ec65ab5c9a25fd9c4e2a0b51d452dbf9c8c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RigidSourceRateProductC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RigidSourceRateProductC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RigidSourceRateProductC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RigidSourceRateProductC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "13845ef9f4b82dd92bac25858784bb76e16d8302bb6332388353b7dbe179238e"
+  },
+  "object_sha256": "13845ef9f4b82dd92bac25858784bb76e16d8302bb6332388353b7dbe179238e",
+  "seconds": 2.180961,
+  "source_sha256": "57c97694ad2935b942e567ce2a94430457aa8887d3a4697524e65969c2bc9ae5",
+  "started_utc": "2026-12-02T19:57:05.472438+00:00"
+}

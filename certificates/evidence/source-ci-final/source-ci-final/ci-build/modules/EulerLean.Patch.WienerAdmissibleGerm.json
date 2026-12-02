@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "704903ca58bb4f6be79c6b33acc563a6bc5e0462c90cab81e518de9dd8cb62b4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerAdmissibleGerm.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerAdmissibleGerm.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerAdmissibleGerm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAdmissibleGerm",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "51b52d1b750559adba1280efad9b9f60efaac55454c3be9818da7bed7d52c965"
+  },
+  "object_sha256": "51b52d1b750559adba1280efad9b9f60efaac55454c3be9818da7bed7d52c965",
+  "seconds": 3.409421,
+  "source_sha256": "fcbd5ef58fdc7cb46128aad5f2dee150cdfb9998e2c28ce5692950b1d2c0e0b1",
+  "started_utc": "2026-12-02T20:19:55.558755+00:00"
+}

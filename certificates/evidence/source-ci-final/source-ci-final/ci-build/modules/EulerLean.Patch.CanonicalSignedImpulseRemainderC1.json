@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "86329e4ffabd04d8e0f58122afc1f4aa9b44942b76aedf0b255dff58a5a78f59",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalSignedImpulseRemainderC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalSignedImpulseRemainderC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalSignedImpulseRemainderC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalSignedImpulseRemainderC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "1e57841a13c4e3a0e138e4780453ca51510b3b876724d4222877dcee3a1bc14b"
+  },
+  "object_sha256": "1e57841a13c4e3a0e138e4780453ca51510b3b876724d4222877dcee3a1bc14b",
+  "seconds": 2.562708,
+  "source_sha256": "49cc1f96f49d87fa141005f206ea32f5e31d287af1667b41351542012dc35324",
+  "started_utc": "2026-12-02T20:26:12.021263+00:00"
+}

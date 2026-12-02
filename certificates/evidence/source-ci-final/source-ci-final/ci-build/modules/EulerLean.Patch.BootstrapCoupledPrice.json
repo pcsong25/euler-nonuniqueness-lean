@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d27ff98d1d84a75dbcfab7e04864b93927f11b8c1772ee75633e5d08860e1a53",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapCoupledPrice.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapCoupledPrice.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapCoupledPrice.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapCoupledPrice",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "570bbb08f6a647fe3aad44926c3dd0771111f36ae3f7a6c39ff5bb7e362d686e"
+  },
+  "object_sha256": "570bbb08f6a647fe3aad44926c3dd0771111f36ae3f7a6c39ff5bb7e362d686e",
+  "seconds": 2.925324,
+  "source_sha256": "2015649404ff1d563f308ff967ec1ac3bebc7da4bcc51a2a4a46757aa1d2be16",
+  "started_utc": "2026-12-02T21:47:40.441809+00:00"
+}

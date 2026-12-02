@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5660ef59022505c8020751a62035453f0e2b48cce2d7bc5e0ff1dbe0d9cbe0a5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/NeutralCompanionAveragingDifference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/NeutralCompanionAveragingDifference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.NeutralCompanionAveragingDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralCompanionAveragingDifference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "1dac41c17417909bc01d870224351b2f5c1e8dae0b92f94f3b070c43d2969571"
+  },
+  "object_sha256": "1dac41c17417909bc01d870224351b2f5c1e8dae0b92f94f3b070c43d2969571",
+  "seconds": 3.791727,
+  "source_sha256": "a71539ba60933247b77bd1013e85432bec30531dd9cb2f9133a484d8118c238c",
+  "started_utc": "2026-12-02T20:26:01.975017+00:00"
+}

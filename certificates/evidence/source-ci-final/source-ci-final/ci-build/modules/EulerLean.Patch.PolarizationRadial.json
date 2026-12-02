@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4bb4d8c7e776dbc55cbe45c4ba04e0156c828c702adea89a6bc2acaaf6f74c4b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PolarizationRadial.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PolarizationRadial.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PolarizationRadial.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PolarizationRadial",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6175b0d620b4a2357fb9837ae2a8e5333fc9d045fb333e6915a879c9793b4739"
+  },
+  "object_sha256": "6175b0d620b4a2357fb9837ae2a8e5333fc9d045fb333e6915a879c9793b4739",
+  "seconds": 2.520247,
+  "source_sha256": "41f5d74a9ca4a52909dc34827579fb0d367d9a0fef632cf26c258c12ebcd4a62",
+  "started_utc": "2026-12-02T19:22:41.501905+00:00"
+}

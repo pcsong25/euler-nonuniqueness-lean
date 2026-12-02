@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "05d40ba410eff7285340ca536459e951b9d4bcb430faf6fd7f5090ff25b914b0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/ReceiverRemainderLedger.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/ReceiverRemainderLedger.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.ReceiverRemainderLedger.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.ReceiverRemainderLedger",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "48e47e33a13e64af1a6dbbed2f1bdaa227f76343ef1d25b1ec0f33d541f9ca37"
+  },
+  "object_sha256": "48e47e33a13e64af1a6dbbed2f1bdaa227f76343ef1d25b1ec0f33d541f9ca37",
+  "seconds": 2.830965,
+  "source_sha256": "1a813cb9732eaf8875e95309a5dd6066a684f7071e5f6c78543206ea90681dc8",
+  "started_utc": "2026-12-02T19:29:06.250562+00:00"
+}

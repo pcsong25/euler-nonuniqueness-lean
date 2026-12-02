@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-12-02T22:09:22.027763+00:00",
+  "excluded": [],
+  "export_completed": true,
+  "exporter_sha256": "d82a61649cd7edfe6622a7418235295fa23e22b7acb139f024ba4c87f3b7717a",
+  "files": [
+    {
+      "bytes_changed": true,
+      "exported_bytes": 2055,
+      "exported_sha256": "60ee2b0590adc417612f3af651caa4f54513bf2834e0ea24faa7bf9fee9124e4",
+      "original_bytes": 1758,
+      "original_sha256": "e0a2ad3568ead6803a81f51f1aa6cacdf2f4691572185cd4fa2cf1a037d22761",
+      "path": "final-static-review/receipt.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 7950,
+      "exported_sha256": "a368819b5a8b6204cc2c1c5be06ce4bb0415ac4375e2d41a4d68b1398d857b3b",
+      "original_bytes": 7950,
+      "original_sha256": "a368819b5a8b6204cc2c1c5be06ce4bb0415ac4375e2d41a4d68b1398d857b3b",
+      "path": "final-static-review/review.py.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    }
+  ],
+  "hash_reference": "Each original_sha256 hashes the unmodified source bytes; each exported_sha256 hashes the actual published bytes",
+  "operation": "sanitized_evidence_export",
+  "redaction_tokens": [
+    "$PATH_1",
+    "$PATH_2",
+    "$SOURCE_final-static-review"
+  ],
+  "schema_version": 1,
+  "scope": "Artifact redaction/provenance only; embedded verification statuses are copied unchanged",
+  "sources": [
+    "final-static-review"
+  ]
+}

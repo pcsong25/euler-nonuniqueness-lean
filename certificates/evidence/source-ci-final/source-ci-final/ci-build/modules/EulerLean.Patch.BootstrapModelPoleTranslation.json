@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "924b0df6a818689f473dbecc1cb64d0b138c7726e506fd87f883c40051c34c24",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapModelPoleTranslation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapModelPoleTranslation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapModelPoleTranslation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapModelPoleTranslation",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7e6edfeb9674a28a29ab927a70f397d7ada0c1b32fd5eb7b1ff48da784256639"
+  },
+  "object_sha256": "7e6edfeb9674a28a29ab927a70f397d7ada0c1b32fd5eb7b1ff48da784256639",
+  "seconds": 4.519338,
+  "source_sha256": "3ca58bdf06096df003316e0c8282377070f79a2e47572ceba1444fc936826342",
+  "started_utc": "2026-12-02T21:32:21.572283+00:00"
+}

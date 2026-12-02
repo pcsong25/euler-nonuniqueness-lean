@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1e98e4890b6ffd5b4d7bcafbc7994fba47892d75decdda4ea06525c0faf003f5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalSourceCommonPhaseC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalSourceCommonPhaseC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalSourceCommonPhaseC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalSourceCommonPhaseC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e8790740358378f0cc2a51d139a43019d60a6dbdf9c355d1efe987ef522b9eb0"
+  },
+  "object_sha256": "e8790740358378f0cc2a51d139a43019d60a6dbdf9c355d1efe987ef522b9eb0",
+  "seconds": 2.617233,
+  "source_sha256": "ba8cf6b133c5d50df6c20add86b5c26cd9738347d18d13981e3fc136dd321b51",
+  "started_utc": "2026-12-02T20:49:50.416643+00:00"
+}

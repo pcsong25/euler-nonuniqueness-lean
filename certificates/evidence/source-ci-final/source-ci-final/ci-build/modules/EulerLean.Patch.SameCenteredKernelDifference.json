@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "07492a18ff38dd4bc549b7794226580b36d155f150a0cdeefddbbdfb1eaa2ad2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SameCenteredKernelDifference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SameCenteredKernelDifference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SameCenteredKernelDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SameCenteredKernelDifference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2ab1a151051c600247281b27c3934cf72a759a22f302c05a3a6b6bd545b0d31c"
+  },
+  "object_sha256": "2ab1a151051c600247281b27c3934cf72a759a22f302c05a3a6b6bd545b0d31c",
+  "seconds": 2.959452,
+  "source_sha256": "6061ad05b8d06a677abb1c6cd91065148826e364a90b7d9ca71d8d045e7eb330",
+  "started_utc": "2026-12-02T20:10:22.598189+00:00"
+}

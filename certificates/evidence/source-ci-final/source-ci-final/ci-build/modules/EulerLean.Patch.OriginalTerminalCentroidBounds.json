@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6543bd18ac68e91d6f9e4a302eae93e6752f0340a0cc8b4a8ad9df59fd38afe8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalTerminalCentroidBounds.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalTerminalCentroidBounds.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalTerminalCentroidBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalTerminalCentroidBounds",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "882e093f3ad74d4de253d3c2bccd3d3993334f29b9229b18974461834b3e041b"
+  },
+  "object_sha256": "882e093f3ad74d4de253d3c2bccd3d3993334f29b9229b18974461834b3e041b",
+  "seconds": 3.846197,
+  "source_sha256": "a9a3959c30f0dc7e25a88c92dd359761facd21b4d443882792a87c48d42fdaa8",
+  "started_utc": "2026-12-02T21:39:45.454355+00:00"
+}

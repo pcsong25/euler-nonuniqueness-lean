@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "febe51597dfa5e3b411a04435fd072104b41b01d7b150483999c37411344e5d3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MaterialObserverIntegral.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MaterialObserverIntegral.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MaterialObserverIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialObserverIntegral",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "197c1de609666d5e849dd0b653b176483f5526f0a2f9fae8746e7f315b93469f"
+  },
+  "object_sha256": "197c1de609666d5e849dd0b653b176483f5526f0a2f9fae8746e7f315b93469f",
+  "seconds": 2.5423,
+  "source_sha256": "382415e0a8e1bb846e0624cabc377ff9f758aedd57e25185532b6109afc49e6f",
+  "started_utc": "2026-12-02T20:10:45.011718+00:00"
+}

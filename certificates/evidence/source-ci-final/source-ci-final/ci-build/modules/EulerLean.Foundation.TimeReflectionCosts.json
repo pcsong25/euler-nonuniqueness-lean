@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "184e9178bd7e26d8ea043827cb09303555cf82639ec2aac0a6a4cff8dc2b575e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/TimeReflectionCosts.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/TimeReflectionCosts.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.TimeReflectionCosts.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.TimeReflectionCosts",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "de43066f6052ee108370c940763070b483941cd410d811f5c8e2562a75056b98"
+  },
+  "object_sha256": "de43066f6052ee108370c940763070b483941cd410d811f5c8e2562a75056b98",
+  "seconds": 2.800241,
+  "source_sha256": "a97e91de24f6307f10ce4051d20fda5ceedb1b9980757d9c44ee0fa27b44b6e5",
+  "started_utc": "2026-12-02T19:15:39.842646+00:00"
+}

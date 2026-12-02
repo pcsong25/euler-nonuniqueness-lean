@@ -31,7 +31,7 @@ No proof optimization or import refactor was attempted. The export retains the o
 
 ## Release judgment
 
-The repository cannot yet be described as fully publication-ready. In particular, passing Lean compilation cannot resolve S1/S2 or make unreviewed source correspondences green. See [the readiness report](../RELEASE_READINESS_REPORT.md) for the latest independently evidenced gate results and remaining author actions.
+The source-scope findings are resolved for publication with explicit qualifications: the author confirmed S1's inherited prepared-family and phase conditions, and the all-result table retains S2's specialization and its general companions. All 36 statement decisions are recorded separately from kernel evidence. The M4, Mac Pro and hosted Linux clean source builds passed; the Mac Pro completed fresh imported-body replay, and the laptop/Linux runs completed named replay. See [the readiness report](../RELEASE_READINESS_REPORT.md) for exact revisions, evidence and the private review candidate. Public visibility remains an author decision.
 
 
 ## Subsequent tooling review
@@ -41,6 +41,6 @@ An independent reviewer matched all 2,752 original-file fingerprints against the
 - Split object receipts: future compilation binds every emitted main/server/private part. Existing fresh builds retain explicit legacy receipt classification; new verification snapshots every project/public/toolchain object part before and after the actual replay and rejects mutations/deletions, including removal of both companions of a module-format source. No old receipt is relabelled as contemporaneously complete.
 - Artifact privacy: the upload gate now covers Linux as well as Mac home paths. GitHub service exceptions are restricted to a verified hosted Linux context and the repository-derived workspace plus the pinned toolchain/public cache subtrees. Other home paths and traversal/lookalike paths remain rejected.
 
-These are audit/input-binding improvements; neither required a mathematical source change. Their negative controls and complete test results are recorded with the release tooling checks. New full source and kernel execution remains pending, so the machine certificate stays PARTIAL.
+These are audit/input-binding improvements; neither required a mathematical source change. All 66 tooling tests and the actual trust negative controls passed. The [completed Linux source and named-kernel CI](https://github.com/pcsong25/euler-nonuniqueness-lean/actions/runs/46946168843) binds all emitted parts for all 2,744 module compilations, unlike the explicitly qualified earlier main-only Mac receipts. Its [retained evidence](../certificates/evidence/source-ci-final/EVIDENCE_INDEX.json) records PASS. The [primary certificate](../certificates/KERNEL_CERTIFICATE.json) separately records the successful stronger fresh-mode Mac Pro audit; earlier failed harness receipts remain historical.
 
 The publication reviewers were Codex agents in separate contexts, with primary-agent integration. Their recorded statement decisions do not represent endorsements by external human referees. The four mathematical review reports and author clarification expose the exact scope for independent assessment.

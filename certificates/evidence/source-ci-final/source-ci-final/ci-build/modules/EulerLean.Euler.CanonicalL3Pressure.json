@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0051f363a2511fe86331a21fb03d487109ab45130d87745fbe98747972ec69fd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CanonicalL3Pressure.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CanonicalL3Pressure.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CanonicalL3Pressure.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalL3Pressure",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8a14e3c5bdc83de1b3f1b47dd7f98a1599de9d51180e9816cc9d93da271929cc"
+  },
+  "object_sha256": "8a14e3c5bdc83de1b3f1b47dd7f98a1599de9d51180e9816cc9d93da271929cc",
+  "seconds": 3.433633,
+  "source_sha256": "5d6e84a004a63ff902378e0597b9b5565ed9835c0206c9f2765ba194d97debee",
+  "started_utc": "2026-12-02T19:35:24.299866+00:00"
+}

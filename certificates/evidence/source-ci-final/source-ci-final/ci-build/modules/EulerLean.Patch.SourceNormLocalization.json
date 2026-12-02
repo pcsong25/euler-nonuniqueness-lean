@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "25850a4e394f1cfb9d82aa700c8e96f27e1db47caf7cd9a361501f3564d5f93d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceNormLocalization.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceNormLocalization.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceNormLocalization.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceNormLocalization",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2068003db9b9fb62c1c2968fa1fec216dd347a54ae5c39300f4e954376a92d48"
+  },
+  "object_sha256": "2068003db9b9fb62c1c2968fa1fec216dd347a54ae5c39300f4e954376a92d48",
+  "seconds": 2.784847,
+  "source_sha256": "753191c818032acbee3e180bf5f492d15c93ab45dab587ab6cd7d53d4d960f88",
+  "started_utc": "2026-12-02T19:59:17.381698+00:00"
+}

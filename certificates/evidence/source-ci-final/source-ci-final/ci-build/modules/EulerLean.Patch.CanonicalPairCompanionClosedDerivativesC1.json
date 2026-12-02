@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9b12c04dedae5cc361fc77826d9b53aae2c091e62c6b296c1d9426f19bdafd03",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairCompanionClosedDerivativesC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalPairCompanionClosedDerivativesC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalPairCompanionClosedDerivativesC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairCompanionClosedDerivativesC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6650d9653c7db6632e7a37edbfdc76f65e4e1f5271d374ce159381f3ea182964"
+  },
+  "object_sha256": "6650d9653c7db6632e7a37edbfdc76f65e4e1f5271d374ce159381f3ea182964",
+  "seconds": 2.942158,
+  "source_sha256": "4f16fb16421fe28d2ff31aa5012c824ddce7b6f0dcb4dd6c91a7857cf0021ba2",
+  "started_utc": "2026-12-02T19:52:36.310958+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "86ac051a677ef16ae9f4a69986f5dd8a220858f094f9edec92d1f2e9f642ba33",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerUniformRestartPhysicalC0.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerUniformRestartPhysicalC0.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerUniformRestartPhysicalC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerUniformRestartPhysicalC0",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d90dd9e81eeb884d67e37595f4e9e2ac297ff4df90ff01a0a4d11144ac705116"
+  },
+  "object_sha256": "d90dd9e81eeb884d67e37595f4e9e2ac297ff4df90ff01a0a4d11144ac705116",
+  "seconds": 3.321044,
+  "source_sha256": "4cfcf55e249be7fe0c11d7407cfd0673f74ee9234535abf3c1c47e33885ae1b0",
+  "started_utc": "2026-12-02T20:19:01.274571+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bbe815e58aef567b995e1645f4238d58578ea47b8f6406d9e5f790637653e80d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialAffineCancellation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialAffineCancellation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialAffineCancellation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialAffineCancellation",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9238fae9e93e14c440e410245531dc84a18902d1418b45e81f083debf0197df6"
+  },
+  "object_sha256": "9238fae9e93e14c440e410245531dc84a18902d1418b45e81f083debf0197df6",
+  "seconds": 2.793211,
+  "source_sha256": "9899c445c3578c5f782f3acadc23bf2d2377afa76cc4129edaa08ca6cab04dc2",
+  "started_utc": "2026-12-02T20:10:13.240415+00:00"
+}

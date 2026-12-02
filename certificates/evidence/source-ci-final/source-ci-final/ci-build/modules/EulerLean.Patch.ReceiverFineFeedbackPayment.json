@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "197370523e99f2f188fb71e95fa4b1519a356edb33452f4530a87d30335f10e1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ReceiverFineFeedbackPayment.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ReceiverFineFeedbackPayment.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ReceiverFineFeedbackPayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReceiverFineFeedbackPayment",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "100be4cd7578852e02070237f6401a4af319d9c84018a8c5c3b5181b5b5b930a"
+  },
+  "object_sha256": "100be4cd7578852e02070237f6401a4af319d9c84018a8c5c3b5181b5b5b930a",
+  "seconds": 4.994453,
+  "source_sha256": "61cc4c6a75ea45f940bc68d149793812e03e1edef4cbad53873e2a45aba5a91e",
+  "started_utc": "2026-12-02T21:20:08.761936+00:00"
+}

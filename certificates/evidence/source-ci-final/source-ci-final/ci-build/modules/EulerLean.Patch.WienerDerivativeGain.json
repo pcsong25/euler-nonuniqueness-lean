@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "abf93456a7514eb31bd506a018147d8cb1ffc502a7d49407f42683d77f38f9a6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerDerivativeGain.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerDerivativeGain.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerDerivativeGain.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerDerivativeGain",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b0c621b7b04a12d19875e3113e8cd825b901221da4194b154e4bc1f329604100"
+  },
+  "object_sha256": "b0c621b7b04a12d19875e3113e8cd825b901221da4194b154e4bc1f329604100",
+  "seconds": 5.053278,
+  "source_sha256": "52f7918e11e57029500320e7a0ce28e778f2cb0529763170c1a85e4168426d87",
+  "started_utc": "2026-12-02T19:25:57.517867+00:00"
+}

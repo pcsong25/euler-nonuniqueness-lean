@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c629f4f43b15b8eed9346d92e377fe2ee7af6eed7ea1e356dfce9320bfa7f8d7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/KernelSecondOperator.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/KernelSecondOperator.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.KernelSecondOperator.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelSecondOperator",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "87ee878697622a64baf53d2d0e0ebe534d6827b2fbeed8028439e356de6f9c0f"
+  },
+  "object_sha256": "87ee878697622a64baf53d2d0e0ebe534d6827b2fbeed8028439e356de6f9c0f",
+  "seconds": 2.81947,
+  "source_sha256": "a47613d99590dee739235c32221cc1152e69282a80de63706ea4f14360543f3c",
+  "started_utc": "2026-12-02T19:41:43.576939+00:00"
+}

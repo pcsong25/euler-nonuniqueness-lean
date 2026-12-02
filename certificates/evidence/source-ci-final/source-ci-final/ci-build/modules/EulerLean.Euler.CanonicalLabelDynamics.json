@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "239ea0e71f23b3da849a1a359ba31c3affd93f415d8017ff6bae2efebc74cd95",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CanonicalLabelDynamics.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CanonicalLabelDynamics.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CanonicalLabelDynamics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalLabelDynamics",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "bcfed3fdc8e214c47e0ae67b7c4d912405803bf391b96933e87ab01da6efbc36"
+  },
+  "object_sha256": "bcfed3fdc8e214c47e0ae67b7c4d912405803bf391b96933e87ab01da6efbc36",
+  "seconds": 2.495932,
+  "source_sha256": "c2d9d56f582757d28f8648b884a794226ac58017adda2475c93df5f20421e64d",
+  "started_utc": "2026-12-02T19:19:15.532783+00:00"
+}

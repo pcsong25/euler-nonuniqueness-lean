@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "625bce2ba4a6bd8b476402d87d99be954219d51c638f0f2b638cf6726171c2b9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/MollifierStrongLp.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/MollifierStrongLp.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.MollifierStrongLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MollifierStrongLp",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ca88281caf3aadbde98dad04e7c1381f16d5f5386d3a7ab697835ca9d9ce2f7a"
+  },
+  "object_sha256": "ca88281caf3aadbde98dad04e7c1381f16d5f5386d3a7ab697835ca9d9ce2f7a",
+  "seconds": 2.712421,
+  "source_sha256": "0f74afc684f65d6cdadc9a56acdef96944b261ea9298e1a64b33d4544d81087b",
+  "started_utc": "2026-12-02T19:19:38.527156+00:00"
+}

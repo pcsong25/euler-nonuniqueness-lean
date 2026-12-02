@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b0d5b9c7195d331b62a9ac304bedbf14f1ee9c6dcbfe9a321da604b726a8b66e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ObserverWeightedMaterialRate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ObserverWeightedMaterialRate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ObserverWeightedMaterialRate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ObserverWeightedMaterialRate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "3ae4202e897cbba33a67dd37161c6700be6535857aa407992df20774ddf4f027"
+  },
+  "object_sha256": "3ae4202e897cbba33a67dd37161c6700be6535857aa407992df20774ddf4f027",
+  "seconds": 2.152006,
+  "source_sha256": "9dfab2863bde44f86251f0aaff90ce46c9673b05bebca45df1e81d3cc08a84ba",
+  "started_utc": "2026-12-02T19:43:13.177712+00:00"
+}

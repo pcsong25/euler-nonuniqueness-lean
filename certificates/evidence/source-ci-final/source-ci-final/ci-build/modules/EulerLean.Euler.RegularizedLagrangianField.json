@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ba686a4f003801e7204973c2625e08c985629bd635107e624215cc3a180688a4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/RegularizedLagrangianField.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/RegularizedLagrangianField.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.RegularizedLagrangianField.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RegularizedLagrangianField",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "fd2725240030e46678caaf1f938000c5a1661bda0377ab0f571495900bba0c74"
+  },
+  "object_sha256": "fd2725240030e46678caaf1f938000c5a1661bda0377ab0f571495900bba0c74",
+  "seconds": 2.761629,
+  "source_sha256": "7706b5a78350ed64340abca7ca8263140aeb4a84495bdf297259757f7af3db06",
+  "started_utc": "2026-12-02T19:16:56.111753+00:00"
+}

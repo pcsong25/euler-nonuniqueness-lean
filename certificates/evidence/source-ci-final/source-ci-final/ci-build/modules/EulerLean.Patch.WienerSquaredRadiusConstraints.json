@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1d12158918ecf6b55d7dd7abbfeb471cb90d514917a6533085c30692724c4b93",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerSquaredRadiusConstraints.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerSquaredRadiusConstraints.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerSquaredRadiusConstraints.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerSquaredRadiusConstraints",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "60906ab8c82f95bbe9a2c74dfddfd491295fe7a46f287e7ddd8ec8657c144e1b"
+  },
+  "object_sha256": "60906ab8c82f95bbe9a2c74dfddfd491295fe7a46f287e7ddd8ec8657c144e1b",
+  "seconds": 2.750889,
+  "source_sha256": "ed2f762678f50c400117a4d790350a81697049c8cd750c430a188db71d124a04",
+  "started_utc": "2026-12-02T20:08:19.322777+00:00"
+}

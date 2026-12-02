@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "de91c665dbe68cf083f5b491451c82b0b6d031285fc50ff262fe23844b1f6345",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/NeutralPairRotationBudgetC0.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/NeutralPairRotationBudgetC0.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.NeutralPairRotationBudgetC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralPairRotationBudgetC0",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9da6ce36a83263acd28ed370b81e7d063397c5d4bf09d6c20b51f879ca1beefd"
+  },
+  "object_sha256": "9da6ce36a83263acd28ed370b81e7d063397c5d4bf09d6c20b51f879ca1beefd",
+  "seconds": 2.881748,
+  "source_sha256": "2d4c6d783a253dbde68e3540c6ffbefe806a43a217933beed2ba3c0f822cec1d",
+  "started_utc": "2026-12-02T20:02:12.020507+00:00"
+}

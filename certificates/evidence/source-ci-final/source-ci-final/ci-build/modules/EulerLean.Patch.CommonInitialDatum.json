@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0fab5d8b0c807df185efa969f7b846780d83bc1d636c07fe5b5dbced99a24fa2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CommonInitialDatum.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CommonInitialDatum.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CommonInitialDatum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CommonInitialDatum",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2cccf64c1007ea203ce24f42c5cb525d9b01bc9e6c635bb55f8b2d270f053ae8"
+  },
+  "object_sha256": "2cccf64c1007ea203ce24f42c5cb525d9b01bc9e6c635bb55f8b2d270f053ae8",
+  "seconds": 3.484139,
+  "source_sha256": "b25e38ccf93464d9d2f2e093230511c6ac4010cdb3ea886e0ac519b8dfaaedb8",
+  "started_utc": "2026-12-02T20:24:01.467516+00:00"
+}

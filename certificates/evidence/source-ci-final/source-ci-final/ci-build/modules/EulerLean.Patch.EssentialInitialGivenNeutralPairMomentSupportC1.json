@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ed56a26c6722eadf55862e8afe91d2b23d44a98fdb7872a6bc1db5b2acc66592",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/EssentialInitialGivenNeutralPairMomentSupportC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/EssentialInitialGivenNeutralPairMomentSupportC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.EssentialInitialGivenNeutralPairMomentSupportC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.EssentialInitialGivenNeutralPairMomentSupportC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7fb8cfce56b02bc029291c833e282ae45da741f56ded9bbb2a8af6d7920d9e47"
+  },
+  "object_sha256": "7fb8cfce56b02bc029291c833e282ae45da741f56ded9bbb2a8af6d7920d9e47",
+  "seconds": 2.967852,
+  "source_sha256": "4cb945c7b511de9f54cd0ee2647582270d727c909e655e85d9ccffd1c2c41a06",
+  "started_utc": "2026-12-02T20:31:32.570238+00:00"
+}

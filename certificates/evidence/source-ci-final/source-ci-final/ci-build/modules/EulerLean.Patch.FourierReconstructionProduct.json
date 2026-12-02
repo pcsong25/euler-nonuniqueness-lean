@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "71a0e46a40bda31f859b5af6f6f344804e55597a3dd52097106a40114c0b8ef0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/FourierReconstructionProduct.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/FourierReconstructionProduct.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.FourierReconstructionProduct.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FourierReconstructionProduct",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "380f0a000728426e76b582ff213bd4a8bd29fbe7fd6576fca2fb6d2dfa833daf"
+  },
+  "object_sha256": "380f0a000728426e76b582ff213bd4a8bd29fbe7fd6576fca2fb6d2dfa833daf",
+  "seconds": 2.371842,
+  "source_sha256": "c89247cb7036e0be033b57183defc8ab9a966ce2fba83a8cd3e0ac3df9d18cb2",
+  "started_utc": "2026-12-02T19:24:39.711469+00:00"
+}

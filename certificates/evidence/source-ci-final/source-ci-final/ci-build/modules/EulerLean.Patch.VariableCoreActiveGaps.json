@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "64f7861c4f52b32319365b05604df43ab92716796732071225312c5b94fd8222",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/VariableCoreActiveGaps.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/VariableCoreActiveGaps.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.VariableCoreActiveGaps.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.VariableCoreActiveGaps",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2d03dc127b08b1ca9b9268389d7d6011893307d9414e9c47e51f5ef2266a2248"
+  },
+  "object_sha256": "2d03dc127b08b1ca9b9268389d7d6011893307d9414e9c47e51f5ef2266a2248",
+  "seconds": 2.279685,
+  "source_sha256": "eb4a3d32a9de18bd6051a000c25ac294065ccfd2574d98515838180b86f50b25",
+  "started_utc": "2026-12-02T19:55:30.883385+00:00"
+}

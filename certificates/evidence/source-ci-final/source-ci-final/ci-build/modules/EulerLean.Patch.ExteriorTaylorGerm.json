@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c60d37721a1aecafdc08cb41aee6fd373fc2776449d04923750c98cf28a0727d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ExteriorTaylorGerm.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ExteriorTaylorGerm.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ExteriorTaylorGerm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ExteriorTaylorGerm",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "c395d5dc30e4020f9605b97e3e8c087134b470d6603b2ee12c1b8650ef68f35b"
+  },
+  "object_sha256": "c395d5dc30e4020f9605b97e3e8c087134b470d6603b2ee12c1b8650ef68f35b",
+  "seconds": 2.345256,
+  "source_sha256": "f62852df93b49e2b42e6ae5288992ada0ce4645b38827c13c6c0290434b544a7",
+  "started_utc": "2026-12-02T20:12:22.518865+00:00"
+}

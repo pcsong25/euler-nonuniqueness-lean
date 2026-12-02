@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cba0f2b94ed115ee45925349cc20232fa07e574e02b3e2e7314af1c39ab04467",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairSourcePointVelocity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalPairSourcePointVelocity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalPairSourcePointVelocity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairSourcePointVelocity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "eee382aa52bd0028aa23c8782dbdbbd71c743c5725b08a0ebbfb17f4a2a18f5f"
+  },
+  "object_sha256": "eee382aa52bd0028aa23c8782dbdbbd71c743c5725b08a0ebbfb17f4a2a18f5f",
+  "seconds": 2.230741,
+  "source_sha256": "35dfe4768c14b112432fbc020afc29bb83c3bafb8a5123656b161d48655c6950",
+  "started_utc": "2026-12-02T19:58:16.602613+00:00"
+}

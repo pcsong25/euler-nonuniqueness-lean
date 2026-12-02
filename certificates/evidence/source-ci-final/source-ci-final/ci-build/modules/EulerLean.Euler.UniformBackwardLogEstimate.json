@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "04db23261411dde97388ac7e80bfd12e7ec96b281c53ca3a070ed609ab63ca29",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/UniformBackwardLogEstimate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/UniformBackwardLogEstimate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.UniformBackwardLogEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.UniformBackwardLogEstimate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f92c2442cd045725c6b7a3fad39dae48fef9ee2701406ec4cbffd07134a5a2d2"
+  },
+  "object_sha256": "f92c2442cd045725c6b7a3fad39dae48fef9ee2701406ec4cbffd07134a5a2d2",
+  "seconds": 3.008604,
+  "source_sha256": "36338ad01ad554eede1ecdfa98c1c77f12b2c47150d406a67e810d481cf83a88",
+  "started_utc": "2026-12-02T19:38:52.956888+00:00"
+}

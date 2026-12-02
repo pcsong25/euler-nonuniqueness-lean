@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "af21b48d9e11b0dd4b15f797f6b055c271975447dcf5324c73c3519d5ed216bc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ExteriorComplexAnalytic.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ExteriorComplexAnalytic.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ExteriorComplexAnalytic.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ExteriorComplexAnalytic",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "507c6eef0fc0dd3c15dcc3c5017d546afee9276d7ed980e682640458b7bba46c"
+  },
+  "object_sha256": "507c6eef0fc0dd3c15dcc3c5017d546afee9276d7ed980e682640458b7bba46c",
+  "seconds": 2.370149,
+  "source_sha256": "4d7cbc1444bbd9e7d3789957e0468003c026e47b379d04655e1c95beefd9c621",
+  "started_utc": "2026-12-02T19:21:42.148660+00:00"
+}

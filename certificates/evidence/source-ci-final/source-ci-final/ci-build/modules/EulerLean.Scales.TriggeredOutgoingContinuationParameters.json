@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e37ecc4bbe6d0d4f29f4871b5ba441424c82c35d846e8ebd549a16b10eb59dd5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/TriggeredOutgoingContinuationParameters.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/TriggeredOutgoingContinuationParameters.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.TriggeredOutgoingContinuationParameters.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.TriggeredOutgoingContinuationParameters",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "fa7846faf85b20068564abc281eba2a894a7122828d60e9ebf84295845df7ce7"
+  },
+  "object_sha256": "fa7846faf85b20068564abc281eba2a894a7122828d60e9ebf84295845df7ce7",
+  "seconds": 2.34008,
+  "source_sha256": "4246791ad988a4d9e50f7f413c2d0c12a10bc7babefd9b7edb8bda62f69713b0",
+  "started_utc": "2026-12-02T20:25:06.927926+00:00"
+}

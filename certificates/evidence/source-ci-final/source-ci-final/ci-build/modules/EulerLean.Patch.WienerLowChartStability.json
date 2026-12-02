@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "05fb16605f2db09476a43b3f2772f8251d7ca6f6112a79a9299c8eb47e32e3ea",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerLowChartStability.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerLowChartStability.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerLowChartStability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerLowChartStability",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "63ed3f6fe8eee4d8e400e9341c0af756f1330ac0131cda76f16a14d57f7fc484"
+  },
+  "object_sha256": "63ed3f6fe8eee4d8e400e9341c0af756f1330ac0131cda76f16a14d57f7fc484",
+  "seconds": 3.835178,
+  "source_sha256": "d76ae541e90a368efe95675aa97cba829bd270122a748de8cff02bb759624629",
+  "started_utc": "2026-12-02T19:26:12.056427+00:00"
+}

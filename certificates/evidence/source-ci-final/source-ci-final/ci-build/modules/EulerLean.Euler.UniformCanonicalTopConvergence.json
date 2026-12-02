@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3967d55a709a351cb9c98b0cfb7193d052f3568ec737ac78a2f42d40c49368da",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/UniformCanonicalTopConvergence.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/UniformCanonicalTopConvergence.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.UniformCanonicalTopConvergence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.UniformCanonicalTopConvergence",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ed459d644dff666389c9e384bd25087b9367d5a5a67c25045ae4b17e052fcf43"
+  },
+  "object_sha256": "ed459d644dff666389c9e384bd25087b9367d5a5a67c25045ae4b17e052fcf43",
+  "seconds": 2.309217,
+  "source_sha256": "ce6098193c24e12b5dcb6bba95eb78b1ccf09be94c42553b8777339e65347388",
+  "started_utc": "2026-12-02T19:12:23.136605+00:00"
+}

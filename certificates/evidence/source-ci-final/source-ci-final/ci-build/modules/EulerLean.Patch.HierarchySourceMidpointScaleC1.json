@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "580f4925b13aca601312485c6c5a413ac5f0a4896e9b0a61b0188375ecab6395",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchySourceMidpointScaleC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchySourceMidpointScaleC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchySourceMidpointScaleC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySourceMidpointScaleC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "956b26755508f86a8730c2eea282d67145482719f8e3652641f609463732fe5f"
+  },
+  "object_sha256": "956b26755508f86a8730c2eea282d67145482719f8e3652641f609463732fe5f",
+  "seconds": 3.564555,
+  "source_sha256": "d8365898ae52a04607a7109cb10206b04015e6cf2d6fdd172b2bb1e3c4fb4faa",
+  "started_utc": "2026-12-02T20:23:50.400954+00:00"
+}

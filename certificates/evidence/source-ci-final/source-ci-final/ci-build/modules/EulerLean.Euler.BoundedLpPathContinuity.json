@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0e45a65edcab30d9496a56d8dd145a4365ccacf82715b925da5668f2147ac802",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BoundedLpPathContinuity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BoundedLpPathContinuity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BoundedLpPathContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedLpPathContinuity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "13f4dfae3da331edc95679eb382fe58eefe0c57d08b2754c5b50bd0f15a13157"
+  },
+  "object_sha256": "13f4dfae3da331edc95679eb382fe58eefe0c57d08b2754c5b50bd0f15a13157",
+  "seconds": 2.19716,
+  "source_sha256": "94d4ffa4d3fd19a5f6cbc92ee0979e1e1b579042a449939c59288cd86be4da93",
+  "started_utc": "2026-12-02T19:11:16.876998+00:00"
+}

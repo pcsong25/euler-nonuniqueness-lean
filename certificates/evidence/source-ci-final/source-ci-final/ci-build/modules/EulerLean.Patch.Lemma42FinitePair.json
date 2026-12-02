@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "93bf7fb1242fd1994358d6cfb1e176b6634bb0698f6e9a7695c19642fa1ee577",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/Lemma42FinitePair.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/Lemma42FinitePair.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.Lemma42FinitePair.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.Lemma42FinitePair",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2dedc8c3583c7700a997228abd4a8bd9fff56b18e9179ae74b53f2a3386a721e"
+  },
+  "object_sha256": "2dedc8c3583c7700a997228abd4a8bd9fff56b18e9179ae74b53f2a3386a721e",
+  "seconds": 3.060964,
+  "source_sha256": "d74dd6f3a974e5014f2747b49818e803f92613dd4ec2afb0535839999a7e7279",
+  "started_utc": "2026-12-02T21:34:49.605551+00:00"
+}

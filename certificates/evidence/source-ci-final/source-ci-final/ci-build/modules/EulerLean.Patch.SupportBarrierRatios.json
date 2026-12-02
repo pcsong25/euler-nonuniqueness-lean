@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f2a7d74be1fe4a71bbcf7bb60379d358b3cc14d4748dd1b6aefc1f38c84139a7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SupportBarrierRatios.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SupportBarrierRatios.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SupportBarrierRatios.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SupportBarrierRatios",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b72212fc6c5805076e37f0509516a6e9bd3499e1623085eb82fbd6faf96a9fe8"
+  },
+  "object_sha256": "b72212fc6c5805076e37f0509516a6e9bd3499e1623085eb82fbd6faf96a9fe8",
+  "seconds": 2.389388,
+  "source_sha256": "62582970ef310d072ee13690584d71ec8f5a2d580af9d12dc623a62332d1878f",
+  "started_utc": "2026-12-02T19:23:53.230195+00:00"
+}

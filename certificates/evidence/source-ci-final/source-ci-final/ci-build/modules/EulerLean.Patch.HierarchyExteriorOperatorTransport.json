@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1819f95fe5aa316e87c86ec5cd1ebfcaf524929ca6c769e229068b85cbc6e879",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyExteriorOperatorTransport.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyExteriorOperatorTransport.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyExteriorOperatorTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyExteriorOperatorTransport",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "78834191cab2442b2bc25397547b81bd26e7165490a2437d065503315fe01b63"
+  },
+  "object_sha256": "78834191cab2442b2bc25397547b81bd26e7165490a2437d065503315fe01b63",
+  "seconds": 2.990387,
+  "source_sha256": "6df73d5dc16b6d9c4e1c18790674e4fca39a9398015cf92eb2a1c26429839e70",
+  "started_utc": "2026-12-02T19:50:31.440131+00:00"
+}

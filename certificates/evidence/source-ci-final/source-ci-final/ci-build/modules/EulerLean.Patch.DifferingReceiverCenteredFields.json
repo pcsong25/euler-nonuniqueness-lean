@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7c1bc907fa27507d21be9c560f2e0b4727a888a5ff3df58ca04fd0e1f906f786",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/DifferingReceiverCenteredFields.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/DifferingReceiverCenteredFields.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.DifferingReceiverCenteredFields.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DifferingReceiverCenteredFields",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4dec936f8bc81aa6def8a5929113431b16bf03c822de7aba71c9a0ceec0837b9"
+  },
+  "object_sha256": "4dec936f8bc81aa6def8a5929113431b16bf03c822de7aba71c9a0ceec0837b9",
+  "seconds": 4.819314,
+  "source_sha256": "b4d9163e253a6a2b0a68b07f43917c042fa334c3fc8b8a9341a92de50f38dd62",
+  "started_utc": "2026-12-02T21:12:33.832608+00:00"
+}

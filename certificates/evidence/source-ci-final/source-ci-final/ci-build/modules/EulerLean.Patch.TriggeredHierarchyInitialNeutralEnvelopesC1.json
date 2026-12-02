@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1858448dc201434d2c9e6494d5d177dd5c3d300c57062e96898cdceaa41357b7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/TriggeredHierarchyInitialNeutralEnvelopesC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/TriggeredHierarchyInitialNeutralEnvelopesC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.TriggeredHierarchyInitialNeutralEnvelopesC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TriggeredHierarchyInitialNeutralEnvelopesC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "eb50229103d329aa5ea0cf3da2594c7626e34d2891b06474b9938e9b61bc0a86"
+  },
+  "object_sha256": "eb50229103d329aa5ea0cf3da2594c7626e34d2891b06474b9938e9b61bc0a86",
+  "seconds": 3.844922,
+  "source_sha256": "53d6161a7db0f7aa23953cb97274278cd2cf3018132c244622e097715e9adef3",
+  "started_utc": "2026-12-02T20:54:50.629549+00:00"
+}

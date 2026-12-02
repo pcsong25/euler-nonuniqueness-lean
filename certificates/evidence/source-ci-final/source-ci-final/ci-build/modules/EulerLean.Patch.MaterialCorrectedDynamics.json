@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2d21064f28bdf8f4dcb358574c6d628144ebc34eb4f962e526041a746205c2a2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MaterialCorrectedDynamics.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MaterialCorrectedDynamics.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MaterialCorrectedDynamics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialCorrectedDynamics",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2e6bbeae5a2ed80f751600de1b5d72fa8b46a89cd7c26df6fb599d0682f6997e"
+  },
+  "object_sha256": "2e6bbeae5a2ed80f751600de1b5d72fa8b46a89cd7c26df6fb599d0682f6997e",
+  "seconds": 4.042054,
+  "source_sha256": "a336dec39bab2413f7b142c4235aa979926d9bf94168a4236689e19577624ce4",
+  "started_utc": "2026-12-02T20:13:32.571166+00:00"
+}

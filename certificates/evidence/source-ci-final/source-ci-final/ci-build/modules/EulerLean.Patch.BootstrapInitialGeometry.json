@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3efb1507745f364c8ce81612736c3118e3051d430033e9436b29b9f30604e34b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapInitialGeometry.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapInitialGeometry.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapInitialGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapInitialGeometry",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5a3982c722c5f61aaa7f6fba2ab91de1a57396f9a8eeeb6eda09127bf0056331"
+  },
+  "object_sha256": "5a3982c722c5f61aaa7f6fba2ab91de1a57396f9a8eeeb6eda09127bf0056331",
+  "seconds": 3.643282,
+  "source_sha256": "dadf2aac7c1b1cb8b83369c6df6e7be2fbfcaebe1cff536f4652225d6597a9af",
+  "started_utc": "2026-12-02T21:36:38.452059+00:00"
+}

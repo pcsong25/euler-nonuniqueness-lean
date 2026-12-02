@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "888685ea819705084053e1685e8ae602422e10611d2c2379c1340484fbd8e8f4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SupportRadiusSourceRate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SupportRadiusSourceRate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SupportRadiusSourceRate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SupportRadiusSourceRate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7a9af2ae8ee5aeafdfb2b6e736ea8044e2c55bcc08d20f087f13a9afdbb38543"
+  },
+  "object_sha256": "7a9af2ae8ee5aeafdfb2b6e736ea8044e2c55bcc08d20f087f13a9afdbb38543",
+  "seconds": 4.517348,
+  "source_sha256": "5c30ec37370e2f94e6fa185392ab2facf0a18fe86ea83339823c28ec28eb3274",
+  "started_utc": "2026-12-02T20:30:22.088512+00:00"
+}

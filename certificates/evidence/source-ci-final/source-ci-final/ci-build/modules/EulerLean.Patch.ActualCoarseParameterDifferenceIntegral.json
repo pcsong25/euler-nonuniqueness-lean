@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cad04a48b42f68d64d2e2856fe5805080843c432923b126720d192338e91f702",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ActualCoarseParameterDifferenceIntegral.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ActualCoarseParameterDifferenceIntegral.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ActualCoarseParameterDifferenceIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCoarseParameterDifferenceIntegral",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a20e12cb9a54b35b2f275597c3b45fb0eb81b249a09d98e98c1cd0603de12e12"
+  },
+  "object_sha256": "a20e12cb9a54b35b2f275597c3b45fb0eb81b249a09d98e98c1cd0603de12e12",
+  "seconds": 10.268376,
+  "source_sha256": "c3a7656f162761211058b430a106de007d1047968eaf98c704905ba4f9a156bf",
+  "started_utc": "2026-12-02T21:05:22.837631+00:00"
+}

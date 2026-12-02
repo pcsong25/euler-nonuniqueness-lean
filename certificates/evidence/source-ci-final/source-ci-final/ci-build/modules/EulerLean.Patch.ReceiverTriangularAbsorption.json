@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "73612bcdad7e20a2f74716edf730c490540fc69c6763763ab449f34105a61c45",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ReceiverTriangularAbsorption.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ReceiverTriangularAbsorption.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ReceiverTriangularAbsorption.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReceiverTriangularAbsorption",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ad94b07415299c281e501378235a9c1225bf1befd1c1758a7cae5ad18d1ffde6"
+  },
+  "object_sha256": "ad94b07415299c281e501378235a9c1225bf1befd1c1758a7cae5ad18d1ffde6",
+  "seconds": 6.423467,
+  "source_sha256": "e2384a64b22e2e1d9de7fa63c0ae7f1bec1b7fd526f7e55e6cf4a12c396a402b",
+  "started_utc": "2026-12-02T20:37:09.572057+00:00"
+}

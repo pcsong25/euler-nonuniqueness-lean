@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "08d0ab008d8b1d88a42899333ef16f6bde53b0e91e56f42061431fe80a1780ef",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ClippedLabelComparison.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ClippedLabelComparison.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ClippedLabelComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClippedLabelComparison",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "94e7f6dedf0b886b994f4edaae3f7308d4e68c6b1900101e3f2809e232e2586a"
+  },
+  "object_sha256": "94e7f6dedf0b886b994f4edaae3f7308d4e68c6b1900101e3f2809e232e2586a",
+  "seconds": 2.223836,
+  "source_sha256": "0bc505511b1c4ef1ca26837ec89655509742120d18e39907e58ac920aaa06aa7",
+  "started_utc": "2026-12-02T20:30:09.932057+00:00"
+}

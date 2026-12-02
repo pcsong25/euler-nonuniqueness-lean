@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "23e5d5445ddbe185c1cb849f92f4df2605a35ab2685b3e6b5eb27fbb690908b0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/KernelGradient.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/KernelGradient.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.KernelGradient.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelGradient",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5cfdb2e28beef1b4e22bc234bcd80a2616f314ad368b5cf4b514746260836470"
+  },
+  "object_sha256": "5cfdb2e28beef1b4e22bc234bcd80a2616f314ad368b5cf4b514746260836470",
+  "seconds": 3.13844,
+  "source_sha256": "d36e00ac5e26011a9cdb6540d259fcd5af06b9bb11002a7d8a68f50ee6985d23",
+  "started_utc": "2026-12-02T19:33:41.420309+00:00"
+}

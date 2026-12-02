@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "90e2eb4037dd8bde2b3187211be56760f8992730c142c309e193495b4714e932",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OffSourceGradientWithinDerivative.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OffSourceGradientWithinDerivative.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OffSourceGradientWithinDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OffSourceGradientWithinDerivative",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "45c27326ab128e1ad7ef34546933b16e89c8235d4d176c337a00c78637ac69a9"
+  },
+  "object_sha256": "45c27326ab128e1ad7ef34546933b16e89c8235d4d176c337a00c78637ac69a9",
+  "seconds": 2.510191,
+  "source_sha256": "b76d6a4213799b379f567ef1a3f87817efbb8b156f78c6e61151ea8e8c09380d",
+  "started_utc": "2026-12-02T19:50:42.482685+00:00"
+}

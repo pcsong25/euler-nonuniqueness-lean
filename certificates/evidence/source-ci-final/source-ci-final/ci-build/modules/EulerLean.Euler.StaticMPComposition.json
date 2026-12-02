@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a73876b3915ed79a42a0548c871962694849f0bd86f5fe37efb6aa30b1e8e0a4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/StaticMPComposition.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/StaticMPComposition.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.StaticMPComposition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.StaticMPComposition",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b328c2c4f72280b7eaad55c3d0c349f5d003597dc7657ddd4d6e5c0ec4be3366"
+  },
+  "object_sha256": "b328c2c4f72280b7eaad55c3d0c349f5d003597dc7657ddd4d6e5c0ec4be3366",
+  "seconds": 2.538161,
+  "source_sha256": "606d92dd91b258975f361beae4f8ae99d898b97677c65f2c63791cadef132b59",
+  "started_utc": "2026-12-02T19:38:35.700462+00:00"
+}

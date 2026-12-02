@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "065664e04ffa1d2c4d22e036437ca10231a645ae322c7bc4c994a1d188dcb33c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/SublinearMomentGronwall.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/SublinearMomentGronwall.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.SublinearMomentGronwall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SublinearMomentGronwall",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "98f547dc96ab699c1c8e8d2e36e0adf0c6cf2a037f00962921152ff25d782e28"
+  },
+  "object_sha256": "98f547dc96ab699c1c8e8d2e36e0adf0c6cf2a037f00962921152ff25d782e28",
+  "seconds": 2.800063,
+  "source_sha256": "c8a442e1175b45925365bcba3f905c95dee56475412facc919e2525b934b667d",
+  "started_utc": "2026-12-02T19:15:12.049315+00:00"
+}

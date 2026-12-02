@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "27f4560eaf2c0de29dc94760c78ca2c11669487c839c5155bc59308dccf29438",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/LogPotentialGradient.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/LogPotentialGradient.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.LogPotentialGradient.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LogPotentialGradient",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e4becef0675861838c8c0e820871f0c725e5e977b53157ed86eda8683a8ed7c9"
+  },
+  "object_sha256": "e4becef0675861838c8c0e820871f0c725e5e977b53157ed86eda8683a8ed7c9",
+  "seconds": 4.200655,
+  "source_sha256": "5711411bb77e3e9600d06d113a4081a0aa137b8ff588479bac2a78c9b75a2f91",
+  "started_utc": "2026-12-02T19:45:29.334437+00:00"
+}

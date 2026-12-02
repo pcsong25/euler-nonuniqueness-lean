@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4fc8907e324a5ebfbe40b9a2e273862f515e8b5fce804377169027e03bc408ab",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/SmoothCanonicalWeakPoisson.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/SmoothCanonicalWeakPoisson.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.SmoothCanonicalWeakPoisson.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothCanonicalWeakPoisson",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6ee92b8fa5d8b5feea2e32b710e4cabb76f2157ba4c9de8b795ad1953d4c5dc8"
+  },
+  "object_sha256": "6ee92b8fa5d8b5feea2e32b710e4cabb76f2157ba4c9de8b795ad1953d4c5dc8",
+  "seconds": 2.875244,
+  "source_sha256": "77302471519141e9614eeb5e7ed8bfd37df0b5804f6923b6c3875bbf105ea2a7",
+  "started_utc": "2026-12-02T19:32:14.130134+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a113cb61abb4c2214935b1c9869b1d35047ad947091cd5ec72c2aa13155fbbf5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/IntegratedMomentScale.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/IntegratedMomentScale.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.IntegratedMomentScale.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntegratedMomentScale",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8c12c9e10e9c7c486aa6e5c188cf3c89d2e65654ca06cc86b8720fa7729361ab"
+  },
+  "object_sha256": "8c12c9e10e9c7c486aa6e5c188cf3c89d2e65654ca06cc86b8720fa7729361ab",
+  "seconds": 7.295117,
+  "source_sha256": "49770e151c6794e4b747adfd5cffe1f1d2dc9d9e284253664ed355d3cfba20cb",
+  "started_utc": "2026-12-02T19:21:52.860665+00:00"
+}

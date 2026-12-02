@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "531e4b75803eea7aca2c5c3f67bffb898f64da92bbead3c82f310d6ff213ddec",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/EnergyBoundary.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/EnergyBoundary.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.EnergyBoundary.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.EnergyBoundary",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4850ede54289375e3c18d1ed42acd731aca1799f53012069c6c5e2e27bf766ae"
+  },
+  "object_sha256": "4850ede54289375e3c18d1ed42acd731aca1799f53012069c6c5e2e27bf766ae",
+  "seconds": 2.935495,
+  "source_sha256": "8a2ead00d546c44e66637a4510924ef229841495ef3f5261755a5ff23fc9b0fd",
+  "started_utc": "2026-12-02T19:45:59.704359+00:00"
+}

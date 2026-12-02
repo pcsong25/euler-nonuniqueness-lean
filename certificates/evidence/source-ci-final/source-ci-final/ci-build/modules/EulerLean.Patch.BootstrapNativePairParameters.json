@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a87d2240e969d271b6379d4ff875204b9d556de1d03c44c6c34e9cce66c93868",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapNativePairParameters.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapNativePairParameters.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapNativePairParameters.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapNativePairParameters",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "325d8ace60b84fbbb28118b4b42c9afd515d902e251504c10024cfbd3441c8fc"
+  },
+  "object_sha256": "325d8ace60b84fbbb28118b4b42c9afd515d902e251504c10024cfbd3441c8fc",
+  "seconds": 3.232027,
+  "source_sha256": "f1aa7c329345605685eebf46d7ac7fadf2e29f8d5f09f69f88761af9286cf582",
+  "started_utc": "2026-12-02T21:53:03.740838+00:00"
+}

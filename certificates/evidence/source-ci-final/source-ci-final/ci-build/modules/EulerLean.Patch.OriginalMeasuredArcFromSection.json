@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "dc7b379e6295ea148206c8d00d8ee71437a0ef60591f99f75896b563158cfbf5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalMeasuredArcFromSection.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalMeasuredArcFromSection.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalMeasuredArcFromSection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalMeasuredArcFromSection",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "eac40af8060fa543afdba43dbde9b47b11ab6ed1a89e480bb215f11e4f3be5e6"
+  },
+  "object_sha256": "eac40af8060fa543afdba43dbde9b47b11ab6ed1a89e480bb215f11e4f3be5e6",
+  "seconds": 3.405531,
+  "source_sha256": "2f7b6abdabea4144ec8f6949f95c15b45b69e33636b46330d6df717b9014c208",
+  "started_utc": "2026-12-02T21:27:30.154575+00:00"
+}

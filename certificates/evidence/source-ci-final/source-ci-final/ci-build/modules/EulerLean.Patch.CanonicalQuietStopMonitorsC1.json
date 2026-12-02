@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f637cb5ac9b7fb75eabb3935a70b7a06bb72a2c4a3b8c20be3d14d551eabcfb2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalQuietStopMonitorsC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalQuietStopMonitorsC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalQuietStopMonitorsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalQuietStopMonitorsC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6cc5847be3d1b58f494fff72381b63c8a5441f36a51d35ca44e170b6af5a85aa"
+  },
+  "object_sha256": "6cc5847be3d1b58f494fff72381b63c8a5441f36a51d35ca44e170b6af5a85aa",
+  "seconds": 3.100452,
+  "source_sha256": "b26ba648e5336f8d280e19a90cea62d5c513274746bcd324fc312c6bf1e11c31",
+  "started_utc": "2026-12-02T20:49:47.314422+00:00"
+}

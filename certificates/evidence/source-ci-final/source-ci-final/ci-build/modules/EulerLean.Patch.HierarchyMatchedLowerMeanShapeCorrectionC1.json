@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c87ca90efe8bd1ba9988c90393c3b1a34450a72e92f2fe342a2e14846ffbf4ed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyMatchedLowerMeanShapeCorrectionC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyMatchedLowerMeanShapeCorrectionC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyMatchedLowerMeanShapeCorrectionC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMatchedLowerMeanShapeCorrectionC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "3ef403a2f5acd061b09d3da81dd063e82d61144376385b73fa2b80004d6fa1c0"
+  },
+  "object_sha256": "3ef403a2f5acd061b09d3da81dd063e82d61144376385b73fa2b80004d6fa1c0",
+  "seconds": 4.150367,
+  "source_sha256": "a76af9112fe24d3907a21dd9818a23e0e719f2515df591703b009eeaa6092f6f",
+  "started_utc": "2026-12-02T20:43:17.974307+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5fa98da066109021558cdc12fa143beceb8db9efe0bec5a0da05a8c6659828b7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/GeneralPairs.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/GeneralPairs.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.GeneralPairs.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.GeneralPairs",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "89b1c1d6543717613273e660c97ced97d9cf4e460510aee5eaeb3be3639598a6"
+  },
+  "object_sha256": "89b1c1d6543717613273e660c97ced97d9cf4e460510aee5eaeb3be3639598a6",
+  "seconds": 3.012099,
+  "source_sha256": "586aac853ea1c20232d94c7291872ecd29689d89d769ad0b48841b541de76b0f",
+  "started_utc": "2026-12-02T20:25:24.614930+00:00"
+}

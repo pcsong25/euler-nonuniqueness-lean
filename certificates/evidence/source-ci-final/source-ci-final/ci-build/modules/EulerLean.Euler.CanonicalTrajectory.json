@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e4cd0072c4cd3535b233b39b3201fc6b4e44485730209ec95b81fe79d9f4e344",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CanonicalTrajectory.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CanonicalTrajectory.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CanonicalTrajectory.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalTrajectory",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "367ca2886016dbc0d471e0951f5bb7b4e5b2bde0666865739d135605d74a51e8"
+  },
+  "object_sha256": "367ca2886016dbc0d471e0951f5bb7b4e5b2bde0666865739d135605d74a51e8",
+  "seconds": 2.156813,
+  "source_sha256": "00f7beed1a519895a7a2c0eb1eb41a1c4f2619d206df8e6095f37efcec7b46ff",
+  "started_utc": "2026-12-02T19:13:31.231778+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8244bf9c5a8d60a93c3981b21a48396b52e0c762be6d09b58058d02fd7b6c35f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/LimitDiskOrigin.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/LimitDiskOrigin.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.LimitDiskOrigin.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LimitDiskOrigin",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5b25791c18cbcc7709e2ea580dbe29f9fc880b5d0db50444c9d99cc683b77c64"
+  },
+  "object_sha256": "5b25791c18cbcc7709e2ea580dbe29f9fc880b5d0db50444c9d99cc683b77c64",
+  "seconds": 3.2734,
+  "source_sha256": "d37878b78d0524bfea4093e4a893bff2898ce7bcc29135b7fccfcbf463937aac",
+  "started_utc": "2026-12-02T20:24:11.319705+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bfaf3c1c62ef4bace1d8b5585e8f9772c97e685563a27bd9050b520a0c62bd12",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/PrescribedPatchFlux.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/PrescribedPatchFlux.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.PrescribedPatchFlux.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PrescribedPatchFlux",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a71830ed3612c37322b2dc2b971d8b0b0788e14460672e68e0966e3d0ec64543"
+  },
+  "object_sha256": "a71830ed3612c37322b2dc2b971d8b0b0788e14460672e68e0966e3d0ec64543",
+  "seconds": 3.641474,
+  "source_sha256": "2da1e3e6cbdc934a2e0ac0369ac0603f21679ab29a27e9bd4365ec49ed65c514",
+  "started_utc": "2026-12-02T19:34:30.725330+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5c2aeef5b6b85cc74b5333e7e4e3b29fb6162bf4121d55b99593c1b805b8d368",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/AdaptedTotalTimeBounds.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/AdaptedTotalTimeBounds.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.AdaptedTotalTimeBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedTotalTimeBounds",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "76c9c68b433ddbbcdeb694a94cf74eba15969eef4271ac5b89cd863e03df21a1"
+  },
+  "object_sha256": "76c9c68b433ddbbcdeb694a94cf74eba15969eef4271ac5b89cd863e03df21a1",
+  "seconds": 2.395115,
+  "source_sha256": "5f67af65027575184d32bf1aa6445e5c18a1be84c8428caaad491d07e40b8e41",
+  "started_utc": "2026-12-02T19:45:19.145326+00:00"
+}

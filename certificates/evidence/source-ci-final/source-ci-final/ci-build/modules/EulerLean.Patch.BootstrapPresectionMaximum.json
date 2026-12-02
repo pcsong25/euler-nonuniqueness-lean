@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "80a14a53efddf070d452d9e70e2511fab9073410d66da37265a8da4d008c9673",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapPresectionMaximum.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapPresectionMaximum.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapPresectionMaximum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPresectionMaximum",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "96ac731f5fe517bab89bb0735dea6946da23e0aef6e502ea09f96aa70325e4b7"
+  },
+  "object_sha256": "96ac731f5fe517bab89bb0735dea6946da23e0aef6e502ea09f96aa70325e4b7",
+  "seconds": 3.925688,
+  "source_sha256": "730c382c958ee03161d949d47d6414fd7b253649c7d09dd0578b86fd46197576",
+  "started_utc": "2026-12-02T21:45:58.972548+00:00"
+}

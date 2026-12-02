@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1cb147134712d81d528505bcb8eb1495d06a22e2060c920299f55a2ac58171e2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceCompanionNormWindow.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceCompanionNormWindow.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceCompanionNormWindow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceCompanionNormWindow",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "62dfccede1620afb47ebc02e11d020e29275c87ee3df4a664999b9cac6b6b186"
+  },
+  "object_sha256": "62dfccede1620afb47ebc02e11d020e29275c87ee3df4a664999b9cac6b6b186",
+  "seconds": 4.169784,
+  "source_sha256": "2842b45c484df8b4452441f1c1dc81a9d0195f5b445eef4c38fc9c5cc3c7dfe2",
+  "started_utc": "2026-12-02T19:57:46.756349+00:00"
+}

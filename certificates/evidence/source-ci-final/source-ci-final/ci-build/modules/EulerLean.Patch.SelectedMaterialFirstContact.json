@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2f147a800d82bedc8050515ee3c3a82e0a3c74a90b2fd77e25d69a96ebf4f781",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SelectedMaterialFirstContact.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SelectedMaterialFirstContact.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SelectedMaterialFirstContact.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedMaterialFirstContact",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6f5d1470f6131b4119a7be320a7f265cf628748587fa04157ae24983c165f258"
+  },
+  "object_sha256": "6f5d1470f6131b4119a7be320a7f265cf628748587fa04157ae24983c165f258",
+  "seconds": 3.393674,
+  "source_sha256": "e90e5fadbeb8842563a0cc147811ccd073bb004f6a5be2c58f37842d9ef4f7a1",
+  "started_utc": "2026-12-02T21:24:08.796503+00:00"
+}

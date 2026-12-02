@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "36576b294d9f9e04566ef7b2441037a54ea5f31f28b9af3cda77e07bf4a3b431",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapNativePairRawConcentration.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapNativePairRawConcentration.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapNativePairRawConcentration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapNativePairRawConcentration",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "54de05a0905c6f1043ab423d3b15d64b961f41d75d9c3ac5de64aa3720268b88"
+  },
+  "object_sha256": "54de05a0905c6f1043ab423d3b15d64b961f41d75d9c3ac5de64aa3720268b88",
+  "seconds": 4.004261,
+  "source_sha256": "60a41e414bb89970b91516fd1ce0de9522add2a4f4dfa99a6f3dc6e6d7cd675b",
+  "started_utc": "2026-12-02T21:42:47.621729+00:00"
+}

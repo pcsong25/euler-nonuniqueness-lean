@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "76a6da001264be81bd4964ad5f175c77cf477bbcbd0c7821dba6703ece1de694",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/AngleLift.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/AngleLift.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.AngleLift.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.AngleLift",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "80b27381baccd6c8ad312f15a1c7db38dd2c9d7565a069b8bd1aff68aa13223b"
+  },
+  "object_sha256": "80b27381baccd6c8ad312f15a1c7db38dd2c9d7565a069b8bd1aff68aa13223b",
+  "seconds": 2.241703,
+  "source_sha256": "cb15c2d7e608c05e21926839967de60056d648a41e1f933e610972dad8a8c8f7",
+  "started_utc": "2026-12-02T19:29:28.604408+00:00"
+}

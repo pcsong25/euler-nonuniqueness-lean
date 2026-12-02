@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5f7648bd379254322d9fdbffde1c7f81be2df5f8f93e7716195686538f134dbf",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchySourceDefectErrorBudgetC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchySourceDefectErrorBudgetC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchySourceDefectErrorBudgetC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySourceDefectErrorBudgetC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "1d0c460ca66fecd893c4e125c145c60cbc772061c7e16ff193a461921be72388"
+  },
+  "object_sha256": "1d0c460ca66fecd893c4e125c145c60cbc772061c7e16ff193a461921be72388",
+  "seconds": 3.735746,
+  "source_sha256": "da8c1809719fd7d4e8b117839019f6dcf2de8790a48f9105ff38da4f818bf566",
+  "started_utc": "2026-12-02T20:49:40.734490+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d39ad8b5c53ac8d00ee2dc54add44dd254617aa94044d3bbf602278fde35dd97",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/IntervalClusterEnergy.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/IntervalClusterEnergy.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.IntervalClusterEnergy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalClusterEnergy",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e75110f9d3f885e5810eca2f66f60e0432220f6eac632584f57608e13b2a5f76"
+  },
+  "object_sha256": "e75110f9d3f885e5810eca2f66f60e0432220f6eac632584f57608e13b2a5f76",
+  "seconds": 2.966394,
+  "source_sha256": "da8b07e35462c6a263666817be5fe0ba44bf641fa074f8103e5f78e6eac13289",
+  "started_utc": "2026-12-02T19:50:59.527006+00:00"
+}

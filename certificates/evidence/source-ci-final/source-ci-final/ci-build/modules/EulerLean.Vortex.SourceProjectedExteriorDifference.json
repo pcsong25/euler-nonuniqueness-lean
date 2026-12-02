@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c260996464b5f4994c74748f9297f65faac34662a1f98e08b2505850364078c4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceProjectedExteriorDifference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceProjectedExteriorDifference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceProjectedExteriorDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceProjectedExteriorDifference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f61dc77e51fb30e4acb421cde8d85be0f28408e753fe1c8ecbaf825a1a7cad0f"
+  },
+  "object_sha256": "f61dc77e51fb30e4acb421cde8d85be0f28408e753fe1c8ecbaf825a1a7cad0f",
+  "seconds": 7.901989,
+  "source_sha256": "5b809612d9b7638855761d580d8bb592e2e7bed67192aa2bd4259af4ec7e8c48",
+  "started_utc": "2026-12-02T20:39:22.801649+00:00"
+}

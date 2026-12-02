@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "346acd90523b6c5631d79b777730d4a7f6350eeec9d32a167a142e40883433a3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/DiskExteriorMean.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/DiskExteriorMean.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.DiskExteriorMean.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DiskExteriorMean",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9fb2c68915fe8b3619b23c96f82429b2da4acb24a04d4f4476292e6cf415c75e"
+  },
+  "object_sha256": "9fb2c68915fe8b3619b23c96f82429b2da4acb24a04d4f4476292e6cf415c75e",
+  "seconds": 2.709851,
+  "source_sha256": "24c3afaf1da8384a798601e212d5b824178e10ab20dfb82afe07c5f14145400b",
+  "started_utc": "2026-12-02T20:03:17.449893+00:00"
+}

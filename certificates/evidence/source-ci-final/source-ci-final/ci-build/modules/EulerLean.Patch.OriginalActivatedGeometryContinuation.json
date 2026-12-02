@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1665a00e0354d33aa6fe47ab0fb5674c770112ff3217c7ff512ab5c4c0be761e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalActivatedGeometryContinuation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalActivatedGeometryContinuation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalActivatedGeometryContinuation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalActivatedGeometryContinuation",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "96b13c41b5c857fa463cf077d108d6465f253959306cf4a5b48e508a5b24db1d"
+  },
+  "object_sha256": "96b13c41b5c857fa463cf077d108d6465f253959306cf4a5b48e508a5b24db1d",
+  "seconds": 3.28993,
+  "source_sha256": "1bf57f19f2c25163244e32758b533f884491fca87be70d3f1c8f3aa0990618a8",
+  "started_utc": "2026-12-02T21:25:37.569968+00:00"
+}

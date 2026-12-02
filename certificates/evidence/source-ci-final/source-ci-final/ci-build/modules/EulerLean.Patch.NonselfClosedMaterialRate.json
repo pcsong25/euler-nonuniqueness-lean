@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9f46bd2e36d8cd5b56975084bf669bc0696634a8321d47a083188cb35a908e4a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/NonselfClosedMaterialRate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/NonselfClosedMaterialRate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.NonselfClosedMaterialRate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfClosedMaterialRate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8da753415e9347b5e26c711d823bf4ca888d0144654a90f512423d111c845010"
+  },
+  "object_sha256": "8da753415e9347b5e26c711d823bf4ca888d0144654a90f512423d111c845010",
+  "seconds": 2.892089,
+  "source_sha256": "093aa42c9462e8c4a3076e4ff06487c215c6cf41b3d98a027c9c53bccc7e3cc2",
+  "started_utc": "2026-12-02T19:54:47.587981+00:00"
+}

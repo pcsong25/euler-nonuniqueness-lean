@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f35bf0320b6423a289043d31733a022f27a420a4363517bbd105fa18d4b38586",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/IntervalLogarithmicFlowEstimate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/IntervalLogarithmicFlowEstimate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.IntervalLogarithmicFlowEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.IntervalLogarithmicFlowEstimate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2f9589ccc2a2573337d88e0a9ebf72e62f3ba0aeca4e8e12055ffe9fcd6fea41"
+  },
+  "object_sha256": "2f9589ccc2a2573337d88e0a9ebf72e62f3ba0aeca4e8e12055ffe9fcd6fea41",
+  "seconds": 2.847669,
+  "source_sha256": "48f1aafd714e27355bb815b5c67b451cc421e098a65ef62e6d47629cad8d98da",
+  "started_utc": "2026-12-02T19:38:00.482871+00:00"
+}

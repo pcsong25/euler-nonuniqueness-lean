@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0a19cfe15d560b2f35542e0fb4f3c420f67cf10518317b2cff5d31551fbbd866",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/RestartedIntervalFlow.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/RestartedIntervalFlow.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.RestartedIntervalFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RestartedIntervalFlow",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9bebff0096fb129e8df216035d090b2bc13130ba2f5f685eb1b1faa4917486d1"
+  },
+  "object_sha256": "9bebff0096fb129e8df216035d090b2bc13130ba2f5f685eb1b1faa4917486d1",
+  "seconds": 2.83102,
+  "source_sha256": "491c1c76be5bc7f8daf79df4c834b7151eb05fa37d62539aa8f6f851eb82810c",
+  "started_utc": "2026-12-02T19:06:50.237395+00:00"
+}

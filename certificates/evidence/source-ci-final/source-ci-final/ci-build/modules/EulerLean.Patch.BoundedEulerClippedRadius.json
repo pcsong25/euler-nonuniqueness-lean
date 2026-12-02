@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3c5f1a599ec9282f91a2238454d1db07e53edeb3030747ba333e6d00b7972a3f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BoundedEulerClippedRadius.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BoundedEulerClippedRadius.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BoundedEulerClippedRadius.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BoundedEulerClippedRadius",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e06ea32d3df08cdc434578d43e3977d8e2735dfc98bd14c693029a8cb27d062b"
+  },
+  "object_sha256": "e06ea32d3df08cdc434578d43e3977d8e2735dfc98bd14c693029a8cb27d062b",
+  "seconds": 2.476352,
+  "source_sha256": "e586e2d488348d42269ae6025d53987c96257cc57c4a88fbec1f6841472ba7b5",
+  "started_utc": "2026-12-02T20:30:05.186903+00:00"
+}

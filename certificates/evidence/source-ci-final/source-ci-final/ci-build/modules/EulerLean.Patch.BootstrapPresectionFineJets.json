@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5614afec1ae4362b9fb0e8721cea8bdbc91e0b7bf9520511586635fc5f13ae72",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapPresectionFineJets.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapPresectionFineJets.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapPresectionFineJets.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPresectionFineJets",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "69a70a33fc16de33391d2816d3952448416e5ff78ad695ed6d284cc7a5c1e438"
+  },
+  "object_sha256": "69a70a33fc16de33391d2816d3952448416e5ff78ad695ed6d284cc7a5c1e438",
+  "seconds": 4.408558,
+  "source_sha256": "95bbbdb1f2ddeef6c8df6ccb58d26b51f429649e3b9f548994947038004299b6",
+  "started_utc": "2026-12-02T21:45:37.892109+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a073692798771e5bec003f884b1dfe1865143579ca95c4ac5fd23a191112b377",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalQuietQuantitativeSupport.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalQuietQuantitativeSupport.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalQuietQuantitativeSupport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalQuietQuantitativeSupport",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "3da4627ab49d81045ab8c92afb3e269b5b38d1f48918d4d8f989a1588a45dfbc"
+  },
+  "object_sha256": "3da4627ab49d81045ab8c92afb3e269b5b38d1f48918d4d8f989a1588a45dfbc",
+  "seconds": 3.320934,
+  "source_sha256": "aea118a1057c3f0aa829906dde2f021a7baebb1810ec5b68424f48adda4da323",
+  "started_utc": "2026-12-02T21:18:49.703303+00:00"
+}

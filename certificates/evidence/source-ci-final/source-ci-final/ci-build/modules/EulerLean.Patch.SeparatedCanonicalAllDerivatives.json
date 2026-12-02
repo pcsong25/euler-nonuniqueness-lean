@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "03940d44033d7fe2abd7de16e8c1c6312cc9ca071af8b62a11d84dae1b96419a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SeparatedCanonicalAllDerivatives.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SeparatedCanonicalAllDerivatives.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SeparatedCanonicalAllDerivatives.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SeparatedCanonicalAllDerivatives",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d686b30c4eaca98fc1db7ccde90717a3692acc2fbf67da93112cdce947702d47"
+  },
+  "object_sha256": "d686b30c4eaca98fc1db7ccde90717a3692acc2fbf67da93112cdce947702d47",
+  "seconds": 2.253574,
+  "source_sha256": "a1275fe56fa3ce650d4a0190168dc8972f5018986ee0294d34e6813909a291e4",
+  "started_utc": "2026-12-02T19:43:55.626440+00:00"
+}

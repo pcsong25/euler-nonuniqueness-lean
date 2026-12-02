@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b3520f0b96ba73ff74b975cce504560f4f39f0a02a8982042e5db0cb01129189",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialGauge.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialGauge.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialGauge.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialGauge",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "eff8a6bbacaa624fd4e1f98015299a6c0374b58552fd2ccd9991af146e41e0c3"
+  },
+  "object_sha256": "eff8a6bbacaa624fd4e1f98015299a6c0374b58552fd2ccd9991af146e41e0c3",
+  "seconds": 2.195561,
+  "source_sha256": "77dee5073d867a9b73454cc5242208f50eab0e5bba27ca1f654a4a6bf52a35b6",
+  "started_utc": "2026-12-02T19:23:10.611073+00:00"
+}

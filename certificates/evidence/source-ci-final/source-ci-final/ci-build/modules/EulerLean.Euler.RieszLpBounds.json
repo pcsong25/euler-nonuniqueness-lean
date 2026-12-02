@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "298ed478b534099af4f793f30b60ff1e7d1bcdac9fd8d847fe1ef80858011c61",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/RieszLpBounds.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/RieszLpBounds.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.RieszLpBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RieszLpBounds",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ff67098de7ed38c40125ea7a9cc25a5648742e0f9f9632b4df0c822d2c753b4b"
+  },
+  "object_sha256": "ff67098de7ed38c40125ea7a9cc25a5648742e0f9f9632b4df0c822d2c753b4b",
+  "seconds": 4.058917,
+  "source_sha256": "d758125dd8d6aaa94c24434a811b3fe60f48b9f7cb6af4069bc1c4c09906047f",
+  "started_utc": "2026-12-02T19:35:20.238980+00:00"
+}

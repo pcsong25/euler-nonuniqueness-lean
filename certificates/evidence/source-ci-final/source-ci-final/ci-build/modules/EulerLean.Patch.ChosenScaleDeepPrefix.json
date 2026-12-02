@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7dcfee5e42ee9565fc9e1fd4dd9a8bd42c276a20bfadc5d5a24d0835c04d2678",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ChosenScaleDeepPrefix.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ChosenScaleDeepPrefix.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ChosenScaleDeepPrefix.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ChosenScaleDeepPrefix",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b3593f58f9691ed8396e411a4b35888e37b69f1defa884101dfeb6147e335ef9"
+  },
+  "object_sha256": "b3593f58f9691ed8396e411a4b35888e37b69f1defa884101dfeb6147e335ef9",
+  "seconds": 3.114781,
+  "source_sha256": "a4c60c0d3060313843e1e071b121bda4ce48285ccb1ad7c40f92de695cdd1253",
+  "started_utc": "2026-12-02T21:09:30.954836+00:00"
+}

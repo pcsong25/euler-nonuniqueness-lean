@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7f98f690f125b0feec98aa8ad5b9bdd51d52ea14822d0e63a41c9b4af858d068",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SelectedMaterialSignedGrowth.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SelectedMaterialSignedGrowth.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SelectedMaterialSignedGrowth.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedMaterialSignedGrowth",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4e39c1e8b4006d788fe3835b8cb47c3added6bfd553f52bd5718be42152eec1d"
+  },
+  "object_sha256": "4e39c1e8b4006d788fe3835b8cb47c3added6bfd553f52bd5718be42152eec1d",
+  "seconds": 5.027769,
+  "source_sha256": "04e166fc4a11c7939c8fa63db54f3f2c1602c3aa1cc52c58d8d5efdab6a861ce",
+  "started_utc": "2026-12-02T21:22:57.528417+00:00"
+}

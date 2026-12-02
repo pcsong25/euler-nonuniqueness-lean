@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b304e318d1f5e81b7d5502716e65c6342137a0b711c7dfb3edb2ff1a3b967745",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/TranslatedGradientDifferenceC0.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/TranslatedGradientDifferenceC0.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.TranslatedGradientDifferenceC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TranslatedGradientDifferenceC0",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ac9c782a93afabaf891060943f51f16594058de3002694aca41fdbeb40979b5f"
+  },
+  "object_sha256": "ac9c782a93afabaf891060943f51f16594058de3002694aca41fdbeb40979b5f",
+  "seconds": 2.57536,
+  "source_sha256": "c3956ceb97d23344c1073fc404cd1eb5c2ba54d1e0f4df4e41469c1f0ebb15df",
+  "started_utc": "2026-12-02T20:01:34.714747+00:00"
+}

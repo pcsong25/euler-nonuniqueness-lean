@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1c14f0ee667fc36fec51be9343b1305f2ced0e887f7d63711a752d9b152f010b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/Lemma59.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/Lemma59.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.Lemma59.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.Lemma59",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5c95a6027bafcd689b2df4196c7aacb029d42e5b74dd95093c5d49bcd241b580"
+  },
+  "object_sha256": "5c95a6027bafcd689b2df4196c7aacb029d42e5b74dd95093c5d49bcd241b580",
+  "seconds": 3.59424,
+  "source_sha256": "9ca9641a05ff65737dcc26550e4ea8d379c384ebff9cab343bb972a2e08617d7",
+  "started_utc": "2026-12-02T21:50:48.297283+00:00"
+}

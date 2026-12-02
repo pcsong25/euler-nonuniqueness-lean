@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a9b097a30499a55838cc98e0e8b064f9d6aa6b1d0cb793d4bde53bf766443e66",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/EulerInverseL1Path.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/EulerInverseL1Path.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.EulerInverseL1Path.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.EulerInverseL1Path",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9bddf419e755b8f7abc4590ce3a190d71e08428e80119a0d5b85a58377d3b4db"
+  },
+  "object_sha256": "9bddf419e755b8f7abc4590ce3a190d71e08428e80119a0d5b85a58377d3b4db",
+  "seconds": 2.3055,
+  "source_sha256": "cb22243cc900e9d7d11731cd81e2fb367a4436c4bc13e762ade128648c414136",
+  "started_utc": "2026-12-02T19:19:27.741101+00:00"
+}

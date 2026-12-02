@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "993425cf24142db9d1d7aad07ee71f18f19d983d568a4f71b869fa0d5fe73979",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialNormalRemainderReality.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialNormalRemainderReality.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialNormalRemainderReality.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialNormalRemainderReality",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "857f3ff2c2196bbd6cf0924dd0235fbe5361fb5354144c2e30f4bd2cad5ab4d8"
+  },
+  "object_sha256": "857f3ff2c2196bbd6cf0924dd0235fbe5361fb5354144c2e30f4bd2cad5ab4d8",
+  "seconds": 2.445717,
+  "source_sha256": "f073fcaf100516821aee69ded183c21e9f3b863acfdbde13673fccbd711191d6",
+  "started_utc": "2026-12-02T19:48:41.837543+00:00"
+}

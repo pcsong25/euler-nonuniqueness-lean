@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b41cf1610002b8bc86d7f00cc83c50c5044a0e5ea72ae2e7ba149ff7c061c93e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/SourceArcErrorSmall.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/SourceArcErrorSmall.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.SourceArcErrorSmall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.SourceArcErrorSmall",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "bc75ab7e02080def178e30fdbe8bfb9a93ecb1fb2546359fa9d60e12f13c5350"
+  },
+  "object_sha256": "bc75ab7e02080def178e30fdbe8bfb9a93ecb1fb2546359fa9d60e12f13c5350",
+  "seconds": 2.070363,
+  "source_sha256": "fdff1b699c0b0fc086bae482143872b5daf75f10545278c061c17ab7b9b3014a",
+  "started_utc": "2026-12-02T19:29:11.318461+00:00"
+}

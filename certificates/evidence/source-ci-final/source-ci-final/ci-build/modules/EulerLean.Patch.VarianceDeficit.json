@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "980fa70c210e3d5efac9e041470066c94b719c5b0bdcf1394d57ad7dc532d80c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/VarianceDeficit.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/VarianceDeficit.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.VarianceDeficit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.VarianceDeficit",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "70eda9b9800d601195308d10e0acd80c48b39d1e441f8288ec49a35696d53d37"
+  },
+  "object_sha256": "70eda9b9800d601195308d10e0acd80c48b39d1e441f8288ec49a35696d53d37",
+  "seconds": 2.731309,
+  "source_sha256": "366de2b06d053e80405b6b93165c52e851ec5d99c62f3504ca757ae35448306f",
+  "started_utc": "2026-12-02T19:55:55.640802+00:00"
+}

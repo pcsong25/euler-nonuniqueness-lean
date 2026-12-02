@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3c4e960e79ed258f2900d5d572146e84bc09157cee24eede815b8fdaf3ab0749",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/StoppedWeightedReceiverCrossing.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/StoppedWeightedReceiverCrossing.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.StoppedWeightedReceiverCrossing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.StoppedWeightedReceiverCrossing",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "0b5bdeb3dc7ab3864d6eb66d561f6b939d503457bd469ca648679759699416b8"
+  },
+  "object_sha256": "0b5bdeb3dc7ab3864d6eb66d561f6b939d503457bd469ca648679759699416b8",
+  "seconds": 3.558632,
+  "source_sha256": "6cd8867bd1ca9ee70e072247f11a7bb8a1473e3d6e9f8a224f405fc04c9ef47b",
+  "started_utc": "2026-12-02T20:37:03.597217+00:00"
+}

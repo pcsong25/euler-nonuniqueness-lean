@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a769c2776cb56d12a25dab52f1ce860c43265c8cb39ffa3a9f87f7be5b370ad3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchySourceArcPhysicalCrossingC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchySourceArcPhysicalCrossingC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchySourceArcPhysicalCrossingC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySourceArcPhysicalCrossingC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "94fee3a215affa5de3db44e2a859ff24dc93488c6bcc011a8de6267480c24bbb"
+  },
+  "object_sha256": "94fee3a215affa5de3db44e2a859ff24dc93488c6bcc011a8de6267480c24bbb",
+  "seconds": 4.209205,
+  "source_sha256": "9cf9ab1eb145884384ad8b4af31c941ed84619eeadc89f86407259fc644140b5",
+  "started_utc": "2026-12-02T20:48:23.589636+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6575441746f8f4011b7933fdfb47f24fda646148cd7fbbfead124bfb2cc104b8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CircularLogAbelLimit.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CircularLogAbelLimit.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CircularLogAbelLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CircularLogAbelLimit",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "02f33953ac562fc13b83a1aaec77508066ef750024ef31b501fc792bd366f742"
+  },
+  "object_sha256": "02f33953ac562fc13b83a1aaec77508066ef750024ef31b501fc792bd366f742",
+  "seconds": 2.783681,
+  "source_sha256": "bb91b018c05416812f1dc152e0bec56e06a83cf4b5f5f656842a8a69481c8e71",
+  "started_utc": "2026-12-02T19:20:45.897738+00:00"
+}

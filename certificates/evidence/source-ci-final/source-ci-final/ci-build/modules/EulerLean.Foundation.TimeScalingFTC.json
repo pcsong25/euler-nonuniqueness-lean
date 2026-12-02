@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "623f8392f72927c0bd7b690f1e6c6e868012b026601e27fbb02a79a8cafb92fd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/TimeScalingFTC.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/TimeScalingFTC.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.TimeScalingFTC.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.TimeScalingFTC",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "08d719f4e78ec477a96b6f70b89d667cb43607489ba10962fefeef004793c5ee"
+  },
+  "object_sha256": "08d719f4e78ec477a96b6f70b89d667cb43607489ba10962fefeef004793c5ee",
+  "seconds": 2.616484,
+  "source_sha256": "e423274ee104554e31d1b84a5539666128deb0179ffd4213bf81665759af832a",
+  "started_utc": "2026-12-02T19:15:42.644835+00:00"
+}

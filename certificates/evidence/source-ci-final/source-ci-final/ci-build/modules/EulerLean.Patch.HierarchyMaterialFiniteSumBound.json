@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "dd788804860a0e70341e4ef3bab4b1dc5682bb296e437e831e40ffeb82de721f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyMaterialFiniteSumBound.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyMaterialFiniteSumBound.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyMaterialFiniteSumBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMaterialFiniteSumBound",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6d6808c38fe2ea5c71e6c3d560f2c8845cb5ee1c46b03c98dde4d04ac18bdcd6"
+  },
+  "object_sha256": "6d6808c38fe2ea5c71e6c3d560f2c8845cb5ee1c46b03c98dde4d04ac18bdcd6",
+  "seconds": 2.241249,
+  "source_sha256": "3170cb52702d237713b0db693300b6f243436e1869bbad4a435af746185b5f6a",
+  "started_utc": "2026-12-02T19:44:28.156858+00:00"
+}

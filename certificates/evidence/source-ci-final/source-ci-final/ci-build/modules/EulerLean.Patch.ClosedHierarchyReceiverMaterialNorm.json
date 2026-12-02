@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7917cae0c4d98b43f21462b8b2123995a66a345cdc754d803942b99692a4f80c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ClosedHierarchyReceiverMaterialNorm.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ClosedHierarchyReceiverMaterialNorm.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ClosedHierarchyReceiverMaterialNorm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClosedHierarchyReceiverMaterialNorm",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2fb93f34b9d532ae4c04b900df5ec5915d0d4e066f78c1d4bbf76a2edbac1fe5"
+  },
+  "object_sha256": "2fb93f34b9d532ae4c04b900df5ec5915d0d4e066f78c1d4bbf76a2edbac1fe5",
+  "seconds": 2.902103,
+  "source_sha256": "6c82b76d9b82eb453924be79fa599c7ca74d5102a184cc9d0967793a15e63044",
+  "started_utc": "2026-12-02T19:58:52.276984+00:00"
+}

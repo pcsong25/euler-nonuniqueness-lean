@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a115934713dfefc15c30112dfedb2159a5f7fbd2e89ab0fb8d155d1e81900af3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/OutgoingPairConcentrationCostSmall.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/OutgoingPairConcentrationCostSmall.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.OutgoingPairConcentrationCostSmall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.OutgoingPairConcentrationCostSmall",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "866c08b9fe2a90659d2b4c80090b062350657672bd5b26cae8e035c93a5fd615"
+  },
+  "object_sha256": "866c08b9fe2a90659d2b4c80090b062350657672bd5b26cae8e035c93a5fd615",
+  "seconds": 2.079524,
+  "source_sha256": "56e85207f621527743724eb64067f7a0d5555769570996d22cafd4589cd8efe7",
+  "started_utc": "2026-12-02T19:28:25.947364+00:00"
+}

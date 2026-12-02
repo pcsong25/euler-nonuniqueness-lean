@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b21f7b454314b594a1181e47bf0ae6fa90617840f66b423d205a838bebb5c811",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/NonselfMaterialJacobianBound.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/NonselfMaterialJacobianBound.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.NonselfMaterialJacobianBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfMaterialJacobianBound",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ba4ded8749db5eb25384df667fc6fdf1493a1a92826fbe54c9199c823d3432dd"
+  },
+  "object_sha256": "ba4ded8749db5eb25384df667fc6fdf1493a1a92826fbe54c9199c823d3432dd",
+  "seconds": 2.489428,
+  "source_sha256": "5febfb228f483947b23220689511d326dca16e5a5aff67d68cda96c285ac0d28",
+  "started_utc": "2026-12-02T19:55:00.554828+00:00"
+}

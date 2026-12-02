@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0803cc057f22571b33aba692d6fb5e8b183a564007ae6d6c55ce99d496996de4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalFirstArcAngles.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalFirstArcAngles.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalFirstArcAngles.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFirstArcAngles",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8d7a52702afb43da474016b94b3d9853f29a3f313e8dd4da2bb70857ac0c0258"
+  },
+  "object_sha256": "8d7a52702afb43da474016b94b3d9853f29a3f313e8dd4da2bb70857ac0c0258",
+  "seconds": 3.019095,
+  "source_sha256": "8941e1e7df27364e6181e64e931d228cae0f8feb632df788ad0eb1918c62266b",
+  "started_utc": "2026-12-02T21:28:19.595642+00:00"
+}

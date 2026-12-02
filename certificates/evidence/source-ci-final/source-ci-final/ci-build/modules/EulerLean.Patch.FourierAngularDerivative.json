@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6a9d9960966f838def8167cacb2e64c06c0e39d296939fb013a8b42817ef1b6a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/FourierAngularDerivative.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/FourierAngularDerivative.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.FourierAngularDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FourierAngularDerivative",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4030d0866b13a8157839099ec5b0ebc02eccfa68a60ebd52d8ff8214870afc15"
+  },
+  "object_sha256": "4030d0866b13a8157839099ec5b0ebc02eccfa68a60ebd52d8ff8214870afc15",
+  "seconds": 2.513152,
+  "source_sha256": "e0011acb63f5dff52a1ffd220077bbe464f7409e52dec0bbe55117b66777b87c",
+  "started_utc": "2026-12-02T19:24:37.196592+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "96370624b3faebfed2d444bddd201e781fb06fa751e67f9d16330767ebdbd800",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/ContinuousIntegratedGronwall.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/ContinuousIntegratedGronwall.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.ContinuousIntegratedGronwall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ContinuousIntegratedGronwall",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "018228adbbacd5e02e1170c31b9f908ee7b4ba0f664d57285b297da26a106d02"
+  },
+  "object_sha256": "018228adbbacd5e02e1170c31b9f908ee7b4ba0f664d57285b297da26a106d02",
+  "seconds": 2.18496,
+  "source_sha256": "9633b87da3eab5e04abe0705c4fa9af1c091f7038b1bb453049cfa17713754d3",
+  "started_utc": "2026-12-02T19:15:17.039694+00:00"
+}

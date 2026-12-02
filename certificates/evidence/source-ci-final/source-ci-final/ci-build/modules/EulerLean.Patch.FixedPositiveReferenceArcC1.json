@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4b7d81447c8d19a1bdccad43fad4557cee89a205aeda6af64107f07a5a4cdd79",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/FixedPositiveReferenceArcC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/FixedPositiveReferenceArcC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.FixedPositiveReferenceArcC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FixedPositiveReferenceArcC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b5bb72741ebb0b6615def2f62aea7228a34ace774841a3ab2a720d04d2da7a40"
+  },
+  "object_sha256": "b5bb72741ebb0b6615def2f62aea7228a34ace774841a3ab2a720d04d2da7a40",
+  "seconds": 5.642521,
+  "source_sha256": "728fb32c1d807c429cf4a5265f40b587ea2ad71b2cbb9a27df62fdfdb0b8a859",
+  "started_utc": "2026-12-02T20:48:06.762905+00:00"
+}

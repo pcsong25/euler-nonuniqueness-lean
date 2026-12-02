@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ab0946f30e714655fed50d9d638ecfdab3b5f5c3675548de65b14fd977abcc93",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalFamilyFinePatchSize.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalFamilyFinePatchSize.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalFamilyFinePatchSize.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFamilyFinePatchSize",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7ab0f4a2f41fa1f67b55973ed10e0f13dc4e9745779e8e095e3f28f90922c54d"
+  },
+  "object_sha256": "7ab0f4a2f41fa1f67b55973ed10e0f13dc4e9745779e8e095e3f28f90922c54d",
+  "seconds": 5.700337,
+  "source_sha256": "661ceca6793cd9062cedeedbd98e185d240635c98fe79b67cccc385ee5ab9a2c",
+  "started_utc": "2026-12-02T21:15:27.639613+00:00"
+}

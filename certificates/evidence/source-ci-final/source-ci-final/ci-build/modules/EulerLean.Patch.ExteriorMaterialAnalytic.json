@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b46eb51482ad57c0fd8ea39a9a7b93192cd061aded9b73a88e51f49682fea19d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ExteriorMaterialAnalytic.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ExteriorMaterialAnalytic.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ExteriorMaterialAnalytic.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ExteriorMaterialAnalytic",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "76e3a07547d132ef87b744387297bb9733e77e2ae6e6548b15da3ae6360c8d7d"
+  },
+  "object_sha256": "76e3a07547d132ef87b744387297bb9733e77e2ae6e6548b15da3ae6360c8d7d",
+  "seconds": 3.077298,
+  "source_sha256": "3756763d831cf72dbddbb29a1ed76ef327c6e64696e3b15ed38fd4819ca9f8b1",
+  "started_utc": "2026-12-02T19:42:35.994580+00:00"
+}

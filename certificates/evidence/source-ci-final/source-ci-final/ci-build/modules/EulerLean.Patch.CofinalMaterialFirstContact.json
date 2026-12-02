@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5feba38bc331cacc4a4134df23eea4c6e88d5337f59e56b2f4b4f3f85befa71c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CofinalMaterialFirstContact.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CofinalMaterialFirstContact.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CofinalMaterialFirstContact.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalMaterialFirstContact",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "47fb878b4726bc40221f8ea1cdf175c84246824f414cd4e84ef1c8608e44707b"
+  },
+  "object_sha256": "47fb878b4726bc40221f8ea1cdf175c84246824f414cd4e84ef1c8608e44707b",
+  "seconds": 39.906177,
+  "source_sha256": "26f316fb96198eddb493d464acb28843db6247597dc3943121b2ce6912789154",
+  "started_utc": "2026-12-02T21:24:12.191934+00:00"
+}

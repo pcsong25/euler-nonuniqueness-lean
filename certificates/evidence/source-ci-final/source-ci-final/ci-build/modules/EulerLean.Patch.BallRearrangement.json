@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7025dd5d6089b17ceedf22703ad835047016770e506699591cb91c3e782bd0a7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BallRearrangement.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BallRearrangement.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BallRearrangement.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BallRearrangement",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "3be6fcf230935f8d83770fd1a3c2f148167eb4c954b451d61eafddc17536abce"
+  },
+  "object_sha256": "3be6fcf230935f8d83770fd1a3c2f148167eb4c954b451d61eafddc17536abce",
+  "seconds": 2.285912,
+  "source_sha256": "ececb7535d5272fb086c37118117ab7feef72ffc635535db1706bd2db176b9db",
+  "started_utc": "2026-12-02T19:22:55.400740+00:00"
+}

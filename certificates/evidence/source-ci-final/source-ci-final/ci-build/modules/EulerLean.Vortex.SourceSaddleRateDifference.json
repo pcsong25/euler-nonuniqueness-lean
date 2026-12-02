@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6d840f3ae2822c64d6e35953809d2e1da2b11a65099364d32d5a3938618e3781",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceSaddleRateDifference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceSaddleRateDifference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceSaddleRateDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceSaddleRateDifference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "81fcf9fd2e8cff58c77cdeafb28592e3daa5aab9d22d3438dcfd7393ed9396fd"
+  },
+  "object_sha256": "81fcf9fd2e8cff58c77cdeafb28592e3daa5aab9d22d3438dcfd7393ed9396fd",
+  "seconds": 3.866248,
+  "source_sha256": "c273eff07044f63294ca7e6d90e1fc8a220519a33af1596953619392ea25b770",
+  "started_utc": "2026-12-02T20:47:18.630296+00:00"
+}

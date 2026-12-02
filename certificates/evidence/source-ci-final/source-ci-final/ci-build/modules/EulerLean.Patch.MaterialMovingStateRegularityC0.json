@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1944951d3f8a1f40ea99a68416b51c5c477d4a8e350b3843cf78bb3579a5390d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MaterialMovingStateRegularityC0.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MaterialMovingStateRegularityC0.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MaterialMovingStateRegularityC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialMovingStateRegularityC0",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "dda45384ee03a86dc95ea9a538ca355216a735ae1e53d255ac7821d8f09ac2f7"
+  },
+  "object_sha256": "dda45384ee03a86dc95ea9a538ca355216a735ae1e53d255ac7821d8f09ac2f7",
+  "seconds": 3.794726,
+  "source_sha256": "cd1e7e00fa6cd40d093b052554b5d3ea2dcd4868c05966677b37aef9f70be0b8",
+  "started_utc": "2026-12-02T20:13:59.209598+00:00"
+}

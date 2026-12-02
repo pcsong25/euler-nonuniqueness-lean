@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9b03e01126462c52336d0e2184133c6a98d3f977c63fd7a150b0afd6484ae68e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BackwardRegularFlow.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BackwardRegularFlow.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BackwardRegularFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BackwardRegularFlow",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "614d653f5ec4befeab1f8f803c79f29b155e893460969a6f62b8306303404655"
+  },
+  "object_sha256": "614d653f5ec4befeab1f8f803c79f29b155e893460969a6f62b8306303404655",
+  "seconds": 2.812637,
+  "source_sha256": "3188d440f90fd531d2fc40fa47459add1bfae203d6ebcb6060aac21e9b6e36a4",
+  "started_utc": "2026-12-02T19:38:03.332186+00:00"
+}

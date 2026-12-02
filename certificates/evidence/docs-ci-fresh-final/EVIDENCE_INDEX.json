@@ -1,0 +1,89 @@
+{
+  "created_utc": "2026-12-02T20:19:46.565770+00:00",
+  "excluded": [],
+  "export_completed": true,
+  "exporter_sha256": "d82a61649cd7edfe6622a7418235295fa23e22b7acb139f024ba4c87f3b7717a",
+  "files": [
+    {
+      "bytes_changed": true,
+      "exported_bytes": 423,
+      "exported_sha256": "81a2a40cf0b990670c9c8cb20ce918763d24286767522a808ff79c6d66846a06",
+      "original_bytes": 126,
+      "original_sha256": "95f355ef53130ebde67b6c12c8de7f3122a6b1381f9ffdd8734c4b6210053604",
+      "path": "docs-ci-fresh-final/ci-docs-artifact-privacy.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 18373,
+      "exported_sha256": "2bb3cb655d192c7e8715069c6acf465b2ccf184297126f354a214fef7d18292d",
+      "original_bytes": 18373,
+      "original_sha256": "2bb3cb655d192c7e8715069c6acf465b2ccf184297126f354a214fef7d18292d",
+      "path": "docs-ci-fresh-final/ci-docs-pdf.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 863,
+      "exported_sha256": "f3a63b8639cd2cabca8b0a9a9222f1daf2d5870d037887ccc76700e71bd59d51",
+      "original_bytes": 566,
+      "original_sha256": "f70076e9a525ca3afd6958d912fe8651155f34c33075d2c3763e4f0c5f84226c",
+      "path": "docs-ci-fresh-final/ci-docs-static.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 10560,
+      "exported_sha256": "94b6c49b357c24093ed0fe38cc714970717262742d0db95f7072155561d15077",
+      "original_bytes": 10560,
+      "original_sha256": "94b6c49b357c24093ed0fe38cc714970717262742d0db95f7072155561d15077",
+      "path": "docs-ci-fresh-final/ci-docs-tests.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 2187,
+      "exported_sha256": "9d1bef818bbb2fc7a103f1deeebad3959bc2191bb4fd0b802a6aadbc466f0b59",
+      "original_bytes": 2187,
+      "original_sha256": "9d1bef818bbb2fc7a103f1deeebad3959bc2191bb4fd0b802a6aadbc466f0b59",
+      "path": "docs-ci-fresh-final/ci-docs-web.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 35436,
+      "exported_sha256": "489c5bb5b062f380224cb5399ec6073a86a138e3211d4b3fbcc3fac88f10f775",
+      "original_bytes": 35139,
+      "original_sha256": "9979db1841046aa8621cf09e76da2b534885bf1fcfdcd91ee5f587831ca985eb",
+      "path": "docs-ci-fresh-final/euler-docs-ci-46960081137-review.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 15027,
+      "exported_sha256": "94854657933fd4800b120d72428ec0231f0d56cf9414b4b3066ebc2c4e851988",
+      "original_bytes": 15027,
+      "original_sha256": "94854657933fd4800b120d72428ec0231f0d56cf9414b4b3066ebc2c4e851988",
+      "path": "docs-ci-fresh-final/euler-docs-ci-46960081137-review.py.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    }
+  ],
+  "hash_reference": "Each original_sha256 hashes the unmodified source bytes; each exported_sha256 hashes the actual published bytes",
+  "operation": "sanitized_evidence_export",
+  "redaction_tokens": [
+    "$PATH_1",
+    "$SOURCE_docs-ci-fresh-final"
+  ],
+  "schema_version": 1,
+  "scope": "Artifact redaction/provenance only; embedded verification statuses are copied unchanged",
+  "sources": [
+    "docs-ci-fresh-final"
+  ]
+}

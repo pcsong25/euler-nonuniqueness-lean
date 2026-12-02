@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "910ed2bd96e70d23b3beb74147c9a7ce6ed84896aa2ac521b9ce283f1681f5d3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyOutgoingPairTensorMomentC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyOutgoingPairTensorMomentC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyOutgoingPairTensorMomentC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyOutgoingPairTensorMomentC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9172eb4bafc303ee950ea8deecf18ad29ec0459d8fdc005b915fc602303cd37f"
+  },
+  "object_sha256": "9172eb4bafc303ee950ea8deecf18ad29ec0459d8fdc005b915fc602303cd37f",
+  "seconds": 4.229472,
+  "source_sha256": "f62d8e4949f4b1cc558005adf9921b1439a844d7406fa1a75876cf40ab1f2c88",
+  "started_utc": "2026-12-02T20:51:45.421328+00:00"
+}

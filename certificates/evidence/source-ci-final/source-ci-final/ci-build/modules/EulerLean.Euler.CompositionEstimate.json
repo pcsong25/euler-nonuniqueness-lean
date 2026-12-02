@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "af44ba112e0404888d9871b0aee88fc8c9f26463b84097d80fc697cb95185500",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CompositionEstimate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CompositionEstimate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CompositionEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CompositionEstimate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "84eb2359762bdbae6e15776ab5ea2191958fbc7d1ede89c34d57cf9b6a4b1890"
+  },
+  "object_sha256": "84eb2359762bdbae6e15776ab5ea2191958fbc7d1ede89c34d57cf9b6a4b1890",
+  "seconds": 2.414515,
+  "source_sha256": "e25d890c2e907556ccef97d83f84ddc05e445a819c2ff583ba3945df7e966b88",
+  "started_utc": "2026-12-02T19:11:09.052329+00:00"
+}

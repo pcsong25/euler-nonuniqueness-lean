@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fdb5c54a1471d0ce3bbb074bdef2829705f5046e08d8a82950d8f89e977d693e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerAboveBaseDifferenceBounds.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerAboveBaseDifferenceBounds.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerAboveBaseDifferenceBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAboveBaseDifferenceBounds",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "626eb5f9587370dd023f92f1a0983deb87d4bbc1d1f7a5fc24542f6529b8f187"
+  },
+  "object_sha256": "626eb5f9587370dd023f92f1a0983deb87d4bbc1d1f7a5fc24542f6529b8f187",
+  "seconds": 2.550469,
+  "source_sha256": "b8b95c69428c3a381a01415d5cb54474bd388aa683cd0473094d1a2d3405624d",
+  "started_utc": "2026-12-02T20:17:42.921802+00:00"
+}

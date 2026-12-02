@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "333b27aa4efa70e46682cf7c3ef875c75a6bc0e3a5c308c17e364b8626e448d8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialMomentDifference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialMomentDifference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialMomentDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialMomentDifference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a829e742e15bf12df1d523d595064340c11b10b02b5a0f98d488d3f7ca08b5cb"
+  },
+  "object_sha256": "a829e742e15bf12df1d523d595064340c11b10b02b5a0f98d488d3f7ca08b5cb",
+  "seconds": 2.864384,
+  "source_sha256": "44d90b847527680b5e31855be10bc290e8caf0454a832707e2c9e3bd5d872a9d",
+  "started_utc": "2026-12-02T20:03:54.201556+00:00"
+}

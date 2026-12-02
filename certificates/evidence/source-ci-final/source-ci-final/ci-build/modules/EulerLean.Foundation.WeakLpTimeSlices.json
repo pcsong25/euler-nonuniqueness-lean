@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b0015e30c0aa4859312b1bf194004e621f7f287bb6fe8e6be3ff6581d83aa70d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/WeakLpTimeSlices.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/WeakLpTimeSlices.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.WeakLpTimeSlices.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.WeakLpTimeSlices",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7c0753fe892b3b9cbc797f2075fc9783d5d05f986493fbb9308d3029d0bae833"
+  },
+  "object_sha256": "7c0753fe892b3b9cbc797f2075fc9783d5d05f986493fbb9308d3029d0bae833",
+  "seconds": 2.858536,
+  "source_sha256": "ba8fe8265ba51897ba74ceb9b88920ca7760c759fd0ec941bae6374ca3a20ca0",
+  "started_utc": "2026-12-02T19:16:05.654812+00:00"
+}

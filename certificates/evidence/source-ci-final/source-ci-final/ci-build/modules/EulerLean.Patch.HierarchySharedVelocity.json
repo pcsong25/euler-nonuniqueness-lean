@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bc83a0ebd150518887e4d270ed19bbf6ce7a08a9d9b2fc423e387efd44baab1a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchySharedVelocity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchySharedVelocity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchySharedVelocity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySharedVelocity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d39ccf77c5cbcb52d0d02f6376379f9dc48a28266cf60c4513fe6419b70dd3c3"
+  },
+  "object_sha256": "d39ccf77c5cbcb52d0d02f6376379f9dc48a28266cf60c4513fe6419b70dd3c3",
+  "seconds": 2.210591,
+  "source_sha256": "b27b2bebc65f0403740aff89f1f7a492bd15c349a83c73aa79f3a31db99ba3ea",
+  "started_utc": "2026-12-02T19:43:33.590780+00:00"
+}

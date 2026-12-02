@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "337c522ef4d0bcae696b2585bf573a667a6e2ff11caa3cee852f47320815a52d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialExteriorCentering.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialExteriorCentering.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialExteriorCentering.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialExteriorCentering",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "3f295b9838e30535ad60ba9ecae1a0b101dce6641b7db6ec91c6edca00b555d1"
+  },
+  "object_sha256": "3f295b9838e30535ad60ba9ecae1a0b101dce6641b7db6ec91c6edca00b555d1",
+  "seconds": 2.796623,
+  "source_sha256": "d7af560019c5af063648284623abd09d42ff38bf36f321b325c2592f8e14ca7d",
+  "started_utc": "2026-12-02T20:05:44.049951+00:00"
+}

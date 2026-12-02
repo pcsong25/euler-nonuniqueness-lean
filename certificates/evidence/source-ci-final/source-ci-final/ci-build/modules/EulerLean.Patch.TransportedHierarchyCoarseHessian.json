@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "595e5564b71547bef6e0070c1cd3c725f32f0e0aea3739c2dda33c8a321d7d82",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/TransportedHierarchyCoarseHessian.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/TransportedHierarchyCoarseHessian.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.TransportedHierarchyCoarseHessian.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TransportedHierarchyCoarseHessian",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "700719efeb5c29cfa598b658fee4c6f66f5cf66b4ffaae244cfa6bdabb9ecf88"
+  },
+  "object_sha256": "700719efeb5c29cfa598b658fee4c6f66f5cf66b4ffaae244cfa6bdabb9ecf88",
+  "seconds": 2.476719,
+  "source_sha256": "ffbaf6c25e0db7ca1bc64cc2da84f74b0d9f3bf8a547fc765622236cb0a566f4",
+  "started_utc": "2026-12-02T19:54:25.642780+00:00"
+}

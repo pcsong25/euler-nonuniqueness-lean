@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c6bcad50117b383c6aa7ba6fd8d2a2147a7d9e87f6cb4c921ed2a3dfb0f8b3a4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SpatialDensityMoments.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SpatialDensityMoments.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SpatialDensityMoments.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SpatialDensityMoments",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "1c10e7fd9bc7ecb7846204d39865c5f1288da38a682b30a3175d2212caa05ee1"
+  },
+  "object_sha256": "1c10e7fd9bc7ecb7846204d39865c5f1288da38a682b30a3175d2212caa05ee1",
+  "seconds": 2.464845,
+  "source_sha256": "22f4ee1f8a8d2a2eb951186d60fac53b0d398aefa2c9e1f921bccfe522d5dc35",
+  "started_utc": "2026-12-02T19:49:15.898231+00:00"
+}

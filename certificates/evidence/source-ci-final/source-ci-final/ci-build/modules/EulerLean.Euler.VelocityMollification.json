@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6a60febf5c9ca10232ccc8e557128a70b7e65b7b31ee8202ee7aa5a73833a5f2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/VelocityMollification.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/VelocityMollification.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.VelocityMollification.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.VelocityMollification",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "aba1342e5aeba7d8086d27f5a328925753ec711c8e4b44264eed65fa96ce5ff4"
+  },
+  "object_sha256": "aba1342e5aeba7d8086d27f5a328925753ec711c8e4b44264eed65fa96ce5ff4",
+  "seconds": 5.012809,
+  "source_sha256": "a020b7566cc6bce6da313e7272f5b0bec79b78d992c3dcee8ef32531c2368965",
+  "started_utc": "2026-12-02T19:18:58.480701+00:00"
+}

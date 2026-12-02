@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "85704069458386460ab01b5be65a8b14f74a59557fbbeca07dea8f48258e4693",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PositiveAdaptedMoment.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PositiveAdaptedMoment.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PositiveAdaptedMoment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PositiveAdaptedMoment",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "85dd5d09a6bd338a8ecab95dac1a6c9965221ff609ba28c5bacc04989d6c6e66"
+  },
+  "object_sha256": "85dd5d09a6bd338a8ecab95dac1a6c9965221ff609ba28c5bacc04989d6c6e66",
+  "seconds": 2.205605,
+  "source_sha256": "65859148f688ecc8b6f30f0852ca0c099885ce30694210bfb16c35aac08629c8",
+  "started_utc": "2026-12-02T19:47:37.784911+00:00"
+}

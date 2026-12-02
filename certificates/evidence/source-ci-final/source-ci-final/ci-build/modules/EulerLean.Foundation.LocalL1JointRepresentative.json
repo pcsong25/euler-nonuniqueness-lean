@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7d40cbd56f9d9f3833e8bc759d7a6b742904fcbf6d3e1f3dbe91b72eac3dbb99",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/LocalL1JointRepresentative.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/LocalL1JointRepresentative.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.LocalL1JointRepresentative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.LocalL1JointRepresentative",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b85714f94a4b4d716f3943b4daccf42eb5d76ceab3160d242bd36aa0ad4a77e4"
+  },
+  "object_sha256": "b85714f94a4b4d716f3943b4daccf42eb5d76ceab3160d242bd36aa0ad4a77e4",
+  "seconds": 2.50759,
+  "source_sha256": "d8aac4a56e332b7e5381d857dfd40e5d2083b96915964cfae962772dd04a417e",
+  "started_utc": "2026-12-02T19:17:43.590819+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d5fce5a03733e87511c148494b1a75b38e060add5c93d91ec76a9e7aaf978be7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/NeutralPairMeanDefect.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/NeutralPairMeanDefect.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.NeutralPairMeanDefect.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralPairMeanDefect",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d2c910bd7a8c2ebd56ce569d16b808ba7fa4d75fc7672143d5c5a9d3f045680c"
+  },
+  "object_sha256": "d2c910bd7a8c2ebd56ce569d16b808ba7fa4d75fc7672143d5c5a9d3f045680c",
+  "seconds": 3.277368,
+  "source_sha256": "003c2db91c94128cdfc34148af4fc6fc5b207bcf941bd4935b688fc17bdb5af5",
+  "started_utc": "2026-12-02T19:57:15.605935+00:00"
+}

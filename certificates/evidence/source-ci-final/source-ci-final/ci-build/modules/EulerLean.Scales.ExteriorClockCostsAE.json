@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "74f845c91d12e89eabae19310f0ac307e8c657a47a91921c55fa0aaa3b56b43b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/ExteriorClockCostsAE.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/ExteriorClockCostsAE.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.ExteriorClockCostsAE.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.ExteriorClockCostsAE",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ab6a3f3a4e81ee1b0bca87ffc569b870e05ccb73982cf6bcf9eb330138eda87d"
+  },
+  "object_sha256": "ab6a3f3a4e81ee1b0bca87ffc569b870e05ccb73982cf6bcf9eb330138eda87d",
+  "seconds": 2.347672,
+  "source_sha256": "a3e4649af1e6974f919e5c951fec8204702deca1dfba86b44b5f23f958ab84bd",
+  "started_utc": "2026-12-02T19:28:08.220030+00:00"
+}

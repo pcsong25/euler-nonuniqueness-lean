@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7d9d687b39dca89a314bb90e287b5b3624b462da8b42bc46cb0cbed714822ae8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/TwoCenterProbabilityKernelJetDifference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/TwoCenterProbabilityKernelJetDifference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.TwoCenterProbabilityKernelJetDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TwoCenterProbabilityKernelJetDifference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "961540ce7711dd256324dd123c3a0554a6ba3e16bdcbe6ae11b0de84ff3982c8"
+  },
+  "object_sha256": "961540ce7711dd256324dd123c3a0554a6ba3e16bdcbe6ae11b0de84ff3982c8",
+  "seconds": 6.94945,
+  "source_sha256": "18409f3189804dc9e1a2feaccef387f615abf1f2b95e7b07a5bb37c127adf201",
+  "started_utc": "2026-12-02T20:24:26.736349+00:00"
+}

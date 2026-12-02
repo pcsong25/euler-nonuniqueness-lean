@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ce2aedcbe8cb5058566dc5bf0e0d8d476e9d31bd68a7433731f0ace1c78a8c6a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CentroidDynamics.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CentroidDynamics.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CentroidDynamics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CentroidDynamics",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6bf9bf49f3f6aaabd412bae9bb5edd6210e784609317de16030374a4fdf3fea2"
+  },
+  "object_sha256": "6bf9bf49f3f6aaabd412bae9bb5edd6210e784609317de16030374a4fdf3fea2",
+  "seconds": 2.686853,
+  "source_sha256": "088f20572360a2667f91c0052a3a685e86e2f2a2652e0187cc7c7bf054c28150",
+  "started_utc": "2026-12-02T19:46:31.361640+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ce8ec4fa8cdcde65119f2a0b41853183b8cc6cfab51801d44cbd8d8aa1bd14f1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ShortTimeTransportCarrier.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ShortTimeTransportCarrier.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ShortTimeTransportCarrier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ShortTimeTransportCarrier",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "af419d3ce8f9940e66f745039eb41aaa758bd6fe7849d9e350944f95f0b09121"
+  },
+  "object_sha256": "af419d3ce8f9940e66f745039eb41aaa758bd6fe7849d9e350944f95f0b09121",
+  "seconds": 2.436422,
+  "source_sha256": "48fdf6745af02e953ef9e1309c2ad72d00822dc568ab66360c9c12b9607edd40",
+  "started_utc": "2026-12-02T19:48:00.753878+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "77796e42afca268ee13cbb958b48770a1f5c128ae3a17060a8fe1febe0a5ef88",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ActualMeasuredDonorHistory.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ActualMeasuredDonorHistory.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ActualMeasuredDonorHistory.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualMeasuredDonorHistory",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "56243141475cc4d25d31da3cb3bd0748e45529d5e3ddfa3b01697c7044e9c06f"
+  },
+  "object_sha256": "56243141475cc4d25d31da3cb3bd0748e45529d5e3ddfa3b01697c7044e9c06f",
+  "seconds": 3.103504,
+  "source_sha256": "881648ef002c2fb63023245280f1f3b638e2257e778bbb6385180edc6e452a74",
+  "started_utc": "2026-12-02T21:25:47.391617+00:00"
+}

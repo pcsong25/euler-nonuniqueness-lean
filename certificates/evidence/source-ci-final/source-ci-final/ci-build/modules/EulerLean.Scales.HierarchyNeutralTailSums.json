@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "51ef637a8d685b012ff280e23ec14e80b41a2e27eed6c8b18d55110516904e5f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/HierarchyNeutralTailSums.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/HierarchyNeutralTailSums.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.HierarchyNeutralTailSums.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.HierarchyNeutralTailSums",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "cb41cb81eef0b77247d4e23ae4a7a5ba235076c04d76bf0bdac77cb43d6755e9"
+  },
+  "object_sha256": "cb41cb81eef0b77247d4e23ae4a7a5ba235076c04d76bf0bdac77cb43d6755e9",
+  "seconds": 2.437255,
+  "source_sha256": "c919addbfe114e13beef84d146c9d4cfa68bf5596b95b4bafdb0b168831acb4d",
+  "started_utc": "2026-12-02T19:28:12.509161+00:00"
+}

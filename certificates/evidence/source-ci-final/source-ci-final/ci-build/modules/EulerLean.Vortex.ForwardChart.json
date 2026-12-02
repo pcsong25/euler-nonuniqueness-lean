@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5656a15d111078e6919033e57651e31f692572d8eb4e0c117fcb0c53d9cdb97e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/ForwardChart.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/ForwardChart.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.ForwardChart.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ForwardChart",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "15c144408a595cf39cb43f8e769b02c1c70277a164be8ca8912f6d438423990a"
+  },
+  "object_sha256": "15c144408a595cf39cb43f8e769b02c1c70277a164be8ca8912f6d438423990a",
+  "seconds": 6.425579,
+  "source_sha256": "a0eb11a69fa8f4990f73a3f9ab8c1db60bba977b99964184a92a7e8a657ef7ed",
+  "started_utc": "2026-12-02T20:25:18.187570+00:00"
+}

@@ -1,0 +1,131 @@
+"""Independent static-only release review; no Lean compilation or network use."""
+import argparse
+from datetime import datetime, timezone
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import subprocess
+
+
+def digest(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def git(root, *arguments):
+    return subprocess.check_output(['git', *arguments], cwd=root, stderr=subprocess.PIPE)
+
+
+def run(project, original, curated_certificates):
+    baseline = '90ff2ec4334788c18f7ee5185a701a06c328d0f4'
+    spec = importlib.util.spec_from_file_location('check_release', project / 'scripts/check_release.py')
+    checker = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(checker)
+    static = checker.validate_release(project)
+    assert static['status'] == 'PASS'
+    git(project, 'diff', '--exit-code', baseline, '--', 'EulerLean', 'EulerLean.lean',
+        'Scratch', 'lean-toolchain', 'lakefile.toml', 'lake-manifest.json')
+    assert git(original, 'status', '--porcelain', '--untracked-files=no').strip() == b''
+    manifest = json.loads((project / 'certificates/SOURCE_MANIFEST.json').read_text())
+    process = subprocess.Popen(['git', 'cat-file', '--batch'], cwd=original,
+                               stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+    redactions = []
+    for row in manifest['files']:
+        reference = manifest['original_certified_revision'] + ':' + row.get('original_path', row['path'])
+        process.stdin.write((reference + '\n').encode())
+        process.stdin.flush()
+        header = process.stdout.readline().split()
+        assert len(header) == 3 and header[1] == b'blob', row['path']
+        raw = process.stdout.read(int(header[2]))
+        process.stdout.read(1)
+        assert hashlib.sha256(raw).hexdigest() == row['original_sha256'], row['path']
+        assert digest(project / row['path']) == row['export_sha256'], row['path']
+        if raw != (project / row['path']).read_bytes():
+            redactions.append(row['path'])
+    process.stdin.close()
+    assert process.wait() == 0
+    assert set(redactions) == {'EulerLean/Euler/OsgoodCauchy.lean',
+                               'EulerLean/Euler/OsgoodStability.lean',
+                               'EulerLean/Foundation/WeakTimeFTC.lean'}
+    files = git(project, 'ls-files', 'scripts', 'tests', '.github/workflows/source-proof.yml',
+                'lean-toolchain', 'lakefile.toml', 'lake-manifest.json').decode().splitlines()
+    checked_inputs = 0
+    for name in files:
+        if not (project / name).is_file():
+            continue
+        assert (project / name).read_bytes() == git(project, 'show', baseline + ':' + name), name
+        checked_inputs += 1
+    for name in ['KERNEL_CERTIFICATE.json', 'MACBOOK_NAMED_KERNEL_CERTIFICATE.json']:
+        certificate = json.loads((project / 'certificates' / name).read_text())
+        for tool, expected in certificate['audit_tool_sha256'].items():
+            assert digest(project / 'scripts' / tool) == expected, tool
+    gate = json.loads(subprocess.check_output([
+        'python3', str(project / 'scripts/check_blueprint.py'), '--require-complete'], cwd=project))
+    assert gate['not_approved'] == 0 and len(gate['statement_approved']) == 36
+    assert len(gate['proof_marked']) == 34
+    assert gate['kernel_proof_coverage']['status'] == 'PASS'
+    assert gate['kernel_proof_coverage']['kernel_replay_mode'] == 'fresh'
+    assert gate['kernel_proof_coverage']['imported_bodies_independently_replayed'] is True
+    markdown = [p for p in project.rglob('*.md') if not any(
+        component in {'.git', '.lake', '.venv', 'web', 'print', '__pycache__'}
+        for component in p.relative_to(project).parts)]
+    links = checker.check_markdown_links(project, markdown)
+    assert all(not checker.PERSONAL_PATH.search(p.read_text()) for p in markdown)
+    privacy_files = checker.check_artifacts(curated_certificates)
+    indices = list((project / 'certificates/evidence').rglob('EVIDENCE_INDEX.json'))
+    fingerprints = 0
+    for index_path in indices:
+        index = json.loads(index_path.read_text())
+        for row in index['files']:
+            assert digest(index_path.parent / row['path']) == row['exported_sha256'], row['path']
+            fingerprints += 1
+    assets = json.loads((project / 'blueprint/third_party/ASSET_MANIFEST.json').read_text())
+    for row in assets['assets']:
+        assert digest(project / 'blueprint/web' / row['path']) == row['sha256'], row['path']
+        assert all((project / name).is_file() or (project / 'blueprint/third_party' / name).is_file()
+                   for name in row.get('license_files', []))
+    licenses = json.loads((project / 'blueprint/third_party/LICENSE_FILE_PROVENANCE.json').read_text())
+    for row in licenses['license_files']:
+        path = project / row['path']
+        if not path.is_file():
+            path = project / 'blueprint/third_party' / row['path']
+        assert digest(path) == row['sha256'], row['path']
+    for row in assets['source_artifacts']:
+        source = project / 'blueprint/third_party' / row['local_path']
+        assert digest(source) == row['sha256']
+        assert source.read_bytes() == (project / 'blueprint/web/third_party' / row['local_path']).read_bytes()
+    return {
+        'status': 'PASS', 'checked_utc': datetime.now(timezone.utc).isoformat(),
+        'scope': 'Independent static/source/evidence review; no Lean rerun or new human proof-body review',
+        'source_ci_input': baseline, 'frozen_source': manifest['original_certified_revision'],
+        'frozen_original_and_export_fingerprints_verified': len(manifest['files']),
+        'comment_redaction_paths': redactions, 'mathematical_source_config_delta_from_ci': False,
+        'original_parent_tracked_unchanged': True, 'current_ci_tool_test_workflow_config_files_matched': checked_inputs,
+        'check_release_sha256': digest(project / 'scripts/check_release.py'),
+        'blueprint_check_declarations_sha256': digest(project / 'blueprint/CheckDeclarations.lean'),
+        'current_primary_kernel_mode': 'fresh', 'imported_bodies_independently_replayed': True,
+        'statement_marks': 36, 'proof_marks': 34, 'local_markdown_files': len(markdown), 'local_links': links,
+        'curated_certificate_privacy_files': privacy_files,
+        'ignored_raw_local_evidence': 'Excluded from distribution review; not claimed sanitized',
+        'published_evidence_exports': len(indices), 'exported_artifact_fingerprints': fingerprints,
+        'runtime_assets': len(assets['assets']), 'runtime_license_fingerprints': len(licenses['license_files']),
+        'corresponding_source_archives_and_web_copies': len(assets['source_artifacts']),
+        'citation_metadata': 'Safe YAML parsing and required citation fields independently checked in preceding review',
+        'recommendation': 'No essential static/source/evidence gap before private v1.0.0-rc1 after final result/status/evidence checkpoint commit',
+    }
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--project', type=Path, required=True)
+    parser.add_argument('--original', type=Path, required=True)
+    parser.add_argument('--curated-certificates', type=Path, required=True)
+    parser.add_argument('--receipt', type=Path, required=True)
+    args = parser.parse_args()
+    result = run(args.project.resolve(), args.original.resolve(), args.curated_certificates.resolve())
+    result['helper_sha256'] = digest(__file__)
+    args.receipt.write_text(json.dumps(result, indent=2, sort_keys=True) + '\n')
+    checksum = args.receipt.parent / 'SHA256SUMS'
+    checksum.write_text(digest(__file__) + '  review.py\n' + digest(args.receipt) + '  ' + args.receipt.name + '\n')
+    print(json.dumps({'status': result['status'], 'receipt': str(args.receipt),
+                      'receipt_sha256': digest(args.receipt), 'helper_sha256': result['helper_sha256']}))

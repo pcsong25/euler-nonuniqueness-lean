@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ae956ae0c1b7c517ebddd058f35efe4fcf544686f56bc99ea6e827b7ba41164c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapFirstStopHorizon.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapFirstStopHorizon.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapFirstStopHorizon.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapFirstStopHorizon",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b3daf234206375a7054ff62aa1d01f171e5a2fddd7b0c8c6610be83bc87759ea"
+  },
+  "object_sha256": "b3daf234206375a7054ff62aa1d01f171e5a2fddd7b0c8c6610be83bc87759ea",
+  "seconds": 2.940082,
+  "source_sha256": "03aff2eeb7d2b0e8e821d21167fda0361e5a9114a70994b978d35c71fdb16b6a",
+  "started_utc": "2026-12-02T21:33:58.197670+00:00"
+}

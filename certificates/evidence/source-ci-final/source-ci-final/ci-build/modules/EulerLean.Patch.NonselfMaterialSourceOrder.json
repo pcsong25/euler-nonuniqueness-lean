@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "707b0d6cc1d79e40e494e8149da2c93c71fd1dd3e5176d27c2b10b58718a58ff",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/NonselfMaterialSourceOrder.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/NonselfMaterialSourceOrder.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.NonselfMaterialSourceOrder.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfMaterialSourceOrder",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "fec255f3193c7aed59da2c9d229ddc38adb4b9e9c451c5a12e2ed9aaa3beac9e"
+  },
+  "object_sha256": "fec255f3193c7aed59da2c9d229ddc38adb4b9e9c451c5a12e2ed9aaa3beac9e",
+  "seconds": 2.502471,
+  "source_sha256": "4e01a6fe25d578c515bf4c3e2a808487fb94dc879161a30d0fa6a008188e5e6c",
+  "started_utc": "2026-12-02T19:55:03.045814+00:00"
+}

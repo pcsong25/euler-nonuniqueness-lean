@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0efc688c69a20326db5c48b541645e230245e94f7c0fa9cc755c77367848ca1e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/PrescribedExteriorCurl.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/PrescribedExteriorCurl.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.PrescribedExteriorCurl.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PrescribedExteriorCurl",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "acc61583de1fc3207e70f2f6b979fbdd754043864f8fcea54e17c4d7080a7353"
+  },
+  "object_sha256": "acc61583de1fc3207e70f2f6b979fbdd754043864f8fcea54e17c4d7080a7353",
+  "seconds": 3.068033,
+  "source_sha256": "0ad54ef50651d82766bbf4dd7bd451b1f81d7ca8c6cd7e5d09abd06aab67674a",
+  "started_utc": "2026-12-02T19:31:22.052259+00:00"
+}

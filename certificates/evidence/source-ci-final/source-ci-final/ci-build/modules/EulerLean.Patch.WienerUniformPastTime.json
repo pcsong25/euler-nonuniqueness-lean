@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1f4c799bd8d8ea37c6e919f56ec394fd9eda3e9aab8b50b376fac6f3003bbb6d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerUniformPastTime.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerUniformPastTime.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerUniformPastTime.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerUniformPastTime",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "97807d7e351acdd3a7709a2b672fc7807e69f87b1273c3927fde60840148a63b"
+  },
+  "object_sha256": "97807d7e351acdd3a7709a2b672fc7807e69f87b1273c3927fde60840148a63b",
+  "seconds": 2.56413,
+  "source_sha256": "c07604d35d8eba24f5e04c3108359b94db30ec6ff597d77a9e092c5d7272478a",
+  "started_utc": "2026-12-02T20:19:18.348253+00:00"
+}

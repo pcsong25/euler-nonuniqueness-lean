@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "33ea9d0003f0c796cb1643f97a36ec2d0a10f8b94f4ddcc9d5a73ce71dc7c711",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CompactnessAETransfer.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CompactnessAETransfer.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CompactnessAETransfer.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CompactnessAETransfer",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9a4bffc947008ee7ebe36a1ced41765c3eed520e86b3b51bbe15f314bc9fbf6a"
+  },
+  "object_sha256": "9a4bffc947008ee7ebe36a1ced41765c3eed520e86b3b51bbe15f314bc9fbf6a",
+  "seconds": 2.181866,
+  "source_sha256": "83271a623fa05cdd73ab0ac3110a706455d2fb1f8ab7b2f134b89e2dc525d5e2",
+  "started_utc": "2026-12-02T19:11:04.723025+00:00"
+}

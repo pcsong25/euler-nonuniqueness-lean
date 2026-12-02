@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "994da2ba5022becea392c0efc1d66b30012d8b1a8c4dad17f0dd76a82f49e1ad",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CorrectedEnergyStatic.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CorrectedEnergyStatic.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CorrectedEnergyStatic.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CorrectedEnergyStatic",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "922975f365ddf63718e57f797a7251eb3d77c672a76056aaa67897d01bcc5678"
+  },
+  "object_sha256": "922975f365ddf63718e57f797a7251eb3d77c672a76056aaa67897d01bcc5678",
+  "seconds": 2.77323,
+  "source_sha256": "75a6d75bb8f212da23973edde72dc4e3a9afa6e766c179c7caf99082a22a6616",
+  "started_utc": "2026-12-02T19:46:34.050730+00:00"
+}

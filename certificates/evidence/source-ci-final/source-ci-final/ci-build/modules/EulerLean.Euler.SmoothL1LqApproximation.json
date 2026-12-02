@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "56416fe4ae18df41cc7e08f5b6e17d5f0110e80841a99f356675d12ea98b1f97",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/SmoothL1LqApproximation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/SmoothL1LqApproximation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.SmoothL1LqApproximation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothL1LqApproximation",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2dc9ffb90c585441cef350f697fc7c35c2ef222c5c1d0d1f2ac1029b9122a4d5"
+  },
+  "object_sha256": "2dc9ffb90c585441cef350f697fc7c35c2ef222c5c1d0d1f2ac1029b9122a4d5",
+  "seconds": 2.652079,
+  "source_sha256": "71959f190a5b3e6c14c3b5b7ad50235cae4b3426372949cc39e1997a8e47c7d6",
+  "started_utc": "2026-12-02T19:35:11.050815+00:00"
+}

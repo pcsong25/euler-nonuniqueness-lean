@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6311e443e0a7e3de3c92b8b9137036054fc1f59842eec9f0bea91eff8c8b39fd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/EndpointFiniteMaterialJets.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/EndpointFiniteMaterialJets.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.EndpointFiniteMaterialJets.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.EndpointFiniteMaterialJets",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8d09efbe26c549e394fe449961ac9224461745269290ef421cb4cd94821f251c"
+  },
+  "object_sha256": "8d09efbe26c549e394fe449961ac9224461745269290ef421cb4cd94821f251c",
+  "seconds": 3.721881,
+  "source_sha256": "7150eb284233038bfd77f9406aa84c5cb86adcfa133a3c7bc08c5f08b06811ff",
+  "started_utc": "2026-12-02T19:55:27.159677+00:00"
+}

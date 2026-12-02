@@ -1,0 +1,153 @@
+import EulerLean
+set_option pp.universes true
+set_option pp.explicit true
+#check @EulerLean.Euler.definition11_iff_distribution_momentum
+set_option pp.universes false in
+#print axioms EulerLean.Euler.definition11_iff_distribution_momentum
+#check @EulerLean.Euler.theorem12
+set_option pp.universes false in
+#print axioms EulerLean.Euler.theorem12
+#check @EulerLean.Vortex.proposition_2_1
+set_option pp.universes false in
+#print axioms EulerLean.Vortex.proposition_2_1
+#check @EulerLean.Vortex.proposition_2_2
+set_option pp.universes false in
+#print axioms EulerLean.Vortex.proposition_2_2
+#check @EulerLean.Vortex.lemma_2_3
+set_option pp.universes false in
+#print axioms EulerLean.Vortex.lemma_2_3
+#check @EulerLean.Vortex.proposition_2_4
+set_option pp.universes false in
+#print axioms EulerLean.Vortex.proposition_2_4
+#check @EulerLean.Scales.lemma_3_1
+set_option pp.universes false in
+#print axioms EulerLean.Scales.lemma_3_1
+#check @EulerLean.Patch.lemma_3_2
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_3_2
+#check @EulerLean.Patch.lemma_3_3
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_3_3
+#check @EulerLean.Patch.lemma_3_3_of_finite_budget
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_3_3_of_finite_budget
+#check @EulerLean.Patch.lemma_3_4
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_3_4
+#check @EulerLean.Patch.Definition41.Regime
+set_option pp.universes false in
+#print axioms EulerLean.Patch.Definition41.Regime
+#check @EulerLean.Patch.BootstrapFinitePair.original
+set_option pp.universes false in
+#print axioms EulerLean.Patch.BootstrapFinitePair.original
+#check @EulerLean.Patch.Lemma42Definition41.eventually_all_cutoffs
+set_option pp.universes false in
+#print axioms EulerLean.Patch.Lemma42Definition41.eventually_all_cutoffs
+#check @EulerLean.Patch.proposition_4_3
+set_option pp.universes false in
+#print axioms EulerLean.Patch.proposition_4_3
+#check @EulerLean.Patch.proposition_4_4
+set_option pp.universes false in
+#print axioms EulerLean.Patch.proposition_4_4
+#check @EulerLean.Patch.Proposition45.eventually_all_cutoffs
+set_option pp.universes false in
+#print axioms EulerLean.Patch.Proposition45.eventually_all_cutoffs
+#check @EulerLean.Patch.proposition_4_6
+set_option pp.universes false in
+#print axioms EulerLean.Patch.proposition_4_6
+#check @EulerLean.Patch.Proposition46.realize
+set_option pp.universes false in
+#print axioms EulerLean.Patch.Proposition46.realize
+#check @EulerLean.Patch.proposition_5_1
+set_option pp.universes false in
+#print axioms EulerLean.Patch.proposition_5_1
+#check @EulerLean.Patch.proposition_5_2_measured
+set_option pp.universes false in
+#print axioms EulerLean.Patch.proposition_5_2_measured
+#check @EulerLean.Patch.lemma_5_3
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_5_3
+#check @EulerLean.Patch.SourceOutgoingPairComparison.exists_constants
+set_option pp.universes false in
+#print axioms EulerLean.Patch.SourceOutgoingPairComparison.exists_constants
+#check @EulerLean.Patch.lemma_5_4
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_5_4
+#check @EulerLean.Patch.proposition_5_5
+set_option pp.universes false in
+#print axioms EulerLean.Patch.proposition_5_5
+#check @EulerLean.Patch.Proposition55.on_paths
+set_option pp.universes false in
+#print axioms EulerLean.Patch.Proposition55.on_paths
+#check @EulerLean.Patch.proposition_5_6
+set_option pp.universes false in
+#print axioms EulerLean.Patch.proposition_5_6
+#check @EulerLean.Patch.lemma_5_7
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_5_7
+#check @EulerLean.Patch.lemma_5_8
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_5_8
+#check @EulerLean.Patch.lemma_5_9
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_5_9
+#check @EulerLean.Patch.lemma_5_10
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_5_10
+#check @EulerLean.Patch.lemma_5_10_at_phase
+set_option pp.universes false in
+#print axioms EulerLean.Patch.lemma_5_10_at_phase
+#check @EulerLean.Patch.BootstrapContinuousScattering.original_family
+set_option pp.universes false in
+#print axioms EulerLean.Patch.BootstrapContinuousScattering.original_family
+#check @EulerLean.Euler.Proposition61.target
+set_option pp.universes false in
+#print axioms EulerLean.Euler.Proposition61.target
+#check @EulerLean.Euler.Lemma62.exists_global
+set_option pp.universes false in
+#print axioms EulerLean.Euler.Lemma62.exists_global
+#check @EulerLean.Euler.SourceVelocityCompactness.exists_limit
+set_option pp.universes false in
+#print axioms EulerLean.Euler.SourceVelocityCompactness.exists_limit
+#check @EulerLean.Euler.lemma_6_4
+set_option pp.universes false in
+#print axioms EulerLean.Euler.lemma_6_4
+#check @EulerLean.Euler.lemma_6_5
+set_option pp.universes false in
+#print axioms EulerLean.Euler.lemma_6_5
+#check @EulerLean.Euler.FiniteDiskEulerContinuity.canonical_tags
+set_option pp.universes false in
+#print axioms EulerLean.Euler.FiniteDiskEulerContinuity.canonical_tags
+#check @EulerLean.Euler.FiniteDiskParameterContinuity.continuous_paths
+set_option pp.universes false in
+#print axioms EulerLean.Euler.FiniteDiskParameterContinuity.continuous_paths
+#check @EulerLean.Euler.FiniteDiskCrossingNeighborhood.local_crossings
+set_option pp.universes false in
+#print axioms EulerLean.Euler.FiniteDiskCrossingNeighborhood.local_crossings
+#check @EulerLean.Patch.OriginalProposition67Global.exists_family
+set_option pp.universes false in
+#print axioms EulerLean.Patch.OriginalProposition67Global.exists_family
+#check @EulerLean.Patch.OriginalProposition67ScaleChoice.exists_global_family
+set_option pp.universes false in
+#print axioms EulerLean.Patch.OriginalProposition67ScaleChoice.exists_global_family
+#check @EulerLean.Patch.OriginalCommonEulerLimit.exists_family
+set_option pp.universes false in
+#print axioms EulerLean.Patch.OriginalCommonEulerLimit.exists_family
+#check @EulerLean.Patch.OriginalProposition68.exists_instability
+set_option pp.universes false in
+#print axioms EulerLean.Patch.OriginalProposition68.exists_instability
+#check @EulerLean.Patch.ShapeStatistic.statistic_formula
+set_option pp.universes false in
+#print axioms EulerLean.Patch.ShapeStatistic.statistic_formula
+#check @EulerLean.Patch.ShapeStatistic.statistic_eq_max
+set_option pp.universes false in
+#print axioms EulerLean.Patch.ShapeStatistic.statistic_eq_max
+#check @EulerLean.Patch.ShapeStatistic.permutation_invariant
+set_option pp.universes false in
+#print axioms EulerLean.Patch.ShapeStatistic.permutation_invariant
+#check @EulerLean.Patch.ShapeStatisticBounds.exists_matching_bound
+set_option pp.universes false in
+#print axioms EulerLean.Patch.ShapeStatisticBounds.exists_matching_bound
+#check @EulerLean.Patch.OriginalFixedEulerObservable.exists_family
+set_option pp.universes false in
+#print axioms EulerLean.Patch.OriginalFixedEulerObservable.exists_family

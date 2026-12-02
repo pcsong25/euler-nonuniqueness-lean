@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ad29a26448e2920dd435d43fb3eda20174c2bd72c29293adf669ca6008858464",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerLocalNormalEvolution.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerLocalNormalEvolution.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerLocalNormalEvolution.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerLocalNormalEvolution",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "76e6fe10d5d0bc5c7c20c97e0653e501ee682134c7bcf3f4cd1229dea365ee0d"
+  },
+  "object_sha256": "76e6fe10d5d0bc5c7c20c97e0653e501ee682134c7bcf3f4cd1229dea365ee0d",
+  "seconds": 3.077296,
+  "source_sha256": "1c73fc4577b4956e72446fc73b230ccc3809474435d373d53393c82a1b9c5bf7",
+  "started_utc": "2026-12-02T20:12:44.676198+00:00"
+}

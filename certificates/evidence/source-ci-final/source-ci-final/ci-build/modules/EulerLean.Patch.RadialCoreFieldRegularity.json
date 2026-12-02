@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "579a67cd2ab0d407067d2032b4fe66e5c94fc3d78c5355cc794ef56f5fbb6b30",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialCoreFieldRegularity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialCoreFieldRegularity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialCoreFieldRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialCoreFieldRegularity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "687cf9a69606b7de23119c79c75f78072fd14e20836dfe858607fad1ca82a2ec"
+  },
+  "object_sha256": "687cf9a69606b7de23119c79c75f78072fd14e20836dfe858607fad1ca82a2ec",
+  "seconds": 3.109967,
+  "source_sha256": "74af705309be1e343a629c512e3b3c61988f52a8f14814fd5f0e7f34d6de9d32",
+  "started_utc": "2026-12-02T20:09:36.418429+00:00"
+}

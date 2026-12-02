@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c61361222b64cc4e1132fd8510399cb8d32e396693b8a8ea955838130a2f8278",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapGraphGeometryExtension.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapGraphGeometryExtension.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapGraphGeometryExtension.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapGraphGeometryExtension",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "45a550ef7f8ff86f12ab273d7f5fee755a4c55f31cfb683044f00921c2d247d2"
+  },
+  "object_sha256": "45a550ef7f8ff86f12ab273d7f5fee755a4c55f31cfb683044f00921c2d247d2",
+  "seconds": 3.468036,
+  "source_sha256": "fdc4928407745039943ed90b35d8c94b8ab2df9d70bf128a888b26879de1fab4",
+  "started_utc": "2026-12-02T21:35:30.932102+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bc817e428dab89f988896a54617badfad340cc44da60604ea70bbffd012c169a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CanonicalGlobalLp.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CanonicalGlobalLp.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CanonicalGlobalLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalGlobalLp",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "e7f408084dbd7cde2ac161882500d31837f9d88fa04d21901a73755bfeb6cff7"
+  },
+  "object_sha256": "e7f408084dbd7cde2ac161882500d31837f9d88fa04d21901a73755bfeb6cff7",
+  "seconds": 2.976682,
+  "source_sha256": "e439fa143d64f40c72211c28fdf42d89a4a9ee9c4c5ff171deab6d30e7728978",
+  "started_utc": "2026-12-02T19:12:58.916302+00:00"
+}

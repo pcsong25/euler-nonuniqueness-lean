@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1323f6cc71cdfafd564d77d37fc8880cc7fb92a78eefd263c147bf8e7f2741b3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/AdaptedTemporalMoment.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/AdaptedTemporalMoment.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.AdaptedTemporalMoment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedTemporalMoment",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8f16da465ec43fae1e212ed9ffce5ae9346f92515941bcfc16034ca6a2e3510d"
+  },
+  "object_sha256": "8f16da465ec43fae1e212ed9ffce5ae9346f92515941bcfc16034ca6a2e3510d",
+  "seconds": 3.546706,
+  "source_sha256": "7007e411f197f1d41dd0952cb0d80d0aea7b29e03cb64e16458c776a015af3b9",
+  "started_utc": "2026-12-02T19:56:35.841913+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "922983f773c7404635ac634cb4e238642719a107842a7f1e79ee8800f830801e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalCentroidWithinDerivative.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalCentroidWithinDerivative.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalCentroidWithinDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalCentroidWithinDerivative",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "705d11116b0b535c6b585ab35ac1c3be609b6c7b2f63fee446c85e0021c151c0"
+  },
+  "object_sha256": "705d11116b0b535c6b585ab35ac1c3be609b6c7b2f63fee446c85e0021c151c0",
+  "seconds": 2.182369,
+  "source_sha256": "99a798cb0cc8e413d51af05ff85f6a9b4582b8fe3b62914eec726115f8e55f27",
+  "started_utc": "2026-12-02T19:51:50.594588+00:00"
+}

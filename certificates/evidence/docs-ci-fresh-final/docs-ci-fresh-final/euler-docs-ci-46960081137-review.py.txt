@@ -1,0 +1,260 @@
+#!/usr/bin/env python3
+"""Read-only review of one downloaded Docs CI artifact; write only /private/tmp receipt."""
+from pathlib import Path
+import ctypes
+import datetime
+import hashlib
+import json
+import platform
+import re
+import subprocess
+import sys
+import time
+from html.parser import HTMLParser
+from urllib.parse import unquote, urlparse
+import yaml
+import jsonschema
+
+ROOT = Path.cwd()
+BASE = ROOT / '.lake/ci/46960081137'
+OUTPUT = Path('/private/tmp/euler-docs-ci-46960081137-review.json')
+COMMIT = 'e0645c9e48c8036dfcdbb2ccb23f81f8dd615a0a'
+started = time.monotonic()
+receipt = {
+    'schema_version': 1, 'status': 'PARTIAL', 'errors': [],
+    'review_started_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+    'scope': 'Read-only inspection of actual downloaded Linux Docs CI PDF/web artifacts and recorded reports; no Lean compilation, proof replay, SSH or source edits.',
+    'workflow_run': {'id': 46960081137, 'source_commit': COMMIT, 'reported_conclusion': 'success',
+                     'identity_provenance': 'Run identity and successful download supplied by parent; no separate GitHub API request made in this review.'},
+    'artifact_root': '.lake/ci/46960081137',
+    'review_platform': {'system': platform.system(), 'machine': platform.machine()},
+    'commands': [],
+}
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def file_info(path):
+    data = path.read_bytes()
+    return {'bytes': len(data), 'sha256': sha(data)}
+
+
+def run(argv):
+    start = time.monotonic()
+    result = subprocess.run(argv, cwd=ROOT, capture_output=True, text=True)
+    receipt['commands'].append({'argv': argv, 'cwd': '$PROJECT', 'exit': result.returncode,
+        'seconds': round(time.monotonic() - start, 6), 'stdout_sha256': sha(result.stdout.encode()),
+        'stderr_sha256': sha(result.stderr.encode())})
+    if result.returncode:
+        raise ValueError('Review command failed: ' + argv[0])
+    return result.stdout
+
+
+class HTML(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links, self.parts = [], []
+
+    def handle_starttag(self, tag, attrs):
+        self.links.extend(value for key, value in attrs if key in ['href', 'src'])
+
+    def handle_data(self, data):
+        self.parts.append(data)
+
+
+def pdf_pages(path):
+    # Installed macOS CoreGraphics reads the downloaded Linux-produced PDF.
+    cf = ctypes.CDLL('/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation')
+    cg = ctypes.CDLL('/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics')
+    cf.CFURLCreateFromFileSystemRepresentation.argtypes = [ctypes.c_void_p, ctypes.c_char_p, ctypes.c_long, ctypes.c_bool]
+    cf.CFURLCreateFromFileSystemRepresentation.restype = ctypes.c_void_p
+    cg.CGPDFDocumentCreateWithURL.argtypes = [ctypes.c_void_p]
+    cg.CGPDFDocumentCreateWithURL.restype = ctypes.c_void_p
+    cg.CGPDFDocumentGetNumberOfPages.argtypes = [ctypes.c_void_p]
+    cg.CGPDFDocumentGetNumberOfPages.restype = ctypes.c_size_t
+    cg.CGPDFDocumentRelease.argtypes = [ctypes.c_void_p]
+    cf.CFRelease.argtypes = [ctypes.c_void_p]
+    encoded = str(path).encode()
+    url = cf.CFURLCreateFromFileSystemRepresentation(None, encoded, len(encoded), False)
+    document = cg.CGPDFDocumentCreateWithURL(url)
+    if not document:
+        raise ValueError('CoreGraphics cannot read CI PDF')
+    count = cg.CGPDFDocumentGetNumberOfPages(document)
+    cg.CGPDFDocumentRelease(document)
+    cf.CFRelease(url)
+    return count
+
+
+try:
+    web = BASE / 'blueprint/web'
+    manifest = json.loads((web / 'third_party/ASSET_MANIFEST.json').read_text())
+    provenance = json.loads((web / 'third_party/LICENSE_FILE_PROVENANCE.json').read_text())
+    nodes = json.loads(run(['git', 'show', COMMIT + ':blueprint/NODES.json']))
+    expected_ids = {row['id'] for row in nodes}
+    sections = sorted(web.glob('sect*.html'))
+    texts = [path.read_text() for path in sections]
+    statement_count = sum(text.count('Expanded statement correspondence approved; proof subclosure review is not asserted here.') for text in texts)
+    check_count = sum(len(re.findall(r'<div class="thm_header_extras">\s*✓', text)) for text in texts)
+    proof_count = sum(text.count('class="proof_wrapper"') for text in texts)
+    proof_fresh_count = sum(text.count('with the recorded fresh kernel replay scope.') for text in texts)
+    actual_ids = [value for text in texts for value in re.findall(r'\bid="([^"]+)"', text) if value in expected_ids]
+    assert statement_count == check_count == len(actual_ids) == len(set(actual_ids)) == 36
+    assert proof_count == proof_fresh_count == 34
+    graph_path = web / 'dep_graph_document.html'
+    graph_text = graph_path.read_text()
+    match = re.search(r'\.renderDot\(`(.*?)`\)', graph_text, re.S)
+    assert match
+    graph_nodes = re.findall(r'"([^"]+)"\s*\[color="([^"]+)",\s*fillcolor="([^"]+)"', match.group(1))
+    assert len(graph_nodes) == 36 and {row[0] for row in graph_nodes} == expected_ids
+    assert all(row[1:] == ('#197357', '#D6F0DF') for row in graph_nodes)
+    summary = HTML()
+    summary.feed((web / 'sect0001.html').read_text())
+    summary_text = ' '.join(' '.join(summary.parts).split())
+    disclosure = 'Imported bodies were independently replayed in the fresh aggregate run.'
+    assert disclosure in summary_text
+    assert 'recorded fresh kernel replay scope' in summary_text
+    assert 'This does not assert complete manual rereading of every proof body.' in summary_text
+    all_main_html = '\n'.join(path.read_text() for path in web.glob('*.html'))
+    assert 'recorded named kernel replay scope' not in all_main_html
+    assert 'Imported bodies were not independently replayed by that named-module run.' not in all_main_html
+    receipt['rendered_coverage'] = {
+        'approved_statement_texts': statement_count, 'statement_heading_checkmarks': check_count,
+        'distinct_expected_statement_ids': len(set(actual_ids)), 'proof_environments': proof_count,
+        'proof_environments_with_fresh_scope': proof_fresh_count,
+        'graph_nodes': len(graph_nodes), 'graph_green_borders': 36, 'graph_green_fills': 36,
+        'embedded_dot_sha256': sha(match.group(1).encode()),
+        'browser_execution_tested': False, 'fresh_scope_disclosure_present': True,
+        'stale_named_scope_disclosures': 0,
+        'imported_body_replay_disclosure': disclosure, 'imported_bodies_independently_replayed_disclosed': True,
+        'manual_proof_rereading_disclaimer_present': True,
+        'scope': 'Observed generated HTML and embedded DOT plus supplied runtime assets; no browser rendering execution or new Lean proof replay.'}
+
+    primary_text = run(['git', 'show', COMMIT + ':certificates/KERNEL_CERTIFICATE.json'])
+    primary = json.loads(primary_text)
+    assert primary['status'] == 'PASS' and primary['kernel_replay_mode'] == 'fresh'
+    assert primary['imported_bodies_independently_replayed'] is True
+    fresh_replays = [row for row in primary['kernel_replays'] if row.get('module') == 'EulerLean' and row.get('fresh_imports') is True]
+    assert len(fresh_replays) == 1 and fresh_replays[0]['exit'] == 0
+    assert fresh_replays[0]['command'] == ['lake', 'env', 'leanchecker', '--fresh', '-v', 'EulerLean']
+    raw_remote_path = ROOT / '.lake/reproductions/mac-pro-verify-20261202/verification/verification-certificate.json'
+    raw_remote_bytes = raw_remote_path.read_bytes()
+    assert primary['publication_provenance']['raw_receipt_sha256'] == sha(raw_remote_bytes)
+    assert {key: value for key, value in primary.items() if key != 'publication_provenance'} == json.loads(raw_remote_bytes)
+    receipt['committed_kernel_receipt'] = {
+        'source_commit': COMMIT, 'certificate_sha256': sha(primary_text.encode()),
+        'status': 'PASS', 'kernel_replay_mode': 'fresh', 'imported_bodies_independently_replayed': True,
+        'fresh_aggregate_exit': 0, 'fresh_aggregate_seconds': fresh_replays[0]['seconds'],
+        'raw_remote_receipt_sha256': sha(raw_remote_bytes),
+        'all_observed_verifier_fields_identical_to_raw_remote_receipt': True,
+        'scope': 'The Docs CI renderer carries this committed actual fresh-replay receipt; this documentation review does not perform a new Lean replay.'}
+
+    pdf = BASE / 'blueprint/print/print.pdf'
+    page_count = pdf_pages(pdf)
+    assert page_count == 14
+    pdf_log = (BASE / 'certificates/runs/ci-docs-pdf.log').read_text()
+    assert re.search(r'print\.pdf \(14 pag\s*es\)', pdf_log)
+    receipt['pdf'] = {**file_info(pdf), 'pages': page_count,
+        'page_count_method': 'Installed CoreGraphics CGPDFDocumentGetNumberOfPages; independently agrees with actual CI XeTeX log.'}
+
+    assets = []
+    actual_set = {p.relative_to(web).as_posix() for directory in ['js', 'styles'] for p in (web / directory).iterdir() if p.is_file()} | {'symbol-defs.svg'}
+    assert actual_set == {row['path'] for row in manifest['assets']} and len(actual_set) == 16
+    for row in manifest['assets']:
+        actual = file_info(web / row['path'])
+        assert actual == {key: row[key] for key in ['bytes', 'sha256']}
+        assets.append({'path': row['path'], **actual})
+    for row in manifest['source_artifacts'] + provenance['license_files']:
+        path = web / 'third_party' / row.get('local_path', row.get('path'))
+        assert file_info(path) == {key: row[key] for key in ['bytes', 'sha256']}
+    assert len(manifest['source_artifacts']) == 2 and len(provenance['license_files']) == 27
+    canonical = ROOT / 'blueprint/third_party'
+    for path in canonical.rglob('*'):
+        assert not path.is_symlink()
+        if path.is_file():
+            assert (web / 'third_party' / path.relative_to(canonical)).read_bytes() == path.read_bytes()
+    for path in (web / 'third_party').rglob('*'):
+        assert not path.is_symlink()
+    page_links = 0
+    for path in web.glob('*.html'):
+        text = path.read_text()
+        assert 'id="runtime-license-notice"' in text and 'third_party/NOTICE.html' in text
+        page_links += 1
+    local_notice_links = 0
+    for path in [web / 'third_party/NOTICE.html', web / 'third_party/index.html']:
+        parsed = HTML()
+        parsed.feed(path.read_text())
+        for link in parsed.links:
+            if not link.startswith(('http:', 'https:', 'mailto:', '#')):
+                assert (path.parent / unquote(urlparse(link).path)).exists()
+                local_notice_links += 1
+    receipt['runtime_license_integrity'] = {
+        'status': 'PASS', 'static_assets': assets, 'license_notice_files_verified': 27,
+        'source_archives': [{'path': row['local_path'], 'bytes': row['bytes'], 'sha256': row['sha256']}
+                            for row in manifest['source_artifacts']],
+        'manifest': file_info(web / 'third_party/ASSET_MANIFEST.json'),
+        'license_provenance': file_info(web / 'third_party/LICENSE_FILE_PROVENANCE.json'),
+        'full_committed_notice_tree_byte_identical': True,
+        'main_html_notice_footers': page_links, 'resolved_local_notice_index_links': local_notice_links,
+        'symlinks': 0,
+        'known_provenance_qualifications': 'd3-graphviz source-identical release ambiguity, separate mindmap original artist unidentified, externally requested MathJax major-version selector; retained notices do not erase these qualifications.'}
+
+    reports = {}
+    for name in ['ci-docs-static.json', 'ci-docs-artifact-privacy.json']:
+        path = BASE / 'certificates/runs' / name
+        report = json.loads(path.read_text())
+        assert report['status'] == 'PASS'
+        reports[name] = {'report': report, **file_info(path)}
+    tests = (BASE / 'certificates/runs/ci-docs-tests.log').read_text()
+    assert re.search(r'Ran 66 tests in [0-9.]+s\s+OK\s*$', tests)
+    receipt['recorded_ci_reports'] = reports
+    receipt['recorded_ci_python_tests'] = 66
+    receipt['independent_local_privacy_scans'] = []
+    for relative in ['blueprint/web', 'blueprint/print', 'certificates/runs']:
+        output = run(['python3', 'scripts/check_release.py', '--check-artifacts', '.lake/ci/46960081137/' + relative])
+        result = json.loads(output)
+        assert result['status'] == 'PASS'
+        receipt['independent_local_privacy_scans'].append({'path': relative, 'report': result})
+
+    schema_path = Path('/private/tmp/euler-cff-schema.json')
+    schema_data = schema_path.read_bytes()
+    schema_hash = '0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b'
+    assert sha(schema_data) == schema_hash
+    schema = json.loads(schema_data)
+    citation_text = run(['git', 'show', COMMIT + ':CITATION.cff'])
+    metadata = yaml.safe_load(citation_text)
+    def json_date(value):
+        if isinstance(value, (datetime.date, datetime.datetime)):
+            return value.isoformat()
+        raise TypeError(type(value).__name__)
+    metadata = json.loads(json.dumps(metadata, default=json_date))
+    jsonschema.Draft7Validator.check_schema(schema)
+    jsonschema.Draft7Validator(schema, format_checker=jsonschema.FormatChecker()).validate(metadata)
+    receipt['citation_validation'] = {
+        'status': 'PASS', 'source_commit': COMMIT, 'citation_sha256': sha(citation_text.encode()),
+        'schema_url': 'https://citation-file-format.github.io/1.2.0/schema.json',
+        'schema_bytes': len(schema_data), 'schema_sha256': schema_hash,
+        'schema_provenance': 'Cached bytes were compared exactly with a fresh read of the official HTTPS URL during the preceding same-session metadata audit; this artifact review reuses those same checked bytes.',
+        'validation': 'PyYAML SafeLoader with native scalar types preserved and ISO dates converted to JSON strings; jsonschema Draft7Validator plus FormatChecker.',
+        'repository-code': metadata['repository-code']}
+    receipt['artifact_files'] = [{'path': path.relative_to(BASE).as_posix(), **file_info(path)}
+                                 for path in sorted(BASE.rglob('*')) if path.is_file()]
+    receipt['status'] = 'PASS'
+except Exception as error:
+    receipt['errors'].append(type(error).__name__ + ': ' + str(error))
+
+receipt['commands'].insert(0, {
+    'argv': [sys.executable, '/private/tmp/euler-docs-ci-46960081137-review.py'],
+    'cwd': '$PROJECT', 'source_sha256': sha(Path(__file__).read_bytes()),
+    'exit': 0 if receipt['status'] == 'PASS' else 1,
+    'seconds': round(time.monotonic() - started, 6)})
+receipt['review_finished_utc'] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+OUTPUT.write_text(json.dumps(receipt, indent=2, sort_keys=True) + '\n')
+print(json.dumps({'status': receipt['status'], 'receipt': str(OUTPUT),
+    'receipt_sha256': sha(OUTPUT.read_bytes()), 'errors': receipt['errors'],
+    'pdf_pages': receipt.get('pdf', {}).get('pages'),
+    'statements': receipt.get('rendered_coverage', {}).get('statement_heading_checkmarks'),
+    'proof_environments': receipt.get('rendered_coverage', {}).get('proof_environments'),
+    'artifact_files': len(receipt.get('artifact_files', []))}, indent=2))
+sys.exit(0 if receipt['status'] == 'PASS' else 1)

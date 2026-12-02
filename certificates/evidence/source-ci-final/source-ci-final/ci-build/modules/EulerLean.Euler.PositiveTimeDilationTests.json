@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e71dea3caa2531903dd151c9131dcd31121c454b15e69f8eeff307053a449478",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/PositiveTimeDilationTests.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/PositiveTimeDilationTests.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.PositiveTimeDilationTests.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PositiveTimeDilationTests",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "201bc5b560a299a3b99cabb9f2c0a28299f5e8a80fee3e5b6f42a5897ae5dc59"
+  },
+  "object_sha256": "201bc5b560a299a3b99cabb9f2c0a28299f5e8a80fee3e5b6f42a5897ae5dc59",
+  "seconds": 2.984241,
+  "source_sha256": "67e7685ef3708e06cd3d153471fa62e6032a37f088204430d655e36412ac6796",
+  "started_utc": "2026-12-02T19:09:38.986822+00:00"
+}

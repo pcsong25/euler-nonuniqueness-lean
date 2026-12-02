@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3f9e4c2bee789e92ee87aff0da73b67ac4aba5342b80fa2488644ad4d890c5a3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/TransportedWienerClosedProfile.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/TransportedWienerClosedProfile.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.TransportedWienerClosedProfile.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TransportedWienerClosedProfile",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7bd0b99ce56d6486b30e6abb9959dbac46e402549d787229e92e5a03377c9b6d"
+  },
+  "object_sha256": "7bd0b99ce56d6486b30e6abb9959dbac46e402549d787229e92e5a03377c9b6d",
+  "seconds": 2.670625,
+  "source_sha256": "3ff1c71f7ed23a283d339a6a81a06f047150e01a33c7679111a9f3bddebc506a",
+  "started_utc": "2026-12-02T20:17:13.048942+00:00"
+}

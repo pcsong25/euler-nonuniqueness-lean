@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a4a3ffc904cbcc863c3abdc77936b99ec0ec43ce867d19430469f9be14610909",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OffSourceMaterialSpatialContinuity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OffSourceMaterialSpatialContinuity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OffSourceMaterialSpatialContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OffSourceMaterialSpatialContinuity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a563c76da5c69654ed2a99299d876258e457ddd1c8579f8443afdd85e71a26dd"
+  },
+  "object_sha256": "a563c76da5c69654ed2a99299d876258e457ddd1c8579f8443afdd85e71a26dd",
+  "seconds": 3.126382,
+  "source_sha256": "ab34c69710de869d6ff85ecf1a992096f5607aa9f8f48abd85a625917d933511",
+  "started_utc": "2026-12-02T19:50:48.897629+00:00"
+}

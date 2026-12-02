@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "32c45d699f94c45dbe98db8905f1a4980c27ffd243966e3650cdb69b29d23e3f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BoundedEulerSupport.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BoundedEulerSupport.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BoundedEulerSupport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedEulerSupport",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d2139991fb26163dd5464cbfb705df2f1d2f855ad8559cf73b130e5f613f9850"
+  },
+  "object_sha256": "d2139991fb26163dd5464cbfb705df2f1d2f855ad8559cf73b130e5f613f9850",
+  "seconds": 2.551528,
+  "source_sha256": "24e7933c0ec476a7bfa4932276320a2084c0bf9af10918972cffe5af7dd5a069",
+  "started_utc": "2026-12-02T19:30:37.530454+00:00"
+}

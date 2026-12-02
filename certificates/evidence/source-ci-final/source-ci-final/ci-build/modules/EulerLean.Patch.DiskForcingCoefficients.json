@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ebb7d512c7997aff4987ad7357ace9520b7115d6739a5ccf7ca64885a41f6255",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/DiskForcingCoefficients.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/DiskForcingCoefficients.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.DiskForcingCoefficients.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DiskForcingCoefficients",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "61724bfa5bf2fe3f712b2520ac2eab4c84758625e12bf65e8bc0b2abee44e488"
+  },
+  "object_sha256": "61724bfa5bf2fe3f712b2520ac2eab4c84758625e12bf65e8bc0b2abee44e488",
+  "seconds": 2.618778,
+  "source_sha256": "7134f834525f1913a10a219199fa094b6769f4e7851683e3aa879bbcc19910f9",
+  "started_utc": "2026-12-02T20:03:20.161356+00:00"
+}

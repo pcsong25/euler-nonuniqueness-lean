@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "076b24e321489f94b4b8261990c3b401d64c6cc93c6c42f7ef0dcf58011b5662",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/StoppedExteriorFlowLocalization.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/StoppedExteriorFlowLocalization.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.StoppedExteriorFlowLocalization.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.StoppedExteriorFlowLocalization",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a0faa1f2faf9ea2b004a3da721bfb91c1d123b9e035f6540f67352a5b4f41be6"
+  },
+  "object_sha256": "a0faa1f2faf9ea2b004a3da721bfb91c1d123b9e035f6540f67352a5b4f41be6",
+  "seconds": 2.376705,
+  "source_sha256": "cd1d697829cb22faacdf2471fe9e0fe2005b9d64d9b0f23f2a890d8ec3e84ccf",
+  "started_utc": "2026-12-02T19:53:44.843250+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ebdfc9c61e75b2b17236159acd8b7cd8463c5c38e3a6b4fe655610e7757de885",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CanonicalSpatialRescaling.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CanonicalSpatialRescaling.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CanonicalSpatialRescaling.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalSpatialRescaling",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b581d687837e969018b271651f44a54a51c7aa402bb033d891b18ea117b2c35c"
+  },
+  "object_sha256": "b581d687837e969018b271651f44a54a51c7aa402bb033d891b18ea117b2c35c",
+  "seconds": 2.53071,
+  "source_sha256": "b74d3a5369ee18a300ed15ecfe5e1f62afa3ad5c7df7522fe4f34cf1fbed92a0",
+  "started_utc": "2026-12-02T19:29:37.443259+00:00"
+}

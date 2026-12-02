@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "edee1a2e76de941fa434417c5bd36466d511710873085bee214313f00602fb3f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ActualCurrentImpulseDipolePaymentC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ActualCurrentImpulseDipolePaymentC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ActualCurrentImpulseDipolePaymentC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCurrentImpulseDipolePaymentC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "853e4e71e56e17c9c517f84bc1e387270a91509b68039183902dfd2f172920f0"
+  },
+  "object_sha256": "853e4e71e56e17c9c517f84bc1e387270a91509b68039183902dfd2f172920f0",
+  "seconds": 3.985765,
+  "source_sha256": "8c5f9b27ac206118a2643728fa8339720a6aee029ba9e58f982b2ab71edca05f",
+  "started_utc": "2026-12-02T20:50:24.342721+00:00"
+}

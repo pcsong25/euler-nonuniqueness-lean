@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "04d7120746fcc021cf3492a023072ed50faef858ba2fa398fc9a958b8702f90f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PhysicalHierarchyGradientC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PhysicalHierarchyGradientC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PhysicalHierarchyGradientC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalHierarchyGradientC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "cf1b193dbb0c1442c962b92942fe973621cb803fdfd1ba99a3049e94cba4a78b"
+  },
+  "object_sha256": "cf1b193dbb0c1442c962b92942fe973621cb803fdfd1ba99a3049e94cba4a78b",
+  "seconds": 3.025425,
+  "source_sha256": "56a69cc15a66046f36739c5390af40d69a4d4823c90cc7eb9e3d06fe66884567",
+  "started_utc": "2026-12-02T19:52:17.122970+00:00"
+}

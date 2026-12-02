@@ -1,0 +1,11 @@
+# Completed Linux source and named-kernel CI
+
+[Run 46946168843](https://github.com/pcsong25/euler-nonuniqueness-lean/actions/runs/46946168843) completed successfully at source/tool revision `90ff2ec4334788c18f7ee5185a701a06c328d0f4`. Its actual [build receipt](source-ci-final/ci-build/build-certificate.json) records 2,744 freshly compiled project modules in 10,203.765356 seconds, with one compiler worker and matching pinned public dependency caches. Every module receipt binds all emitted kernel object parts. Public dependency sources were not rebuilt.
+
+The [actual verification receipt](source-ci-final/ci-verify/verification-certificate.json) records named-mode PASS in 263.965274 seconds: all 36 results / 50 declarations, 51 expanded predicates, all 2,749 included Lean files, four root closures, the complete result union, three named kernel replays and four negative controls. The canonical 82,189-declaration theorem inventory matches the frozen bytes; the union has 85,904 declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur. The elaborated-type transcript is byte-identical to both Mac runs. The final compiled blueprint declaration check also passed.
+
+Named mode checks target modules against their imported environment. It does not independently replay every imported body; the separately retained primary [fresh-mode certificate](../../KERNEL_CERTIFICATE.json) records that stronger completed Mac Pro check.
+
+[EVIDENCE_INDEX.json](EVIDENCE_INDEX.json) binds all 5,535 original/exported file pairs. JSON receipts carry separate export provenance, and embedded log/object fingerprints continue to refer to raw originals. Generated inspection and negative-control sources use `.lean.txt` so they are not production sources. Raw downloaded CI artifacts remain unchanged locally. The GitHub artifact retention is 14 days; these curated text receipts and logs remain in Git.
+
+The runner reported 8,317,911,040 bytes RAM and 36,796,342,272 bytes free disk at preflight. The source build's largest-child RSS was 6,546,661,376 bytes; named verification's was 5,973,475,328 bytes. These are not peak aggregate memory or peak disk measurements. The workflow's disposable hosted-runner SDK cleanup and its resource checks are preserved in the evidence.

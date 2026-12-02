@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "172e4f41a27bee9c1791c7e1c12c5f178136b7ca3e4e681f48738af3788a3f37",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PrescribedExteriorTransport.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PrescribedExteriorTransport.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PrescribedExteriorTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PrescribedExteriorTransport",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b998d84a0ec93d198731597b8fdcb11836971dc68f4130a2072ad5e58c5f23ba"
+  },
+  "object_sha256": "b998d84a0ec93d198731597b8fdcb11836971dc68f4130a2072ad5e58c5f23ba",
+  "seconds": 2.406923,
+  "source_sha256": "a169cd1e82fdb2e84b41792d02d3cd2a16aba71649b8c7eb429ffd39324f9a83",
+  "started_utc": "2026-12-02T19:57:00.219748+00:00"
+}

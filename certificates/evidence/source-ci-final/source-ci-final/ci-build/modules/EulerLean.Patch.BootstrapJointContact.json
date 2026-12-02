@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9afc5ea0db6552069e7bbe910f41fdcc5ae73879c3ea7865edefabc9930f2c0c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapJointContact.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapJointContact.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapJointContact.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapJointContact",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4e7d1be0174e9c9c815617bea4bcf9376b6e2274d8cdac53afc30b1046e6f3bf"
+  },
+  "object_sha256": "4e7d1be0174e9c9c815617bea4bcf9376b6e2274d8cdac53afc30b1046e6f3bf",
+  "seconds": 3.404151,
+  "source_sha256": "864de91677608132a732f412ec0cf7cb86e8d4640878fbeeb89df36b5beebf63",
+  "started_utc": "2026-12-02T21:54:36.867079+00:00"
+}

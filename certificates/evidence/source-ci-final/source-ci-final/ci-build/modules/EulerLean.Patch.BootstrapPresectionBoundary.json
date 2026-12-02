@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "39a34ec0e40e56022ca86c5e7ad4b55d16c087e01f32eaf0317891f5a6fbd288",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapPresectionBoundary.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapPresectionBoundary.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapPresectionBoundary.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPresectionBoundary",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5a89b77ba3ace34b29523100351856cdb7ee2d503873f90447079dff00420f75"
+  },
+  "object_sha256": "5a89b77ba3ace34b29523100351856cdb7ee2d503873f90447079dff00420f75",
+  "seconds": 3.117193,
+  "source_sha256": "669ddb0667f0f0c4510c3915414ca5107f5465459939be1ea72b112b34eb22c8",
+  "started_utc": "2026-12-02T21:45:55.854167+00:00"
+}

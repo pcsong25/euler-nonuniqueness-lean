@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "31e9a33bb4308adbc9dbf5db984e822951e54836a554740581ec74981b133e75",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/FiniteEulerInverseToFlow.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/FiniteEulerInverseToFlow.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.FiniteEulerInverseToFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FiniteEulerInverseToFlow",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "aee4b689e1d7e33c459dd33061032209b239d16dd6189da56630d513e2d930fd"
+  },
+  "object_sha256": "aee4b689e1d7e33c459dd33061032209b239d16dd6189da56630d513e2d930fd",
+  "seconds": 2.747156,
+  "source_sha256": "99db62785faf0e508e4646cd2b42e82090389c14f1dd58201ab1a64e4f128a28",
+  "started_utc": "2026-12-02T19:39:53.269986+00:00"
+}

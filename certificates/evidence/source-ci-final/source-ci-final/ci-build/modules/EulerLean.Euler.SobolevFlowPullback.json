@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c3cb7fb9b95608c1ce3128b0a5efbfac3e6b329a552a20dfd0333af724efac04",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/SobolevFlowPullback.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/SobolevFlowPullback.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.SobolevFlowPullback.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SobolevFlowPullback",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7a1e5f024a35a1138dfc4aec1ffc085231e830b558a8daf97bf2f56c31a8e625"
+  },
+  "object_sha256": "7a1e5f024a35a1138dfc4aec1ffc085231e830b558a8daf97bf2f56c31a8e625",
+  "seconds": 3.363138,
+  "source_sha256": "fe5280f575dd8409b0b9795bc6f960c29c5b10fe4bbbf3534d4bdef3d65ef590",
+  "started_utc": "2026-12-02T19:37:30.060543+00:00"
+}

@@ -1,0 +1,1845 @@
+EulerLean.Euler.definition11_iff_distribution_momentum {p : ℝ} (hp : 1 < p) {ω : ℝ → EulerLean.Plane → ℝ}
+  {ω₀ : EulerLean.Plane → ℝ} {u X Y : ℝ → EulerLean.Plane → EulerLean.Plane} :
+  (∃ e,
+      e.velocity = u ∧ e.flow = X ∧ e.inverseFlow = Y ∧ ∀ t ∈ Set.Icc 0 1, ω t =ᵐ[MeasureTheory.volume] e.vorticity t) ↔
+    EulerLean.Euler.StrongLpPath ω 1 ⋯ MeasureTheory.volume ∧
+      EulerLean.Euler.StrongLpPath ω (ENNReal.ofReal p) ⋯ MeasureTheory.volume ∧
+        EulerLean.Euler.IsCanonicalVelocity ω u ∧
+          EulerLean.Flow.IsInvertibleRegularLagrangianFlow u X Y ∧
+            EulerLean.Flow.ExactTransport ω ω₀ X ∧
+              ∃ pressureDist, EulerLean.Euler.DistributionPressureSource.HasMomentum u pressureDist
+EulerLean.Euler.theorem12 : EulerLean.Euler.Theorem12Target
+EulerLean.Vortex.proposition_2_1 : EulerLean.Vortex.Proposition21Conclusion
+EulerLean.Vortex.proposition_2_2 (h θ : ℝ) (hh : 0 < h) (hhsmall : h < 1 / 16) :
+  EulerLean.Vortex.Proposition22Conclusion h θ
+EulerLean.Vortex.lemma_2_3 : EulerLean.Vortex.Lemma23Conclusion
+EulerLean.Vortex.proposition_2_4 (K : ℝ) (hK : 16 ≤ K) : EulerLean.Vortex.Proposition24Conclusion K
+EulerLean.Scales.lemma_3_1 {q L : ℝ} (hq : 3 ≤ q) (hL : Real.log 8 ≤ L)
+  (hsep : Real.log 2 ≤ 3 * EulerLean.Scales.alpha q * L) :
+  EulerLean.Scales.ScaleMarginsAt q L ∧ EulerLean.Scales.UniformScaleMargins q
+EulerLean.Patch.lemma_3_2 (m : ℕ) (_hm : m ∈ {2, 4}) (ε : Fin m → ℝ) (hε : ∀ (i : Fin m), ε i ∈ {-1, 1})
+  (hεsum : ∑ i, ε i = 0) {r ellMinus ellPlus C0 Cinit : ℝ} (hr : 0 < r) (hMinus : 0 < ellMinus)
+  (_hOrder : ellMinus ≤ ellPlus) (hrl : r ≤ ellMinus / 16) (hC0 : 1 ≤ C0) (hCinit : 1 ≤ Cinit) :
+  ∃ C ≥ 1,
+    ∃ η₀ > 0,
+      η₀ < 1 ∧
+        ∀ {η T spre : ℝ},
+          0 < η →
+            η < η₀ →
+              0 ≤ T →
+                0 ≤ spre →
+                  spre + T ≤ η ^ (-1 / 2) →
+                    ∀ (μ : Fin m → ℝ → EulerLean.Plane → ℝ) (μ₀ : Fin m → EulerLean.Plane → ℝ)
+                      {u X Y : ℝ → EulerLean.Plane → EulerLean.Plane},
+                      EulerLean.Flow.IsInvertibleRegularLagrangianFlowOn T u X Y →
+                        (∀ (i : Fin m), EulerLean.Flow.ExactTransportOn T (μ i) (μ₀ i) X) →
+                          (∀ (i : Fin m), AEMeasurable (μ₀ i) MeasureTheory.volume) →
+                            (∀ (i : Fin m),
+                                MeasureTheory.Measure.map (μ₀ i) MeasureTheory.volume =
+                                  MeasureTheory.Measure.map (EulerLean.Patch.DiskDensity.density η)
+                                    MeasureTheory.volume) →
+                              (∀ (i : Fin m),
+                                  EulerLean.Patch.CorrectedEnergyStatic.variance (μ₀ i) +
+                                      EulerLean.Patch.CorrectedEnergyStatic.deficit η (μ₀ i) ≤
+                                    Cinit * η ^ 2) →
+                                (∀ (i : Fin m),
+                                    ∫ (x : EulerLean.Plane), μ₀ i x * ‖x - ∫ (y : EulerLean.Plane), μ₀ i y • y‖ ^ 24 ≤
+                                      Cinit * (η * (1 + spre)) ^ 8) →
+                                  (∀ (i : Fin m),
+                                      EulerLean.Patch.SourceEssentialSupport.essentialSupport (μ₀ i) ⊆
+                                        Metric.ball (∫ (y : EulerLean.Plane), μ₀ i y • y)
+                                          (Cinit * EulerLean.Patch.SupportScale.polynomialRadius η spre)) →
+                                    (∀ (i : Fin m),
+                                        MeasureTheory.AEStronglyMeasurable (Function.uncurry (μ i))
+                                          ((MeasureTheory.volume.restrict (Set.Icc 0 T)).prod MeasureTheory.volume)) →
+                                      (∀ t ∈ Set.Icc 0 T,
+                                          ∀ (i j : Fin m),
+                                            j ≠ i →
+                                              ellMinus ≤
+                                                ‖EulerLean.Patch.ClusterCorrectedTransport.centers μ i t -
+                                                    EulerLean.Patch.ClusterCorrectedTransport.centers μ j t‖) →
+                                        (∀ t ∈ Set.Icc 0 T,
+                                            ∀ (i : Fin m),
+                                              ‖EulerLean.Patch.ClusterCorrectedTransport.centers μ i t -
+                                                    EulerLean.Patch.SourceMeanCenter.center μ t‖ ≤
+                                                ellPlus) →
+                                          ∀ (V : ℝ → EulerLean.Plane → EulerLean.Plane),
+                                            (∀ t ∈ Set.Icc 0 T,
+                                                ∀ (x : EulerLean.Plane),
+                                                  u t x =
+                                                    ∑ j, ε j • EulerLean.Euler.canonicalVelocity (μ j t) x + V t x) →
+                                              ∀ {S : Set (ℝ × EulerLean.Plane)},
+                                                IsOpen S →
+                                                  ContDiffOn ℝ (↑⊤) (Function.uncurry V) S →
+                                                    (∀ p ∈ S,
+                                                        (LinearMap.trace ℝ EulerLean.Plane) ↑(fderiv ℝ (V p.1) p.2) =
+                                                          0) →
+                                                      (∀ p ∈ S,
+                                                          EulerLean.Euler.PlanarConvection.curlMap
+                                                              (fderiv ℝ (V p.1) p.2) =
+                                                            0) →
+                                                        (∀ t ∈ Set.Icc 0 T,
+                                                            ∀ (i : Fin m),
+                                                              ∀
+                                                                x ∈
+                                                                  Metric.closedBall
+                                                                    (EulerLean.Patch.ClusterCorrectedTransport.centers μ
+                                                                      i t)
+                                                                    (2 * r),
+                                                                (t, x) ∈ S) →
+                                                          ∀ {Ω : ℝ → ℝ},
+                                                            AbsolutelyContinuousOnInterval Ω 0 T →
+                                                              EulerLean.Patch.ExtendedSourceRotationBudget.total T r ε μ
+                                                                    V Ω ≤
+                                                                  ENNReal.ofReal C0 →
+                                                                (∀ t ∈ Set.Icc 0 T,
+                                                                    ∀ (i : Fin m),
+                                                                      0 ≤
+                                                                          EulerLean.Patch.CorrectedEnergyStatic.variance
+                                                                            (μ i t) ∧
+                                                                        0 ≤
+                                                                            EulerLean.Patch.CorrectedEnergyStatic.deficit
+                                                                              η (μ i t) ∧
+                                                                          EulerLean.Patch.CorrectedEnergyStatic.variance
+                                                                                  (μ i t) +
+                                                                                EulerLean.Patch.CorrectedEnergyStatic.deficit
+                                                                                  η (μ i t) ≤
+                                                                              C * η ^ 2 ∧
+                                                                            MeasureTheory.Integrable
+                                                                                (fun x =>
+                                                                                  μ i t x *
+                                                                                    ‖x -
+                                                                                          EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                            μ i t‖ ^
+                                                                                      24)
+                                                                                MeasureTheory.volume ∧
+                                                                              0 ≤
+                                                                                  ∫ (x : EulerLean.Plane),
+                                                                                    μ i t x *
+                                                                                      ‖x -
+                                                                                            EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                              μ i t‖ ^
+                                                                                        24 ∧
+                                                                                ∫ (x : EulerLean.Plane),
+                                                                                      μ i t x *
+                                                                                        ‖x -
+                                                                                              EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                                μ i t‖ ^
+                                                                                          24 ≤
+                                                                                    C * (η * (1 + spre + t)) ^ 8 ∧
+                                                                                  EulerLean.Patch.SourceEssentialSupport.essentialSupport
+                                                                                        (μ i t) ⊆
+                                                                                      Metric.ball
+                                                                                        (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                          μ i t)
+                                                                                        (C *
+                                                                                          EulerLean.Patch.SupportScale.polynomialRadius
+                                                                                            η (spre + t)) ∧
+                                                                                    Metric.ball
+                                                                                          (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                            μ i t)
+                                                                                          (C *
+                                                                                            EulerLean.Patch.SupportScale.polynomialRadius
+                                                                                              η (spre + t)) ⊆
+                                                                                        Metric.ball
+                                                                                          (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                            μ i t)
+                                                                                          (C * 2 ^ (2 / 5) *
+                                                                                            η ^ (1 / 45)) ∧
+                                                                                      Metric.ball
+                                                                                            (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                              μ i t)
+                                                                                            (C * 2 ^ (2 / 5) *
+                                                                                              η ^ (1 / 45)) ⊆
+                                                                                          Metric.ball
+                                                                                            (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                              μ i t)
+                                                                                            r ∧
+                                                                                        C * 2 ^ (2 / 5) * η ^ (1 / 45) <
+                                                                                          r) ∧
+                                                                  ∀ᵐ (t :
+                                                                    ℝ) ∂MeasureTheory.volume.restrict (Set.Ioo 0 T),
+                                                                    ∀ (i : Fin m),
+                                                                      HasDerivAt
+                                                                          (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                            μ i)
+                                                                          (EulerLean.Patch.TransportMoment.centroidRate
+                                                                            (μ i) u t)
+                                                                          t ∧
+                                                                        ‖deriv
+                                                                                (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                  μ i)
+                                                                                t -
+                                                                              (∑ j ∈ Finset.univ.erase i,
+                                                                                  ε j •
+                                                                                    EulerLean.kernel
+                                                                                      (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                          μ i t -
+                                                                                        EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                          μ j t) +
+                                                                                V t
+                                                                                  (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                    μ i t))‖ ≤
+                                                                          C * η ^ 2 *
+                                                                            (1 +
+                                                                              EulerLean.Patch.SourceExteriorNormIdentification.hessianNorm
+                                                                                (2 * r)
+                                                                                (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                  μ)
+                                                                                V t)
+EulerLean.Patch.lemma_3_3 {r ellMinus ellPlus A₀ Cinit : ℝ} (hr : 0 < r) (hMinus : 0 < ellMinus)
+  (hOrder : ellMinus ≤ ellPlus) (hrl : r ≤ ellMinus / 32) (hA₀ : 1 ≤ A₀) (hCinit : 1 ≤ Cinit) :
+  ∃ δ₀ > 0,
+    ∃ C ≥ 1,
+      ∃ η₀ > 0,
+        η₀ < 1 ∧
+          C * (ellPlus + η₀ ^ 2) * δ₀ ≤ ellMinus / 4 ∧
+            ∀ {η δ T spre : ℝ},
+              0 < η →
+                η < η₀ →
+                  0 < δ →
+                    δ ≤ δ₀ →
+                      0 ≤ T →
+                        0 ≤ spre →
+                          spre + T ≤ η ^ (-1 / 2) →
+                            ∀ (μ : Fin 2 → ℝ → EulerLean.Plane → ℝ) (μ₀ : Fin 2 → EulerLean.Plane → ℝ)
+                              {u X Y : ℝ → EulerLean.Plane → EulerLean.Plane},
+                              EulerLean.Flow.IsInvertibleRegularLagrangianFlowOn T u X Y →
+                                (∀ (i : Fin 2), EulerLean.Flow.ExactTransportOn T (μ i) (μ₀ i) X) →
+                                  (∀ (i : Fin 2), AEMeasurable (μ₀ i) MeasureTheory.volume) →
+                                    (∀ (i : Fin 2),
+                                        MeasureTheory.Measure.map (μ₀ i) MeasureTheory.volume =
+                                          MeasureTheory.Measure.map (EulerLean.Patch.DiskDensity.density η)
+                                            MeasureTheory.volume) →
+                                      (∀ (i : Fin 2),
+                                          EulerLean.Patch.CorrectedEnergyStatic.variance (μ₀ i) +
+                                              EulerLean.Patch.CorrectedEnergyStatic.deficit η (μ₀ i) ≤
+                                            Cinit * η ^ 2) →
+                                        (∀ (i : Fin 2),
+                                            ∫ (x : EulerLean.Plane),
+                                                μ₀ i x * ‖x - ∫ (y : EulerLean.Plane), μ₀ i y • y‖ ^ 24 ≤
+                                              Cinit * (η * (1 + spre)) ^ 8) →
+                                          (∀ (i : Fin 2),
+                                              EulerLean.Patch.SourceEssentialSupport.essentialSupport (μ₀ i) ⊆
+                                                Metric.ball (∫ (y : EulerLean.Plane), μ₀ i y • y)
+                                                  (Cinit * EulerLean.Patch.SupportScale.polynomialRadius η spre)) →
+                                            (∀ (i : Fin 2),
+                                                MeasureTheory.AEStronglyMeasurable (Function.uncurry (μ i))
+                                                  ((MeasureTheory.volume.restrict (Set.Icc 0 T)).prod
+                                                    MeasureTheory.volume)) →
+                                              ellMinus ≤ ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation μ 0‖ ∧
+                                                  ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation μ 0‖ ≤
+                                                    ellPlus →
+                                                ∀ (V : ℝ → EulerLean.Plane → EulerLean.Plane),
+                                                  (∀ t ∈ Set.Icc 0 T,
+                                                      ∀ (x : EulerLean.Plane),
+                                                        u t x =
+                                                          EulerLean.Euler.canonicalVelocity
+                                                              (EulerLean.Patch.ClusterVarianceDynamics.clusterVorticity
+                                                                EulerLean.Patch.NeutralPairCentroidDynamics.strengths μ
+                                                                t)
+                                                              x +
+                                                            V t x) →
+                                                    ∀ {S : Set (ℝ × EulerLean.Plane)},
+                                                      IsOpen S →
+                                                        ContDiffOn ℝ (↑⊤) (Function.uncurry V) S →
+                                                          (∀ p ∈ S,
+                                                              (LinearMap.trace ℝ EulerLean.Plane)
+                                                                  ↑(fderiv ℝ (V p.1) p.2) =
+                                                                0) →
+                                                            (∀ p ∈ S,
+                                                                EulerLean.Euler.PlanarConvection.curlMap
+                                                                    (fderiv ℝ (V p.1) p.2) =
+                                                                  0) →
+                                                              (∀ t ∈ Set.Icc 0 T,
+                                                                  ∀ (i : Fin 2),
+                                                                    ∀
+                                                                      x ∈
+                                                                        Metric.closedBall
+                                                                          (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                            μ i t)
+                                                                          (2 * r),
+                                                                      (t, x) ∈ S) →
+                                                                (∀ τ ∈ Set.Icc 0 T,
+                                                                    (∀ t ∈ Set.Ico 0 τ,
+                                                                        ellMinus / 2 <
+                                                                            ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                μ t‖ ∧
+                                                                          ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                μ t‖ <
+                                                                            2 * ellPlus) →
+                                                                      (∀ t ∈ Set.Icc 0 τ,
+                                                                          EulerLean.Patch.NeutralPairSourceNorms.spatialNorm
+                                                                              r
+                                                                              (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                μ)
+                                                                              V t ≤
+                                                                            A₀) ∧
+                                                                        ∫ (t : ℝ) in 0..τ,
+                                                                            EulerLean.Patch.NeutralPairSourceNorms.budget
+                                                                              r
+                                                                              (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                μ)
+                                                                              V t ≤
+                                                                          δ) →
+                                                                  (∀ t ∈ Set.Icc 0 T,
+                                                                      (∀ (i : Fin 2),
+                                                                          0 ≤
+                                                                              EulerLean.Patch.CorrectedEnergyStatic.variance
+                                                                                (μ i t) ∧
+                                                                            0 ≤
+                                                                                EulerLean.Patch.CorrectedEnergyStatic.deficit
+                                                                                  η (μ i t) ∧
+                                                                              EulerLean.Patch.CorrectedEnergyStatic.variance
+                                                                                      (μ i t) +
+                                                                                    EulerLean.Patch.CorrectedEnergyStatic.deficit
+                                                                                      η (μ i t) ≤
+                                                                                  C * η ^ 2 ∧
+                                                                                MeasureTheory.Integrable
+                                                                                    (fun x =>
+                                                                                      μ i t x *
+                                                                                        ‖x -
+                                                                                              EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                                μ i t‖ ^
+                                                                                          24)
+                                                                                    MeasureTheory.volume ∧
+                                                                                  0 ≤
+                                                                                      ∫ (x : EulerLean.Plane),
+                                                                                        μ i t x *
+                                                                                          ‖x -
+                                                                                                EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                                  μ i t‖ ^
+                                                                                            24 ∧
+                                                                                    ∫ (x : EulerLean.Plane),
+                                                                                          μ i t x * ⋯ ≤
+                                                                                        C * (η * (1 + spre + t)) ^ 8 ∧
+                                                                                      EulerLean.Patch.SourceEssentialSupport.essentialSupport
+                                                                                            (μ i t) ⊆
+                                                                                          Metric.ball
+                                                                                            (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                              μ i t)
+                                                                                            (C *
+                                                                                              EulerLean.Patch.SupportScale.polynomialRadius
+                                                                                                η (spre + t)) ∧
+                                                                                        Metric.ball
+                                                                                              (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                                μ i t)
+                                                                                              (C *
+                                                                                                EulerLean.Patch.SupportScale.polynomialRadius
+                                                                                                  η (spre + t)) ⊆
+                                                                                            Metric.ball
+                                                                                              (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                                μ i t)
+                                                                                              r ∧
+                                                                                          C *
+                                                                                              EulerLean.Patch.SupportScale.polynomialRadius
+                                                                                                η (spre + t) <
+                                                                                            r) ∧
+                                                                        ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                  μ t -
+                                                                                EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                  μ 0‖ ≤
+                                                                            C * (ellPlus + η ^ 2) * δ ∧
+                                                                          C * (ellPlus + η ^ 2) * δ ≤ ellMinus / 4 ∧
+                                                                            ellMinus / 2 <
+                                                                                ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                    μ t‖ ∧
+                                                                              ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                    μ t‖ <
+                                                                                2 * ellPlus) ∧
+                                                                    ∀ᵐ (t :
+                                                                      ℝ) ∂MeasureTheory.volume.restrict (Set.Ioo 0 T),
+                                                                      ∀ (i : Fin 2),
+                                                                        HasDerivAt
+                                                                            (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                              μ i)
+                                                                            (EulerLean.Patch.TransportMoment.centroidRate
+                                                                              (μ i) u t)
+                                                                            t ∧
+                                                                          ‖deriv
+                                                                                    (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                      μ i)
+                                                                                    t +
+                                                                                  EulerLean.kernel
+                                                                                    (EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                      μ t) -
+                                                                                V t
+                                                                                  (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                    μ i t)‖ ≤
+                                                                            C * η ^ 2 *
+                                                                              (1 +
+                                                                                EulerLean.Patch.NeutralPairSourceNorms.hessianNorm
+                                                                                  r
+                                                                                  (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                    μ)
+                                                                                  V t)
+EulerLean.Patch.lemma_3_3_of_finite_budget {r ellMinus ellPlus A₀ Cinit : ℝ} (hr : 0 < r) (hMinus : 0 < ellMinus)
+  (hOrder : ellMinus ≤ ellPlus) (hrl : r ≤ ellMinus / 32) (hA₀ : 1 ≤ A₀) (hCinit : 1 ≤ Cinit) :
+  ∃ δ₀ > 0,
+    ∃ C ≥ 1,
+      ∃ η₀ > 0,
+        η₀ < 1 ∧
+          C * (ellPlus + η₀ ^ 2) * δ₀ ≤ ellMinus / 4 ∧
+            ∀ {η δ T spre : ℝ},
+              0 < η →
+                η < η₀ →
+                  0 < δ →
+                    δ ≤ δ₀ →
+                      0 ≤ T →
+                        0 ≤ spre →
+                          spre + T ≤ η ^ (-1 / 2) →
+                            ∀ (μ : Fin 2 → ℝ → EulerLean.Plane → ℝ) (μ₀ : Fin 2 → EulerLean.Plane → ℝ)
+                              {u X Y : ℝ → EulerLean.Plane → EulerLean.Plane},
+                              EulerLean.Flow.IsInvertibleRegularLagrangianFlowOn T u X Y →
+                                (∀ (i : Fin 2), EulerLean.Flow.ExactTransportOn T (μ i) (μ₀ i) X) →
+                                  (∀ (i : Fin 2), AEMeasurable (μ₀ i) MeasureTheory.volume) →
+                                    (∀ (i : Fin 2),
+                                        MeasureTheory.Measure.map (μ₀ i) MeasureTheory.volume =
+                                          MeasureTheory.Measure.map (EulerLean.Patch.DiskDensity.density η)
+                                            MeasureTheory.volume) →
+                                      (∀ (i : Fin 2),
+                                          EulerLean.Patch.CorrectedEnergyStatic.variance (μ₀ i) +
+                                              EulerLean.Patch.CorrectedEnergyStatic.deficit η (μ₀ i) ≤
+                                            Cinit * η ^ 2) →
+                                        (∀ (i : Fin 2),
+                                            ∫ (x : EulerLean.Plane),
+                                                μ₀ i x * ‖x - ∫ (y : EulerLean.Plane), μ₀ i y • y‖ ^ 24 ≤
+                                              Cinit * (η * (1 + spre)) ^ 8) →
+                                          (∀ (i : Fin 2),
+                                              EulerLean.Patch.SourceEssentialSupport.essentialSupport (μ₀ i) ⊆
+                                                Metric.ball (∫ (y : EulerLean.Plane), μ₀ i y • y)
+                                                  (Cinit * EulerLean.Patch.SupportScale.polynomialRadius η spre)) →
+                                            (∀ (i : Fin 2),
+                                                MeasureTheory.AEStronglyMeasurable (Function.uncurry (μ i))
+                                                  ((MeasureTheory.volume.restrict (Set.Icc 0 T)).prod
+                                                    MeasureTheory.volume)) →
+                                              ellMinus ≤ ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation μ 0‖ ∧
+                                                  ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation μ 0‖ ≤
+                                                    ellPlus →
+                                                ∀ (V : ℝ → EulerLean.Plane → EulerLean.Plane),
+                                                  (∀ t ∈ Set.Icc 0 T,
+                                                      ∀ (x : EulerLean.Plane),
+                                                        u t x =
+                                                          EulerLean.Euler.canonicalVelocity
+                                                              (EulerLean.Patch.ClusterVarianceDynamics.clusterVorticity
+                                                                EulerLean.Patch.NeutralPairCentroidDynamics.strengths μ
+                                                                t)
+                                                              x +
+                                                            V t x) →
+                                                    ∀ {S : Set (ℝ × EulerLean.Plane)},
+                                                      IsOpen S →
+                                                        ContDiffOn ℝ (↑⊤) (Function.uncurry V) S →
+                                                          (∀ p ∈ S,
+                                                              (LinearMap.trace ℝ EulerLean.Plane)
+                                                                  ↑(fderiv ℝ (V p.1) p.2) =
+                                                                0) →
+                                                            (∀ p ∈ S,
+                                                                EulerLean.Euler.PlanarConvection.curlMap
+                                                                    (fderiv ℝ (V p.1) p.2) =
+                                                                  0) →
+                                                              (∀ t ∈ Set.Icc 0 T,
+                                                                  ∀ (i : Fin 2),
+                                                                    ∀
+                                                                      x ∈
+                                                                        Metric.closedBall
+                                                                          (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                            μ i t)
+                                                                          (2 * r),
+                                                                      (t, x) ∈ S) →
+                                                                (∀ t ∈ Set.Icc 0 T,
+                                                                    EulerLean.Patch.NeutralPairSourceNorms.spatialNorm r
+                                                                        (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                          μ)
+                                                                        V t ≤
+                                                                      A₀) →
+                                                                  IntervalIntegrable
+                                                                      (EulerLean.Patch.NeutralPairSourceNorms.budget r
+                                                                        (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                          μ)
+                                                                        V)
+                                                                      MeasureTheory.volume 0 T →
+                                                                    ∫ (t : ℝ) in 0..T,
+                                                                          EulerLean.Patch.NeutralPairSourceNorms.budget
+                                                                            r
+                                                                            (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                              μ)
+                                                                            V t ≤
+                                                                        δ →
+                                                                      (∀ t ∈ Set.Icc 0 T,
+                                                                          (∀ (i : Fin 2),
+                                                                              0 ≤
+                                                                                  EulerLean.Patch.CorrectedEnergyStatic.variance
+                                                                                    (μ i t) ∧
+                                                                                0 ≤
+                                                                                    EulerLean.Patch.CorrectedEnergyStatic.deficit
+                                                                                      η (μ i t) ∧
+                                                                                  EulerLean.Patch.CorrectedEnergyStatic.variance
+                                                                                          (μ i t) +
+                                                                                        EulerLean.Patch.CorrectedEnergyStatic.deficit
+                                                                                          η (μ i t) ≤
+                                                                                      C * η ^ 2 ∧
+                                                                                    MeasureTheory.Integrable
+                                                                                        (fun x => μ i t x * ⋯)
+                                                                                        MeasureTheory.volume ∧
+                                                                                      0 ≤ ∫ (x : EulerLean.Plane), ⋯ ∧
+                                                                                        ⋯ ≤ ⋯ ∧
+                                                                                          EulerLean.Patch.SourceEssentialSupport.essentialSupport
+                                                                                                (μ i t) ⊆
+                                                                                              Metric.ball
+                                                                                                (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                                  μ i t)
+                                                                                                (C *
+                                                                                                  EulerLean.Patch.SupportScale.polynomialRadius
+                                                                                                    η (spre + t)) ∧
+                                                                                            ⋯) ∧
+                                                                            ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                      μ t -
+                                                                                    EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                      μ 0‖ ≤
+                                                                                C * (ellPlus + η ^ 2) * δ ∧
+                                                                              C * (ellPlus + η ^ 2) * δ ≤ ellMinus / 4 ∧
+                                                                                ellMinus / 2 <
+                                                                                    ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                        μ t‖ ∧
+                                                                                  ‖EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                        μ t‖ <
+                                                                                    2 * ellPlus) ∧
+                                                                        ∀ᵐ (t :
+                                                                          ℝ) ∂MeasureTheory.volume.restrict
+                                                                            (Set.Ioo 0 T),
+                                                                          ∀ (i : Fin 2),
+                                                                            HasDerivAt
+                                                                                (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                  μ i)
+                                                                                (EulerLean.Patch.TransportMoment.centroidRate
+                                                                                  (μ i) u t)
+                                                                                t ∧
+                                                                              ‖deriv
+                                                                                        (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                          μ i)
+                                                                                        t +
+                                                                                      EulerLean.kernel
+                                                                                        (EulerLean.Patch.NeutralPairCentroidDynamics.separation
+                                                                                          μ t) -
+                                                                                    V t
+                                                                                      (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                        μ i t)‖ ≤
+                                                                                C * η ^ 2 *
+                                                                                  (1 +
+                                                                                    EulerLean.Patch.NeutralPairSourceNorms.hessianNorm
+                                                                                      r
+                                                                                      (EulerLean.Patch.ClusterCorrectedTransport.centers
+                                                                                        μ)
+                                                                                      V t)
+EulerLean.Patch.lemma_3_4 {R κ M : ℝ} (hR : 0 < R) (hκ : 0 < κ) (hκmax : κ ≤ 1 / 4) (hM : 1 ≤ M) :
+  ∃ η₀ ∈ Set.Ioo 0 (R / 16),
+    ∃ τ > 0,
+      ∃ Λ > 0,
+        ∃ C ≥ 1,
+          ∃ J ≥ 0,
+            Λ * τ ≤ κ / 4 ∧
+              ∀ {η T₀ ε : ℝ},
+                η ∈ Set.Ioo 0 η₀ →
+                  0 < T₀ →
+                    ε ^ 2 = 1 →
+                      ∀ {u X Y : Fin 2 → ℝ → EulerLean.Plane → EulerLean.Plane} {μ : Fin 2 → ℝ → EulerLean.Plane → ℝ}
+                        {μ₀ : Fin 2 → EulerLean.Plane → ℝ} {V : Fin 2 → ℝ → EulerLean.Plane → EulerLean.Plane}
+                        {U : Fin 2 → Set (ℝ × EulerLean.Plane)} {b₀ : Fin 2 → EulerLean.Plane},
+                        (∀ (i : Fin 2),
+                            EulerLean.Patch.WienerSourceContract.History (u i) (X i) (Y i) (μ i) (μ₀ i) (V i) (U i)
+                              (b₀ i)) →
+                          ∃ G, EulerLean.Patch.SourceDifferenceEstimate.Conclusion hκ μ V G
+EulerLean.Patch.Definition41.Regime {q L : ℝ} {N : ℕ} {hq : 1 < q}
+  (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants) (B : EulerLean.Patch.BootstrapRegimeComparison.Constants)
+  (r : EulerLean.Patch.Definition41.Reference) (h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq) (H : ℝ) : Prop
+EulerLean.Patch.BootstrapFinitePair.original {N : ℕ} {s : EulerLean.Patch.OriginalAmplificationState.Settings}
+  {hq₀ : 1 < s.q} (f : EulerLean.Patch.OriginalAmplificationState.FiniteFamily s N hq₀) (ψ : ℝ) :
+  EulerLean.Patch.BootstrapFinitePair.Pair s.q s.L N hq₀
+EulerLean.Patch.Lemma42Definition41.eventually_all_cutoffs {q : ℝ} (h3 : 3 ≤ q) (hq : 1 < q)
+  (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants) (hδloc : 0 < C.δloc) (hδ : C.δarc ≤ 1 / 128)
+  (hcone : 4 ≤ C.c₀ * C.Kout) :
+  ∀ᶠ (L : ℝ) in Filter.atTop,
+    ∀ (N : ℕ) (h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq),
+      ∃ μ,
+        have ν := fun κ => EulerLean.Patch.ClosedHierarchyMaterialNorm.physicalTags (μ κ);
+        (∀ (κ : EulerLean.Compactness.Branch),
+            ∃ R X,
+              EulerLean.Patch.PreservedHierarchyExteriorCosts.Preserves q L N
+                EulerLean.Vortex.ConfigurationField.strength (EulerLean.Patch.Lemma42FinitePair.datum h κ) R X
+                (EulerLean.Patch.Lemma42FinitePair.initial h κ) (μ κ)) ∧
+          EulerLean.Patch.Lemma42FinitePair.Agrees h ν ∧
+            ∀ (B : EulerLean.Patch.BootstrapRegimeComparison.Constants) (r : EulerLean.Patch.Definition41.Reference)
+              (H : ℝ),
+              EulerLean.Patch.Definition41.Regime C B r h H →
+                (∀ n ≤ N,
+                    EulerLean.Patch.PreservedHierarchyExteriorCosts.Bounds q L H C.δloc (C.cstar / 2) N n
+                      EulerLean.Vortex.ConfigurationField.strength ν fun κ =>
+                      EulerLean.Patch.BootstrapFinitePair.reference h
+                        (EulerLean.Patch.OriginalFiniteFamilyData.branchMode κ)) ∧
+                  ∀ (κ : EulerLean.Compactness.Branch),
+                    ∀ t ∈ Set.Icc 0 H,
+                      ∀ n ≤ N, ∀ (i : Fin 4), EulerLean.Patch.Lemma42Definition41.LocalBounds C h H κ (ν κ) n i t
+EulerLean.Patch.proposition_4_3 {q Cfr : ℝ} (h3 : 3 ≤ q) (base : EulerLean.Patch.BootstrapRegimeGeometry.Constants)
+  (B : EulerLean.Patch.BootstrapRegimeComparison.Constants) (hbase : base.positive) (hB : B.admissible)
+  (hfr : max 1 EulerLean.Patch.HierarchySourceDefectBoundC1.shapeConstant ≤ Cfr) (hU : 2 * base.hStar ≤ 1 / 16)
+  (hδ : base.δstar ≤ 1 / 16) (hc : base.cstar ≤ 1) (ha : base.δarc ≤ 1 / 128) (hk : 4 ≤ base.c₀ * base.Kout) :
+  have Ccap :=
+    EulerLean.Patch.HierarchySourceBudgetSmallC1.sourceAllowance Cfr base.hStar B.sEnt B.Cw B.cw
+      EulerLean.Vortex.lambda;
+  ∃ Ctech ≥ 1,
+    have C := EulerLean.Patch.BootstrapChartConcentration.analyticConstants base Ctech Ccap;
+    ∀ (Lbase : ℝ),
+      ∃ L ≥ Lbase,
+        Real.log 8 ≤ L ∧
+          ∀ {N : ℕ} {hq : 1 < q} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq} {H : ℝ}
+            {r : EulerLean.Patch.Definition41.Reference},
+            EulerLean.Patch.Definition41.Regime C B r h H →
+              ∀ {ψ : ℝ} {v : EulerLean.Vortex.VortexState},
+                EulerLean.Patch.BootstrapFinitePair.Prepared h C.BRef v ψ →
+                  (∀ T ∈ Set.Icc 0 H,
+                      ∀ n ≤ N,
+                        ∀ (mode : Fin 2),
+                          EulerLean.Patch.BootstrapSectionTimes.inStage q L N n H C.hStar C.Rout
+                              (EulerLean.Patch.BootstrapFinitePair.tags h) mode
+                              EulerLean.Patch.BootstrapSectionTimes.Stage.chart T →
+                            EulerLean.Patch.BootstrapChartConcentration.Bounds C h T n mode) ∧
+                    ∀ n < N,
+                      ∃ Φ G,
+                        ∀ {te S : ℝ},
+                          EulerLean.Patch.BootstrapSectionTimes.outgoing q L N (n + 1) H C.hStar C.Rout
+                                (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                              some te →
+                            0 ≤ S →
+                              te + EulerLean.Scales.tau q L n * S ≤ H →
+                                EulerLean.Patch.BootstrapSectionTimes.inStage q L N n H C.hStar C.Rout
+                                    (EulerLean.Patch.BootstrapFinitePair.tags h) 1
+                                    EulerLean.Patch.BootstrapSectionTimes.Stage.chart
+                                    (te + EulerLean.Scales.tau q L n * S) →
+                                  EulerLean.Patch.BootstrapRegimeComparison.At C B h n Φ G te
+                                      (te + EulerLean.Scales.tau q L n * S) ∧
+                                    EulerLean.Patch.BootstrapChartWeightedConcentration.ActiveData C B h te S Ccap n ∧
+                                      ∀ t ∈ Set.Icc 0 (te + EulerLean.Scales.tau q L n * S),
+                                        ∀ (i : Fin 4),
+                                          EulerLean.Patch.BootstrapPatchQuantity.quantity (EulerLean.Scales.d q L n)
+                                              (EulerLean.Scales.eta q L n) (t / EulerLean.Scales.tau q L n)
+                                              (EulerLean.Patch.BootstrapFinitePair.tags h 1 n i t) ≤
+                                            C.Crot
+EulerLean.Patch.proposition_4_4 {q δloc hStar δstar ε₀ Cfr : ℝ} (h3 : 3 ≤ q) (hlo : 0 < δloc) (hloMax : δloc < 1 / 64)
+  (hh : 0 < hStar) (hU : 2 * hStar ≤ 1 / 16) (hδ : 0 < δstar) (hδMax : δstar ≤ 1 / 16) (hε : 0 < ε₀)
+  (hεMax : ε₀ ≤ 1 / 16) (lead : EulerLean.Patch.BootstrapRegimeComparison.Constants) (hLead : lead.admissible)
+  (hfr : max 1 EulerLean.Patch.HierarchySourceDefectBoundC1.shapeConstant ≤ Cfr) (degrees : Finset ℕ) (Kfloor : ℝ) :
+  ∃ K ≥ max 1024 (8192 / ε₀),
+    Kfloor ≤ K ∧
+      ∃ δPair,
+        0 < δPair ∧
+          δPair ≤ 1 ∧
+            EulerLean.Scales.NativeCompanionCostMargins.base (1 / 8) K < δPair ∧
+              ∃ r δarc Tplus,
+                0 < δarc ∧
+                  δarc ≤ 1 / 128 ∧
+                    r.Ta < Tplus ∧
+                      have base :=
+                        EulerLean.Patch.BootstrapReferenceParameters.constants δloc hStar δstar (1 / 8) δarc K Tplus ε₀
+                          1 1 1 1 1 1 1 1;
+                      have Ccap :=
+                        EulerLean.Patch.HierarchySourceBudgetSmallC1.sourceAllowance Cfr hStar lead.sEnt lead.Cw lead.cw
+                          EulerLean.Vortex.lambda;
+                      ∃ Ctech ≥ 1,
+                        ∃ Carc ≥ 1,
+                          have Cinit := EulerLean.Patch.BootstrapArcMaterial.entryAllowance (2 * Carc);
+                          ∃ Rpair > 0,
+                            Rpair < 3 * (1 / 128) / 4 ∧
+                              Rpair ≤ 1 / 2 / 2 / 32 ∧
+                                ∃ ηPair > 0,
+                                  ηPair < 1 ∧
+                                    ηPair < Rpair ∧
+                                      ∃ CpRaw ≥ 1,
+                                        ∃ Cgrow ≥ 1,
+                                          ∃ target > 0,
+                                            have Cpair := max Carc CpRaw;
+                                            have χ :=
+                                              max
+                                                (EulerLean.Patch.BootstrapChartConcentration.analyticConstants base
+                                                    Ctech Ccap).Cχ
+                                                (512 * (2 * base.C₀ * base.Kout + 12 + 2 * base.C₀));
+                                            have C :=
+                                              EulerLean.Patch.BootstrapChartAllowanceUniform.laterConstants base Ctech
+                                                Ccap Carc Cpair χ;
+                                            r.valid C ∧
+                                              Carc ≤ C.Cpair ∧
+                                                CpRaw ≤ C.Cpair ∧
+                                                  4 ≤ C.c₀ * C.Kout ∧
+                                                    512 * (2 * C.C₀ * C.Kout + 12 + 2 * C.C₀) ≤ C.Cχ ∧
+                                                      ∀ (D : EulerLean.Patch.BootstrapRegimeComparison.Constants),
+                                                        have B :=
+                                                          EulerLean.Patch.BootstrapLeadingChartAllowance.withLeading
+                                                            lead D;
+                                                        B.admissible →
+                                                          ∃ w > 0, w < r.Ta ∧ r.Ta + w < C.Tplus ∧ ∀ accuracy > 0, ⋯
+EulerLean.Patch.Proposition45.eventually_all_cutoffs {q : ℝ} (hq : 3 ≤ q)
+  {C : EulerLean.Patch.BootstrapRegimeGeometry.Constants} {r : EulerLean.Patch.Definition41.Reference} (hv : r.valid C)
+  (hδ : C.δarc ≤ 1 / 128) (hcone : 4 ≤ C.c₀ * C.Kout) (hχ : 512 * (2 * C.C₀ * C.Kout + 12 + 2 * C.C₀) ≤ C.Cχ)
+  (v : EulerLean.Vortex.VortexState) :
+  ∀ᶠ (L : ℝ) in Filter.atTop,
+    ∀ {N : ℕ} {hq₀ : 1 < q} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq₀} {H ψ : ℝ}
+      {B : EulerLean.Patch.BootstrapRegimeComparison.Constants},
+      EulerLean.Patch.Definition41.Regime C B r h H →
+        EulerLean.Patch.BootstrapFinitePair.Prepared h C.BRef v ψ →
+          ∀ t ∈ Set.Icc 0 H,
+            (∀ n ≤ N,
+                EulerLean.Patch.BootstrapSectionTimes.inStage q L N n H C.hStar C.Rout
+                    (EulerLean.Patch.BootstrapFinitePair.tags h) 1 EulerLean.Patch.BootstrapSectionTimes.Stage.pair t →
+                  ‖EulerLean.Patch.HierarchySourceCurrentWeightedDefectC1.offset q L n
+                        (EulerLean.Patch.BootstrapFinitePair.tags h 1) t‖ ≤
+                    C.Cχ * EulerLean.Scales.h L ^ (2 * EulerLean.Scales.beta q - 1) *
+                      EulerLean.Scales.R L n ^ (4 * EulerLean.Scales.alpha q)) ∧
+              ∀ (mode : Fin 2),
+                ‖deriv (EulerLean.Patch.BootstrapFinitePair.reference h mode) t‖ ≤
+                    32 * EulerLean.Scales.h L ^ EulerLean.Scales.beta q ∧
+                  ∀ n ≤ N,
+                    ⋃ i,
+                        EulerLean.Patch.SourceEssentialSupport.essentialSupport
+                          (EulerLean.Patch.BootstrapFinitePair.tags h mode n i t) ⊆
+                      Metric.ball (EulerLean.Patch.BootstrapFinitePair.reference h mode t + ↑(EulerLean.Scales.R L n))
+                        (C.δloc * EulerLean.Scales.R L n / 2)
+EulerLean.Patch.proposition_4_6 :
+  ∃ cw > 0,
+    ∃ Cw > cw,
+      ∃ ent > 0,
+        ∀ {q δloc hStar δstar ε₀ Cfr : ℝ},
+          3 ≤ q →
+            0 < δloc →
+              δloc < 1 / 64 →
+                0 < hStar →
+                  2 * hStar ≤ 1 / 16 →
+                    0 < δstar →
+                      δstar ≤ 1 / 16 →
+                        0 < ε₀ →
+                          ε₀ ≤ 1 / 16 →
+                            max 1 EulerLean.Patch.HierarchySourceDefectBoundC1.shapeConstant ≤ Cfr →
+                              ∀ (_degrees : Finset ℕ) (Kfloor : ℝ),
+                                ∃ C r d,
+                                  r.valid C ∧
+                                    EulerLean.Patch.BootstrapContinuationEstimates.Fixed C r d δloc hStar δstar ε₀
+                                        Kfloor ∧
+                                      have B :=
+                                        EulerLean.Patch.BootstrapContinuationEstimates.comparisonConstants C d cw Cw
+                                          ent;
+                                      B.admissible ∧
+                                        ∀ Cevt ≥ 1,
+                                          Filter.Tendsto
+                                              (fun L =>
+                                                ⨆ n,
+                                                  EulerLean.Scales.ReceiverRemainderLedger.deltaAt q L d.decay Cevt
+                                                    d.ledger 2 (B.Csched * (1 + EulerLean.Scales.ell q L n)) n)
+                                              Filter.atTop (nhds 0) ∧
+                                            ∀ accuracy > 0,
+                                              ∀ (Lbase : ℝ),
+                                                ∃ tol ∈ Set.Ioc 0 accuracy,
+                                                  ∃ L ≥ Lbase,
+                                                    Real.log 8 ≤ L ∧
+                                                      EulerLean.Patch.Proposition46.AtScale q L C B r d Cfr Cevt tol
+EulerLean.Patch.Proposition46.realize {q L Cfr Cevt tol : ℝ} {C : EulerLean.Patch.BootstrapRegimeGeometry.Constants}
+  {B : EulerLean.Patch.BootstrapRegimeComparison.Constants} {r : EulerLean.Patch.Definition41.Reference}
+  {d : EulerLean.Patch.BootstrapContinuationEstimates.Costs}
+  (valid : EulerLean.Patch.Proposition46.AtScale q L C B r d Cfr Cevt tol) {hq : 1 < q} {N : ℕ}
+  (p : EulerLean.Patch.QuietHierarchyEulerParameterFamily.Parameters q L C.BRef N) (ψ : ℝ) :
+  ∃ h,
+    (∀ (j : Fin (N + 1)) (i : Fin 4),
+        h.initialCenters 0 (↑j) i = EulerLean.Patch.QuietHierarchyEulerParameterFamily.centers q L C.BRef p (j, i) ∧
+          h.initialCenters 1 (↑j) i =
+            EulerLean.Patch.TriggeredHierarchyInitialData.centers q L C.BRef p (r.orbit r.Ta) ψ (j, i)) ∧
+      (∀ (mode : Fin 2), EulerLean.Euler.BoundedEulerCanonicalWindow.Regular (h.evolution mode)) ∧
+        EulerLean.Patch.BootstrapFiniteInitialAction.Bounds C h ∧
+          EulerLean.Patch.BootstrapContinuationOnScale.Result C B r d h Cfr Cevt tol ∧
+            EulerLean.Patch.BootstrapSeparateStageDeadlines.Both C B r h
+EulerLean.Patch.proposition_5_1 :
+  ∃ cw > 0,
+    ∃ Cw > cw,
+      ∃ ent > 0,
+        ∀ {κ : ℝ} (hκ : 0 < κ) (hκmax : κ ≤ 1 / 4) {q : ℝ},
+          3 ≤ q →
+            ∀ (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants) (r : EulerLean.Patch.Definition41.Reference),
+              r.valid C →
+                C.cstar = 1 / 8 →
+                  1024 ≤ C.Kout →
+                    2 * C.hStar ≤ 1 / 16 →
+                      C.δstar ≤ 1 / 16 →
+                        C.δarc ≤ 1 / 128 →
+                          4 ≤ C.c₀ * C.Kout →
+                            ∃ A ≥ 1,
+                              ∃ M ≥ 1,
+                                ∃ Z > 0,
+                                  ∃ Cz > 0,
+                                    have B :=
+                                      EulerLean.Patch.BootstrapGrowthComparisonChoice.comparison C hκ hκmax cw Cw ent A;
+                                    B.admissible ∧
+                                      EulerLean.Patch.BootstrapPositiveDeadline.coefficient C.hStar cw ent ≤ B.Csched ∧
+                                        ∀ (P Cevt : ℝ),
+                                          Cevt ≥ 1 →
+                                            ∀ tol > 0,
+                                              ∀ᶠ (L : ℝ) in Filter.atTop,
+                                                ∀ {N n : ℕ} {hq : 1 < q}
+                                                  {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq} {H te : ℝ},
+                                                  EulerLean.Patch.Definition41.Regime C B r h H →
+                                                    EulerLean.Patch.BootstrapOriginalLowerData.Data h P n →
+                                                      EulerLean.Patch.BootstrapDonorImpulse.InitiallyZero h →
+                                                        EulerLean.Patch.BootstrapOriginalAdjacentLine.InitialGap h n →
+                                                          n < N →
+                                                            EulerLean.Patch.BootstrapSectionTimes.outgoing q L N (n + 1)
+                                                                  H C.hStar C.Rout
+                                                                  (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                                                                some te →
+                                                              EulerLean.Patch.Proposition51.Step C B h r n H te P A M Z
+                                                                Cz Cevt tol
+EulerLean.Patch.proposition_5_2_measured {q : ℝ} (h3 : 3 ≤ q) {C : EulerLean.Patch.BootstrapRegimeGeometry.Constants}
+  {r : EulerLean.Patch.Definition41.Reference} (hr : r.valid C) (hK : 1024 ≤ C.Kout) (hU : 2 * C.hStar ≤ 1 / 16)
+  (hδ : C.δstar ≤ 1 / 16) (hArc : C.δarc ≤ 1 / 128) (hcone : 4 ≤ C.c₀ * C.Kout) :
+  ∃ A ≥ 1,
+    ∀ (B : EulerLean.Patch.BootstrapRegimeComparison.Constants),
+      ∀ δout > 0,
+        ∀ᶠ (L : ℝ) in Filter.atTop,
+          ∀ {N : ℕ} {hq : 1 < q} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq} {H P ψ : ℝ}
+            {w : EulerLean.Vortex.VortexState} (hg : EulerLean.Patch.Definition41.Regime C B r h H),
+            EulerLean.Patch.BootstrapFinitePair.Prepared h P w ψ →
+              EulerLean.Patch.Proposition52.Impulses h C r H ∧
+                ∀ k < N,
+                  ∀ {tin S : ℝ},
+                    EulerLean.Patch.BootstrapSectionTimes.outgoing q L N (k + 1) H C.hStar C.Rout
+                          (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                        some tin →
+                      0 ≤ S →
+                        tin + EulerLean.Scales.tau q L k * S ≤ H →
+                          EulerLean.Patch.Proposition52Measured.At hg k tin S A δout
+EulerLean.Patch.lemma_5_3 {q : ℝ} (h3 : 3 ≤ q) (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants) (hC : C.positive)
+  (hK : 16 ≤ C.Kout) (hArc : C.δarc ≤ 1 / 128) (hcone : 4 ≤ C.c₀ * C.Kout) :
+  ∃ C_D ≥ 1,
+    ∃ C_G ≥ 1,
+      ∀ᶠ (L : ℝ) in Filter.atTop,
+        ∀ {N : ℕ} {hq : 1 < q} {B : EulerLean.Patch.BootstrapRegimeComparison.Constants}
+          {r : EulerLean.Patch.Definition41.Reference} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq} {H : ℝ},
+          EulerLean.Patch.Definition41.Regime C B r h H →
+            ∃ turn,
+              EulerLean.Patch.Definition41.Matched C r h H turn ∧
+                (EulerLean.Patch.BootstrapRegimeGeometry.Geometry C h H r.orbit fun n => turn n * r.baseDirection) ∧
+                  have z := fun n s =>
+                    EulerLean.Vortex.RotationNormalization.rotateConfiguration (turn n) (r.config (r.Ta + s));
+                  (∀ n ≤ N,
+                      ∀ (tin : ℝ),
+                        EulerLean.Patch.BootstrapSectionTimes.outgoing q L N n H C.hStar C.Rout
+                              (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                            some tin →
+                          ∀ S ≥ 0,
+                            tin + EulerLean.Scales.tau q L n * S ≤ H →
+                              EulerLean.Patch.Lemma53.Estimate h n tin S C.Kout C_D C_G
+                                (EulerLean.Patch.BootstrapOutgoingPairEntry.discrepancy
+                                  (EulerLean.Patch.BootstrapFinitePair.centered h 1 n tin) (z n 0))
+                                (z n)) ∧
+                    EulerLean.Patch.BootstrapSectionTimes.outgoing q L N N H C.hStar C.Rout
+                          (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                        some 0 ∧
+                      EulerLean.Patch.BootstrapOutgoingPairEntry.measured h N 0 (z N 0) = 0 ∧
+                        ∀ S ≥ 0,
+                          EulerLean.Scales.tau q L N * S ≤ H →
+                            EulerLean.Patch.Lemma53.Estimate h N 0 S C.Kout C_D C_G 0 (z N)
+EulerLean.Patch.SourceOutgoingPairComparison.exists_constants (K ap c V : ℝ) (hK : 16 ≤ K) (hap : 0 < ap)
+  (hapmax : ap ≤ 1 / 2) (hcGap : 0 < c) (hV : 0 ≤ V) :
+  ∃ C_D,
+    1 ≤ C_D ∧
+      ∃ C_G,
+        1 ≤ C_G ∧
+          ∀ {T d Γ τ S tin : ℝ},
+            0 < T →
+              0 < d →
+                0 < Γ →
+                  τ = d ^ 2 / Γ →
+                    0 ≤ S →
+                      0 ≤ tin →
+                        tin + τ * S ≤ T →
+                          ∀ {Ω : ℝ → EulerLean.Plane → ℝ} {Ω₀ : EulerLean.Plane → ℝ}
+                            {X Y : ℝ → EulerLean.Plane → EulerLean.Plane},
+                            EulerLean.Flow.IsInvertibleRegularLagrangianFlowOn T
+                                (fun t => EulerLean.Euler.canonicalVelocity (Ω t)) X Y →
+                              EulerLean.Flow.ExactTransportOn T Ω Ω₀ X →
+                                MeasureTheory.MemLp Ω₀ 1 MeasureTheory.volume →
+                                  MeasureTheory.MemLp Ω₀ ⊤ MeasureTheory.volume →
+                                    ∀ (μ : Fin 4 → ℝ → EulerLean.Plane → ℝ) (μ₀ : Fin 4 → EulerLean.Plane → ℝ),
+                                      (∀ (i : Fin 4), EulerLean.Flow.ExactTransportOn T (μ i) (μ₀ i) X) →
+                                        (∀ (i : Fin 4), MeasureTheory.MemLp (μ₀ i) 1 MeasureTheory.volume) →
+                                          (∀ (i : Fin 4), MeasureTheory.MemLp (μ₀ i) ⊤ MeasureTheory.volume) →
+                                            (∀ (i : Fin 4), HasCompactSupport (μ₀ i)) →
+                                              (∀ (i : Fin 4),
+                                                  MeasureTheory.AEStronglyMeasurable (Function.uncurry (μ i))
+                                                    ((MeasureTheory.volume.restrict (Set.Icc 0 T)).prod
+                                                      MeasureTheory.volume)) →
+                                                (∀ (i : Fin 4), ∀ᵐ (x : EulerLean.Plane), 0 ≤ μ₀ i x) →
+                                                  (∀ (i : Fin 4), ∫ (x : EulerLean.Plane), μ₀ i x = 1) →
+                                                    ∀ {a : ℝ},
+                                                      a < 0 →
+                                                        ∀ (u : ℝ → EulerLean.Vortex.VortexState),
+                                                          (∀ t ∈ Set.Ioi a,
+                                                              u t ∈ EulerLean.Vortex.collisionFree ∧
+                                                                HasDerivAt u (EulerLean.Vortex.isolatedField (u t)) t) →
+                                                            EulerLean.Vortex.Intrinsic.A (u 0).1 (u 0).2 = 1 →
+                                                              EulerLean.Vortex.ActualSaddle.V (u 0).1 (u 0).2 = 0 →
+                                                                0 < EulerLean.Vortex.ActualSaddle.U (u 0).1 (u 0).2 →
+                                                                  0 < EulerLean.Vortex.Intrinsic.C (u 0).1 (u 0).2 →
+                                                                    EulerLean.Vortex.Intrinsic.R (u 0).1 (u 0).2 =
+                                                                        8 * K ^ 2 →
+                                                                      EulerLean.Vortex.OutgoingAsymptotics.outDirection
+                                                                            u =
+                                                                          1 →
+                                                                        ∀ (qrot : Circle) (r D A H : ℝ → ℝ),
+                                                                          (∀ s ∈ Set.Ioo 0 S,
+                                                                              0 < r s ∧
+                                                                                r s ≤ ap / 8 ∧
+                                                                                  4 ≤ D s ∧ D s ≤ (K + s) / 2) →
+                                                                            (∀ s ∈ Set.Ioo 0 S,
+                                                                                have ν :=
+                                                                                  EulerLean.Patch.SourceNormalizationExteriorC1.components
+                                                                                    tin τ d μ;
+                                                                                have y := fun v i =>
+                                                                                  EulerLean.Patch.TransportMoment.centroid
+                                                                                    (ν i) v;
+                                                                                (ap ≤
+                                                                                      ‖EulerLean.Vortex.GeneralPairs.d₁
+                                                                                          (y s)‖ ∧
+                                                                                    ‖EulerLean.Vortex.GeneralPairs.d₁
+                                                                                          (y s)‖ ≤
+                                                                                      2) ∧
+                                                                                  (ap ≤
+                                                                                        ‖EulerLean.Vortex.GeneralPairs.d₂
+                                                                                            (y s)‖ ∧
+                                                                                      ‖EulerLean.Vortex.GeneralPairs.d₂
+                                                                                            (y s)‖ ≤
+                                                                                        2) ∧
+                                                                                    D s ≤
+                                                                                      ‖EulerLean.Vortex.GeneralPairs.q
+                                                                                          (y s)‖) →
+                                                                              (∀ s ∈ Set.Ioo 0 S,
+                                                                                  ∀ (i : Fin 4),
+                                                                                    ∀ᵐ (x : EulerLean.Plane),
+                                                                                      x ∉
+                                                                                          Metric.ball
+                                                                                            (EulerLean.Patch.TransportMoment.centroid
+                                                                                              (μ i)
+                                                                                              (EulerLean.Patch.SourceNormalizationJetsC1.time
+                                                                                                tin τ s))
+                                                                                            (d * r s) →
+                                                                                        μ i
+                                                                                            (EulerLean.Patch.SourceNormalizationJetsC1.time
+                                                                                              tin τ s)
+                                                                                            x =
+                                                                                          0) →
+                                                                                ∀ (W : ℝ → Set EulerLean.Plane),
+                                                                                  (∀ s ∈ Set.Ioo 0 S, Convex ℝ (W s)) →
+                                                                                    (∀ s ∈ Set.Ioo 0 S,
+                                                                                        ∀ (i : Fin 4),
+                                                                                          Metric.closedBall
+                                                                                              (EulerLean.Patch.TransportMoment.centroid
+                                                                                                (μ i)
+                                                                                                (EulerLean.Patch.SourceNormalizationJetsC1.time
+                                                                                                  tin τ s))
+                                                                                              (2 * (d * r s)) ⊆
+                                                                                            W s) →
+                                                                                      (∀ s ∈ Set.Ioo 0 S,
+                                                                                          EulerLean.Patch.CanonicalClusterExteriorReferenceC1.reference
+                                                                                              T Ω Γ μ tin
+                                                                                              (EulerLean.Patch.SourceNormalizationJetsC1.time
+                                                                                                tin τ s) ∈
+                                                                                            W s) →
+                                                                                        (∀ s ∈ Set.Ioo 0 S,
+                                                                                            ∀ (x : EulerLean.Plane),
+                                                                                              ⋯) →
+                                                                                          (∀ s ∈ Set.Ioo 0 S, ⋯) →
+                                                                                            (∀ (s : ℝ), ⋯) →
+                                                                                              ∀ (E M : ℝ), ⋯
+EulerLean.Patch.lemma_5_4 {κ : ℝ} (hκ : 0 < κ) (hκmax : κ ≤ 1 / 4) :
+  ∃ K,
+    K.valid κ ∧
+      ∀ {q : ℝ},
+        3 ≤ q →
+          ∀ (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants)
+            (B : EulerLean.Patch.BootstrapRegimeComparison.Constants) (r : EulerLean.Patch.Definition41.Reference),
+            C.positive →
+              B.admissible →
+                C.cstar = 1 / 8 →
+                  2 * C.hStar ≤ 1 / 16 →
+                    C.δstar ≤ 1 / 16 →
+                      C.δarc ≤ 1 / 128 →
+                        4 ≤ C.c₀ * C.Kout →
+                          B.κ = κ →
+                            B.Λ = K.Λ →
+                              ∃ M ≥ 1,
+                                ∀ᶠ (L : ℝ) in Filter.atTop,
+                                  ∀ {N : ℕ} {hq : 1 < q} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq}
+                                    {H : ℝ},
+                                    EulerLean.Patch.Definition41.Regime C B r h H →
+                                      EulerLean.Patch.BootstrapDonorImpulse.InitiallyZero h →
+                                        ∀ n < N,
+                                          ∃ Φ G,
+                                            ∀ (te S : ℝ),
+                                              EulerLean.Patch.BootstrapSectionTimes.outgoing q L N (n + 1) H C.hStar
+                                                    C.Rout (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                                                  some te →
+                                                0 ≤ S →
+                                                  have T :=
+                                                    EulerLean.Patch.SourceNormalizationJetsC1.time te
+                                                      (EulerLean.Scales.tau q L n) S;
+                                                  T ≤ H →
+                                                    EulerLean.Patch.BootstrapSectionTimes.inStage q L N n H C.hStar
+                                                        C.Rout (EulerLean.Patch.BootstrapFinitePair.tags h) 1
+                                                        EulerLean.Patch.BootstrapSectionTimes.Stage.chart T →
+                                                      EulerLean.Patch.BootstrapRegimeComparison.At C B h n Φ G te T ∧
+                                                        (∀ s ∈ Set.Ioo 0 S,
+                                                            EulerLean.Patch.BootstrapCoarserMaximumTransfer.AtTime h B n
+                                                              Φ G te s M) ∧
+                                                          EulerLean.Patch.BootstrapFineImpulseInequality.Bound h B n Φ G
+                                                            te S M
+EulerLean.Patch.proposition_5_5 {κ : ℝ} (hκ : 0 < κ) (hκmax : κ ≤ 1 / 4) :
+  have K := EulerLean.Patch.BootstrapCommonGraphs.selected hκ hκmax;
+  ∀ {q : ℝ},
+    3 ≤ q →
+      ∀ (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants) (r : EulerLean.Patch.Definition41.Reference),
+        r.valid C →
+          ∀ (B : EulerLean.Patch.BootstrapRegimeComparison.Constants),
+            B.admissible →
+              C.cstar = 1 / 8 →
+                1024 ≤ C.Kout →
+                  2 * C.hStar ≤ 1 / 16 →
+                    C.δstar ≤ 1 / 16 →
+                      C.δarc ≤ 1 / 128 →
+                        4 ≤ C.c₀ * C.Kout →
+                          B.κ = κ →
+                            B.Λ = K.Λ →
+                              ∃ Mc ≥ 1,
+                                ∃ Mr ≥ 1,
+                                  ∃ Ccol ≥ 1,
+                                    ∀ᶠ (L : ℝ) in Filter.atTop,
+                                      ∀ {N : ℕ} {hq : 1 < q} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq}
+                                        {H : ℝ},
+                                        EulerLean.Patch.Definition41.Regime C B r h H →
+                                          EulerLean.Patch.BootstrapDonorImpulse.InitiallyZero h →
+                                            ∀ n < N,
+                                              ∃ Φ G,
+                                                ∀ (te S : ℝ),
+                                                  EulerLean.Patch.BootstrapSectionTimes.outgoing q L N (n + 1) H C.hStar
+                                                        C.Rout (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                                                      some te →
+                                                    0 ≤ S →
+                                                      have T :=
+                                                        EulerLean.Patch.SourceNormalizationJetsC1.time te
+                                                          (EulerLean.Scales.tau q L n) S;
+                                                      T ≤ H →
+                                                        EulerLean.Patch.BootstrapSectionTimes.inStage q L N n H C.hStar
+                                                            C.Rout (EulerLean.Patch.BootstrapFinitePair.tags h) 1
+                                                            EulerLean.Patch.BootstrapSectionTimes.Stage.chart T →
+                                                          (∀ s ∈ Set.Icc 0 S,
+                                                              EulerLean.Patch.BootstrapRegimeComparison.At C B h n Φ G
+                                                                te
+                                                                (EulerLean.Patch.SourceNormalizationJetsC1.time te
+                                                                  (EulerLean.Scales.tau q L n) s)) ∧
+                                                            EulerLean.Patch.Proposition55.Rows h r B Mc Mr Ccol n Φ G te
+                                                              S
+EulerLean.Patch.Proposition55.on_paths {κ : ℝ} (hκ : 0 < κ) (hκmax : κ ≤ 1 / 4) :
+  have K := EulerLean.Patch.BootstrapCommonGraphs.selected hκ hκmax;
+  ∀ {q : ℝ},
+    3 ≤ q →
+      ∀ (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants) (r : EulerLean.Patch.Definition41.Reference),
+        r.valid C →
+          ∀ (B : EulerLean.Patch.BootstrapRegimeComparison.Constants),
+            B.admissible →
+              C.cstar = 1 / 8 →
+                1024 ≤ C.Kout →
+                  2 * C.hStar ≤ 1 / 16 →
+                    C.δstar ≤ 1 / 16 →
+                      C.δarc ≤ 1 / 128 →
+                        4 ≤ C.c₀ * C.Kout →
+                          B.κ = κ →
+                            B.Λ = K.Λ →
+                              ∃ Mc ≥ 1,
+                                ∃ Mr ≥ 1,
+                                  ∃ Ccol ≥ 1,
+                                    ∀ᶠ (L : ℝ) in Filter.atTop,
+                                      ∀ {N n : ℕ} {hq : 1 < q} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq}
+                                        {H te S : ℝ} {Φ : EulerLean.Patch.BootstrapRegimeComparison.Phases n}
+                                        {G : EulerLean.Patch.BootstrapRegimeComparison.Graphs n},
+                                        EulerLean.Patch.Definition41.Regime C B r h H →
+                                          EulerLean.Patch.BootstrapDonorImpulse.InitiallyZero h →
+                                            n < N →
+                                              EulerLean.Patch.BootstrapSectionTimes.outgoing q L N (n + 1) H C.hStar
+                                                    C.Rout (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                                                  some te →
+                                                0 ≤ S →
+                                                  have T :=
+                                                    EulerLean.Patch.SourceNormalizationJetsC1.time te
+                                                      (EulerLean.Scales.tau q L n) S;
+                                                  T ≤ H →
+                                                    EulerLean.Patch.BootstrapSectionTimes.inStage q L N n H C.hStar
+                                                        C.Rout (EulerLean.Patch.BootstrapFinitePair.tags h) 1
+                                                        EulerLean.Patch.BootstrapSectionTimes.Stage.chart T →
+                                                      (∀ s ∈ Set.Icc 0 S,
+                                                          EulerLean.Patch.BootstrapRegimeComparison.At C B h n Φ G te
+                                                            (EulerLean.Patch.SourceNormalizationJetsC1.time te
+                                                              (EulerLean.Scales.tau q L n) s)) →
+                                                        EulerLean.Patch.Proposition55.Rows h r B Mc Mr Ccol n Φ G te S
+EulerLean.Patch.proposition_5_6 :
+  ∃ cw > 0,
+    ∃ Cw > cw,
+      ∃ ent > 0,
+        ∀ {κ : ℝ} (hκ : 0 < κ) (hκmax : κ ≤ 1 / 4) {q : ℝ},
+          3 ≤ q →
+            ∀ (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants) (r : EulerLean.Patch.Definition41.Reference),
+              r.valid C →
+                C.cstar = 1 / 8 →
+                  1024 ≤ C.Kout →
+                    2 * C.hStar ≤ 1 / 16 →
+                      C.δstar ≤ 1 / 16 →
+                        C.δarc ≤ 1 / 128 →
+                          4 ≤ C.c₀ * C.Kout →
+                            ∃ A ≥ 1,
+                              ∃ M ≥ 1,
+                                ∃ Z > 0,
+                                  ∃ Ct > 0,
+                                    ∃ Cz > 0,
+                                      have B :=
+                                        EulerLean.Patch.BootstrapGrowthComparisonChoice.comparison C hκ hκmax cw Cw ent
+                                          A;
+                                      B.admissible ∧
+                                        EulerLean.Patch.BootstrapPositiveDeadline.coefficient C.hStar cw ent ≤
+                                            B.Csched ∧
+                                          ∃ c > 0,
+                                            c ≤ 1 ∧
+                                              ∃ Cled > 0,
+                                                ∀ Cevt ≥ 1,
+                                                  Filter.Tendsto
+                                                      (fun L =>
+                                                        ⨆ n,
+                                                          EulerLean.Scales.ReceiverRemainderLedger.deltaAt q L c Cevt
+                                                            Cled 2 (B.Csched * (1 + EulerLean.Scales.ell q L n)) n)
+                                                      Filter.atTop (nhds 0) ∧
+                                                    ∀ (P tol : ℝ),
+                                                      tol > 0 →
+                                                        ∀ᶠ (L : ℝ) in Filter.atTop,
+                                                          ∀ {N n : ℕ} {hq : 1 < q}
+                                                            {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq}
+                                                            {H te : ℝ},
+                                                            EulerLean.Patch.Definition41.Regime C B r h H →
+                                                              EulerLean.Patch.BootstrapOriginalLowerData.Data h P n →
+                                                                EulerLean.Patch.BootstrapDonorImpulse.InitiallyZero h →
+                                                                  ⋯
+EulerLean.Patch.lemma_5_7 {q : ℝ} (h3 : 3 ≤ q) (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants)
+  (B : EulerLean.Patch.BootstrapRegimeComparison.Constants) (hpos : C.positive) (hadm : B.admissible)
+  (hU : 2 * C.hStar ≤ 1 / 16) (hδ : C.δstar ≤ 1 / 16) :
+  ∃ εout,
+    Filter.Tendsto (fun L => ⨆ n, εout L n) Filter.atTop (nhds 0) ∧
+      ∀ ε > 0,
+        ∀ᶠ (L : ℝ) in Filter.atTop,
+          ∀ {H ts : ℝ} {N n : ℕ} {hq : 1 < q} {r : EulerLean.Patch.Definition41.Reference}
+            {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq},
+            EulerLean.Patch.Definition41.Regime C B r h H →
+              n < N →
+                EulerLean.Patch.BootstrapSectionTimes.positive q L N n H C.hStar C.Rout
+                      (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                    some ts →
+                  ∃ te ∈ Set.Icc 0 H,
+                    EulerLean.Patch.BootstrapSectionTimes.outgoing q L N (n + 1) H C.hStar C.Rout
+                          (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                        some te ∧
+                      ts ∈ Set.Icc te H ∧
+                        EulerLean.Patch.MaterialCombinedGeometricStop.physicalDifference q L n
+                              (EulerLean.Patch.BootstrapFinitePair.tags h) ts =
+                            C.hStar ∧
+                          (∀ t ∈ Set.Ico te ts,
+                              EulerLean.Patch.MaterialCombinedGeometricStop.physicalDifference q L n
+                                  (EulerLean.Patch.BootstrapFinitePair.tags h) t ≠
+                                C.hStar) ∧
+                            have τ := EulerLean.Scales.tau q L n;
+                            have S := (ts - te) / τ;
+                            have t := EulerLean.Patch.SourceNormalizationJetsC1.time te τ;
+                            have μ := EulerLean.Patch.BootstrapFinitePair.tags h 1;
+                            have f := fun s =>
+                              |EulerLean.Patch.HierarchySourceCurrentWeightedDefectC1.stable q L n μ (t s)| +
+                                |EulerLean.Patch.HierarchySourceCurrentWeightedDefectC1.action q L n μ (t s) - 1|;
+                            IntervalIntegrable f MeasureTheory.volume 0 S ∧
+                              (∫ (s : ℝ) in 0..S, f s) +
+                                    sSup
+                                      ((fun s =>
+                                          f s +
+                                            ‖EulerLean.Patch.HierarchySourceCurrentWeightedDefectC1.offset q L n μ
+                                                (t s)‖) ''
+                                        Set.Icc 0 S) ≤
+                                  εout L n ∧
+                                |EulerLean.Patch.HierarchySourceCurrentWeightedDefectC1.unstable q L n μ ts - C.hStar| +
+                                          |EulerLean.Patch.HierarchySourceCurrentWeightedDefectC1.stable q L n μ ts| +
+                                        |EulerLean.Patch.HierarchySourceCurrentWeightedDefectC1.action q L n μ ts - 1| +
+                                      ‖EulerLean.Patch.HierarchySourceCurrentWeightedDefectC1.offset q L n μ ts‖ <
+                                    ε ∧
+                                  ∀ (turn : ℕ → Circle),
+                                    EulerLean.Patch.Definition41.Matched C r h H turn →
+                                      ‖EulerLean.Patch.BootstrapFinitePair.centered h 1 n ts -
+                                            EulerLean.Vortex.RotationNormalization.rotateConfiguration (turn n)
+                                              (r.config 0)‖ <
+                                        ε
+EulerLean.Patch.lemma_5_8 {q : ℝ} (h3 : 3 ≤ q) {C : EulerLean.Patch.BootstrapRegimeGeometry.Constants}
+  {r : EulerLean.Patch.Definition41.Reference} (hv : r.valid C)
+  (B : EulerLean.Patch.BootstrapRegimeComparison.Constants) (hU : 2 * C.hStar ≤ 1 / 16) (hδ : C.δstar ≤ 1 / 16)
+  (ha : C.δarc ≤ 1 / 128) (hk : 4 ≤ C.c₀ * C.Kout) :
+  ∃ w > 0,
+    w < r.Ta ∧
+      r.Ta + w < C.Tplus ∧
+        ∀ ε > 0,
+          ∀ᶠ (L : ℝ) in Filter.atTop,
+            ∀ {H ts : ℝ} {N n : ℕ} {hq : 1 < q} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq},
+              EulerLean.Patch.Definition41.Regime C B r h H →
+                n < N →
+                  EulerLean.Patch.BootstrapSectionTimes.positive q L N n H C.hStar C.Rout
+                        (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                      some ts →
+                    ∀ (turn : ℕ → Circle),
+                      EulerLean.Patch.Definition41.Matched C r h H turn →
+                        have τ := EulerLean.Scales.tau q L n;
+                        (∀ S ∈ Set.Icc 0 C.Tplus,
+                            ts + τ * S ≤ H →
+                              ∀ s ∈ Set.Icc 0 S,
+                                ‖EulerLean.Patch.BootstrapArcCentroidJets.state h n ts s -
+                                        EulerLean.Vortex.RotationNormalization.rotateConfiguration (turn n)
+                                          (r.config s)‖ <
+                                    ε ∧
+                                  Metric.infDist (EulerLean.Patch.BootstrapArcCentroidJets.state h n ts s)
+                                      (EulerLean.Vortex.SourceArcSetGeometry.arcSet C.Tplus r.config) <
+                                    C.δarc / 2) ∧
+                          (ts + τ * (r.Ta + w) ≤ H →
+                            ∃ tout ∈ Set.Ioo ts (ts + τ * (r.Ta + w)),
+                              EulerLean.Patch.BootstrapSectionTimes.outgoing q L N n H C.hStar C.Rout
+                                    (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                                  some tout ∧
+                                have u := (tout - ts) / τ;
+                                EulerLean.Vortex.SourceSectionRadius.radius
+                                      (EulerLean.Patch.BootstrapFinitePair.centers h 1 n tout) =
+                                    EulerLean.Scales.d q L n ^ 2 * C.Rout ∧
+                                  |u - r.Ta| < ε ∧
+                                    ‖EulerLean.Patch.BootstrapFinitePair.centered h 1 n tout -
+                                            EulerLean.Vortex.RotationNormalization.rotateConfiguration (turn n)
+                                              (r.config r.Ta)‖ <
+                                        ε ∧
+                                      r.gstar / 4 * |u - r.Ta| ≤
+                                          |EulerLean.Vortex.SourceSectionRadius.radius
+                                                (EulerLean.Patch.BootstrapArcCentroidJets.state h n ts r.Ta) -
+                                              C.Rout| ∧
+                                        (∃ g ≥ EulerLean.Scales.d q L n ^ 2 / τ * (r.gstar / 4),
+                                            HasDerivAt
+                                              (fun t =>
+                                                EulerLean.Vortex.SourceSectionRadius.radius
+                                                  (EulerLean.Patch.BootstrapFinitePair.centers h 1 n t))
+                                              g tout) ∧
+                                          ∀ t ∈ Set.Icc ts (ts + τ * (r.Ta + w)),
+                                            EulerLean.Vortex.SourceSectionRadius.radius
+                                                  (EulerLean.Patch.BootstrapFinitePair.centers h 1 n t) =
+                                                EulerLean.Scales.d q L n ^ 2 * C.Rout →
+                                              t = tout)
+EulerLean.Patch.lemma_5_9 {κ : ℝ} (hκ : 0 < κ) (hκmax : κ ≤ 1 / 4) :
+  ∃ K,
+    K.valid κ ∧
+      ∀ {q : ℝ},
+        3 ≤ q →
+          ∀ (C : EulerLean.Patch.BootstrapRegimeGeometry.Constants) (r : EulerLean.Patch.Definition41.Reference),
+            r.valid C →
+              1024 ≤ C.Kout →
+                2 * C.hStar ≤ 1 / 16 →
+                  C.δstar ≤ 1 / 16 →
+                    C.δarc ≤ 1 / 128 →
+                      4 ≤ C.c₀ * C.Kout →
+                        ∃ Cz > 0,
+                          ∃ ζ₀ > 0,
+                            ∀ (B : EulerLean.Patch.BootstrapRegimeComparison.Constants),
+                              B.admissible →
+                                C.cstar = 1 / 8 →
+                                  B.κ = κ →
+                                    B.Λ = K.Λ →
+                                      ∀ (P tol : ℝ),
+                                        tol > 0 →
+                                          ∀ᶠ (L : ℝ) in Filter.atTop,
+                                            ∀ {H tout : ℝ} {N n : ℕ} {hq : 1 < q}
+                                              {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq},
+                                              EulerLean.Patch.Definition41.Regime C B r h H →
+                                                EulerLean.Patch.BootstrapOriginalLowerData.Data h P n →
+                                                  EulerLean.Patch.BootstrapDonorImpulse.InitiallyZero h →
+                                                    EulerLean.Patch.BootstrapOriginalAdjacentLine.InitialGap h n →
+                                                      n < N →
+                                                        EulerLean.Patch.BootstrapSectionTimes.outgoing q L N n H C.hStar
+                                                              C.Rout (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                                                            some tout →
+                                                          ∃ te ∈ Set.Icc 0 H,
+                                                            EulerLean.Patch.BootstrapSectionTimes.outgoing q L N (n + 1)
+                                                                  H C.hStar C.Rout
+                                                                  (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                                                                some te ∧
+                                                              ∃ ts ∈ Set.Ioc te tout,
+                                                                EulerLean.Patch.BootstrapSectionTimes.positive q L N n H
+                                                                      C.hStar C.Rout
+                                                                      (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                                                                    some ts ∧
+                                                                  ∃ Φ G,
+                                                                    have S := (ts - te) / EulerLean.Scales.tau q L n;
+                                                                    (∀ v ∈ Set.Icc 0 S,
+                                                                        EulerLean.Patch.BootstrapRegimeComparison.At C B
+                                                                          h n Φ G te
+                                                                          (EulerLean.Patch.SourceNormalizationJetsC1.time
+                                                                            te (EulerLean.Scales.tau q L n) v)) ∧
+                                                                      ∀ (θ : ℝ),
+                                                                        Circle.exp θ =
+                                                                            EulerLean.Patch.BootstrapScatteringDirection.turn
+                                                                              h (n + 1) te →
+                                                                          have ψ :=
+                                                                            EulerLean.Patch.BootstrapSignedSectionTime.phase
+                                                                              h n te θ Φ;
+                                                                          have ζ :=
+                                                                            ‖EulerLean.Patch.BootstrapFinitePair.centered
+                                                                                  h 1 (n + 1) te -
+                                                                                EulerLean.Patch.BootstrapScatteringDirection.referenceState
+                                                                                  r
+                                                                                  (EulerLean.Patch.BootstrapScatteringDirection.turn
+                                                                                    h (n + 1) te)‖;
+                                                                          have A :=
+                                                                            EulerLean.Patch.BootstrapSectionDelayEndpoint.amplitude
+                                                                              h n te S C.hStar;
+                                                                          have D :=
+                                                                            EulerLean.Vortex.SignedCoefficient.H ψ;
+                                                                          ⋯ ∧ ⋯
+EulerLean.Patch.lemma_5_10 {q : ℝ} (h3 : 3 ≤ q) {C : EulerLean.Patch.BootstrapRegimeGeometry.Constants}
+  {r : EulerLean.Patch.Definition41.Reference} (hr : r.valid C)
+  (B : EulerLean.Patch.BootstrapRegimeComparison.Constants) (hB : B.admissible) (P : ℝ) (hK : 1024 ≤ C.Kout)
+  (hU : 2 * C.hStar ≤ 1 / 16) (hδ : C.δstar ≤ 1 / 16) (ha : C.δarc ≤ 1 / 128) (hk : 4 ≤ C.c₀ * C.Kout) (ε : ℝ) :
+  ε > 0 →
+    ∀ᶠ (L : ℝ) in Filter.atTop,
+      ∀ {H tout ψ : ℝ} {N n : ℕ} {hq : 1 < q} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq}
+        {w : EulerLean.Vortex.VortexState},
+        EulerLean.Patch.Definition41.Regime C B r h H →
+          EulerLean.Patch.BootstrapFinitePair.Prepared h P w ψ →
+            n < N →
+              EulerLean.Patch.BootstrapSectionTimes.outgoing q L N n H C.hStar C.Rout
+                    (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                  some tout →
+                have τ := EulerLean.Scales.tau q L n;
+                have y := EulerLean.Patch.BootstrapFinitePair.centered h 1 n tout;
+                have e := EulerLean.Patch.BootstrapScatteringDirection.turn h n tout;
+                ∃ ts ∈ Set.Icc 0 tout,
+                  EulerLean.Patch.BootstrapSectionTimes.positive q L N n H C.hStar C.Rout
+                        (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                      some ts ∧
+                    |(tout - ts) / τ - r.Ta| < ε ∧
+                      ∃ A > 0,
+                        ∃ θ,
+                          EulerLean.Patch.BootstrapPrimitiveChartHistory.Data h 1 C n ts A θ ∧
+                            θ 0 = 0 ∧
+                              (∀ (p : ℕ → Circle),
+                                  EulerLean.Patch.Definition41.Matched C r h H p → Circle.exp (θ (ts / τ)) = p n) ∧
+                                EulerLean.Patch.BootstrapScatteringDirection.Auxiliary y ∧
+                                  ↑e = EulerLean.Vortex.ExitMap.exitDirection y ∧
+                                    ∃ Θ,
+                                      Circle.exp Θ = e ∧
+                                        |Θ - (θ 0 - tout / τ + EulerLean.Patch.Lemma510.phaseShift C r)| < ε ∧
+                                          ‖y - EulerLean.Patch.BootstrapScatteringDirection.referenceState r e‖ < ε ∧
+                                            EulerLean.Patch.BootstrapScatteringDirection.error h r n tout e < ε
+EulerLean.Patch.lemma_5_10_at_phase {q : ℝ} (h3 : 3 ≤ q) {C : EulerLean.Patch.BootstrapRegimeGeometry.Constants}
+  {r : EulerLean.Patch.Definition41.Reference} (hr : r.valid C)
+  (B : EulerLean.Patch.BootstrapRegimeComparison.Constants) (hB : B.admissible) (P : ℝ) (hK : 1024 ≤ C.Kout)
+  (hU : 2 * C.hStar ≤ 1 / 16) (hδ : C.δstar ≤ 1 / 16) (ha : C.δarc ≤ 1 / 128) (hk : 4 ≤ C.c₀ * C.Kout) (ε : ℝ) :
+  ε > 0 →
+    ∀ᶠ (L : ℝ) in Filter.atTop,
+      ∀ {H tout : ℝ} {N n : ℕ} {hq : 1 < q} {h : EulerLean.Patch.BootstrapFinitePair.Pair q L N hq} {u φ : ℝ},
+        EulerLean.Patch.Definition41.Regime C B r h H →
+          |u| ≤ P * EulerLean.Scales.ReferenceBox.width q L n →
+            EulerLean.Patch.HierarchySourceCurrentWeightedDefectC1.axes q L n
+                  (EulerLean.Patch.BootstrapFinitePair.tags h 1) 0 =
+                EulerLean.Vortex.FullChartSmooth.inverseTuple ((1, u, 0), φ, 0) →
+              n < N →
+                EulerLean.Patch.BootstrapSectionTimes.outgoing q L N n H C.hStar C.Rout
+                      (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                    some tout →
+                  have τ := EulerLean.Scales.tau q L n;
+                  have y := EulerLean.Patch.BootstrapFinitePair.centered h 1 n tout;
+                  have e := EulerLean.Patch.BootstrapScatteringDirection.turn h n tout;
+                  ∃ ts ∈ Set.Icc 0 tout,
+                    EulerLean.Patch.BootstrapSectionTimes.positive q L N n H C.hStar C.Rout
+                          (EulerLean.Patch.BootstrapFinitePair.tags h) =
+                        some ts ∧
+                      |(tout - ts) / τ - r.Ta| < ε ∧
+                        ∃ A > 0,
+                          ∃ θ,
+                            EulerLean.Patch.BootstrapPrimitiveChartHistory.Data h 1 C n ts A θ ∧
+                              Circle.exp (θ 0) = Circle.exp φ ∧
+                                (∀ (p : ℕ → Circle),
+                                    EulerLean.Patch.Definition41.Matched C r h H p → Circle.exp (θ (ts / τ)) = p n) ∧
+                                  EulerLean.Patch.BootstrapScatteringDirection.Auxiliary y ∧
+                                    ↑e = EulerLean.Vortex.ExitMap.exitDirection y ∧
+                                      ∃ Θ,
+                                        Circle.exp Θ = e ∧
+                                          |Θ - (φ - tout / τ + EulerLean.Patch.Lemma510.phaseShift C r)| < ε ∧
+                                            ‖y - EulerLean.Patch.BootstrapScatteringDirection.referenceState r e‖ < ε ∧
+                                              EulerLean.Patch.BootstrapScatteringDirection.error h r n tout e < ε
+EulerLean.Patch.BootstrapContinuousScattering.original_family.{u_1} {X : Type u_1} [TopologicalSpace X] {q : ℝ}
+  (h3 : 3 ≤ q) {C : EulerLean.Patch.BootstrapRegimeGeometry.Constants} {r : EulerLean.Patch.Definition41.Reference}
+  (hr : r.valid C) (B : EulerLean.Patch.BootstrapRegimeComparison.Constants) (hB : B.admissible) (P : ℝ)
+  (hK : 1024 ≤ C.Kout) (hU : 2 * C.hStar ≤ 1 / 16) (hδ : C.δstar ≤ 1 / 16) (ha : C.δarc ≤ 1 / 128)
+  (hk : 4 ≤ C.c₀ * C.Kout) {ε : ℝ} (hε : 0 < ε) :
+  ∃ L₀,
+    ∀ {s : EulerLean.Patch.OriginalAmplificationState.Settings},
+      s.q = q →
+        s.B = P →
+          L₀ ≤ s.L →
+            ∀ {N n : ℕ} {hq : 1 < s.q} (f : EulerLean.Patch.OriginalAmplificationState.FiniteFamily s N hq)
+              (ψ H t : X → ℝ),
+              n < N →
+                Continuous ψ →
+                  Continuous t →
+                    (∀ (x : X),
+                        EulerLean.Patch.Definition41.Regime C B r (EulerLean.Patch.BootstrapFinitePair.original f (ψ x))
+                            (H x) ∧
+                          EulerLean.Patch.BootstrapSectionTimes.outgoing s.q s.L N n (H x) C.hStar C.Rout
+                              (EulerLean.Patch.BootstrapFinitePair.tags
+                                (EulerLean.Patch.BootstrapFinitePair.original f (ψ x))) =
+                            some (t x)) →
+                      ∃ Θ,
+                        Continuous Θ ∧
+                          ∀ (x : X),
+                            Circle.exp (Θ x) =
+                                EulerLean.Patch.BootstrapScatteringDirection.turn
+                                  (EulerLean.Patch.BootstrapFinitePair.original f (ψ x)) n (t x) ∧
+                              ↑(Circle.exp (Θ x)) =
+                                  EulerLean.Vortex.ExitMap.exitDirection
+                                    (EulerLean.Patch.BootstrapFinitePair.centered
+                                      (EulerLean.Patch.BootstrapFinitePair.original f (ψ x)) 1 n (t x)) ∧
+                                |Θ x -
+                                        (-t x / EulerLean.Scales.tau s.q s.L n +
+                                          EulerLean.Patch.Lemma510.phaseShift C r)| <
+                                    ε ∧
+                                  EulerLean.Patch.BootstrapScatteringDirection.error
+                                      (EulerLean.Patch.BootstrapFinitePair.original f (ψ x)) r n (t x)
+                                      (Circle.exp (Θ x)) <
+                                    ε
+EulerLean.Euler.Proposition61.target : EulerLean.Compactness.Proposition61Target
+EulerLean.Euler.Lemma62.exists_global {f : EulerLean.Plane → ℝ} (h1 : MeasureTheory.MemLp f 1 MeasureTheory.volume)
+  (hTop : MeasureTheory.MemLp f ⊤ MeasureTheory.volume) (hc : HasCompactSupport f) :
+  ∃ g,
+    EulerLean.Euler.GlobalBoundedEulerSolution.IsSolution 3 ⋯ f g ∧
+      EulerLean.Euler.GlobalBoundedEulerSolution.HomeomorphicTransport f g ∧
+        (∀ (T : ℝ), 0 < T → EulerLean.Euler.GlobalBoundedEulerSolution.PhysicalLaws T f g) ∧
+          (∀ (t : ℝ),
+              0 ≤ t →
+                ∀ (x : EulerLean.Plane),
+                  MeasureTheory.Integrable (fun y => (g t).vorticity y • EulerLean.kernel (x - y))
+                      MeasureTheory.volume ∧
+                    (g t).velocity x = EulerLean.Euler.canonicalVelocity (g t).vorticity x) ∧
+            (∀ (t : ℝ),
+                0 ≤ t →
+                  MeasureTheory.MemLp (g t).vorticity ⊤ MeasureTheory.volume ∧
+                    MeasureTheory.eLpNorm (g t).vorticity ⊤ MeasureTheory.volume =
+                      MeasureTheory.eLpNorm f ⊤ MeasureTheory.volume) ∧
+              (∀ (G : ℝ → EulerLean.Euler.BoundedEulerGlobalFields.Slice),
+                  EulerLean.Euler.GlobalBoundedEulerSolution.IsSolution 3 ⋯ f G →
+                    EulerLean.Euler.GlobalBoundedEulerSolution.SameFields g G) ∧
+                ∀ (q M R : ℝ),
+                  2 < q →
+                    0 ≤ R →
+                      tsupport f ⊆ Metric.ball 0 R →
+                        (MeasureTheory.eLpNorm f 1 MeasureTheory.volume).toReal +
+                              (MeasureTheory.eLpNorm f (ENNReal.ofReal q) MeasureTheory.volume).toReal ≤
+                            M →
+                          ∃ J, EulerLean.Euler.Lemma62.AnalyticBounds q M R g J
+EulerLean.Euler.SourceVelocityCompactness.exists_limit.{u_1} {B : Type u_1} [Countable B] {q : ℝ} {hq₁ : 1 < q}
+  (hq : 3 ≤ q) (data : B → ℕ → EulerLean.Plane → ℝ)
+  (e : (b : B) → (n : ℕ) → EulerLean.Euler.LagrangianEulerEvolution q hq₁ (data b n))
+  (hTop : ∀ (b : B) (n : ℕ), MeasureTheory.MemLp (data b n) ⊤ MeasureTheory.volume) {R M : ℝ}
+  (hsupport : ∀ (b : B) (n : ℕ), tsupport (data b n) ⊆ Metric.closedBall 0 R)
+  (hM :
+    ∀ (b : B) (n : ℕ),
+      (MeasureTheory.eLpNorm (data b n) 1 MeasureTheory.volume).toReal +
+          (MeasureTheory.eLpNorm (data b n) (ENNReal.ofReal q) MeasureTheory.volume).toReal ≤
+        M)
+  (ν : B → EulerLean.Plane → ℝ) (hInit1 : ∀ (b : B), EulerLean.Compactness.InitialLpConvergence (data b) (ν b) 1 ⋯)
+  (hInitq : ∀ (b : B), EulerLean.Compactness.InitialLpConvergence (data b) (ν b) (ENNReal.ofReal q) ⋯) :
+  Nonempty (EulerLean.Euler.SourceVelocityCompactness.Conclusion q hq₁ data e ν M)
+EulerLean.Euler.lemma_6_4 {u : ℝ → EulerLean.Plane → EulerLean.Plane}
+  {J : ℝ → EulerLean.Plane → EulerLean.Plane →L[ℝ] EulerLean.Plane} {U q : ℝ} (hU : 0 ≤ U) (hq : 1 < q)
+  (hu :
+    MeasureTheory.AEStronglyMeasurable (Function.uncurry u)
+      ((MeasureTheory.volume.restrict (Set.Icc 0 1)).prod MeasureTheory.volume))
+  (hspeed :
+    ∀ᵐ (z : ℝ × EulerLean.Plane) ∂(MeasureTheory.volume.restrict (Set.Icc 0 1)).prod MeasureTheory.volume,
+      ‖u z.1 z.2‖ ≤ U)
+  (hJm :
+    MeasureTheory.AEStronglyMeasurable (Function.uncurry J)
+      ((MeasureTheory.volume.restrict (Set.Icc 0 1)).prod MeasureTheory.volume))
+  (hWeakLp :
+    ∀ᵐ (t : ℝ) ∂MeasureTheory.volume.restrict (Set.Icc 0 1),
+      EulerLean.Euler.CanonicalWeakGradient.IsWeakJacobian (u t) (J t) ∧
+        MeasureTheory.MemLp (J t) (ENNReal.ofReal q) MeasureTheory.volume)
+  (hNI :
+    MeasureTheory.Integrable (fun t => (MeasureTheory.eLpNorm (J t) (ENNReal.ofReal q) MeasureTheory.volume).toReal)
+      (MeasureTheory.volume.restrict (Set.Icc 0 1)))
+  (hdiv :
+    ∀ᵐ (t : ℝ) ∂MeasureTheory.volume.restrict (Set.Icc 0 1),
+      ∀ (ψ : EulerLean.Plane → ℝ),
+        ContDiff ℝ (↑⊤) ψ →
+          HasCompactSupport ψ →
+            MeasureTheory.Integrable (fun z => (fderiv ℝ ψ z) (u t z)) MeasureTheory.volume ∧
+              ∫ (z : EulerLean.Plane), (fderiv ℝ ψ z) (u t z) = 0)
+  {un : ℕ → ℝ → EulerLean.Plane → EulerLean.Plane}
+  {Jn : ℕ → ℝ → EulerLean.Plane → EulerLean.Plane →L[ℝ] EulerLean.Plane} {K : ℝ}
+  (hun :
+    ∀ (n : ℕ),
+      MeasureTheory.AEStronglyMeasurable (Function.uncurry (un n))
+        ((MeasureTheory.volume.restrict (Set.Icc 0 1)).prod MeasureTheory.volume))
+  (hspeedn :
+    ∀ (n : ℕ),
+      ∀ᵐ (z : ℝ × EulerLean.Plane) ∂(MeasureTheory.volume.restrict (Set.Icc 0 1)).prod MeasureTheory.volume,
+        ‖un n z.1 z.2‖ ≤ U)
+  (hJnm :
+    ∀ (n : ℕ),
+      MeasureTheory.AEStronglyMeasurable (Function.uncurry (Jn n))
+        ((MeasureTheory.volume.restrict (Set.Icc 0 1)).prod MeasureTheory.volume))
+  (hWeakLpn :
+    ∀ (n : ℕ),
+      ∀ᵐ (t : ℝ) ∂MeasureTheory.volume.restrict (Set.Icc 0 1),
+        EulerLean.Euler.CanonicalWeakGradient.IsWeakJacobian (un n t) (Jn n t) ∧
+          MeasureTheory.MemLp (Jn n t) (ENNReal.ofReal q) MeasureTheory.volume)
+  (hNIn :
+    ∀ (n : ℕ),
+      MeasureTheory.Integrable
+        (fun t => (MeasureTheory.eLpNorm (Jn n t) (ENNReal.ofReal q) MeasureTheory.volume).toReal)
+        (MeasureTheory.volume.restrict (Set.Icc 0 1)))
+  (hBn :
+    ∀ (n : ℕ),
+      ∫ (t : ℝ) in Set.Icc 0 1, (MeasureTheory.eLpNorm (Jn n t) (ENNReal.ofReal q) MeasureTheory.volume).toReal ≤ K)
+  (hdivn :
+    ∀ (n : ℕ),
+      ∀ᵐ (t : ℝ) ∂MeasureTheory.volume.restrict (Set.Icc 0 1),
+        ∀ (ψ : EulerLean.Plane → ℝ),
+          ContDiff ℝ (↑⊤) ψ →
+            HasCompactSupport ψ →
+              MeasureTheory.Integrable (fun z => (fderiv ℝ ψ z) (un n t z)) MeasureTheory.volume ∧
+                ∫ (z : EulerLean.Plane), (fderiv ℝ ψ z) (un n t z) = 0)
+  (hlocal :
+    ∀ S > 0,
+      ∀ (n : ℕ),
+        MeasureTheory.Integrable (fun z => ‖un n z.1 z.2 - u z.1 z.2‖)
+          ((MeasureTheory.volume.restrict (Set.Icc 0 1)).prod (MeasureTheory.volume.restrict (Metric.ball 0 S))))
+  (herror :
+    ∀ S > 0,
+      Filter.Tendsto (fun n => EulerLean.Euler.BackwardFlowConvergence.localError 1 S (un n) u) Filter.atTop (nhds 0)) :
+  ∃ Xn Yn F Y,
+    (∀ (n : ℕ),
+        Measurable (Function.uncurry (Xn n)) ∧
+          MeasureTheory.StronglyMeasurable (Function.uncurry (Yn n)) ∧
+            EulerLean.Flow.IsInvertibleRegularLagrangianFlow (un n) (Xn n) (Yn n) ∧
+              (∀ (R : ℝ), EulerLean.Euler.StrongLpPath (Yn n) 1 ⋯ (MeasureTheory.volume.restrict (Metric.ball 0 R))) ∧
+                (∀ᵐ (x : EulerLean.Plane), ∀ (t : ℝ), ‖Xn n t x - x‖ ≤ U) ∧
+                  (∀ᵐ (x : EulerLean.Plane), ∀ t ∈ Set.Icc 0 1, ‖Xn n t x - x‖ ≤ U * t) ∧
+                    ∀ t ∈ Set.Icc 0 1, ∀ᵐ (x : EulerLean.Plane), ‖Yn n t x - x‖ ≤ U * t) ∧
+      (Measurable (Function.uncurry F) ∧
+          MeasureTheory.StronglyMeasurable (Function.uncurry Y) ∧
+            EulerLean.Flow.IsInvertibleRegularLagrangianFlow u F Y ∧
+              (∀ (R : ℝ), EulerLean.Euler.StrongLpPath Y 1 ⋯ (MeasureTheory.volume.restrict (Metric.ball 0 R))) ∧
+                (∀ᵐ (x : EulerLean.Plane), ∀ (t : ℝ), ‖F t x - x‖ ≤ U) ∧
+                  (∀ᵐ (x : EulerLean.Plane), ∀ t ∈ Set.Icc 0 1, ‖F t x - x‖ ≤ U * t) ∧
+                    ∀ t ∈ Set.Icc 0 1, ∀ᵐ (x : EulerLean.Plane), ‖Y t x - x‖ ≤ U * t) ∧
+        EulerLean.Compactness.UniformLocalInverseConvergence Yn Y ∧
+          (∀ (n : ℕ) (F' Y' : ℝ → EulerLean.Plane → EulerLean.Plane),
+              EulerLean.Flow.IsInvertibleRegularLagrangianFlow (un n) F' Y' →
+                (∀ᵐ (x : EulerLean.Plane), ∀ t ∈ Set.Icc 0 1, Xn n t x = F' t x) ∧
+                  ∀ t ∈ Set.Icc 0 1, Yn n t =ᵐ[MeasureTheory.volume] Y' t) ∧
+            (∀ (F' Y' : ℝ → EulerLean.Plane → EulerLean.Plane),
+                EulerLean.Flow.IsInvertibleRegularLagrangianFlow u F' Y' →
+                  (∀ᵐ (x : EulerLean.Plane), ∀ t ∈ Set.Icc 0 1, F t x = F' t x) ∧
+                    ∀ t ∈ Set.Icc 0 1, Y t =ᵐ[MeasureTheory.volume] Y' t) ∧
+              ∀ (Xn' Yn' : ℕ → ℝ → EulerLean.Plane → EulerLean.Plane) (F' Y' : ℝ → EulerLean.Plane → EulerLean.Plane),
+                (∀ (n : ℕ), EulerLean.Flow.IsInvertibleRegularLagrangianFlow (un n) (Xn' n) (Yn' n)) →
+                  EulerLean.Flow.IsInvertibleRegularLagrangianFlow u F' Y' →
+                    EulerLean.Compactness.UniformLocalInverseConvergence Yn' Y'
+EulerLean.Euler.lemma_6_5 {q : ℝ} (hq : 3 ≤ q) (data : EulerLean.Compactness.Branch → ℕ → EulerLean.Plane → ℝ)
+  (e : (κ : EulerLean.Compactness.Branch) → (n : ℕ) → EulerLean.Euler.LagrangianEulerEvolution q ⋯ (data κ n))
+  (hTop : ∀ (κ : EulerLean.Compactness.Branch) (n : ℕ), MeasureTheory.MemLp (data κ n) ⊤ MeasureTheory.volume) {R M : ℝ}
+  (hsupport : ∀ (κ : EulerLean.Compactness.Branch) (n : ℕ), tsupport (data κ n) ⊆ Metric.closedBall 0 R)
+  (hM :
+    ∀ (κ : EulerLean.Compactness.Branch) (n : ℕ),
+      (MeasureTheory.eLpNorm (data κ n) 1 MeasureTheory.volume).toReal +
+          (MeasureTheory.eLpNorm (data κ n) (ENNReal.ofReal q) MeasureTheory.volume).toReal ≤
+        M)
+  (ν : EulerLean.Plane → ℝ)
+  (hInit1 : ∀ (κ : EulerLean.Compactness.Branch), EulerLean.Compactness.InitialLpConvergence (data κ) ν 1 ⋯)
+  (hInitq :
+    ∀ (κ : EulerLean.Compactness.Branch), EulerLean.Compactness.InitialLpConvergence (data κ) ν (ENNReal.ofReal q) ⋯)
+  {σ : ℕ → ℕ} (hσ : StrictMono σ) (U : EulerLean.Compactness.Branch → ℝ → EulerLean.Plane → EulerLean.Plane)
+  (P : EulerLean.Compactness.Branch → ℝ → EulerLean.Plane → ℝ)
+  (hum :
+    ∀ (κ : EulerLean.Compactness.Branch),
+      MeasureTheory.AEStronglyMeasurable (Function.uncurry (U κ)) EulerLean.WeakEquation.spacetimeVolume)
+  (hconv :
+    ∀ (κ : EulerLean.Compactness.Branch),
+      EulerLean.Compactness.UniformStrongLocalL2Convergence (fun n => (e κ (σ n)).velocity) (U κ))
+  (hP : ∀ (κ : EulerLean.Compactness.Branch), EulerLean.WeakEquation.IsWeakEuler (U κ) (P κ))
+  (W : EulerLean.Compactness.Branch → ℝ → EulerLean.Plane → ℝ)
+  (hWm :
+    ∀ (κ : EulerLean.Compactness.Branch),
+      MeasureTheory.AEStronglyMeasurable (Function.uncurry (W κ)) EulerLean.WeakEquation.spacetimeVolume)
+  (hWq :
+    ∀ (κ : EulerLean.Compactness.Branch),
+      ∀ᵐ (t : ℝ) ∂MeasureTheory.volume.restrict (Set.Icc 0 1),
+        MeasureTheory.MemLp (W κ t) (ENNReal.ofReal q) MeasureTheory.volume)
+  (hWeak :
+    ∀ (κ : EulerLean.Compactness.Branch),
+      have this := ⋯;
+      ∀ (H : ℝ → ↥(MeasureTheory.Lp ℝ (ENNReal.ofReal q.conjExponent) MeasureTheory.volume)),
+        MeasureTheory.Integrable H (MeasureTheory.volume.restrict (Set.Icc 0 1)) →
+          MeasureTheory.Integrable (fun t => ∫ (x : EulerLean.Plane), ↑↑(H t) x * W κ t x)
+              (MeasureTheory.volume.restrict (Set.Icc 0 1)) ∧
+            Filter.Tendsto
+              (fun n => ∫ (t : ℝ) in Set.Icc 0 1, ∫ (x : EulerLean.Plane), ↑↑(H t) x * (e κ (σ n)).vorticity t x)
+              Filter.atTop (nhds (∫ (t : ℝ) in Set.Icc 0 1, ∫ (x : EulerLean.Plane), ↑↑(H t) x * W κ t x))) :
+  ∃ limit,
+    (∀ (κ : EulerLean.Compactness.Branch), (limit κ).velocity = U κ ∧ (limit κ).pressure = P κ) ∧
+      (∀ (κ : EulerLean.Compactness.Branch),
+          Function.uncurry (W κ) =ᵐ[EulerLean.WeakEquation.spacetimeVolume] Function.uncurry (limit κ).vorticity) ∧
+        (∀ (κ : EulerLean.Compactness.Branch),
+            EulerLean.Compactness.UniformStrongLpConvergence (fun n => (e κ (σ n)).vorticity) (limit κ).vorticity 1 ⋯
+                MeasureTheory.volume ∧
+              EulerLean.Compactness.UniformStrongLpConvergence (fun n => (e κ (σ n)).vorticity) (limit κ).vorticity
+                  (ENNReal.ofReal q) ⋯ MeasureTheory.volume ∧
+                EulerLean.Compactness.UniformStrongLpConvergence (fun n => (e κ (σ n)).velocity) (U κ) ⊤ ⋯
+                  MeasureTheory.volume) ∧
+          (∀ (κ : EulerLean.Compactness.Branch),
+              ∀ t ∈ Set.Icc 0 1,
+                (limit κ).vorticity t =ᵐ[MeasureTheory.volume] fun x => ν ((limit κ).inverseFlow t x)) ∧
+            (∀ (κ : EulerLean.Compactness.Branch), EulerLean.Euler.Theorem12EvolutionConclusions (limit κ)) ∧
+              ∀ (κ : EulerLean.Compactness.Branch),
+                EulerLean.Compactness.UniformLocalInverseConvergence (fun n => (e κ (σ n)).inverseFlow)
+                  (limit κ).inverseFlow
+EulerLean.Euler.FiniteDiskEulerContinuity.canonical_tags.{u_1} {J : Type u_1} [Fintype J] (η Γ : J → ℝ)
+  (hη : ∀ (j : J), 0 < η j) {q : ℝ} {hq₁ : 1 < q} (hq : 3 ≤ q) {cn : ℕ → J → EulerLean.Plane} {c : J → EulerLean.Plane}
+  (hc : Filter.Tendsto cn Filter.atTop (nhds c))
+  (e :
+    (n : ℕ) →
+      EulerLean.Euler.LagrangianEulerEvolution q hq₁
+        (EulerLean.Patch.TranslatedDiskLp.finiteDensity Finset.univ η Γ (cn n)))
+  (target :
+    EulerLean.Euler.LagrangianEulerEvolution q hq₁ (EulerLean.Patch.TranslatedDiskLp.finiteDensity Finset.univ η Γ c)) :
+  EulerLean.Euler.FiniteDiskEulerContinuity.Conclusion η Γ cn c e target
+    (fun n j => EulerLean.Euler.FiniteDiskEulerContinuity.tag (e n) (η j) (cn n j)) fun j =>
+    EulerLean.Euler.FiniteDiskEulerContinuity.tag target (η j) (c j)
+EulerLean.Euler.FiniteDiskParameterContinuity.continuous_paths.{u_1, u_2} {Param : Type u_1} {J : Type u_2}
+  [TopologicalSpace Param] [SequentialSpace Param] [Fintype J] (η Γ : J → ℝ) (hη : ∀ (j : J), 0 < η j) {q : ℝ}
+  {hq₁ : 1 < q} (hq : 3 ≤ q) (centers : Param → J → EulerLean.Plane) (hcenters : Continuous centers)
+  (e :
+    (a : Param) →
+      EulerLean.Euler.LagrangianEulerEvolution q hq₁
+        (EulerLean.Patch.TranslatedDiskLp.finiteDensity Finset.univ η Γ (centers a))) :
+  (Continuous fun a => EulerLean.Euler.FiniteDiskParameterContinuity.pathClass ⋯) ∧
+    (Continuous fun a => EulerLean.Euler.FiniteDiskParameterContinuity.pathClass ⋯) ∧
+      Continuous fun a => EulerLean.Euler.FiniteDiskParameterContinuity.pathClass ⋯
+EulerLean.Euler.FiniteDiskCrossingNeighborhood.local_crossings.{u_1, u_2} {Param : Type u_1} {J : Type u_2}
+  [TopologicalSpace Param] [SequentialSpace Param] [Fintype J] (η Γ : J → ℝ) (hη : ∀ (j : J), 0 < η j) {q : ℝ}
+  {hq₁ : 1 < q} (hq : 3 ≤ q) (centers : Param → J → EulerLean.Plane) (hcenters : Continuous centers)
+  (e :
+    (a : Param) →
+      EulerLean.Euler.LagrangianEulerEvolution q hq₁
+        (EulerLean.Patch.TranslatedDiskLp.finiteDensity Finset.univ η Γ (centers a)))
+  {H : (J → EulerLean.Plane) → ℝ} (hH : ContDiff ℝ 1 H) {a₀ : Param} {t : ℝ} (htt : t ∈ Set.Ioo 0 1)
+  (hz :
+    (H fun j =>
+        ∫ (x : EulerLean.Plane), EulerLean.Euler.FiniteDiskEulerContinuity.tag (e a₀) (η j) (centers a₀ j) t x • x) =
+      0)
+  (hd :
+    ((fderiv ℝ H fun j =>
+          ∫ (x : EulerLean.Plane), EulerLean.Euler.FiniteDiskEulerContinuity.tag (e a₀) (η j) (centers a₀ j) t x • x)
+        fun j =>
+        ∫ (x : EulerLean.Plane),
+          EulerLean.Euler.FiniteDiskEulerContinuity.tag (e a₀) (η j) (centers a₀ j) t x • (e a₀).velocity t x) ≠
+      0) :
+  ∃ l u,
+    0 < l ∧
+      l < t ∧
+        t < u ∧
+          u < 1 ∧
+            ∃ N,
+              IsOpen N ∧
+                a₀ ∈ N ∧
+                  (∀ a ∈ N,
+                      ∃! s,
+                        s ∈ Set.Icc l u ∧
+                          (H fun j =>
+                              ∫ (x : EulerLean.Plane),
+                                EulerLean.Euler.FiniteDiskEulerContinuity.tag (e a) (η j) (centers a j) s x • x) =
+                            0) ∧
+                    ∃ r,
+                      r a₀ = t ∧
+                        ContinuousOn r N ∧
+                          ∀ a ∈ N,
+                            r a ∈ Set.Icc l u ∧
+                              (H fun j =>
+                                  ∫ (x : EulerLean.Plane),
+                                    EulerLean.Euler.FiniteDiskEulerContinuity.tag (e a) (η j) (centers a j) (r a) x •
+                                      x) =
+                                0
+EulerLean.Patch.OriginalProposition67Global.exists_family {q : ℝ} (hq : 3 ≤ q) (Lbase : ℝ) :
+  ∃ b,
+    EulerLean.Patch.CofinalOriginalAmplification.Choices q
+        (max 1 EulerLean.Patch.HierarchySourceDefectBoundC1.shapeConstant) (1 / 64) (1 / 16) (1 / 512) (1 / 2) (1 / 128)
+        b ∧
+      ∃ Ccore > 0,
+        ∃ L ≥ Lbase,
+          ∃ (hq₀ : 1 < b.q),
+            ∀ (N : ℕ),
+              1 ≤ N →
+                ∃ f ψ T,
+                  EulerLean.Patch.OriginalProposition67.PhysicalData f ψ T b.B Ccore (1 / 64) (1 / 2) ∧
+                    ∃ G,
+                      ∀ (κ : EulerLean.Compactness.Branch),
+                        EulerLean.Patch.OriginalProposition67Global.GlobalData f ψ κ (G κ)
+EulerLean.Patch.OriginalProposition67ScaleChoice.exists_global_family {q : ℝ} (hq : 3 ≤ q) (Lbase : ℝ) :
+  ∃ b,
+    EulerLean.Patch.CofinalOriginalAmplification.Choices q
+        (max 1 EulerLean.Patch.HierarchySourceDefectBoundC1.shapeConstant) (1 / 64) (1 / 16) (1 / 512) (1 / 2) (1 / 256)
+        b ∧
+      ∃ Ccore > 0,
+        ∃ L ≥ Lbase,
+          ∃ (hq₀ : 1 < b.q),
+            ∀ (N : ℕ),
+              1 ≤ N →
+                ∃ f ψ T,
+                  EulerLean.Patch.OriginalProposition67.PhysicalData f ψ T b.B Ccore (1 / 128) (1 / 2) ∧
+                    ∃ G,
+                      ∀ (κ : EulerLean.Compactness.Branch),
+                        EulerLean.Patch.OriginalProposition67Global.GlobalData f ψ κ (G κ)
+EulerLean.Patch.OriginalCommonEulerLimit.exists_family {q : ℝ} (hq : 3 ≤ q) :
+  ∃ s,
+    s.q = q ∧
+      0 < s.L ∧
+        EulerLean.Patch.OriginalDonorScaleChoice.Admissible s.q s.rn s.ap s.δ ∧
+          (∃ η,
+              EulerLean.Patch.HierarchyQuietSelectedTriggeredInitializationC1.QuietNumericalData s.q s.L s.B 1 s.δ s.rn
+                η (2 * s.C) ∅) ∧
+            ∃ (hq₀ : 1 < s.q),
+              ∃ f ψ T σ,
+                StrictMono σ ∧
+                  ∃ b,
+                    (∀ (κ : EulerLean.Compactness.Branch) (j : ℕ) (i : Fin 4),
+                        Filter.Tendsto
+                          (fun n => EulerLean.Patch.OriginalFiniteFamilyData.paddedCenters (f (σ n)) (ψ (σ n)) κ j i)
+                          Filter.atTop (nhds (b j i))) ∧
+                      HasCompactSupport (EulerLean.Patch.SignedHierarchyData.datum s.q s.L b) ∧
+                        ∃ φ t₀,
+                          EulerLean.Compactness.FiniteInstabilityHypotheses s.q hq₀
+                            (fun κ n => EulerLean.Patch.OriginalFiniteFamilyData.initialDatum (f (σ n)) (ψ (σ n)) κ)
+                            (fun κ n => EulerLean.Patch.OriginalFiniteFamilyData.evolution (f (σ n)) (ψ (σ n)) κ)
+                            (EulerLean.Patch.SignedHierarchyData.datum s.q s.L b) φ t₀
+                            (EulerLean.Scales.Gamma s.q s.L 0) fun n => T (σ n)
+EulerLean.Patch.OriginalProposition68.exists_instability {q : ℝ} (hq : 3 ≤ q) (hq₀ : 1 < q) :
+  ∃ L > 0,
+    ∃ b,
+      EulerLean.Patch.OriginalProposition68.DiskGeometry q L b ∧
+        HasCompactSupport (EulerLean.Patch.SignedHierarchyData.datum q L b) ∧
+          ∃ data e φ t₀ T,
+            EulerLean.Compactness.FiniteInstabilityHypotheses q hq₀ data e
+              (EulerLean.Patch.SignedHierarchyData.datum q L b) φ t₀ (EulerLean.Scales.Gamma q L 0) T
+EulerLean.Patch.ShapeStatistic.statistic_formula (d : ℝ) (b : Fin 4 → EulerLean.Plane)
+  (hA :
+    0 <
+      EulerLean.Vortex.Intrinsic.A (EulerLean.Patch.ShapeStatistic.positiveAxis d b)
+        (EulerLean.Patch.ShapeStatistic.negativeAxis d b))
+  (hR :
+    0 <
+      EulerLean.Vortex.Intrinsic.R (EulerLean.Patch.ShapeStatistic.positiveAxis d b)
+        (EulerLean.Patch.ShapeStatistic.negativeAxis d b)) :
+  have z := EulerLean.Patch.ShapeStatistic.positiveAxis d b;
+  have w := EulerLean.Patch.ShapeStatistic.negativeAxis d b;
+  EulerLean.Patch.ShapeStatistic.statistic d b =
+    |EulerLean.Vortex.Intrinsic.R z w - EulerLean.Vortex.Intrinsic.A z w| /
+        √(EulerLean.Vortex.Intrinsic.A z w * EulerLean.Vortex.Intrinsic.R z w) +
+      √(EulerLean.Vortex.Intrinsic.R z w / EulerLean.Vortex.Intrinsic.A z w) * |inner ℝ z w| / (‖z‖ * ‖w‖)
+EulerLean.Patch.ShapeStatistic.statistic_eq_max (d : ℝ) (b : Fin 4 → EulerLean.Plane) :
+  EulerLean.Patch.ShapeStatistic.statistic d b =
+    max
+      |EulerLean.Vortex.ActualSaddle.U (EulerLean.Patch.ShapeStatistic.positiveAxis d b)
+          (EulerLean.Patch.ShapeStatistic.negativeAxis d b)|
+      |EulerLean.Vortex.ActualSaddle.V (EulerLean.Patch.ShapeStatistic.positiveAxis d b)
+          (EulerLean.Patch.ShapeStatistic.negativeAxis d b)|
+EulerLean.Patch.ShapeStatistic.permutation_invariant (d : ℝ) (b : Fin 4 → EulerLean.Plane) (π : Equiv.Perm (Fin 4))
+  (hπ :
+    ∀ (i : Fin 4),
+      EulerLean.Vortex.ConfigurationField.strength (π i) = EulerLean.Vortex.ConfigurationField.strength i) :
+  (EulerLean.Patch.ShapeStatistic.statistic d fun i => b (π i)) = EulerLean.Patch.ShapeStatistic.statistic d b
+EulerLean.Patch.ShapeStatisticBounds.exists_matching_bound :
+  ∃ C,
+    0 < C ∧
+      ∀ {d c₀ : ℝ},
+        0 < d →
+          0 < c₀ →
+            ∀ (b c : Fin 4 → EulerLean.Plane),
+              (∀ (i j : Fin 4), i ≠ j → c₀ * d ≤ ‖b i - b j‖) →
+                (∀ (i j : Fin 4), i ≠ j → c₀ * d ≤ ‖c i - c j‖) →
+                  |EulerLean.Vortex.Intrinsic.A (EulerLean.Patch.ShapeStatistic.positiveAxis d b)
+                            (EulerLean.Patch.ShapeStatistic.negativeAxis d b) -
+                          1| ≤
+                      1 / 4 →
+                    |EulerLean.Vortex.ActualSaddle.U (EulerLean.Patch.ShapeStatistic.positiveAxis d b)
+                            (EulerLean.Patch.ShapeStatistic.negativeAxis d b)| ≤
+                        1 / 8 →
+                      |EulerLean.Vortex.ActualSaddle.V (EulerLean.Patch.ShapeStatistic.positiveAxis d b)
+                              (EulerLean.Patch.ShapeStatistic.negativeAxis d b)| ≤
+                          1 / 8 →
+                        |EulerLean.Vortex.Intrinsic.A (EulerLean.Patch.ShapeStatistic.positiveAxis d c)
+                                  (EulerLean.Patch.ShapeStatistic.negativeAxis d c) -
+                                1| ≤
+                            1 / 4 →
+                          |EulerLean.Vortex.ActualSaddle.U (EulerLean.Patch.ShapeStatistic.positiveAxis d c)
+                                  (EulerLean.Patch.ShapeStatistic.negativeAxis d c)| ≤
+                              1 / 8 →
+                            |EulerLean.Vortex.ActualSaddle.V (EulerLean.Patch.ShapeStatistic.positiveAxis d c)
+                                    (EulerLean.Patch.ShapeStatistic.negativeAxis d c)| ≤
+                                1 / 8 →
+                              ∀ (π : Equiv.Perm (Fin 4)),
+                                (∀ (i : Fin 4),
+                                    EulerLean.Vortex.ConfigurationField.strength (π i) =
+                                      EulerLean.Vortex.ConfigurationField.strength i) →
+                                  |EulerLean.Patch.ShapeStatistic.statistic d b -
+                                        EulerLean.Patch.ShapeStatistic.statistic d c| ≤
+                                    C / d * ‖b - fun i => c (π i)‖
+EulerLean.Patch.OriginalFixedEulerObservable.exists_family {q : ℝ} (hq : 3 ≤ q) :
+  ∃ s,
+    s.q = q ∧
+      0 < s.L ∧
+        EulerLean.Patch.OriginalDonorScaleChoice.Admissible s.q s.rn s.ap s.δ ∧
+          (∃ η,
+              EulerLean.Patch.HierarchyQuietSelectedTriggeredInitializationC1.QuietNumericalData s.q s.L s.B 1 s.δ s.rn
+                η (2 * s.C) ∅) ∧
+            ∃ (hq₀ : 1 < s.q),
+              ∃ f ψ T,
+                ∃ t₀ > 0,
+                  ∃ φ,
+                    ContDiff ℝ (↑⊤) φ ∧
+                      HasCompactSupport φ ∧
+                        ∃ σ,
+                          StrictMono σ ∧
+                            ∀ (n : ℕ),
+                              T (σ n) ∈ Set.Icc t₀ (1 / 4) ∧
+                                MeasureTheory.Integrable
+                                    (fun x =>
+                                      φ x *
+                                        ((EulerLean.Patch.OriginalFiniteFamilyData.evolution (f (σ n)) (ψ (σ n))
+                                                EulerLean.Compactness.Branch.trig).vorticity
+                                            (T (σ n)) x -
+                                          (EulerLean.Patch.OriginalFiniteFamilyData.evolution (f (σ n)) (ψ (σ n))
+                                                EulerLean.Compactness.Branch.quiet).vorticity
+                                            (T (σ n)) x))
+                                    MeasureTheory.volume ∧
+                                  EulerLean.Scales.Gamma s.q s.L 0 ≤
+                                    ∫ (x : EulerLean.Plane),
+                                      φ x *
+                                        ((EulerLean.Patch.OriginalFiniteFamilyData.evolution (f (σ n)) (ψ (σ n))
+                                                EulerLean.Compactness.Branch.trig).vorticity
+                                            (T (σ n)) x -
+                                          (EulerLean.Patch.OriginalFiniteFamilyData.evolution (f (σ n)) (ψ (σ n))
+                                                EulerLean.Compactness.Branch.quiet).vorticity
+                                            (T (σ n)) x)

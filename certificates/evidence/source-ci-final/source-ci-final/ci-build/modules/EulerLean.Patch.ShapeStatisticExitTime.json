@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c74307b07cd796b0df18e8e235f6265517fdc2d761dc3da8d3626777fb2b4d62",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ShapeStatisticExitTime.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ShapeStatisticExitTime.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ShapeStatisticExitTime.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ShapeStatisticExitTime",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "02dbe5a3a09f890e6ae0f83bf336cf3846b9f021215f552cde86470c9e53efd2"
+  },
+  "object_sha256": "02dbe5a3a09f890e6ae0f83bf336cf3846b9f021215f552cde86470c9e53efd2",
+  "seconds": 2.526016,
+  "source_sha256": "c2ff695f1b1f687e872095764076016469048b1af15fd85cc33433c2ccb50631",
+  "started_utc": "2026-12-02T20:26:52.260086+00:00"
+}

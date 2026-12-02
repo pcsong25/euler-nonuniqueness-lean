@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e70e78e20cb6ad881706432e7e64866478f09bb48efc6c79cb5c35682e60d68b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialAveragingComparison.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialAveragingComparison.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialAveragingComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialAveragingComparison",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b68239e44c4b69e8c6f60dce31aa94ba9d894ca14656f8f2b88344d638ac6e56"
+  },
+  "object_sha256": "b68239e44c4b69e8c6f60dce31aa94ba9d894ca14656f8f2b88344d638ac6e56",
+  "seconds": 2.730383,
+  "source_sha256": "2df179843985861d10bd2a886312c321632b8bf962cf713584186293b71bfc2c",
+  "started_utc": "2026-12-02T20:05:52.709415+00:00"
+}

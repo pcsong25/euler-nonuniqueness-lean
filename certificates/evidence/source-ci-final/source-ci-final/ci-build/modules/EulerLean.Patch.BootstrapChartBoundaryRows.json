@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "19c8b1374d03b6fcad30c1c7ccf8b54a4381580763f1f66027e03db3da39cc92",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapChartBoundaryRows.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapChartBoundaryRows.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapChartBoundaryRows.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapChartBoundaryRows",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "909a41f1c8d3b1a5d8ccb6daf3f9016cd4778fdd2900ce7ac9eea0d0a599d493"
+  },
+  "object_sha256": "909a41f1c8d3b1a5d8ccb6daf3f9016cd4778fdd2900ce7ac9eea0d0a599d493",
+  "seconds": 3.808983,
+  "source_sha256": "64c17dacab63eea39d19450a3e93c2fe3607ff4066da9f3a146a7289b0ad2944",
+  "started_utc": "2026-12-02T21:53:41.436002+00:00"
+}

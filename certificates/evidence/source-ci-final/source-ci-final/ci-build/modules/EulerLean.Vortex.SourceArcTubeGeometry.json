@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c4e1a5e9da06dd4a787385b62fc23d0be4f4d0211a2b9a7c161aff0f4657a048",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceArcTubeGeometry.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceArcTubeGeometry.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceArcTubeGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceArcTubeGeometry",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f1acab35e2237316ec0e71406bbbf1d222dc7b1cc64c5975918bef04fa4a24c1"
+  },
+  "object_sha256": "f1acab35e2237316ec0e71406bbbf1d222dc7b1cc64c5975918bef04fa4a24c1",
+  "seconds": 2.961016,
+  "source_sha256": "c6bb3d93ebb243754bfac863c20275e3d0759c9857fc89e153d15853ce3cb9d4",
+  "started_utc": "2026-12-02T20:37:31.895911+00:00"
+}

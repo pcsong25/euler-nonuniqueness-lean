@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "79e521ae48623d92b6d17f215d33eaa856ca86ba3b578ee42143f3b5f29dc719",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/Lemma23.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/Lemma23.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.Lemma23.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.Lemma23",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5e64772cfb979781a5b8d99ad41da401792c90a433a4e7739c37be4e13572749"
+  },
+  "object_sha256": "5e64772cfb979781a5b8d99ad41da401792c90a433a4e7739c37be4e13572749",
+  "seconds": 2.499708,
+  "source_sha256": "3a1d752e3415a2029bb518cbefa2faadce66e5560410f29573bac41a580cf9af",
+  "started_utc": "2026-12-02T20:35:27.035818+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e0a2ad3568ead6803a81f51f1aa6cacdf2f4691572185cd4fa2cf1a037d22761",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "blueprint_check_declarations_sha256": "f888c0e0860887ada4af0e66eead67a031d4a64321c64b3753d526fe264d2f04",
+  "check_release_sha256": "26849c81547f01cb11494088395be3381dd4f4d2e8de1fe0223ad838c4fef3c6",
+  "checked_utc": "2026-12-02T22:08:43.781297+00:00",
+  "citation_metadata": "Safe YAML parsing and required citation fields independently checked in preceding review",
+  "comment_redaction_paths": [
+    "EulerLean/Euler/OsgoodCauchy.lean",
+    "EulerLean/Euler/OsgoodStability.lean",
+    "EulerLean/Foundation/WeakTimeFTC.lean"
+  ],
+  "corresponding_source_archives_and_web_copies": 2,
+  "curated_certificate_privacy_files": 16673,
+  "current_ci_tool_test_workflow_config_files_matched": 16,
+  "current_primary_kernel_mode": "fresh",
+  "exported_artifact_fingerprints": 16643,
+  "frozen_original_and_export_fingerprints_verified": 2752,
+  "frozen_source": "be1e0bd72a02c235be7976cf669f308792eea52a",
+  "helper_sha256": "a368819b5a8b6204cc2c1c5be06ce4bb0415ac4375e2d41a4d68b1398d857b3b",
+  "ignored_raw_local_evidence": "Excluded from distribution review; not claimed sanitized",
+  "imported_bodies_independently_replayed": true,
+  "local_links": 509,
+  "local_markdown_files": 37,
+  "mathematical_source_config_delta_from_ci": false,
+  "original_parent_tracked_unchanged": true,
+  "proof_marks": 34,
+  "published_evidence_exports": 12,
+  "recommendation": "No essential static/source/evidence gap before private v1.0.0-rc1 after final result/status/evidence checkpoint commit",
+  "runtime_assets": 16,
+  "runtime_license_fingerprints": 27,
+  "scope": "Independent static/source/evidence review; no Lean rerun or new human proof-body review",
+  "source_ci_input": "90ff2ec4334788c18f7ee5185a701a06c328d0f4",
+  "statement_marks": 36,
+  "status": "PASS"
+}

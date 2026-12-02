@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "36e8b63437dcb2bfa390113f149c7b995ef36ba5fcd5bb0e0712b0d0a285b25a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerGalerkinMovingRadiusEstimate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerGalerkinMovingRadiusEstimate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerGalerkinMovingRadiusEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGalerkinMovingRadiusEstimate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9eb7bb1c0340594b21839565215f25d89fe49c21d5fa7b983544cd5a9557e18c"
+  },
+  "object_sha256": "9eb7bb1c0340594b21839565215f25d89fe49c21d5fa7b983544cd5a9557e18c",
+  "seconds": 3.127348,
+  "source_sha256": "08a7ad26b4f85c6f21e277926657b65273f03ecae08d07f19dea5b4609af14eb",
+  "started_utc": "2026-12-02T20:06:12.736551+00:00"
+}

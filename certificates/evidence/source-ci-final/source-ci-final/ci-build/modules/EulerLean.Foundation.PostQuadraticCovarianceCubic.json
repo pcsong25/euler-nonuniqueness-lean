@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "65d59bca62c80798601767092e2efa6ae960c0b1146edd5ade8cbd1f1d6e8589",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/PostQuadraticCovarianceCubic.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/PostQuadraticCovarianceCubic.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.PostQuadraticCovarianceCubic.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PostQuadraticCovarianceCubic",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ac5650c6e1eaf7edb11dabe4aa6e2512dc317928f088bc012231e17eee51ca11"
+  },
+  "object_sha256": "ac5650c6e1eaf7edb11dabe4aa6e2512dc317928f088bc012231e17eee51ca11",
+  "seconds": 2.243046,
+  "source_sha256": "bb46838126853a899401282a33656c0807459d9d24557a80587f4d8ae2b1bdb0",
+  "started_utc": "2026-12-02T19:41:56.115670+00:00"
+}

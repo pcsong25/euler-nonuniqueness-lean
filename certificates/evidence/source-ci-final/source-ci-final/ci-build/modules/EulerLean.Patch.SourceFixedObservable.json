@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fa970d94e495f09d36be20461ee5284db5d404c300c83df19791278edfdb24dd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceFixedObservable.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceFixedObservable.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceFixedObservable.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceFixedObservable",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4a01c2364a18b6c2fa30d61468b906dbbe006cbe20079c74ffe3a83906b30e69"
+  },
+  "object_sha256": "4a01c2364a18b6c2fa30d61468b906dbbe006cbe20079c74ffe3a83906b30e69",
+  "seconds": 3.355241,
+  "source_sha256": "79b9419eea4049e0eeab0b3a93baaddc2e622eec92ac8b854ac1bc22132e704e",
+  "started_utc": "2026-12-02T20:27:04.714844+00:00"
+}

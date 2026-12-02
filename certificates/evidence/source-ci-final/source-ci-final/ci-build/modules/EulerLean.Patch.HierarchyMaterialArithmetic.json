@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "74882dc2f0c8fd8dad96d3dc5ed3bcc8cee6887fc96ba2e0452d382b85b035e2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyMaterialArithmetic.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyMaterialArithmetic.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyMaterialArithmetic.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMaterialArithmetic",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2789c00f9084a3ac8d408e1587339e602df532a705c7cf9442ae72daae82e599"
+  },
+  "object_sha256": "2789c00f9084a3ac8d408e1587339e602df532a705c7cf9442ae72daae82e599",
+  "seconds": 2.083233,
+  "source_sha256": "811c776926c0bda1b54953b7ec1da86bd760a435d712827a85555082d8f52e57",
+  "started_utc": "2026-12-02T19:43:08.819650+00:00"
+}

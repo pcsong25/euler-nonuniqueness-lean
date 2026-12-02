@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f63f761f0a14841aa7bda989033f7b75f9f99409df1cb90edce8a33b56070faa",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BoundedEulerGlobalFields.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BoundedEulerGlobalFields.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BoundedEulerGlobalFields.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedEulerGlobalFields",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "031f48938e0931f97b159f9b154b7cd13b6f4e9924fabafaa18b3f65d0f158fd"
+  },
+  "object_sha256": "031f48938e0931f97b159f9b154b7cd13b6f4e9924fabafaa18b3f65d0f158fd",
+  "seconds": 2.634584,
+  "source_sha256": "c334453a97dfc89d0bbc5b44335844623de0d3be79c16826c4204e07efebf48b",
+  "started_utc": "2026-12-02T19:31:58.826810+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "984de5e5a11fd252a17e8ccd64e4b6bb67366f0c6c5b27bf0ab90eabaf2c9589",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/PolarizationMaximizer.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/PolarizationMaximizer.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.PolarizationMaximizer.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PolarizationMaximizer",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7b5ad6d65d5fed0c60147648221e945c0c000ff85daa78abe78fb8220e22396f"
+  },
+  "object_sha256": "7b5ad6d65d5fed0c60147648221e945c0c000ff85daa78abe78fb8220e22396f",
+  "seconds": 3.613431,
+  "source_sha256": "bdf1fff331206e73cd91c87e5fa07646359688a97a5ec56b7803ab6798248948",
+  "started_utc": "2026-12-02T19:22:49.465883+00:00"
+}

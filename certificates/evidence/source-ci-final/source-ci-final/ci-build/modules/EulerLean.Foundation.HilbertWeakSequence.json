@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "92b6a85bf00fa4a9f4533ea1ab0eb8606412c52ae77971ac8daab9f8cb34e537",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/HilbertWeakSequence.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/HilbertWeakSequence.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.HilbertWeakSequence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.HilbertWeakSequence",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4aefea01ccbd8f30bd6b47a7c9ad0c3ca6ff16e0be3ecf81d6d1114d25bf7a97"
+  },
+  "object_sha256": "4aefea01ccbd8f30bd6b47a7c9ad0c3ca6ff16e0be3ecf81d6d1114d25bf7a97",
+  "seconds": 2.511446,
+  "source_sha256": "6270eca9b625c26d25be60f8e5dff2a27890be7bdeb01fb0675e89694eea8947",
+  "started_utc": "2026-12-02T19:07:37.375993+00:00"
+}

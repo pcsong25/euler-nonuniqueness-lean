@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c6e7f47090601d079dc04fc2c437f2db58db0bcd49cc6116813fadf80aed9d9e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/PrefixIntegralLimit.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/PrefixIntegralLimit.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.PrefixIntegralLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PrefixIntegralLimit",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "515ca2254e098c5a77ab30f9b3a9539ca4e132df4546c876719a0bfd58174ffa"
+  },
+  "object_sha256": "515ca2254e098c5a77ab30f9b3a9539ca4e132df4546c876719a0bfd58174ffa",
+  "seconds": 2.022326,
+  "source_sha256": "514d02e8475c7579dd20e3fc9a819b117db4da7ad3f342ed627a9f4a0fc56453",
+  "started_utc": "2026-12-02T19:14:52.265414+00:00"
+}

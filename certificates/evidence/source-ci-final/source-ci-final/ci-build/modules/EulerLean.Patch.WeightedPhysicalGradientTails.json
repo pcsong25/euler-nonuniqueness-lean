@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7082011d7868930e0e3d1d0c750ac3b8f8b982f807194aec6d27981e8bcf1420",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WeightedPhysicalGradientTails.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WeightedPhysicalGradientTails.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WeightedPhysicalGradientTails.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WeightedPhysicalGradientTails",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "713534cb9b9f56fd8356612f4c7e363a18188facd9b5cc700e84cb2e67a2ccb2"
+  },
+  "object_sha256": "713534cb9b9f56fd8356612f4c7e363a18188facd9b5cc700e84cb2e67a2ccb2",
+  "seconds": 3.879662,
+  "source_sha256": "ed1d1af697dcf7aec361918cfe1a705e0cac5aff65206b2a9a56f6aa59208ad6",
+  "started_utc": "2026-12-02T21:13:11.638247+00:00"
+}

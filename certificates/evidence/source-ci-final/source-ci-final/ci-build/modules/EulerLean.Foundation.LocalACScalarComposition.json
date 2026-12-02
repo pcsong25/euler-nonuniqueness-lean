@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "dbdeb54e6f71cda5354b1a0918abdab170fa6ab42262df1e74bc33e9daa4ef78",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/LocalACScalarComposition.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/LocalACScalarComposition.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.LocalACScalarComposition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.LocalACScalarComposition",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "3e3fb24e3cc6e240a9f4714c7d697fdc918b63682cb3ddd795dad83f20b8560d"
+  },
+  "object_sha256": "3e3fb24e3cc6e240a9f4714c7d697fdc918b63682cb3ddd795dad83f20b8560d",
+  "seconds": 2.360913,
+  "source_sha256": "c9f68b7001a38fd58c9e92e72b22da431b388606c5cd70f8d41da0e80a0404c5",
+  "started_utc": "2026-12-02T19:08:16.718899+00:00"
+}

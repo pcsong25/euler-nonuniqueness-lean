@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "df5e68dbca1d074a6118a4ca6c08d3576c683a91b857e91c516cc514f6938d3f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerGalerkinBanachDynamics.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerGalerkinBanachDynamics.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerGalerkinBanachDynamics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGalerkinBanachDynamics",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f36d158c907ee49647de0bfebeacd3f0e7ebcd12268f44691328ba383f6c60d8"
+  },
+  "object_sha256": "f36d158c907ee49647de0bfebeacd3f0e7ebcd12268f44691328ba383f6c60d8",
+  "seconds": 3.220084,
+  "source_sha256": "ceefc4bd6439a18f33e0706e630bcbcdcaa5f5e95d81dd6a04e317ba4f6c7d06",
+  "started_utc": "2026-12-02T20:08:33.959358+00:00"
+}

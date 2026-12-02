@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "599ca031cd7845e3f0bb45a4df921928defad1ebc1048321ac95b42262bc2bf3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BoundedMapCauchy.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BoundedMapCauchy.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BoundedMapCauchy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedMapCauchy",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8a277a2538e67f0c8a1c262dc477ec4f61a5659b40b076ebd91b37411be5a114"
+  },
+  "object_sha256": "8a277a2538e67f0c8a1c262dc477ec4f61a5659b40b076ebd91b37411be5a114",
+  "seconds": 2.751132,
+  "source_sha256": "1414c012d8515b8ab2f571ad29b37e3cca184e57b2e938960bfe63a884ce994f",
+  "started_utc": "2026-12-02T19:11:14.124170+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ad40ed40a7c8feebef8b7a8f364eeb6784d3f7b883459abc2c7c1ba8866f3ca4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/IntervalInteriorParameterTransport.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/IntervalInteriorParameterTransport.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.IntervalInteriorParameterTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalInteriorParameterTransport",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "0519078d3df64fd5bc03131fe65fd81454243107c9bff88076cfa650f26d0cc8"
+  },
+  "object_sha256": "0519078d3df64fd5bc03131fe65fd81454243107c9bff88076cfa650f26d0cc8",
+  "seconds": 2.400485,
+  "source_sha256": "7f9b2c5cacbebe6a12e9baeaedbfbf553a3c84e6193371b83f0c81c61feff242",
+  "started_utc": "2026-12-02T19:50:11.112857+00:00"
+}

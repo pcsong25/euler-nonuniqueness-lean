@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2b324fd417aad0bf7d11f4ca6edf4e9b3916e418ed08518698dacd78f3bf8e1e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/InteriorACBarrierComparison.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/InteriorACBarrierComparison.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.InteriorACBarrierComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.InteriorACBarrierComparison",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4d2f987de62bf091ec3a960ff2c73d4e37c579f2a356f7181c5a11d2ba1008fd"
+  },
+  "object_sha256": "4d2f987de62bf091ec3a960ff2c73d4e37c579f2a356f7181c5a11d2ba1008fd",
+  "seconds": 2.243743,
+  "source_sha256": "fc4dcca6ab3b2b30fec3ed7c5434baeef005a5587ec9320985ca166d9477e49a",
+  "started_utc": "2026-12-02T19:15:21.518061+00:00"
+}

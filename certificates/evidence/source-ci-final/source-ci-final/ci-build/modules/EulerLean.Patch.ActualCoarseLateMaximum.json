@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a93b04b8bda46bda6d87c44c987e4c7b417d497e1cfd8909abc46ed86b7b7059",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ActualCoarseLateMaximum.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ActualCoarseLateMaximum.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ActualCoarseLateMaximum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCoarseLateMaximum",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "887e8a6759ed76a8808bdb890cb077d591997363327d790d01dbb3c85be5c554"
+  },
+  "object_sha256": "887e8a6759ed76a8808bdb890cb077d591997363327d790d01dbb3c85be5c554",
+  "seconds": 6.198099,
+  "source_sha256": "83ab87d4ccdc65132face587b0acc0993d032e5691e5e1a1c8bd25135e66d6e3",
+  "started_utc": "2026-12-02T21:09:14.350068+00:00"
+}

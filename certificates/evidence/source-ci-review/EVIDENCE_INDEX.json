@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-02T22:09:51.065487+00:00",
+  "excluded": [],
+  "export_completed": true,
+  "exporter_sha256": "d82a61649cd7edfe6622a7418235295fa23e22b7acb139f024ba4c87f3b7717a",
+  "files": [
+    {
+      "bytes_changed": true,
+      "exported_bytes": 4717,
+      "exported_sha256": "c6773fb3d601b7ec394598bf6ef671230a0bb897724da975e04d762015691cd2",
+      "original_bytes": 3051,
+      "original_sha256": "23db8eb0db5c7b2c4ae0ccb09ace213086545332b2c8b84cbbdf69f66b06be7a",
+      "path": "source-ci-review/actual-run.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 35740,
+      "exported_sha256": "72d109cc83bd366a123ef2fd7f92dda086b4dc0884e4e1236e4b33175fbad83e",
+      "original_bytes": 35445,
+      "original_sha256": "bda3e07e92a150bcf217dea9c339715ab11a1ddaf27f99367bc030f8cdafdc10",
+      "path": "source-ci-review/receipt.json",
+      "path_redactions": 1,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 25830,
+      "exported_sha256": "db7b2c563146afd473bea023d552bfe461143d148290ab680ce87d1e80c6e20e",
+      "original_bytes": 25832,
+      "original_sha256": "8802b798c43823f4940510c2cb15bca7e035f596374125bb9b767485100b3cec",
+      "path": "source-ci-review/review.py.txt",
+      "path_redactions": 1,
+      "transformation": "UTF-8 path redaction"
+    }
+  ],
+  "hash_reference": "Each original_sha256 hashes the unmodified source bytes; each exported_sha256 hashes the actual published bytes",
+  "operation": "sanitized_evidence_export",
+  "redaction_tokens": [
+    "$PATH_1",
+    "$PATH_2",
+    "$SOURCE_source-ci-review"
+  ],
+  "schema_version": 1,
+  "scope": "Artifact redaction/provenance only; embedded verification statuses are copied unchanged",
+  "sources": [
+    "source-ci-review"
+  ]
+}

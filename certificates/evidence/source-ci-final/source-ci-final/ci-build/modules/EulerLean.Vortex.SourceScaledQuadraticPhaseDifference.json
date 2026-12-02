@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "94df6d8a3ab9ba4e6786d6be5ea0bdb91c983b67dbd313cc0734563a464e597b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceScaledQuadraticPhaseDifference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceScaledQuadraticPhaseDifference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceScaledQuadraticPhaseDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceScaledQuadraticPhaseDifference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "707dd62258afc91821b63952835942a632c062fd78d54c3ba16728a25a30a21c"
+  },
+  "object_sha256": "707dd62258afc91821b63952835942a632c062fd78d54c3ba16728a25a30a21c",
+  "seconds": 2.291637,
+  "source_sha256": "ba7eee200e48c52dc5dc14597682bef82b8c37bd43483d918d0f05820f7dadae",
+  "started_utc": "2026-12-02T20:47:25.227090+00:00"
+}

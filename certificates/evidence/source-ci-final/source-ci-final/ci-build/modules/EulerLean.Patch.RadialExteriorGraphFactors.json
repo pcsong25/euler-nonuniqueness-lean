@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "66b25474655aa290c5062bcfc49e4d9089b40221c5500afdea5c2ad898c63a84",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialExteriorGraphFactors.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialExteriorGraphFactors.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialExteriorGraphFactors.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialExteriorGraphFactors",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "21bec4031f1e726d73a1904807ebf825a4a3d0691978b4825c165d06e78a23de"
+  },
+  "object_sha256": "21bec4031f1e726d73a1904807ebf825a4a3d0691978b4825c165d06e78a23de",
+  "seconds": 3.866835,
+  "source_sha256": "2eb33d4ba1a1748f94f6f9aec8d001c3763a77130433566f408cc39775a57fbd",
+  "started_utc": "2026-12-02T20:05:29.491890+00:00"
+}

@@ -1,0 +1,138 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "23db8eb0db5c7b2c4ae0ccb09ace213086545332b2c8b84cbbdf69f66b06be7a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "conclusion": "success",
+  "createdAt": "2026-12-02T19:00:11Z",
+  "headSha": "90ff2ec4334788c18f7ee5185a701a06c328d0f4",
+  "jobs": [
+    {
+      "completedAt": "2026-12-02T22:00:44Z",
+      "conclusion": "success",
+      "databaseId": 143695039542,
+      "name": "source-and-kernel",
+      "startedAt": "2026-12-02T19:00:19Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-02T19:00:22Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-02T19:00:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T19:00:23Z",
+          "conclusion": "success",
+          "name": "Check out this revision",
+          "number": 2,
+          "startedAt": "2026-12-02T19:00:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T19:02:39Z",
+          "conclusion": "success",
+          "name": "Reclaim unrelated SDKs on this disposable hosted runner",
+          "number": 3,
+          "startedAt": "2026-12-02T19:00:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T19:02:39Z",
+          "conclusion": "success",
+          "name": "Record and enforce resource preflight",
+          "number": 4,
+          "startedAt": "2026-12-02T19:02:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T19:02:48Z",
+          "conclusion": "success",
+          "name": "Check source receipts and documentation",
+          "number": 5,
+          "startedAt": "2026-12-02T19:02:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T19:02:53Z",
+          "conclusion": "success",
+          "name": "Run failure-control tests",
+          "number": 6,
+          "startedAt": "2026-12-02T19:02:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T19:06:02Z",
+          "conclusion": "success",
+          "name": "Install pinned Lean and bootstrap public mathlib caches only",
+          "number": 7,
+          "startedAt": "2026-12-02T19:02:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T21:56:06Z",
+          "conclusion": "success",
+          "name": "Fresh project source build with no dependency-source build",
+          "number": 8,
+          "startedAt": "2026-12-02T19:06:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T22:00:31Z",
+          "conclusion": "success",
+          "name": "Four-root axiom, dependency, named kernel and negative-control checks",
+          "number": 9,
+          "startedAt": "2026-12-02T21:56:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T22:00:35Z",
+          "conclusion": "success",
+          "name": "Check all manuscript declarations against compiled source",
+          "number": 10,
+          "startedAt": "2026-12-02T22:00:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T22:00:36Z",
+          "conclusion": "success",
+          "name": "Reject personal paths before uploading evidence",
+          "number": 11,
+          "startedAt": "2026-12-02T22:00:35Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T22:00:41Z",
+          "conclusion": "success",
+          "name": "Preserve build and proof evidence, including failures",
+          "number": 12,
+          "startedAt": "2026-12-02T22:00:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T22:00:41Z",
+          "conclusion": "success",
+          "name": "Post Check out this revision",
+          "number": 24,
+          "startedAt": "2026-12-02T22:00:41Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T22:00:41Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 25,
+          "startedAt": "2026-12-02T22:00:41Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/pcsong25/euler-nonuniqueness-lean/actions/runs/46946168843/job/143695039542"
+    }
+  ],
+  "updatedAt": "2026-12-02T22:00:45Z",
+  "url": "https://github.com/pcsong25/euler-nonuniqueness-lean/actions/runs/46946168843"
+}

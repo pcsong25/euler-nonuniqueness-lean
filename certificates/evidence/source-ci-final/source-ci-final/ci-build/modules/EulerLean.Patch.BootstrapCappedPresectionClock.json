@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "00478ff762ae4d58491560890e813c12149e09073acc24ca751ed9a826d2ea7c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapCappedPresectionClock.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapCappedPresectionClock.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapCappedPresectionClock.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapCappedPresectionClock",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "64bfa17873fd543dd71da855ab27a9f0e2b790fe4e941cf8ce5225a40e537ab3"
+  },
+  "object_sha256": "64bfa17873fd543dd71da855ab27a9f0e2b790fe4e941cf8ce5225a40e537ab3",
+  "seconds": 2.979495,
+  "source_sha256": "57def6ef69cf92895789d51af17bf4e209f8fc140acbae8178b7b822da8f4cba",
+  "started_utc": "2026-12-02T21:43:07.018234+00:00"
+}

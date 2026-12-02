@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "53794c439263b035f2671bdc0e0ea529018259da34e4e12164ad30c24c75dbd7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/TimeAveragedLp.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/TimeAveragedLp.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.TimeAveragedLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.TimeAveragedLp",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "36ef57d94aa6ea1f21ce7a89c8a1e52b117991cb9c4a792b5a4c783059c2d065"
+  },
+  "object_sha256": "36ef57d94aa6ea1f21ce7a89c8a1e52b117991cb9c4a792b5a4c783059c2d065",
+  "seconds": 2.111362,
+  "source_sha256": "be690839edb8b519a2f9e7dbe2ae03e5f74bb4a960cf4a6fe736606c2bd52711",
+  "started_utc": "2026-12-02T19:17:19.548198+00:00"
+}

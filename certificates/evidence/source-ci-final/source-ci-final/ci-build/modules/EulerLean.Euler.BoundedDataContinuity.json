@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "37bab399652e15bc18ef4eb6fcb99138e5c8fd9285df4253ac47b1b830d2752f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BoundedDataContinuity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BoundedDataContinuity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BoundedDataContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedDataContinuity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "164f1b4c76f7ead1cbe18ae7bd7ac5953857d3891219497f2b37daaea8c0c5da"
+  },
+  "object_sha256": "164f1b4c76f7ead1cbe18ae7bd7ac5953857d3891219497f2b37daaea8c0c5da",
+  "seconds": 2.915814,
+  "source_sha256": "48332bea8fd3b9109378d7cec2fe3d26a95df061163d2a6049b158c529cf8e4e",
+  "started_utc": "2026-12-02T19:40:30.605438+00:00"
+}

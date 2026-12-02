@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0164aa28cada919f4e8b2ec25f41e96dd8a030225869e0ae1c31ab0dc61adb40",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/PreservedMiddleCanonicalHistory.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/PreservedMiddleCanonicalHistory.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.PreservedMiddleCanonicalHistory.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PreservedMiddleCanonicalHistory",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a092e497776951971ecfa4c3701e7cbf5dc1467e45d72bc3e585addb99faf078"
+  },
+  "object_sha256": "a092e497776951971ecfa4c3701e7cbf5dc1467e45d72bc3e585addb99faf078",
+  "seconds": 2.810534,
+  "source_sha256": "84fb8f608755673bef35f610f1d109539fa296a38611b16c3acc9c297e1b351e",
+  "started_utc": "2026-12-02T19:38:22.567570+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ca24e73ab7680882dabda25804010ed526d916c302a97ffe70806b18a370f3b4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/DensityMollification.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/DensityMollification.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.DensityMollification.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DensityMollification",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4b5c8ac89704f6a04672904d67c50863936b18154b38463faeae65e6b61a5cbf"
+  },
+  "object_sha256": "4b5c8ac89704f6a04672904d67c50863936b18154b38463faeae65e6b61a5cbf",
+  "seconds": 3.156558,
+  "source_sha256": "850e81df0ca238644d159e8f4f88506a1e052c0b6f5a0617de41df5cafc417bf",
+  "started_utc": "2026-12-02T19:21:12.146651+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2c822e2f9c33abe9444c052d02b63a2053ddd1253737833fe0e18ff88c68fb78",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/UpperRightSlopeFromIntegral.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/UpperRightSlopeFromIntegral.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.UpperRightSlopeFromIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.UpperRightSlopeFromIntegral",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "a78a474c7a4a92dc4276e9e685e2d2f8efae6877190c17699d6a7d13fdc6dc34"
+  },
+  "object_sha256": "a78a474c7a4a92dc4276e9e685e2d2f8efae6877190c17699d6a7d13fdc6dc34",
+  "seconds": 3.037479,
+  "source_sha256": "612d18c2ae5c7528a5349b57445a749aa960e54573a8a5538d722568b07c7528",
+  "started_utc": "2026-12-02T19:15:56.838893+00:00"
+}

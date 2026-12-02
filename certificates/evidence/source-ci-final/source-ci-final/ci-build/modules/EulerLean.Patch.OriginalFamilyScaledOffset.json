@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3a7f75f1ed01036f8c5befa1d7d855fe3b2d7f77200392c918a9651642c439ac",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalFamilyScaledOffset.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalFamilyScaledOffset.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalFamilyScaledOffset.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFamilyScaledOffset",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "cc5a8fa75dc103ce8a153d86e92b9b1274e48f5102d6a153ce1d242dc8394d6e"
+  },
+  "object_sha256": "cc5a8fa75dc103ce8a153d86e92b9b1274e48f5102d6a153ce1d242dc8394d6e",
+  "seconds": 10.913258,
+  "source_sha256": "f6cc524ed9d9eb9725474305d4c3a0e1f8851cfd1d5a5698468cd0f473f1ad7b",
+  "started_utc": "2026-12-02T21:15:16.724460+00:00"
+}

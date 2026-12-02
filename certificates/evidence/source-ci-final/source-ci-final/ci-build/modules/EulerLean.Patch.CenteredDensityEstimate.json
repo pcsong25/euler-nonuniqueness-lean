@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ba4cc8a2c4c9b8b0b00f9584b027a7e55a28fc8e8bd13b4e00835d0739adbb64",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CenteredDensityEstimate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CenteredDensityEstimate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CenteredDensityEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CenteredDensityEstimate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ed7fb3a61dc0ce60de80ffa921b8ede29366544a629ec56a52565b21d9041ae8"
+  },
+  "object_sha256": "ed7fb3a61dc0ce60de80ffa921b8ede29366544a629ec56a52565b21d9041ae8",
+  "seconds": 2.789447,
+  "source_sha256": "c00bd520b2d23f1be2a42a95df68278f520eff2c33b7f3ccab15eb3df5280a29",
+  "started_utc": "2026-12-02T19:46:02.641411+00:00"
+}

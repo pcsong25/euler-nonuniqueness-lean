@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2ffaca2bbb412d66319445c68ae4a45a58834dd20bd5a9925aa78af90a44f3b1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceExteriorNormRegularity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceExteriorNormRegularity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceExteriorNormRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceExteriorNormRegularity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f21c1ed3125887b131d688fc53861f6d0e6bfa0c24aac4b2a17a488bb250fdae"
+  },
+  "object_sha256": "f21c1ed3125887b131d688fc53861f6d0e6bfa0c24aac4b2a17a488bb250fdae",
+  "seconds": 3.471061,
+  "source_sha256": "702cfd6864576f3490fdac934f11604d05061caaca3d832bc9fa28efe977c5e2",
+  "started_utc": "2026-12-02T19:57:23.670135+00:00"
+}

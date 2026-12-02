@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "90e207800b5e61acb19431f0f40a086796ad8d5149aad5c01360294c998f48bb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Foundation/StrictBallSmoothApproximation.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Foundation/StrictBallSmoothApproximation.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Foundation.StrictBallSmoothApproximation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.StrictBallSmoothApproximation",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "954f52aecd510b923ac64f9997b54578d2ec35948c468fee6516afd7d8049fcf"
+  },
+  "object_sha256": "954f52aecd510b923ac64f9997b54578d2ec35948c468fee6516afd7d8049fcf",
+  "seconds": 2.409741,
+  "source_sha256": "ac54b9b8f71d74d8055b019829da594e0387ec7047b3ae94a0905fe46059817d",
+  "started_utc": "2026-12-02T19:15:06.272783+00:00"
+}

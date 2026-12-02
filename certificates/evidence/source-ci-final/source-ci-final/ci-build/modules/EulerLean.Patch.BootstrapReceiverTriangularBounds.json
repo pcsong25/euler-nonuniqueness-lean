@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f52e2b2ac4467f80f585aba6681c18c3fcbd844a3a3f780c36a557a16f813018",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapReceiverTriangularBounds.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapReceiverTriangularBounds.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapReceiverTriangularBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapReceiverTriangularBounds",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "598c1d085fda4aba9c3041711029bb4ff880ccce9f0fcc576fcbf0aecd63b7de"
+  },
+  "object_sha256": "598c1d085fda4aba9c3041711029bb4ff880ccce9f0fcc576fcbf0aecd63b7de",
+  "seconds": 3.77747,
+  "source_sha256": "71e852610c82d8cb0e29d099532ccda2bfd297ac6adc035c1ec960ae2319bd13",
+  "started_utc": "2026-12-02T21:46:10.766964+00:00"
+}

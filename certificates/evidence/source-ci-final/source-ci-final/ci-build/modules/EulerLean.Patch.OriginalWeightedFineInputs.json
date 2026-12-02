@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6e865db0687160759bd803905408e4ecaacc2a27d592eb91b297513c23b395bc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/OriginalWeightedFineInputs.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/OriginalWeightedFineInputs.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.OriginalWeightedFineInputs.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalWeightedFineInputs",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "eff11d5ec2f08326288f86782f8870f45344c44abd453e4a573b02e9ee7645d2"
+  },
+  "object_sha256": "eff11d5ec2f08326288f86782f8870f45344c44abd453e4a573b02e9ee7645d2",
+  "seconds": 4.006025,
+  "source_sha256": "d4fe9f04cfcc5776aa821dea201c195bf216345c23af38cc03b313fb45ee9e45",
+  "started_utc": "2026-12-02T21:19:09.710328+00:00"
+}

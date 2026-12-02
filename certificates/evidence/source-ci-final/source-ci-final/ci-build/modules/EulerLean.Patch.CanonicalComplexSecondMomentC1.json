@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "521390bdc31c986a32338dad2490c064ea3871ae7aad9d9eefbed5ba5f467b13",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalComplexSecondMomentC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalComplexSecondMomentC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalComplexSecondMomentC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalComplexSecondMomentC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "626d02e0433cc20fb3631418e099d44f4202902ec8dbc74b9f4aa961f194b380"
+  },
+  "object_sha256": "626d02e0433cc20fb3631418e099d44f4202902ec8dbc74b9f4aa961f194b380",
+  "seconds": 3.689539,
+  "source_sha256": "ca9e967a12a9161a391479b4d6d3e305af1caeb4f4813061792f11644bb92c24",
+  "started_utc": "2026-12-02T20:23:12.196532+00:00"
+}

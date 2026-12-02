@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>EulerLean/Euler/Theorem12Actual.lean</title><style>body{margin:2rem;color:#142a3d;background:#fafbfc;font:14px/1.5 monospace}.line{display:block;scroll-margin:2rem}.line:target{background:#fff0b8}a{color:#58738a;text-decoration:none}</style></head><body><h1>EulerLean/Euler/Theorem12Actual.lean</h1><p>Frozen release source. Declaration lookup is not generated API documentation.</p><pre><span id="L1" class="line"><a href="#L1">   1</a> import EulerLean.Patch.OriginalProposition68</span>
+<span id="L2" class="line"><a href="#L2">   2</a> import EulerLean.Euler.FiniteInstabilityWitness</span>
+<span id="L3" class="line"><a href="#L3">   3</a> import EulerLean.Euler.BoundedRenormalization</span>
+<span id="L4" class="line"><a href="#L4">   4</a> </span>
+<span id="L5" class="line"><a href="#L5">   5</a> /-! Theorem 1.2 with Definition 1.1 on the closed time interval.</span>
+<span id="L6" class="line"><a href="#L6">   6</a> All finite evolutions use one hierarchy scale at q = max(p,3).</span>
+<span id="L7" class="line"><a href="#L7">   7</a> The common limiting disk datum and the signed test are shared by the</span>
+<span id="L8" class="line"><a href="#L8">   8</a> two solutions after interpolation to the prescribed exponent. -/</span>
+<span id="L9" class="line"><a href="#L9">   9</a> set_option autoImplicit false</span>
+<span id="L10" class="line"><a href="#L10">  10</a> noncomputable section</span>
+<span id="L11" class="line"><a href="#L11">  11</a> namespace EulerLean.Euler</span>
+<span id="L12" class="line"><a href="#L12">  12</a> open Set MeasureTheory Compactness</span>
+<span id="L13" class="line"><a href="#L13">  13</a> open scoped ENNReal</span>
+<span id="L14" class="line"><a href="#L14">  14</a> </span>
+<span id="L15" class="line"><a href="#L15">  15</a> /-- The constructed witnesses also retain their unbounded common datum</span>
+<span id="L16" class="line"><a href="#L16">  16</a> and the bounded continuous renormalizations on the same two flows. -/</span>
+<span id="L17" class="line"><a href="#L17">  17</a> theorem theorem12_witness (p:ℝ) (hp:1&lt;p) :</span>
+<span id="L18" class="line"><a href="#L18">  18</a>     ∃ν:Plane→ℝ,HasCompactSupport ν ∧ MemLp ν 1 volume ∧ MemLp ν (ENNReal.ofReal p) volume ∧</span>
+<span id="L19" class="line"><a href="#L19">  19</a>       ¬MemLp ν ⊤ volume ∧ ∃quiet trig:LagrangianEulerEvolution p hp ν,</span>
+<span id="L20" class="line"><a href="#L20">  20</a>       Theorem12EvolutionConclusions quiet ∧ Theorem12EvolutionConclusions trig ∧ HasPositiveSignedGap quiet trig ∧</span>
+<span id="L21" class="line"><a href="#L21">  21</a>       HasContinuousBoundedRenormalizedTransport quiet.vorticity ν quiet.velocity ∧</span>
+<span id="L22" class="line"><a href="#L22">  22</a>       HasContinuousBoundedRenormalizedTransport trig.vorticity ν trig.velocity ∧</span>
+<span id="L23" class="line"><a href="#L23">  23</a>       ∃t∈Ioc (0:ℝ) 1,¬trig.vorticity t=ᵐ[volume]quiet.vorticity t :=by</span>
+<span id="L24" class="line"><a href="#L24">  24</a>   obtain ⟨L,_,b,hDisks,hCompact,_,_,_,_,_,hFinite⟩:=Patch.OriginalProposition68.exists_instability</span>
+<span id="L25" class="line"><a href="#L25">  25</a>     (le_max_right p 3) (hp.trans_le (le_max_left p 3))</span>
+<span id="L26" class="line"><a href="#L26">  26</a>   obtain ⟨h₁,hpν,quiet,trig,hQ,hT,hGap⟩:=FiniteInstabilityWitness.prescribed_pair hp hFinite</span>
+<span id="L27" class="line"><a href="#L27">  27</a>   have hq:2&lt;max p 3:=(by norm_num : (2:ℝ)&lt;3).trans_le (le_max_right p 3)</span>
+<span id="L28" class="line"><a href="#L28">  28</a>   have hνq:=(hFinite.initial_lq .quiet).limit_memLp</span>
+<span id="L29" class="line"><a href="#L29">  29</a>   exact ⟨Patch.SignedHierarchyData.datum (max p 3) L b,hCompact,h₁,hpν,hDisks.2.2.2.2.2,</span>
+<span id="L30" class="line"><a href="#L30">  30</a>     quiet,trig,hQ,hT,hGap,quiet.continuous_bounded_renormalized_transport hCompact hq hνq,</span>
+<span id="L31" class="line"><a href="#L31">  31</a>     trig.continuous_bounded_renormalized_transport hCompact hq hνq,</span>
+<span id="L32" class="line"><a href="#L32">  32</a>     FiniteInstabilityWitness.ae_distinct_of_signed_gap hGap⟩</span>
+<span id="L33" class="line"><a href="#L33">  33</a> </span>
+<span id="L34" class="line"><a href="#L34">  34</a> /-- Nonuniqueness with one common compactly supported real vorticity datum</span>
+<span id="L35" class="line"><a href="#L35">  35</a> in L¹ ∩ Lᵖ, for every finite real exponent p &gt; 1. -/</span>
+<span id="L36" class="line"><a href="#L36">  36</a> theorem theorem12 : Theorem12Target :=by</span>
+<span id="L37" class="line"><a href="#L37">  37</a>   intro p hp</span>
+<span id="L38" class="line"><a href="#L38">  38</a>   obtain ⟨ν,hc,h₁,hpν,_,quiet,trig,hQ,hT,hGap,_⟩:=theorem12_witness p hp</span>
+<span id="L39" class="line"><a href="#L39">  39</a>   exact ⟨ν,hc,h₁,hpν,quiet,trig,hQ,hT,hGap⟩</span>
+<span id="L40" class="line"><a href="#L40">  40</a> </span>
+<span id="L41" class="line"><a href="#L41">  41</a> end EulerLean.Euler</span></pre></body></html>

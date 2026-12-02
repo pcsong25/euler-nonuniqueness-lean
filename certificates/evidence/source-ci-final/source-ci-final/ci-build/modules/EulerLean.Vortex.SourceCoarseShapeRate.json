@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fa85345c335efa8d9cf6d279638b01da6caddc213a7637a3729529d7a6a63d75",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceCoarseShapeRate.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceCoarseShapeRate.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceCoarseShapeRate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceCoarseShapeRate",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "15c94410be6fcd3caaa931da1d727b05cba6a76d38b4dd809d3634445667e775"
+  },
+  "object_sha256": "15c94410be6fcd3caaa931da1d727b05cba6a76d38b4dd809d3634445667e775",
+  "seconds": 2.266315,
+  "source_sha256": "8ddd5dd2de07ab14e15a0c42325018484b0e3a198172318d84a060d1e5729b88",
+  "started_utc": "2026-12-02T20:37:39.649551+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d76cc1703a7d43087ba57b21dda279f70f824df82112b55ad14319260380a8b9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/CoordinateDifferentialCore.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Imported/LeanPDE/CoordinateDifferentialCore.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Imported.LeanPDE.CoordinateDifferentialCore.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.CoordinateDifferentialCore",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6e606383929c5394148808edf64dc0522bab3c2f91dde05557de1c8a721d214b"
+  },
+  "object_sha256": "6e606383929c5394148808edf64dc0522bab3c2f91dde05557de1c8a721d214b",
+  "seconds": 2.055409,
+  "source_sha256": "2d406e3cb82a9e964d6768ecd3adf557419c30edae60a3d77304eed99baf2aab",
+  "started_utc": "2026-12-02T19:16:51.312353+00:00"
+}

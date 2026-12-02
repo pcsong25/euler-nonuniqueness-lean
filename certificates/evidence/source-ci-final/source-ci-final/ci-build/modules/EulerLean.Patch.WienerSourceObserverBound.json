@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "29b4aeeda3ce9e24b229fbe1b7079758a72839598b8829db310a71d7eab617f0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerSourceObserverBound.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerSourceObserverBound.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerSourceObserverBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerSourceObserverBound",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "57c0da96051f631778ac99b629bf75158f44e506c7170b5cfdc1725a9aef68ad"
+  },
+  "object_sha256": "57c0da96051f631778ac99b629bf75158f44e506c7170b5cfdc1725a9aef68ad",
+  "seconds": 3.205189,
+  "source_sha256": "ce55ef2e1e277755f0ff7e5b79f6df00cdfdb431722bba6e8979a7ad66fb9433",
+  "started_utc": "2026-12-02T20:20:49.448356+00:00"
+}

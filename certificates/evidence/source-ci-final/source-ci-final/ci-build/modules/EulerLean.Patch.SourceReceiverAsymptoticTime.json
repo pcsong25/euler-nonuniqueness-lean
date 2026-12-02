@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5adf162fc3761f8fc9b9926c97bd1027266b055c52eca75421833f2ea92f15c4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceReceiverAsymptoticTime.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceReceiverAsymptoticTime.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceReceiverAsymptoticTime.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceReceiverAsymptoticTime",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5352a3fb5d0895eb880f94a60f66a87b637cf17454bb91eb9b3043d18bdaf656"
+  },
+  "object_sha256": "5352a3fb5d0895eb880f94a60f66a87b637cf17454bb91eb9b3043d18bdaf656",
+  "seconds": 5.894692,
+  "source_sha256": "55d7df0f417ab5a04cb85ad9d3a857f827fba608f735b0a5ea379fba9e183123",
+  "started_utc": "2026-12-02T21:55:26.610970+00:00"
+}

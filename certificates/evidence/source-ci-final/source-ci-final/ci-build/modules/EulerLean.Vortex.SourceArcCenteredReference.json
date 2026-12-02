@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5efefbd3e8b9a43a05790042ed78e3527250019d59aff90304d67e01c16281b0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceArcCenteredReference.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceArcCenteredReference.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceArcCenteredReference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceArcCenteredReference",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "44cec97f04f3e9f7165ed778947cd908dfda90e2b2d71338140d5e0689614b10"
+  },
+  "object_sha256": "44cec97f04f3e9f7165ed778947cd908dfda90e2b2d71338140d5e0689614b10",
+  "seconds": 2.30529,
+  "source_sha256": "470618150255551861d80b39cd49f7ed948e490c7102cd33fa16951a8e7524ec",
+  "started_utc": "2026-12-02T20:43:36.808519+00:00"
+}

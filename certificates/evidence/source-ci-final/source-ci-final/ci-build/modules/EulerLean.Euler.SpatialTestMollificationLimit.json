@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4c6bdc175c1110bab9235a2047d74b98e013d48a5d411bf216e70f86d5835eb4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/SpatialTestMollificationLimit.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/SpatialTestMollificationLimit.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.SpatialTestMollificationLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SpatialTestMollificationLimit",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "5554d7a1bae68afa997336258508d17877c63fe461860cdadcfcca784df53f25"
+  },
+  "object_sha256": "5554d7a1bae68afa997336258508d17877c63fe461860cdadcfcca784df53f25",
+  "seconds": 3.208218,
+  "source_sha256": "e9240d8dab85be62ba5685eec461fafd26eeea210d2a30bd168378087e2110ee",
+  "started_utc": "2026-12-02T19:20:06.131352+00:00"
+}

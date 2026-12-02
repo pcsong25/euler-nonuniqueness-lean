@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "aa3d78e5f5de64190d07c02499ebcb7b86c60c558234f4515b74d58adb4de92c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CenteredStreamMatching.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CenteredStreamMatching.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CenteredStreamMatching.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CenteredStreamMatching",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "c4cdfb786a52f8c29937e1b44769000592d3d29319e9c1e61c9d5bde65314b17"
+  },
+  "object_sha256": "c4cdfb786a52f8c29937e1b44769000592d3d29319e9c1e61c9d5bde65314b17",
+  "seconds": 2.415256,
+  "source_sha256": "86abcfbf202e271800f99fc9fe3e55f24edb7ec357c084a30302fd47c58ac80b",
+  "started_utc": "2026-12-02T19:45:21.543293+00:00"
+}

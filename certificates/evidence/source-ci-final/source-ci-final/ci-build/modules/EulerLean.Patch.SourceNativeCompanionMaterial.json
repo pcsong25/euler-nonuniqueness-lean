@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0eb24f5beec002e4fbb6773a5038b7228ea10f07dbcd77b3bf5418ee2941cdfb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourceNativeCompanionMaterial.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourceNativeCompanionMaterial.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourceNativeCompanionMaterial.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceNativeCompanionMaterial",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f47b541c882df09701639f528d4dce7286509635ee0eac6762f44a81aa697fbf"
+  },
+  "object_sha256": "f47b541c882df09701639f528d4dce7286509635ee0eac6762f44a81aa697fbf",
+  "seconds": 3.613137,
+  "source_sha256": "37b3389b0cd9cb429aa339efd3f8f30ade53648b3ae7d1123b2404f59b8b1312",
+  "started_utc": "2026-12-02T21:52:31.413744+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6875718713e58450f2cecc5831283002d0d190ff870096be58fa856be9139c61",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapJointWeightedGuard.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapJointWeightedGuard.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapJointWeightedGuard.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapJointWeightedGuard",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8a8de93d747d47857594e0620bca2173c0b6466be09a4231b0e832c788251c58"
+  },
+  "object_sha256": "8a8de93d747d47857594e0620bca2173c0b6466be09a4231b0e832c788251c58",
+  "seconds": 3.016665,
+  "source_sha256": "cff707e9206e2a2e6b2628d64644eb07e35381ded35905c4c2fc0282f0dc1119",
+  "started_utc": "2026-12-02T21:51:53.347752+00:00"
+}

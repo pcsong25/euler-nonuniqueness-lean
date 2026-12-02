@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "491666d897ae6d234aee77ffd314fa870336b9c59611a2dd2ebe445a3c4e7e7a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/AdaptedInteriorTube.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/AdaptedInteriorTube.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.AdaptedInteriorTube.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedInteriorTube",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "548571c7ba53aa5d7af513dd2bc18c3e1111cd066667970502481482503caf23"
+  },
+  "object_sha256": "548571c7ba53aa5d7af513dd2bc18c3e1111cd066667970502481482503caf23",
+  "seconds": 2.184152,
+  "source_sha256": "8c7787a250583d45bcc7b81cf331d966bb9e3cbb04aedc9083f8d1c7f7d57ccb",
+  "started_utc": "2026-12-02T19:49:47.437519+00:00"
+}

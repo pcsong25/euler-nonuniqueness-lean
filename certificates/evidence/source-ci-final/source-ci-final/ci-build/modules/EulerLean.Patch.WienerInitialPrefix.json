@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "074b032df03107ea6712c8fa194f506b134f56df7b692c79e1914067641abdb9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerInitialPrefix.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerInitialPrefix.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerInitialPrefix.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerInitialPrefix",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d537210bf48f47fb85e72c10fc9f3ec638838b9ba76c1222240a883a480a11f3"
+  },
+  "object_sha256": "d537210bf48f47fb85e72c10fc9f3ec638838b9ba76c1222240a883a480a11f3",
+  "seconds": 2.829121,
+  "source_sha256": "0e3e33a2e647756a95fe5ec64adafff43909256963a1d0bb3b0c228e7e9b28d3",
+  "started_utc": "2026-12-02T20:20:24.891667+00:00"
+}

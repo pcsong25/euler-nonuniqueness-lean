@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "28af5f35e2f95eb226eca952e75efb2be05bafcf2a95a9c588ec7fac1847f6c8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SourceShapeReferenceProjection.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SourceShapeReferenceProjection.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SourceShapeReferenceProjection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceShapeReferenceProjection",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "516035f05de5941f9a09e6125141145b74721900b08c89b53d77c6b9525c0700"
+  },
+  "object_sha256": "516035f05de5941f9a09e6125141145b74721900b08c89b53d77c6b9525c0700",
+  "seconds": 2.85271,
+  "source_sha256": "65cfa775efa0c3b83241beb21441db43ba1a27979fc1308188928f96fc463f83",
+  "started_utc": "2026-12-02T20:57:18.914845+00:00"
+}

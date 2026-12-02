@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e4f2396f4297ea5bf0740f9067d733dcb56dae3a8dfdbd7531a0ad78793ff6c3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/CanonicalHolderModulus.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/CanonicalHolderModulus.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.CanonicalHolderModulus.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalHolderModulus",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "0b44b81e372490055a8c873b5dedbdd0f5675ab1a8ef41905131c337e07d852b"
+  },
+  "object_sha256": "0b44b81e372490055a8c873b5dedbdd0f5675ab1a8ef41905131c337e07d852b",
+  "seconds": 2.915933,
+  "source_sha256": "f8a04028b9017209395e3db2a9a357f007fe4e255cd31baa9ffc47ebb4e70420",
+  "started_utc": "2026-12-02T19:13:07.783638+00:00"
+}

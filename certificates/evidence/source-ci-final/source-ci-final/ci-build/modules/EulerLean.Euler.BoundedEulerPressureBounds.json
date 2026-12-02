@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3ff24e46e2ddb69746d7d8e85e4ea58435aa83a5aedb68a225e245e1e5a4dedd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/BoundedEulerPressureBounds.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/BoundedEulerPressureBounds.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.BoundedEulerPressureBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedEulerPressureBounds",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7d8721de1ef6f48c828fcc1aabfa2ff536fb5f437e58dc3751a36629751c15eb"
+  },
+  "object_sha256": "7d8721de1ef6f48c828fcc1aabfa2ff536fb5f437e58dc3751a36629751c15eb",
+  "seconds": 2.46174,
+  "source_sha256": "8c51d89f4966f729497348f8eb89f8d5a8e175a2225b148888bc03072b64c048",
+  "started_utc": "2026-12-02T19:35:27.735414+00:00"
+}

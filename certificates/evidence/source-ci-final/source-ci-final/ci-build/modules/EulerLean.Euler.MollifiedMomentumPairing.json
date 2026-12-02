@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "392442def2e070ae064483015b8e61e9f42c9bc47117154b3a6c70659e7e23eb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/MollifiedMomentumPairing.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/MollifiedMomentumPairing.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.MollifiedMomentumPairing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MollifiedMomentumPairing",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "1ec95678e95c51ddc92fe89227d0eacd3d8cf8fe2ee2221baee68f811b458bfd"
+  },
+  "object_sha256": "1ec95678e95c51ddc92fe89227d0eacd3d8cf8fe2ee2221baee68f811b458bfd",
+  "seconds": 2.375897,
+  "source_sha256": "fe41daefce475e568173ee1566e5bc826bc6125a3d47daf40091356a518f6794",
+  "started_utc": "2026-12-02T19:31:33.197419+00:00"
+}

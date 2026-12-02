@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c69aa0843e87c9bdf97c2d8f9b18cb91d55abd54e4ed01e96ca2572e9b898707",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/Incompressibility.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/Incompressibility.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.Incompressibility.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.Incompressibility",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "d81905a1da34d54a19de8c507c250c782130220c91e89b076e0b40156e312887"
+  },
+  "object_sha256": "d81905a1da34d54a19de8c507c250c782130220c91e89b076e0b40156e312887",
+  "seconds": 2.390876,
+  "source_sha256": "0ac353db72dafcd31f9793565e6da062b4c0122901bc320df817c29763d2c101",
+  "started_utc": "2026-12-02T19:11:34.005588+00:00"
+}

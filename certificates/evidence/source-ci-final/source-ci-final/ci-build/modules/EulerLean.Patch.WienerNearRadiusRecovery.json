@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2d85b730a25b72589bbe89eb4c1d33f6477980a6ab1f367f343f0a18baf5d1aa",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerNearRadiusRecovery.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerNearRadiusRecovery.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerNearRadiusRecovery.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerNearRadiusRecovery",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "47b1f37f8dd0035f29e0557835a25fef5e7034ce599634006c6f6efab6610107"
+  },
+  "object_sha256": "47b1f37f8dd0035f29e0557835a25fef5e7034ce599634006c6f6efab6610107",
+  "seconds": 2.608122,
+  "source_sha256": "2ee86e38df04580526a3a93514538a3dd7d46a56b91d131121829e729e66b0eb",
+  "started_utc": "2026-12-02T20:08:56.994607+00:00"
+}

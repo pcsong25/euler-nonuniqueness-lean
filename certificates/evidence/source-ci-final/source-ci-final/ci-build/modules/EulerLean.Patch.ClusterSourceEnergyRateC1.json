@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c0130345f98b2cf56327208a970da682b29b3a8152bca148d0b06e65d127f7e0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ClusterSourceEnergyRateC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ClusterSourceEnergyRateC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ClusterSourceEnergyRateC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClusterSourceEnergyRateC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "abea9b9f116f04cfc9590a964e208b4d824497bccd27d56212d16a4f8da506b3"
+  },
+  "object_sha256": "abea9b9f116f04cfc9590a964e208b4d824497bccd27d56212d16a4f8da506b3",
+  "seconds": 2.597594,
+  "source_sha256": "6babce0db6ada6ca8a67cc394fcf40a67dfc9aaf5f1f9cda789dfe2e6d6a37cb",
+  "started_utc": "2026-12-02T19:51:07.552411+00:00"
+}

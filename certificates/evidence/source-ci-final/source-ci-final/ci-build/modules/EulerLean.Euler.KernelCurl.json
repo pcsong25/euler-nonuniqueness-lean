@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8bdeafb3b7bb855e3d53fecb1fc6990d72e711859b17e06e162fec64ab203658",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/KernelCurl.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/KernelCurl.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.KernelCurl.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.KernelCurl",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "18ea6710085223e49d733cab54d2d5e25b462e0f9167414a7e74b6e04f65a654"
+  },
+  "object_sha256": "18ea6710085223e49d733cab54d2d5e25b462e0f9167414a7e74b6e04f65a654",
+  "seconds": 2.951505,
+  "source_sha256": "dd1ec7e4a0322dbeb8538aeef7994a9aba6a0d97a4599cecb50a95725fd35891",
+  "started_utc": "2026-12-02T19:11:36.398207+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d30347dc9d7af14f213cab07fabc464c92f4bd427ac8d933accc746475e9c4a6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/LipschitzFlow.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Imported/LeanPDE/LipschitzFlow.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Imported.LeanPDE.LipschitzFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.LipschitzFlow",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6735aa28c75fba0affc6d3bba319b3a04f8de9e18e3e8597f52de3cd86e663e6"
+  },
+  "object_sha256": "6735aa28c75fba0affc6d3bba319b3a04f8de9e18e3e8597f52de3cd86e663e6",
+  "seconds": 3.075959,
+  "source_sha256": "7c941d4cd4ef181cc7e245c752e8fe2a72424ab98508f6ca27ea85acede95719",
+  "started_utc": "2026-12-02T19:18:16.394436+00:00"
+}

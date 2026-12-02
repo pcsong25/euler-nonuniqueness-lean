@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3a4ac75e559170051e488c9fcd596663aaa54ae494f324a0410e8960e6a5963d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RadialGaugeTransport.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RadialGaugeTransport.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RadialGaugeTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialGaugeTransport",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "9fcd07c8d70cdc0cb34ccdf8de2b606c2365b0451a11378079f21891f54ae607"
+  },
+  "object_sha256": "9fcd07c8d70cdc0cb34ccdf8de2b606c2365b0451a11378079f21891f54ae607",
+  "seconds": 2.430921,
+  "source_sha256": "fb4506382341376085afa2157e3070c70d58c98480098aa3ac87763805bb3850",
+  "started_utc": "2026-12-02T19:23:15.094822+00:00"
+}

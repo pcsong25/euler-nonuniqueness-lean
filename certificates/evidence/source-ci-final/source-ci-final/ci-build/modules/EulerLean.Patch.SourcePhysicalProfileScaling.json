@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3c0f5a19cc17f988b66cd2db0f70ea35d1fcef48c29634a2fd78a08a76350c01",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SourcePhysicalProfileScaling.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SourcePhysicalProfileScaling.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SourcePhysicalProfileScaling.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourcePhysicalProfileScaling",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "10462051d95f332dafc58d3f64fa46365a132915e9b68d20e47aada5c76d4c73"
+  },
+  "object_sha256": "10462051d95f332dafc58d3f64fa46365a132915e9b68d20e47aada5c76d4c73",
+  "seconds": 2.867647,
+  "source_sha256": "e360d320cee288bc117d56d918d6c52b281a67ed38a830f99d50373ca336d4ff",
+  "started_utc": "2026-12-02T20:20:16.567827+00:00"
+}

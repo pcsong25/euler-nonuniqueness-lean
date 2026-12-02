@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b2f6c9ed0730240fe7aa7db4c9da0154068ed8be57872a66810b888a9a753250",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/NonselfClosedSpatialContinuity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/NonselfClosedSpatialContinuity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.NonselfClosedSpatialContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfClosedSpatialContinuity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "2e1271ac233c8d5ca4f40932c4114fed406a775104bd241699ae8c7840062a70"
+  },
+  "object_sha256": "2e1271ac233c8d5ca4f40932c4114fed406a775104bd241699ae8c7840062a70",
+  "seconds": 2.957955,
+  "source_sha256": "9713d4fef85cb24c5f89f996dd5e1f3c08a6ffe5cc2105e43570aafa53c7cbab",
+  "started_utc": "2026-12-02T19:54:50.481672+00:00"
+}

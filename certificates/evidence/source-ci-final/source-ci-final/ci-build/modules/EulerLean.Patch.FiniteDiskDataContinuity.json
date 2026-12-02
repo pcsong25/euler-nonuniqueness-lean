@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2f3df00a7b7c43ef31e3fe140b9fc6f31f21a3b90492dd9be033b95afdf4d7c8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/FiniteDiskDataContinuity.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/FiniteDiskDataContinuity.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.FiniteDiskDataContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FiniteDiskDataContinuity",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "da7cdcdd357c6b2a111fd480b0cff9ceeefbfa8eaf361e9c635c486824ea3c9c"
+  },
+  "object_sha256": "da7cdcdd357c6b2a111fd480b0cff9ceeefbfa8eaf361e9c635c486824ea3c9c",
+  "seconds": 2.310215,
+  "source_sha256": "401aef3250d13032e3e397d4eb3d4f6c699daeb82cab2ecb6c57b4fd7021f46f",
+  "started_utc": "2026-12-02T19:24:14.954209+00:00"
+}

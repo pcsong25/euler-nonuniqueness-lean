@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3328f1e8f8e3e6c75ea8b3777a10828fe06d73cc7285eaaa26416c74decfa73c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/AngularKernelAverage.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/AngularKernelAverage.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.AngularKernelAverage.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AngularKernelAverage",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "37e4a93317c42f89b1fde5e92057dec5249ab4c5842c3df2313cf4e9ecaaaeb1"
+  },
+  "object_sha256": "37e4a93317c42f89b1fde5e92057dec5249ab4c5842c3df2313cf4e9ecaaaeb1",
+  "seconds": 2.498922,
+  "source_sha256": "6e6010dab562ae1b7b1bcae6d5b0c4110b1d07e3a25da3152fc78304041a0337",
+  "started_utc": "2026-12-02T19:20:38.132450+00:00"
+}

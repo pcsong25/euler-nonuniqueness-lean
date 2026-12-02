@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1af9dcd2e9e479ec0f3ffc94e4e157ef1a55d51ab32374ebce4634ff37351467",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/UniformLpWeakStar.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/UniformLpWeakStar.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.UniformLpWeakStar.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.UniformLpWeakStar",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f6f3758cedc8fa36350df854b2db03b9b830c2ec1d67db226ed9d824a70ec3d1"
+  },
+  "object_sha256": "f6f3758cedc8fa36350df854b2db03b9b830c2ec1d67db226ed9d824a70ec3d1",
+  "seconds": 3.22167,
+  "source_sha256": "ea4b042e995f78e5dc33d101bfc1dfeb21e4c86e92d0c10f6c772a1dc6542553",
+  "started_utc": "2026-12-02T19:12:27.592849+00:00"
+}

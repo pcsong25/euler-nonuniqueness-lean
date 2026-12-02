@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "28826215995b10c20c2d3ab781fec492d35cc79ed0ca7f76ab8db225286843a8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapNativeParameterJets.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapNativeParameterJets.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapNativeParameterJets.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapNativeParameterJets",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4bee8ed6db1b02f5bc49cda8367dc8a059ac7270dca66f10f5ced8d1abb51f97"
+  },
+  "object_sha256": "4bee8ed6db1b02f5bc49cda8367dc8a059ac7270dca66f10f5ced8d1abb51f97",
+  "seconds": 3.660128,
+  "source_sha256": "b38a518a4d8684b8055456d99a6237bafa5dabdd276d21c327351d8308208d32",
+  "started_utc": "2026-12-02T21:33:30.374395+00:00"
+}

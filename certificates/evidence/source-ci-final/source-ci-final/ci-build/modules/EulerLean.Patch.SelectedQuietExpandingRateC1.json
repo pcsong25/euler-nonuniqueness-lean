@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d5a57e24d9a6ba311d3563d5ba87a6896db52518152fc9197d41f8189915a443",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SelectedQuietExpandingRateC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SelectedQuietExpandingRateC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SelectedQuietExpandingRateC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedQuietExpandingRateC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "db790b52a615f88675f86857a1764d0a1cce135327187622464de83b44302127"
+  },
+  "object_sha256": "db790b52a615f88675f86857a1764d0a1cce135327187622464de83b44302127",
+  "seconds": 3.290613,
+  "source_sha256": "2d1074f084ba34c40c3c7c7f67e782df82b0e355459cd6ff0fc6276cbfeea936",
+  "started_utc": "2026-12-02T21:11:11.342683+00:00"
+}

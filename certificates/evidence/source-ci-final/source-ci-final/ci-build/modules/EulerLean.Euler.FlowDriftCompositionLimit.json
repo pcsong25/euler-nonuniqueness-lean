@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "35fb1cd31fd78602c2edc0f400150a577b5a41aa7db41e4ab8d13b8f2617fae3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/FlowDriftCompositionLimit.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/FlowDriftCompositionLimit.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.FlowDriftCompositionLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FlowDriftCompositionLimit",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "44534df25b8007414141489ef283420345ea07f76fc2d5a91552b79b7da88c07"
+  },
+  "object_sha256": "44534df25b8007414141489ef283420345ea07f76fc2d5a91552b79b7da88c07",
+  "seconds": 2.778141,
+  "source_sha256": "8d7bf9ed0e594b8ed01d272991a9d658c81e827238cb29946daf14a7d8f5ce1a",
+  "started_utc": "2026-12-02T19:38:58.673617+00:00"
+}

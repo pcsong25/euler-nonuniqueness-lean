@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2d8e414e858eaec45e30979408fc3fc3763224d2dd348646d87740770e2ccd25",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/ConcentricMarginParameters.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/ConcentricMarginParameters.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.ConcentricMarginParameters.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.ConcentricMarginParameters",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "804f89e0409c1d37679d293251d850b4ad464153fa5b665bee44a0cca391cbfb"
+  },
+  "object_sha256": "804f89e0409c1d37679d293251d850b4ad464153fa5b665bee44a0cca391cbfb",
+  "seconds": 1.912456,
+  "source_sha256": "e24e4677f3fb5e261540b01233eea3fc8c1fe90751452ee2663a0fd33ed6b7da",
+  "started_utc": "2026-12-02T19:28:57.370361+00:00"
+}

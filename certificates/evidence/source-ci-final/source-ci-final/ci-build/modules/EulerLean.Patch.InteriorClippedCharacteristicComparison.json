@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bc99c6018014a9b57e73587eb77e06215d8f80e5303d8769ee17b121f842a20a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/InteriorClippedCharacteristicComparison.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/InteriorClippedCharacteristicComparison.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.InteriorClippedCharacteristicComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.InteriorClippedCharacteristicComparison",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "f6fd2ce807e98ce11de245625eafefff7cc593f053216752c3612cf381ceac2a"
+  },
+  "object_sha256": "f6fd2ce807e98ce11de245625eafefff7cc593f053216752c3612cf381ceac2a",
+  "seconds": 2.229509,
+  "source_sha256": "5ce6542542756d3e8893c3c4bbe02a1bd8e5e495a5740a93044bae68acfdc907",
+  "started_utc": "2026-12-02T20:30:12.157746+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "255ac24291a2bf6b14fac54b9f26dd1f7ea7bc7393023591b1a3ee4149a8be61",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/RegularChordRemainder.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/RegularChordRemainder.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.RegularChordRemainder.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RegularChordRemainder",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "8b94be2fd6082dc43e88fac50a4ff83c05288420af0dabf8ccfe64a999b06a1d"
+  },
+  "object_sha256": "8b94be2fd6082dc43e88fac50a4ff83c05288420af0dabf8ccfe64a999b06a1d",
+  "seconds": 3.171143,
+  "source_sha256": "38587b083818ca89c5bc0b8f0563b625b4ba4e7b1d52b7b92040275673c5cb87",
+  "started_utc": "2026-12-02T19:47:47.481016+00:00"
+}

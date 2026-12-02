@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "09cdee94ebb84429e309cc20ee3d4554b9f7bb9347aa4e6fb8aec2bdbeadb459",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MatchingSourcePhysicalGrowthC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MatchingSourcePhysicalGrowthC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MatchingSourcePhysicalGrowthC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchingSourcePhysicalGrowthC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "18153e9f4684e913e2a58c4aff3c56c31f870cd6af56db9c782c476aad04826c"
+  },
+  "object_sha256": "18153e9f4684e913e2a58c4aff3c56c31f870cd6af56db9c782c476aad04826c",
+  "seconds": 3.847659,
+  "source_sha256": "99e56d4f96bad0760d736f547a760ae81e5b9140d5e0b5daf3a5c145e374a975",
+  "started_utc": "2026-12-02T20:29:44.279817+00:00"
+}

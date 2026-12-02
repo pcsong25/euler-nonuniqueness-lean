@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "593ace6dcb13a89311f3ff093b0e5fff93c13d896e55f32711126abc0733794a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SingularContour.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SingularContour.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SingularContour.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SingularContour",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "762b7968c313c3af6c1cc41560af78983ed76e7ed41e07b2373058d4dae9df0a"
+  },
+  "object_sha256": "762b7968c313c3af6c1cc41560af78983ed76e7ed41e07b2373058d4dae9df0a",
+  "seconds": 2.471509,
+  "source_sha256": "7d6898f2f3e0236f4ed9c731e78ab612372f9826bc8984ad6b4cac3df18f1d26",
+  "started_utc": "2026-12-02T19:48:03.191752+00:00"
+}

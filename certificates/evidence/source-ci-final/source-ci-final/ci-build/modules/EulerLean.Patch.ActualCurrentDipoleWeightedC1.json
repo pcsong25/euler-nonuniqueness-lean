@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "015a000d302c87f1c7dc44466f34b3171269db62ce84fdbd8ceb1c310fee31dc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ActualCurrentDipoleWeightedC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ActualCurrentDipoleWeightedC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ActualCurrentDipoleWeightedC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCurrentDipoleWeightedC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "942231bd9d103235969e1a65d970296cf9e192cfb1d5ab7a6316b730512e2346"
+  },
+  "object_sha256": "942231bd9d103235969e1a65d970296cf9e192cfb1d5ab7a6316b730512e2346",
+  "seconds": 3.885953,
+  "source_sha256": "ca33d944ae62afa9faf0aae579cf9f825e616a6bb712cf4a3c2de932df839a89",
+  "started_utc": "2026-12-02T20:50:28.330313+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "269ab5f613a029b28cdda4402966ccdb250f1a24d32034dd28c10743f8377d88",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/WienerAreaChartGeometry.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/WienerAreaChartGeometry.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.WienerAreaChartGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAreaChartGeometry",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "bee2744b3b2964b3e0ce2887f7fdd7705bda7cf386afee104d9dea42192cf125"
+  },
+  "object_sha256": "bee2744b3b2964b3e0ce2887f7fdd7705bda7cf386afee104d9dea42192cf125",
+  "seconds": 2.872649,
+  "source_sha256": "cb6f6399d7a367c12dd892a046c7347a9d4dfb396d67881be334a690bc1334c6",
+  "started_utc": "2026-12-02T20:03:03.114765+00:00"
+}

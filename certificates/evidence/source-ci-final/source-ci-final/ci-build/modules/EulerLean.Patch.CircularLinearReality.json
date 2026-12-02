@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "750b526529121af2a71031cc84b274b0d1f15446ff46cfa0f5776a18460c80ee",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CircularLinearReality.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CircularLinearReality.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CircularLinearReality.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CircularLinearReality",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "1d7de0c8b9ac055dc2c55e45ced84c56bd5c885be999941b8faf2073a7fa5b9a"
+  },
+  "object_sha256": "1d7de0c8b9ac055dc2c55e45ced84c56bd5c885be999941b8faf2073a7fa5b9a",
+  "seconds": 2.768703,
+  "source_sha256": "991c755b8240239622822dbb3baef48e37409924cdd69ca3ca12b1a0ff4cf3df",
+  "started_utc": "2026-12-02T19:25:32.554142+00:00"
+}

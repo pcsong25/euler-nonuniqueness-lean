@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fd8d431848b8b83562323cd601aede04165af82a3904804746892a5cfbc6d78b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/MatchedOutgoingPhysicalGeometry.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/MatchedOutgoingPhysicalGeometry.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.MatchedOutgoingPhysicalGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchedOutgoingPhysicalGeometry",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "4e10812d0cea23d46fa2fa8f3f0e2eb7f11330320c46e09095b46a81f0177842"
+  },
+  "object_sha256": "4e10812d0cea23d46fa2fa8f3f0e2eb7f11330320c46e09095b46a81f0177842",
+  "seconds": 4.407011,
+  "source_sha256": "9238e0b107b842226127c7b3166b7cd44c6e2f9fe77ebb45771e84016157aa52",
+  "started_utc": "2026-12-02T20:55:46.836263+00:00"
+}

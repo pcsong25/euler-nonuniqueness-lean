@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "923edd2ca284fa00d5ae6a89e15e4c2a7167a8634cb1646969faceb990e53491",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/BootstrapOutgoingEntryMargins.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/BootstrapOutgoingEntryMargins.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.BootstrapOutgoingEntryMargins.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapOutgoingEntryMargins",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "b60d3dd2a8482add39369d3d79d4d691e40b2de063b47ac5d97948712ac2f54b"
+  },
+  "object_sha256": "b60d3dd2a8482add39369d3d79d4d691e40b2de063b47ac5d97948712ac2f54b",
+  "seconds": 4.838749,
+  "source_sha256": "7f465046546bb04223d1f8683bfe0e7dac7cef8280879b69d2f4fb1758d9f7f4",
+  "started_utc": "2026-12-02T21:41:42.904403+00:00"
+}

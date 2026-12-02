@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d16dc1ab582fe80583345f36a8e07747c435095098534a74338e2cf257744465",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/FiniteEulerWeakJacobian.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/FiniteEulerWeakJacobian.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.FiniteEulerWeakJacobian.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FiniteEulerWeakJacobian",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "0f483870313dd4c2295434691f60858503d4147f3b276bf157d0b2435acf9c52"
+  },
+  "object_sha256": "0f483870313dd4c2295434691f60858503d4147f3b276bf157d0b2435acf9c52",
+  "seconds": 3.884753,
+  "source_sha256": "600cb78a4dd6bf9c3ddff6def7cf523bfeeb8b2539e5818f1e4b267b8bb580bd",
+  "started_utc": "2026-12-02T19:35:37.295413+00:00"
+}

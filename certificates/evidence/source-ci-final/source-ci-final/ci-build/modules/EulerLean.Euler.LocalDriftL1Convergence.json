@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "be33823e435f2ef16dadd8b641b4acb6826f27c6862206e6cb66cf286cac61ac",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/LocalDriftL1Convergence.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/LocalDriftL1Convergence.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.LocalDriftL1Convergence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.LocalDriftL1Convergence",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "7d644ad6195de2a2556221fd0dac21f1f52c776927d7f4017ed92395d33794c5"
+  },
+  "object_sha256": "7d644ad6195de2a2556221fd0dac21f1f52c776927d7f4017ed92395d33794c5",
+  "seconds": 2.666152,
+  "source_sha256": "a9730845d0c200241cd7ca32e38dd4b8272ddb0b104b52bb10176c170844305d",
+  "started_utc": "2026-12-02T19:39:38.545728+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "db27f1d8603b29022566dcbe4b20f2439d8a8f223a86a9d358569f21b760645d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/HierarchyNthSourceQuantityRegularityC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/HierarchyNthSourceQuantityRegularityC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.HierarchyNthSourceQuantityRegularityC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyNthSourceQuantityRegularityC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "ed09dc530876a69d88a335622884cdfa423a38739bc817e326959d538fc5e70d"
+  },
+  "object_sha256": "ed09dc530876a69d88a335622884cdfa423a38739bc817e326959d538fc5e70d",
+  "seconds": 2.980825,
+  "source_sha256": "8f2821c55c2ce426050179a76dd3c5052688c281f9bee9f197629096385bc254",
+  "started_utc": "2026-12-02T20:24:46.695609+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7d906af076c2fffa2f0e82ced1bc1393bcad88eabde91d4a4fcb7b15410a086b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Vortex/SignedCoefficient.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Vortex/SignedCoefficient.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Vortex.SignedCoefficient.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SignedCoefficient",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "78cad9e94ebca2b2c09075f6a38de0db3790095cc246b8e4c75475853aec0192"
+  },
+  "object_sha256": "78cad9e94ebca2b2c09075f6a38de0db3790095cc246b8e4c75475853aec0192",
+  "seconds": 2.700297,
+  "source_sha256": "6dc60264c889a0ee3ace86a4e3f8cf480b96b540dfd6fe8094b937e247b6049a",
+  "started_utc": "2026-12-02T20:35:31.726002+00:00"
+}

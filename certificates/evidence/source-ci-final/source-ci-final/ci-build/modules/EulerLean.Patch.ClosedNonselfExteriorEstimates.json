@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "744731380cefcce13e19c42bdfeabd60439510b7f241c326872ad3e265e4b74b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/ClosedNonselfExteriorEstimates.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/ClosedNonselfExteriorEstimates.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.ClosedNonselfExteriorEstimates.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClosedNonselfExteriorEstimates",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "6656ffa5017693020a16a35268d989ae3a6ad5850a7a70e62e9afb9c3b0ac8b8"
+  },
+  "object_sha256": "6656ffa5017693020a16a35268d989ae3a6ad5850a7a70e62e9afb9c3b0ac8b8",
+  "seconds": 6.012584,
+  "source_sha256": "70f1bf99d9d0391a93296a42b41a30aa00dbff1d2606578b3b82581c1eb458cb",
+  "started_utc": "2026-12-02T19:59:06.516388+00:00"
+}

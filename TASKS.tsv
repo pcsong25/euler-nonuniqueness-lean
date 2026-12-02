@@ -8,13 +8,17 @@ Remote source build	PASS	2744 modules; 7016.92454 seconds; eight workers; f2720e
 Remote stronger verification	PASS_FRESH	1953.855019 seconds; aggregate fresh replay 1176.918574 seconds; three named replays and four negatives PASS; primary KERNEL promoted
 Statement correspondence	PASS_QUALIFIED_36_OF_36	Retain prepared-family, InitialGap, measured-phase, stopped-prefix and companion-formulation qualifications
 Blueprint declaration/proof coverage	PASS_FRESH_RECEIPT	36 statement and 34 nondefinition proof marks authorized by actual fresh coverage; retain manual-review limits
-Local blueprint artifacts	PASS_FRESH_BUILD_REVIEW_PENDING	Fresh-scope PDF/web/graph and all four commands PASS; final page-count/rendered review pending; .lake/blueprint-local-fresh-final
-Private GitHub	FRESH_CERTIFICATE_CHECKPOINT_PENDING	Primary fresh receipt, retained M4 named receipt and remote verification evidence prepared; source-CI input remains 90ff2ec
-Documentation CI	PREVIOUS_PASS_FRESH_SCOPE_PENDING	46949190711 at 3ad084b SUCCESS; final fresh-scope docs CI pending
-Semantic CI	PASS_QUALIFIED_STATEMENTS	46949197973 at 3ad084b SUCCESS; fresh-scope checkpoint gate to be observed separately
-Source and named kernel CI	RUNNING	46946168843 at 90ff2ec still project source compilation around 20:00 UTC; sole remaining source/kernel execution gate
-Tooling regressions	PASS_66_TESTS	All 66 tests passed with actual promoted certificate; preserve strict canonical and trust negative controls
+Local blueprint artifacts	PASS_FRESH_CI_REVIEWED	Actual CI artifact: 14 pages; 36 statement and 34 fresh-proof marks; runtime/privacy checks PASS; curated docs-ci-fresh-final evidence
+Browser runtime and source navigation	PASS	36 SVG nodes, Graphviz WASM and actual theorem12 source redirect; curated browser-check evidence; temporary services/profiles cleaned
+Private GitHub	FRESH_CHECKPOINT_PUSHED	e0645c9e48c8036dfcdbb2ccb23f81f8dd615a0a pushed; source-CI input remains 90ff2ec; math and four audit-tool hashes unchanged
+Documentation CI	PASS_FRESH_SCOPE	46960081137 at e0645c9 SUCCESS; actual artifact independently reviewed and curated
+Semantic CI	PASS_FRESH_CHECKPOINT	46960088151 at e0645c9 SUCCESS; all recorded scope qualifications retained
+Source and named kernel CI	PASS	46946168843 at 90ff2ec SUCCESS; 2744 modules 10203.765356 seconds one worker; named audit 263.965274 seconds; actual all-part compile receipts
+Tooling regressions	PASS_66_TESTS	Latest 66-test run PASS in 4.209 seconds with actual promoted certificate; preserve strict canonical and trust negative controls
 M4 evidence export	PASS_SANITIZED	5531 original/export hash pairs independently verified; 33 raw artifact hashes and certificate fields exact; privacy PASS; fixtures .lean.txt; transcript matches receipt
 Remote build evidence export	PASS_INDEXED_5496_FILES	Sanitized remote build index complete; retain post-build disk and legacy main-only receipt qualifications
 Remote verification evidence export	PASS_SANITIZED_37_FILES	Actual fresh audit exported with original/export hashes and privacy PASS; types byte-identical to M4
-Private RC readiness	NOT_READY	Await source CI, final fresh-scope docs CI/rendered review, final candidate checks and private tag
+Final source-CI evidence export	PASS_INDEXED_5535_FILES	Completed Linux source/named audit indexed; 2749 current Lean files, 36 results/50 declarations/51 predicates, 3 named replays and 4 negative controls; types byte-identical
+Final static review	PASS	Independent final review found no essential gap; all 5535 source-CI hash pairs and curated privacy scan over 16673 files PASS
+Private RC assets	PRIVATE_DRAFT_DOWNLOADS	CI PDF 106502 bytes; full web ZIP 34641137 bytes; fresh certificate/transcript/checksums/provenance in .lake/rc-assets
+Private RC readiness	READY_FOR_AUTHOR_REVIEW	No release blockers; final static review PASS; publication reference v1.0.0-rc1; exact commit in private draft asset PUBLICATION_RECEIPT.json

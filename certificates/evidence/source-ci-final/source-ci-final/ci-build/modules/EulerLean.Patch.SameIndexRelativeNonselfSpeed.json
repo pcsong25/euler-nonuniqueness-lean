@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8dac480f61b0f19ad4542b349f124be919f89ed066f88924a5c53f05a4cea149",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/SameIndexRelativeNonselfSpeed.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/SameIndexRelativeNonselfSpeed.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.SameIndexRelativeNonselfSpeed.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SameIndexRelativeNonselfSpeed",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "efb9692e2686276cc64f6bc83592f579564c1472637a982d29858b03466c2cab"
+  },
+  "object_sha256": "efb9692e2686276cc64f6bc83592f579564c1472637a982d29858b03466c2cab",
+  "seconds": 2.159237,
+  "source_sha256": "b95674ec488f3f8cd057d726c9b6e78744f003146541880f2a625d6a9493047c",
+  "started_utc": "2026-12-02T19:43:53.464322+00:00"
+}

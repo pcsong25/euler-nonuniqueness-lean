@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ac9703d678c7df7b3915594cbaf1b45611db6d081f5330f0b6fd53892cd5dcfe",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Scales/EarlyReceiverClock.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Scales/EarlyReceiverClock.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Scales.EarlyReceiverClock.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.EarlyReceiverClock",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "0e1e2b97b304ccf6379c600ab73d52789d32aa35fbe2261e709ea1124c4a42de"
+  },
+  "object_sha256": "0e1e2b97b304ccf6379c600ab73d52789d32aa35fbe2261e709ea1124c4a42de",
+  "seconds": 2.373024,
+  "source_sha256": "e1c2d7eddc405ffb41673df9ab869e744c036a5aa81945d9ddc1a6b600fb2ff9",
+  "started_utc": "2026-12-02T19:28:59.284278+00:00"
+}

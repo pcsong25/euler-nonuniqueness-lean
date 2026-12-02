@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "62dae68fecb69fc9f331ed6da3b994820efc0585b740c1109b1bda1bd3dbd18b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Patch/CanonicalFourTagPairDynamicsC1.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Patch/CanonicalFourTagPairDynamicsC1.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Patch.CanonicalFourTagPairDynamicsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalFourTagPairDynamicsC1",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "c3891425fe8e32d67875b9123fa80d2e4615a4adfb7bd667195c9fed752702ad"
+  },
+  "object_sha256": "c3891425fe8e32d67875b9123fa80d2e4615a4adfb7bd667195c9fed752702ad",
+  "seconds": 3.129913,
+  "source_sha256": "6c9331c93302bf106fbfae13db5a95c686e5563dda867fb72c3115a30d351e32",
+  "started_utc": "2026-12-02T20:25:27.629597+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "13e70df013cf2f78965b0c2934858eda7d67a8235a57fdc77e0cb8ec6150c106",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+    "-o",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/.lake/build/lib/lean/EulerLean/Euler/StreamTestDerivatives.olean",
+    "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/EulerLean/Euler/StreamTestDerivatives.lean"
+  ],
+  "cwd": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean",
+  "exit": 0,
+  "log": "$USER_HOME/work/euler-nonuniqueness-lean/euler-nonuniqueness-lean/certificates/runs/ci-build/modules/EulerLean.Euler.StreamTestDerivatives.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.StreamTestDerivatives",
+  "object_format_expected": "legacy-single",
+  "object_parts_sha256": {
+    "main": "eb98c1156259f4e1b3a611c0140b00990be63019d75fc1e1116141abdd523161"
+  },
+  "object_sha256": "eb98c1156259f4e1b3a611c0140b00990be63019d75fc1e1116141abdd523161",
+  "seconds": 4.049923,
+  "source_sha256": "207fce4371d87d0db290fd02d217d01fb0d98bbbcdcfbefcce84f6310c52881c",
+  "started_utc": "2026-12-02T19:09:55.681732+00:00"
+}
