@@ -1,0 +1,359 @@
+[
+  {
+    "label": "Definition 1.1",
+    "id": "def:1.1",
+    "section": "target",
+    "uses": [],
+    "summary": "Strong $L^1$ and $L^p$ vorticity paths, the canonical convolution and exact transport by the same invertible regular Lagrangian flow are equivalent to the stated evolution interface with an unrestricted distributional pressure. Velocity and both maps are retained literally; vorticity classes agree at every closed time."
+  },
+  {
+    "label": "Theorem 1.2",
+    "id": "thm:1.2",
+    "section": "target",
+    "uses": [
+      "def:1.1",
+      "prop:6.1",
+      "prop:6.8",
+      "prop:6.10"
+    ],
+    "summary": "For every real $p>1$, one compactly supported real $L^1\\cap L^p$ datum admits two canonical unforced Euler evolutions on $[0,1]$. They have strong vorticity and local $L^2$ velocity continuity, exact transport and invariants, and a common positive-time signed smooth observable gap. No finite-cascade or phase premise is added to this target."
+  },
+  {
+    "label": "Proposition 2.1",
+    "id": "prop:2.1",
+    "section": "vortex",
+    "uses": [],
+    "summary": "The exact intrinsic saddle equations and their geometric chart are mapped to the four-point kernel dynamics. Check the actual coefficient, orientation and coordinate domain in the formal statement."
+  },
+  {
+    "label": "Proposition 2.2",
+    "id": "prop:2.2",
+    "section": "vortex",
+    "uses": [
+      "prop:2.1"
+    ],
+    "summary": "The original isolated outgoing orbit is chosen before the later sections. Its passage, asymptotic pair behavior and normalized exit map furnish the reference scattering geometry."
+  },
+  {
+    "label": "Lemma 2.3",
+    "id": "lem:2.3",
+    "section": "vortex",
+    "uses": [
+      "prop:2.2"
+    ],
+    "summary": "The phase primitive and offset estimates retain the source integral, smooth extension and signed impulse information along the same isolated branch."
+  },
+  {
+    "label": "Proposition 2.4",
+    "id": "prop:2.4",
+    "section": "vortex",
+    "uses": [
+      "prop:2.2",
+      "lem:2.3"
+    ],
+    "summary": "The actual signed source moment and remote Taylor expansion give the expanding-mode coefficient and its forcing tail. The weighted coefficient is the signed function $H$, not its absolute value."
+  },
+  {
+    "label": "Lemma 3.1",
+    "id": "lem:3.1",
+    "section": "scales",
+    "uses": [],
+    "summary": "The original exponent choices yield the logarithmic comparison clock, summable physical transition times, variance-versus-forcing margins and the physical-time support horizon. Scale hypotheses remain explicit."
+  },
+  {
+    "label": "Lemma 3.2",
+    "id": "lem:3.2",
+    "section": "patch",
+    "uses": [],
+    "summary": "For actual transported disk rearrangements with a quantified rotating-frame exterior budget, concentration supplies variance and energy deficit, the 24th moment and support radius. The full elapsed age is retained. The public conclusion includes the physical centroid equation almost everywhere in interior time."
+  },
+  {
+    "label": "Lemma 3.3",
+    "id": "lem:3.3",
+    "section": "patch",
+    "uses": [],
+    "summary": "For a neutral pair with original transport and exterior costs on provisional separation prefixes, the conclusion closes pair separation and concentration over the stated interval. Translation and separation are controlled separately; inherited age is not reset."
+  },
+  {
+    "label": "Lemma 3.4",
+    "id": "lem:3.4",
+    "section": "patch",
+    "uses": [],
+    "summary": "Two actual histories of the same original disk produce analytic graphs on one common interval. Their proportional Dini and integral comparison controls every physical self-field derivative after centering. The observer estimate retains $C\\eta^2(MD+\\eta^2\\Delta A)$, including the extra same-disk cancellation."
+  },
+  {
+    "label": "Definition 4.1",
+    "id": "def:4.1",
+    "section": "geometry",
+    "uses": [
+      "prop:2.1",
+      "prop:2.2",
+      "lem:3.1"
+    ],
+    "summary": "The common regime joins physical support, patch quantities, chart/arc/pair geometry and the provisional signed comparison for the same finite pair and horizon. Section options are actual first hits. The finest triggered level begins in its pair stage at physical zero."
+  },
+  {
+    "label": "Lemma 4.2",
+    "id": "lem:4.2",
+    "section": "geometry",
+    "uses": [
+      "def:4.1",
+      "lem:3.1"
+    ],
+    "summary": "The exterior estimates hold for both finite Euler histories on their common stopped prefix, including material and spatial derivatives and the physical costs on the receiving balls."
+  },
+  {
+    "label": "Proposition 4.3",
+    "id": "prop:4.3",
+    "section": "geometry",
+    "uses": [
+      "lem:3.2",
+      "lem:4.2"
+    ],
+    "summary": "The small-chart concentration uses the current weighted comparison on its actual active interval, adds pre-entry age and controls the four physical patch quantities with constants selected before scale and cutoff."
+  },
+  {
+    "label": "Proposition 4.4",
+    "id": "prop:4.4",
+    "section": "geometry",
+    "uses": [
+      "prop:2.2",
+      "lem:3.2",
+      "lem:3.3",
+      "lem:5.7",
+      "lem:5.8"
+    ],
+    "summary": "The prepared positive entrance is continued along the reference arc to the measured transverse section and the separated neutral-pair stage, with concentration, pair-vector and cone estimates on available common prefixes."
+  },
+  {
+    "label": "Proposition 4.5",
+    "id": "prop:4.5",
+    "section": "geometry",
+    "uses": [
+      "lem:3.3",
+      "prop:4.4"
+    ],
+    "summary": "The original signed impulse bound, actual reference-path speed and strict physical confinement are mapped on the same stopped interval. Pair grouping preserves the original tags and their physical age."
+  },
+  {
+    "label": "Proposition 4.6",
+    "id": "prop:4.6",
+    "section": "geometry",
+    "uses": [
+      "prop:4.3",
+      "prop:4.4",
+      "prop:4.5",
+      "prop:5.6"
+    ],
+    "summary": "The Lean selector fixes one scale for every prepared Section 6.2 family. Continuation and crossing outputs require measured phase admission at active contacts as well as quiet persistence. The author clarified that source Proposition 4.6 inherits both restrictions from the construction and Proposition 5.1. This approval concerns precisely that inherited scope; positive crossings for every arbitrary top rotation are not asserted."
+  },
+  {
+    "label": "Proposition 5.1",
+    "id": "prop:5.1",
+    "section": "growth",
+    "uses": [
+      "prop:5.2",
+      "prop:5.5",
+      "prop:5.6",
+      "lem:5.7",
+      "lem:5.8",
+      "lem:5.9",
+      "lem:5.10"
+    ],
+    "summary": "On the supplied genuine common regime and original lower data, an actual adjacent outgoing donor gives the signed receiver equation and its estimates. Positive growth uses the measured phase in the increasing interval modulo $\\pi$; section conclusions concern the same physical receiver."
+  },
+  {
+    "label": "Proposition 5.2",
+    "id": "prop:5.2",
+    "section": "growth",
+    "uses": [
+      "prop:2.4",
+      "lem:3.1",
+      "lem:5.3"
+    ],
+    "summary": "The measured smaller-index field expansion uses the actual donor configuration, direction, discrepancy and the two physical observation balls. Its sixth-power error and impulse contribution retain their original clocks and physical age."
+  },
+  {
+    "label": "Lemma 5.3",
+    "id": "lem:5.3",
+    "section": "growth",
+    "uses": [
+      "lem:3.3",
+      "lem:4.2"
+    ],
+    "summary": "The outgoing two-pair comparison controls both maximum Dini inequalities and integrated growth estimates, including tied maxima, the entry discrepancy and the exterior translating frame."
+  },
+  {
+    "label": "Lemma 5.4",
+    "id": "lem:5.4",
+    "section": "growth",
+    "uses": [
+      "lem:3.4",
+      "lem:4.2"
+    ],
+    "summary": "The coupled comparison with all coarser configurations retains phase, shape, center and impulse effects in a finite maximum. The empty hierarchy and tied maximum cases must remain in its scope."
+  },
+  {
+    "label": "Proposition 5.5",
+    "id": "prop:5.5",
+    "section": "growth",
+    "uses": [
+      "prop:5.2",
+      "lem:5.4"
+    ],
+    "summary": "The signed triangular receiver system uses the retained real phase lifts and original material histories. Both effective rate floors, the scaled fine maximum and quadratic offset terms belong to the mapped statement."
+  },
+  {
+    "label": "Proposition 5.6",
+    "id": "prop:5.6",
+    "section": "growth",
+    "uses": [
+      "prop:5.5",
+      "lem:3.1"
+    ],
+    "summary": "The actual weighted residual and weight-replacement prices are controlled on the same stopped paths. The signed forcing then improves the provisional lower and upper weighted bounds and forces a positive crossing when the admitted active interval reaches its deadline."
+  },
+  {
+    "label": "Lemma 5.7",
+    "id": "lem:5.7",
+    "section": "scattering",
+    "uses": [
+      "prop:5.6"
+    ],
+    "summary": "At the actual first positive crossing, the donor-relative integral and literal supremum of the shape error are small, and the four physical centroids match the same incoming reference rotation."
+  },
+  {
+    "label": "Lemma 5.8",
+    "id": "lem:5.8",
+    "section": "scattering",
+    "uses": [
+      "lem:5.7",
+      "prop:2.2",
+      "lem:3.2",
+      "lem:4.2"
+    ],
+    "summary": "The same reference arc controls every available native prefix. When the tested section neighborhood fits, the actual first outgoing hit is unique and transverse, with its physical derivative and quantitative clock accuracy."
+  },
+  {
+    "label": "Lemma 5.9",
+    "id": "lem:5.9",
+    "section": "scattering",
+    "uses": [
+      "lem:5.8"
+    ],
+    "summary": "The absolute measured outgoing clock retains the donor entry, phase primitive and negative signed logarithm of $H$. Crossing availability is a separate existence obligation, not part of an assumed phase correction."
+  },
+  {
+    "label": "Lemma 5.10",
+    "id": "lem:5.10",
+    "section": "scattering",
+    "uses": [
+      "lem:5.9",
+      "lem:2.3"
+    ],
+    "summary": "The measured outgoing configuration determines its actual direction angle, with the source phase law and a continuous lift on the relevant parameter interval. The general-phase companion is included among the mapped declarations."
+  },
+  {
+    "label": "Proposition 6.1",
+    "id": "prop:6.1",
+    "section": "compactness",
+    "uses": [
+      "lem:6.2",
+      "lem:6.3",
+      "lem:6.4",
+      "lem:6.5"
+    ],
+    "summary": "Actual finite bounded Euler pairs with common support and norms, strong convergence to the same datum and one fixed positive-time signed test yield two limiting canonical unforced evolutions. A common extraction preserves strong transport and the same test and gap."
+  },
+  {
+    "label": "Lemma 6.2",
+    "id": "lem:6.2",
+    "section": "compactness",
+    "uses": [
+      "def:1.1"
+    ],
+    "summary": "The bounded-data canonical solution is constructed globally forward, with physical momentum/divergence, homeomorphic transport, analytic bounds and the stated carrier estimate. The global time scope must be read in the actual final declaration, not inferred from ambient real-time fields."
+  },
+  {
+    "label": "Lemma 6.3",
+    "id": "lem:6.3",
+    "section": "compactness",
+    "uses": [
+      "lem:6.2"
+    ],
+    "summary": "The canonical finite velocities have one common extraction and an unforced canonical limit, retaining the local strong velocity and weak Sobolev information required by flow stability."
+  },
+  {
+    "label": "Lemma 6.4",
+    "id": "lem:6.4",
+    "section": "compactness",
+    "uses": [
+      "def:1.1"
+    ],
+    "summary": "From actual bounded divergence-free Sobolev drifts and local velocity convergence, the theorem constructs regular Lagrangian flows, uniqueness and inverse convergence. One sequence index works for every terminal time in $[0,1]$ on each tested ball."
+  },
+  {
+    "label": "Lemma 6.5",
+    "id": "lem:6.5",
+    "section": "compactness",
+    "uses": [
+      "lem:6.3",
+      "lem:6.4"
+    ],
+    "summary": "Inverse-flow composition identifies transported vorticity and gives strong time-uniform $L^1/L^q$ convergence, exact transport and the renormalization/invariant conclusions for the same limits."
+  },
+  {
+    "label": "Corollary 6.6",
+    "id": "cor:6.6",
+    "section": "compactness",
+    "uses": [
+      "lem:6.2",
+      "lem:6.3",
+      "lem:6.4",
+      "lem:6.5"
+    ],
+    "summary": "The same finite transported tags and centroid paths vary continuously with their initial disk centers. Genuine transverse sections admit local continuous roots, supporting the finite shooting construction."
+  },
+  {
+    "label": "Proposition 6.7",
+    "id": "prop:6.7",
+    "section": "cascade",
+    "uses": [
+      "prop:4.6",
+      "prop:5.1",
+      "cor:6.6",
+      "lem:3.1"
+    ],
+    "summary": "One fixed $L$ precedes every positive cutoff. The original shooting construction supplies the quiet pair, top rotation and positive index-zero gap, with physical bounds through that time. GlobalData extends those same finite histories to every nonnegative physical time, with actual laws on every finite horizon."
+  },
+  {
+    "label": "Proposition 6.8",
+    "id": "prop:6.8",
+    "section": "cascade",
+    "uses": [
+      "prop:6.7",
+      "lem:3.1"
+    ],
+    "summary": "Both finite initial sequences converge strongly along one common extraction to the literal compact signed-disk datum. Its disks have disjoint interiors, null closed intersections and only-origin accumulation; the datum is not essentially bounded."
+  },
+  {
+    "label": "Lemma 6.9",
+    "id": "lem:6.9",
+    "section": "cascade",
+    "uses": [
+      "prop:2.1"
+    ],
+    "summary": "A permutation-invariant statistic of the physical four-centroid configuration separates the finite shapes. A uniform matching bound makes this distinction independent of a labeling or angle choice."
+  },
+  {
+    "label": "Proposition 6.10",
+    "id": "prop:6.10",
+    "section": "cascade",
+    "uses": [
+      "prop:6.7",
+      "prop:6.8",
+      "lem:6.9"
+    ],
+    "summary": "The actual finite pairs yield one real smooth compactly supported test, one positive lower observation time and a strict common subsequence with the same signed circulation gap. That test is retained in the compactness limit."
+  }
+]

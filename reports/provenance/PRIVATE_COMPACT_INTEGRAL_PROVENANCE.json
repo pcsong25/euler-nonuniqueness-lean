@@ -1,0 +1,41 @@
+{
+  "revision": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "private_root": "LeanPDE",
+  "original_unchanged": true,
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "audit": "All public declarations are in the complete standard-only transitive audit; private dependencies covered transitively.",
+  "sources": [
+    {
+      "path": "PDE/Analysis/Topology/CompactFamilyBound.lean",
+      "sha256": "d721116a6b0fb94dcc64e46d24a0a5dc9253bf00bf1e79a706244b83a662f89c"
+    },
+    {
+      "path": "PDE/Analysis/Calculus/CompactParametricIntegral.lean",
+      "sha256": "b31420dbc013245c6d5669c489db0b9d7756b0f224eddf4020db0668b454ffd3"
+    },
+    {
+      "path": "PDE/Analysis/Calculus/CompactParametricIntegral/ContDiff.lean",
+      "sha256": "2c5042ab7784cf46a6bca464e522dbc57a609636843745fd3ba2c403a55ba43d"
+    }
+  ],
+  "targets": [
+    {
+      "path": "EulerLean/Imported/LeanPDE/CompactFamilyBound.lean",
+      "sha256": "6c1d0b0a09f9822ace2a811c9db3388b216579fe6cb1f2ac0fc4cd0f0a7117c6"
+    },
+    {
+      "path": "EulerLean/Imported/LeanPDE/CompactParametricIntegral.lean",
+      "sha256": "765ff600cc666b0f7666a783565c6c469beb3877de81aedeb427b9ba32ebbed3"
+    },
+    {
+      "path": "EulerLean/Imported/LeanPDE/CompactParametricRegularity.lean",
+      "sha256": "179a759f6bfe317c1293344812c5a9a9f0d37679f9f2e67a66db10995f4ce279"
+    }
+  ],
+  "adaptations": [
+    "Remove Lean4.35 module/public/expose syntax; replace private imports with faithful local ports",
+    "Each of the four base integration theorems explicitly requires CompleteSpace F, restricting original generic scope to genuine Banach integration; proofs unchanged"
+  ],
+  "review": "Root read every original and port proof. Fresh scale_parameters compared retained blocks and final hashes, source/license byte checks. Fresh library_audit also independently read all proofs/applications.",
+  "scope": "Actual compact-index local domination, genuine differentiation under finite-measure compact integrals and finite-order regularity. No stream/compact primitive/temporal estimate is an input; actual application is in ParametricStreamFunction."
+}

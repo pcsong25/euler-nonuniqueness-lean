@@ -1,0 +1,146 @@
+{
+  "source_repository": "LeanPDE (user-provided private repository; original read only)",
+  "source_commit": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "source_path": "PDE/Analysis/Evolution/ODE/MaximalContinuation.lean",
+  "source_sha256": "2115f17e896587150efa9505f6da2af674b251f79e31e8ff1f256e859f811985",
+  "source_toolchain": "leanprover/lean4:v4.35.0",
+  "source_line_count": 222,
+  "target_path": "EulerLean/Imported/LeanPDE/MaximalContinuation.lean",
+  "target_sha256": "2115f17e896587150efa9505f6da2af674b251f79e31e8ff1f256e859f811985",
+  "target_toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "license": "Apache-2.0",
+  "license_source_path": "LICENSE",
+  "license_target_path": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "license_sha256": "5c9817c129b98e7bb966bca028c43c19107102ef8e03fe799bffb4354f4ef015",
+  "pinned_notice_file_present": false,
+  "copyright_header_preserved": true,
+  "compatibility_changes": [],
+  "mathlib_search": {
+    "directories": [
+      "Mathlib/Analysis/ODE",
+      "Mathlib/Analysis/Calculus/FDeriv/Extend.lean"
+    ],
+    "result": "Endpoint derivative and local existence primitives found; no equivalent finite-right-endpoint gluing theorem found."
+  },
+  "verification": {
+    "status": "kernel_checked_on_target_toolchain",
+    "targeted_build_commands": [
+      "lake build EulerLean.Imported.LeanPDE.MaximalContinuation",
+      "lake build EulerLean.Vortex.OutgoingContinuation"
+    ],
+    "targeted_build_exit_codes": [
+      0,
+      0
+    ],
+    "targeted_build_warnings": [],
+    "port_audit_script": "Scratch/MaximalContinuationAudit.lean",
+    "application_audit_script": "Scratch/OutgoingContinuationAudit.lean",
+    "independent_semantic_review": "Fresh read-only bounds_review checked proofs, source correspondence, private git-show equality, license equality and clean pinned original tree; no material defect. See reports/SEMANTIC_REVIEWS.md.",
+    "port_axiom_closures": {
+      "PDE.Analysis.Evolution.exists_right_extension_of_tendsto_of_local": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PDE.Analysis.Evolution.exists_right_extension_of_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PDE.Analysis.Evolution.exists_right_extension_of_cauchy": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PDE.Analysis.Evolution.exists_right_extension_of_integrableOn": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "application_axiom_closures": {
+      "EulerLean.Vortex.OutgoingContinuation.clearance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.clearance_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.clearance_pos_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.isolatedField_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.exists_right_extension_of_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.clearance_le_of_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.exists_right_extension_of_cauchy": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.cauchy_map_of_bounded_velocity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.exists_right_extension_of_uniform_noncollision": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.clearance_on_positive_branch": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EulerLean.Vortex.OutgoingContinuation.exists_right_extension_on_positive_branch": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "application_restriction": "The imported cauchy and integrableOn convenience lemmas assume global C1 and are not applied to the singular isolated field. The application uses only exists_right_extension_of_tendsto_of_local, supplying the actual FieldSmooth local solution after proving its endpoint collision-free.",
+  "original_private_tracked_tree_clean_before": true,
+  "original_private_tracked_tree_clean_after": true,
+  "source_and_target_bytes_identical": true,
+  "license_bytes_identical_to_pin": true,
+  "source_statement_and_proof_text_preserved": true,
+  "original_private_build_attempted": false,
+  "application": {
+    "path": "EulerLean/Vortex/OutgoingContinuation.lean",
+    "sha256": "868aa606fd9bbf05d33ca5649f7ee87cac2cbf4ec0f52aea6a57e8a112b22c6d",
+    "imported_continuation_theorem_used": "PDE.Analysis.Evolution.exists_right_extension_of_tendsto_of_local",
+    "generic_global_C1_cauchy_or_integrableOn_wrapper_applied": false,
+    "conclusions": [
+      "Uniform positive clearance bounds the actual singular field by 3/eta.",
+      "Bounded actual velocity makes the finite-endpoint trajectory filter Cauchy.",
+      "Uniform clearance persists at the endpoint limit.",
+      "A proved collision-free limit has a strict collision-free ODE extension agreeing on the whole old interval.",
+      "The positive source branch has clearance at least 1/4 and therefore has the stated finite-interval extension property."
+    ],
+    "not_proved": [
+      "Construction of a maximal forward branch trajectory",
+      "Global forward branch invariance",
+      "Existence and transversality of every prescribed section crossing",
+      "Outgoing asymptotics and nearby-state scattering map"
+    ]
+  }
+}

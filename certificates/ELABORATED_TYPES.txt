@@ -1,0 +1,98 @@
+HISTORICAL THEOREM TRANSCRIPT — NOT A NEW PUBLICATION VERIFICATION
+
+Source: original detached clean build of be1e0bd72a02c235be7976cf669f308792eea52a.
+The untouched main.log bytes and original fingerprints are retained in certificates/original/.
+This initial transcript covers the main theorem and its printed defining predicates.
+A transcript of all 50 mapped declarations will replace this file only after a successful new Lean invocation.
+The publication KERNEL_CERTIFICATE currently has status PARTIAL.
+
+def EulerLean.Euler.Theorem12Target : Prop :=
+∀ (p : ℝ) (hp : 1 < p),
+  ∃ ω₀,
+    HasCompactSupport ω₀ ∧
+      MemLp ω₀ 1 volume ∧
+        MemLp ω₀ (ENNReal.ofReal p) volume ∧
+          ∃ quiet trig,
+            EulerLean.Euler.Theorem12EvolutionConclusions quiet ∧
+              EulerLean.Euler.Theorem12EvolutionConclusions trig ∧ EulerLean.Euler.HasPositiveSignedGap quiet trig
+structure EulerLean.Euler.LagrangianEulerEvolution (p : ℝ) (hp : 1 < p) (ω₀ : ℂ → ℝ) : Type
+number of parameters: 3
+fields:
+  EulerLean.Euler.LagrangianEulerEvolution.vorticity : ℝ → ℂ → ℝ
+  EulerLean.Euler.LagrangianEulerEvolution.velocity : ℝ → ℂ → ℂ
+  EulerLean.Euler.LagrangianEulerEvolution.pressure : ℝ → ℂ → ℝ
+  EulerLean.Euler.LagrangianEulerEvolution.flow : ℝ → ℂ → ℂ
+  EulerLean.Euler.LagrangianEulerEvolution.inverseFlow : ℝ → ℂ → ℂ
+  EulerLean.Euler.LagrangianEulerEvolution.vorticity_measurable : AEStronglyMeasurable (fun z => self.vorticity z.1 z.2)
+      EulerLean.WeakEquation.spacetimeVolume
+  EulerLean.Euler.LagrangianEulerEvolution.velocity_measurable : AEStronglyMeasurable (fun z => self.velocity z.1 z.2)
+      EulerLean.WeakEquation.spacetimeVolume
+  EulerLean.Euler.LagrangianEulerEvolution.vorticity_l1 : EulerLean.Euler.StrongLpPath self.vorticity 1 ⋯ volume
+  EulerLean.Euler.LagrangianEulerEvolution.vorticity_lp : EulerLean.Euler.StrongLpPath self.vorticity (ENNReal.ofReal p)
+      ⋯ volume
+  EulerLean.Euler.LagrangianEulerEvolution.canonical : EulerLean.Euler.IsCanonicalVelocity self.vorticity self.velocity
+  EulerLean.Euler.LagrangianEulerEvolution.regularLagrangianFlow : EulerLean.Flow.IsInvertibleRegularLagrangianFlow
+      self.velocity self.flow self.inverseFlow
+  EulerLean.Euler.LagrangianEulerEvolution.exactTransport : EulerLean.Flow.ExactTransport self.vorticity ω₀ self.flow
+  EulerLean.Euler.LagrangianEulerEvolution.initialVorticity : self.vorticity 0 =ᵐ[volume] ω₀
+  EulerLean.Euler.LagrangianEulerEvolution.weakEuler : EulerLean.WeakEquation.IsWeakEuler self.velocity self.pressure
+constructor:
+  EulerLean.Euler.LagrangianEulerEvolution.mk {p : ℝ} {hp : 1 < p} {ω₀ : ℂ → ℝ} (vorticity : ℝ → ℂ → ℝ)
+    (velocity : ℝ → ℂ → ℂ) (pressure : ℝ → ℂ → ℝ) (flow inverseFlow : ℝ → ℂ → ℂ)
+    (vorticity_measurable : AEStronglyMeasurable (fun z => vorticity z.1 z.2) EulerLean.WeakEquation.spacetimeVolume)
+    (velocity_measurable : AEStronglyMeasurable (fun z => velocity z.1 z.2) EulerLean.WeakEquation.spacetimeVolume)
+    (vorticity_l1 : EulerLean.Euler.StrongLpPath vorticity 1 ⋯ volume)
+    (vorticity_lp : EulerLean.Euler.StrongLpPath vorticity (ENNReal.ofReal p) ⋯ volume)
+    (canonical : EulerLean.Euler.IsCanonicalVelocity vorticity velocity)
+    (regularLagrangianFlow : EulerLean.Flow.IsInvertibleRegularLagrangianFlow velocity flow inverseFlow)
+    (exactTransport : EulerLean.Flow.ExactTransport vorticity ω₀ flow) (initialVorticity : vorticity 0 =ᵐ[volume] ω₀)
+    (weakEuler : EulerLean.WeakEquation.IsWeakEuler velocity pressure) :
+    EulerLean.Euler.LagrangianEulerEvolution p hp ω₀
+structure EulerLean.Euler.Theorem12EvolutionConclusions {p : ℝ} {hp : 1 < p} {ω₀ : ℂ → ℝ}
+  (e : EulerLean.Euler.LagrangianEulerEvolution p hp ω₀) : Prop
+number of parameters: 4
+fields:
+  EulerLean.Euler.Theorem12EvolutionConclusions.velocity_local_l2 : EulerLean.Euler.StrongLocalL2Path e.velocity
+  EulerLean.Euler.Theorem12EvolutionConclusions.vorticity_transport : EulerLean.Euler.HasWeakTransportWithInitial
+      e.vorticity ω₀ e.velocity
+  EulerLean.Euler.Theorem12EvolutionConclusions.renormalized_transport : EulerLean.Euler.HasRenormalizedTransport
+      e.vorticity ω₀ e.velocity
+  EulerLean.Euler.Theorem12EvolutionConclusions.finite_norms : EulerLean.Euler.ConservesInitiallyFiniteNorms e.vorticity
+      ω₀
+  EulerLean.Euler.Theorem12EvolutionConclusions.casimirs : EulerLean.Euler.ConservesCasimirs e.vorticity ω₀
+constructor:
+  EulerLean.Euler.Theorem12EvolutionConclusions.mk {p : ℝ} {hp : 1 < p} {ω₀ : ℂ → ℝ}
+    {e : EulerLean.Euler.LagrangianEulerEvolution p hp ω₀}
+    (velocity_local_l2 : EulerLean.Euler.StrongLocalL2Path e.velocity)
+    (vorticity_transport : EulerLean.Euler.HasWeakTransportWithInitial e.vorticity ω₀ e.velocity)
+    (renormalized_transport : EulerLean.Euler.HasRenormalizedTransport e.vorticity ω₀ e.velocity)
+    (finite_norms : EulerLean.Euler.ConservesInitiallyFiniteNorms e.vorticity ω₀)
+    (casimirs : EulerLean.Euler.ConservesCasimirs e.vorticity ω₀) : EulerLean.Euler.Theorem12EvolutionConclusions e
+def EulerLean.Euler.HasPositiveSignedGap : {p : ℝ} →
+  {hp : 1 < p} →
+    {ω₀ : ℂ → ℝ} →
+      EulerLean.Euler.LagrangianEulerEvolution p hp ω₀ → EulerLean.Euler.LagrangianEulerEvolution p hp ω₀ → Prop :=
+fun {p} {hp} {ω₀} quiet trig =>
+  ∃ t ∈ Set.Ioc 0 1,
+    ∃ φ,
+      ContDiff ℝ (↑⊤) φ ∧
+        HasCompactSupport φ ∧
+          ∃ γ,
+            0 < γ ∧
+              Integrable (fun x => φ x * (trig.vorticity t x - quiet.vorticity t x)) volume ∧
+                γ ≤ ∫ (x : ℂ), φ x * (trig.vorticity t x - quiet.vorticity t x)
+EulerLean.Euler.theorem12 : EulerLean.Euler.Theorem12Target
+theorem EulerLean.Euler.theorem12 : EulerLean.Euler.Theorem12Target :=
+fun p hp =>
+  Exists.casesOn (EulerLean.Euler.theorem12_witness p hp) fun ν h =>
+    And.casesOn h fun hc right =>
+      And.casesOn right fun h₁ right =>
+        And.casesOn right fun hpν right =>
+          And.casesOn right fun left right =>
+            Exists.casesOn right fun quiet h =>
+              Exists.casesOn h fun trig h =>
+                And.casesOn h fun hQ right =>
+                  And.casesOn right fun hT right =>
+                    And.casesOn right fun hGap right =>
+                      Exists.intro ν ⟨hc, ⟨h₁, ⟨hpν, Exists.intro quiet (Exists.intro trig ⟨hQ, ⟨hT, hGap⟩⟩)⟩⟩⟩
+'EulerLean.Euler.theorem12' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,51 @@
+{
+  "completed.json": {
+    "available": true,
+    "original_sha256": "578164af16054ad9089474dfbb1117eaac86467202bf8d112578700a902ca4ed",
+    "export_path": "certificates/original/completed.json",
+    "export_sha256": "578164af16054ad9089474dfbb1117eaac86467202bf8d112578700a902ca4ed",
+    "redacted": false
+  },
+  "aggregate.log": {
+    "available": true,
+    "original_sha256": "48abb9ce3a2fce960e2aa9bf17ff9744845aff8a0e2ce8968b0028d486ab3cc0",
+    "export_path": "certificates/original/aggregate.log.txt",
+    "export_sha256": "48abb9ce3a2fce960e2aa9bf17ff9744845aff8a0e2ce8968b0028d486ab3cc0",
+    "redacted": false
+  },
+  "leaves.log": {
+    "available": true,
+    "original_sha256": "d9fd27d215dc750d004a612c8aaa2caa550c8195629d1750af2e48709d50dac4",
+    "export_path": "certificates/original/leaves.log.txt",
+    "export_sha256": "d9fd27d215dc750d004a612c8aaa2caa550c8195629d1750af2e48709d50dac4",
+    "redacted": false
+  },
+  "main.log": {
+    "available": true,
+    "original_sha256": "d79d01c198487ca9a6146a28d400ac872fe16ce640bb17f9db75e55e5635cea7",
+    "export_path": "certificates/original/main.log.txt",
+    "export_sha256": "d79d01c198487ca9a6146a28d400ac872fe16ce640bb17f9db75e55e5635cea7",
+    "redacted": false
+  },
+  "four-roots.log": {
+    "available": true,
+    "original_sha256": "ac3ac19633c5ebbc112a0bb3082166aeeea47bcb3d34749956c77ce856b42284",
+    "export_path": "certificates/original/four-roots.log.txt",
+    "export_sha256": "ac3ac19633c5ebbc112a0bb3082166aeeea47bcb3d34749956c77ce856b42284",
+    "redacted": false
+  },
+  "definition11-replay.log": {
+    "available": true,
+    "original_sha256": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
+    "export_path": "certificates/original/definition11-replay.log.txt",
+    "export_sha256": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
+    "redacted": false
+  },
+  "proposition46-replay.log": {
+    "available": true,
+    "original_sha256": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
+    "export_path": "certificates/original/proposition46-replay.log.txt",
+    "export_sha256": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
+    "redacted": false
+  }
+}

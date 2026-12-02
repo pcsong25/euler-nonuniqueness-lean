@@ -1,0 +1,35 @@
+{
+  "private_root": "LeanPDE",
+  "revision": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "source_unchanged": true,
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "ports": [
+    {
+      "source_path": "PDE/Analysis/Fourier/L2Multiplier.lean",
+      "source_sha256": "973ba1d5dad15bd0a9a20f4f9607b5a58123ea6ed2d23430a44c51bbcb26fc64",
+      "workspace_path": "EulerLean/Imported/LeanPDE/L2MultiplierCore.lean",
+      "workspace_sha256": "f871d50beac2ebbbf2a9b323b1f0dcc560a6d87264102ecd39221a6c321a9891"
+    },
+    {
+      "source_path": "PDE/Analysis/Fourier/DoubleRiesz.lean",
+      "source_sha256": "364efb947dc6720d0c0825703c7a0c17f063a5e511de41b4e275dc28ccf1d09a",
+      "workspace_path": "EulerLean/Imported/LeanPDE/DoubleRieszCore.lean",
+      "workspace_sha256": "367054de88d44798483f722ae2dcb2402fc81958e9633b2e416c27a61a6609c1"
+    }
+  ],
+  "adaptations": [
+    "Remove Lean4.35 module/public/expose syntax",
+    "Reduce imports to mathlib and the local multiplier core",
+    "Reproduce EuclideanSpace real Fin n notation locally",
+    "Delete one redundant eLpNorm_exponent_top measurability proof branch for Lean4.33; types unchanged"
+  ],
+  "omissions": [
+    "tempered distribution and self-adjointness tails",
+    "weak Poisson pairing",
+    "realness of outputs",
+    "weighted Sobolev and pressure theory"
+  ],
+  "scope": "Genuine complex L2 bounded Fourier multiplier, double-Riesz symbol and its contraction/Fourier identity only. No physical kernel identification, general finite-q CZ, gradient bound, pressure construction or momentum proof.",
+  "review": "Root read every retained proof; fresh independent library_audit compared both retained source blocks byte-exact except the documented redundant branch, verified full source/target/license hashes and semantic L2 scope. Original private Git tree remains clean.",
+  "audit": "All 16 public source declarations in aggregate standard-only transitive audit; author additionally audited the private helper directly."
+}

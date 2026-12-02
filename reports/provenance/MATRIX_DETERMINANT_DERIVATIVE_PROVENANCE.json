@@ -1,0 +1,17 @@
+{
+  "private_pin": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "original": "PDE/Analysis/Matrix/Determinant/Derivative.lean",
+  "original_sha256": "aa6d0a8692b48a748233075e583b0ce3e00c0d6bdea16860818639709f8fc8c0",
+  "compatible_file": "EulerLean/Foundation/MatrixDeterminantDerivative.lean",
+  "compatible_sha256": "9717e126bdbac7c30b59fcc8a8003ec62a317023604392950c5969c92802c23f",
+  "all_mathematical_statements_definitions_proofs_byte_identical": true,
+  "surface_changes": [
+    "module/public/expose compatibility",
+    "EulerLean namespace",
+    "provenance documentation"
+  ],
+  "private_read_only": true,
+  "private_built_or_imported": false,
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "certifies_brouwer_or_main": false
+}

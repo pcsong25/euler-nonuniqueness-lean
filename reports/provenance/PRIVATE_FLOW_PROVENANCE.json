@@ -1,0 +1,85 @@
+{
+  "source_repository": "LeanPDE (user-provided private repository, original read only)",
+  "source_commit": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "source_toolchain": "leanprover/lean4:v4.35.0",
+  "target_toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "license_sha256": "5c9817c129b98e7bb966bca028c43c19107102ef8e03fe799bffb4354f4ef015",
+  "modules": [
+    {
+      "target_path": "EulerLean/Imported/LeanPDE/FlowAuxiliary.lean",
+      "target_sha256": "c1e33aa217c5fd672a5b15403b344a69e213a0f2db0656fe82da7c52f5d248dd",
+      "sources": [
+        {
+          "path": "PDE/Analysis/ODE/Volterra.lean",
+          "sha256": "a2f0fdf64ebd31dd1271302f8086b24daf3a173b6175dc211731603044093bf7"
+        },
+        {
+          "path": "PDE/Analysis/Evolution/ODE/Nonautonomous/Lipschitz.lean",
+          "sha256": "ddaae2736d3c32d37589f0349426339298aa50a49c9e52b16015b41f808963dc"
+        }
+      ],
+      "public_declarations": 5,
+      "retained_proofs": "Independent author and fresh reviewer confirmed retained theorem statements and proof bodies byte-exact; module/public/expose syntax and imports adapted, omissions documented in module header."
+    },
+    {
+      "target_path": "EulerLean/Imported/LeanPDE/LipschitzFlow.lean",
+      "target_sha256": "7c941d4cd4ef181cc7e245c752e8fe2a72424ab98508f6ca27ea85acede95719",
+      "sources": [
+        {
+          "path": "PDE/Analysis/ODE/Flow/Basic.lean",
+          "sha256": "8d1ccb64a4a6fe22855b6c5a0fee22cb5723ebb2073c484b26b532f288ce5a9f"
+        }
+      ],
+      "public_declarations": 18,
+      "retained_proofs": "Independent author and fresh reviewer confirmed retained theorem statements and proof bodies byte-exact; module/public/expose syntax and imports adapted, omissions documented in module header."
+    },
+    {
+      "target_path": "EulerLean/Imported/LeanPDE/ParametricFlow.lean",
+      "target_sha256": "cd6cc83feb871e856cae90fa98c1a14c21192945f4d9d80d50c69f5c5d69eee3",
+      "sources": [
+        {
+          "path": "PDE/Analysis/ODE/Flow/Parametric.lean",
+          "sha256": "c2fdfc3ab8a3d81e8ab3e2179aa08d41a5f9e2170f03b542a89380a496a9f7d3"
+        }
+      ],
+      "public_declarations": 6,
+      "retained_proofs": "Independent author and fresh reviewer confirmed retained theorem statements and proof bodies byte-exact; module/public/expose syntax and imports adapted, omissions documented in module header."
+    },
+    {
+      "target_path": "EulerLean/Imported/LeanPDE/PartialRegularity.lean",
+      "target_sha256": "e94d9a991a399f3258cff9729a72f55bb7d34b64c9a4b3c83a544a9771886b81",
+      "sources": [
+        {
+          "path": "PDE/Analysis/Calculus/PartialRegularity.lean",
+          "sha256": "c3a6da189a8d2ff913bee62ca93cf326d237efd972d4f27f4ee64f613cd23f0d"
+        }
+      ],
+      "public_declarations": 7,
+      "retained_proofs": "Independent author and fresh reviewer confirmed retained theorem statements and proof bodies byte-exact; module/public/expose syntax and imports adapted, omissions documented in module header."
+    },
+    {
+      "target_path": "EulerLean/Imported/LeanPDE/SmoothVariation.lean",
+      "target_sha256": "7c28f7315403cf3efd223172764c648c215bb7d4301765d4713a849cd8d2d541",
+      "sources": [
+        {
+          "path": "PDE/Analysis/ODE/Flow/Variation.lean",
+          "sha256": "ae648a5d35bdc337ebf733a67683e35e81380a2ca26b6d9d66919a9ea20cf612"
+        }
+      ],
+      "public_declarations": 24,
+      "retained_proofs": "Independent author and fresh reviewer confirmed retained theorem statements and proof bodies byte-exact; module/public/expose syntax and imports adapted, omissions documented in module header."
+    }
+  ],
+  "scope": "Actual finite-slab existence, uniqueness/cocycle, parameter derivatives and first variation for smooth Lipschitz prescribed fields. FlowAuxiliary finite-slab Volterra existence works in arbitrary complete normed real spaces; downstream spatial-derivative flow stack is finite-dimensional.",
+  "omissions": "All-real-time existence and unrelated half-space/quadrant flow development are omitted; each target header records exact omissions/import substitutions.",
+  "original_modified": false,
+  "review": "Fresh scale_parameters read all retained proofs/types and compared pinned source blocks/hashes/license; fresh library_audit independently reviewed actual smooth determinant/MP/RLF application and relevant ports. No mathematical defect found.",
+  "audit": "Every public declaration explicitly requested in Audit/Leaves; actual transitive closures recorded in reports/LEAF_AXIOMS.txt. Private helper is transitively covered.",
+  "limitations": [
+    "No rough-field measure preservation from smooth field hypotheses",
+    "No nonlinear Euler construction",
+    "No final Theorem1.2 certificate"
+  ]
+}

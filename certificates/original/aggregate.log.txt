@@ -1,0 +1,45 @@
+⚠ [5876/6516] Replayed EulerLean.Patch.HierarchySourceUncappedRotationPrefixC1
+warning: EulerLean/Patch/HierarchySourceUncappedRotationPrefixC1.lean:20:56: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: EulerLean/Patch/HierarchySourceUncappedRotationPrefixC1.lean:20:69: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: EulerLean/Patch/HierarchySourceUncappedRotationPrefixC1.lean:21:5: Variable name `hScale` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hScale
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: EulerLean/Patch/HierarchySourceUncappedRotationPrefixC1.lean:21:48: Variable name `hδ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hδ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: EulerLean/Patch/HierarchySourceUncappedRotationPrefixC1.lean:21:61: Variable name `hδmax` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hδmax
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: EulerLean/Patch/HierarchySourceUncappedRotationPrefixC1.lean:29:5: Variable name `hInit` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hInit
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5886/6516] Replayed EulerLean.Patch.HierarchyQuietSelectedRotationNumericalC1
+warning: EulerLean/Patch/HierarchyQuietSelectedRotationNumericalC1.lean:21:5: Variable name `Ω` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Ω
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (6604 jobs).

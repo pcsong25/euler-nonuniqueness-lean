@@ -1,0 +1,78 @@
+# Reproduce the project build
+
+The release uses Lean `leanprover/lean4:v4.33.0` and the nine exact public Git revisions in `lake-manifest.json`. Mathlib is pinned to `db584cd6d46c92f209a44c0f1c829460d327499d`. The original proof source is `be1e0bd72a02c235be7976cf669f308792eea52a`; the public export has its own Git revision. A new build certificate records the export revision and every production Lean/configuration file hash.
+
+Use Python 3.9 or later, Git, Elan and the pinned Lean toolchain. Prepare the public dependency caches before starting the project verification. The verification does not need the author's private library: its required adaptations are ordinary source files in this release, with their provenance and license notices.
+
+## Prepare public dependencies
+
+Use two checkouts of the same public release: one for dependency cache preparation and a fresh one for the project build. In the cache checkout, install the toolchain and fetch the locked caches:
+
+```sh
+cd cache-checkout
+elan toolchain install leanprover/lean4:v4.33.0
+lake exe cache get
+```
+
+`lake exe cache get` is a preparation operation. It can build the cache downloader executable and fetch public packages; it is separate from the measured project-source build. It must use this release's unchanged lock files. It does not constitute verification of this project.
+
+The fresh project checkout must have its release files committed, no modified tracked files, and an absent or empty `.lake/build`. The cache checkout's `.lake/packages` directory must contain all nine pinned, clean public package checkouts and their matching object caches. The runner checks all nine Git revisions and tracked-source cleanliness before compilation and again after it.
+
+## Compile the project
+
+From the fresh checkout:
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 scripts/release_build.py \
+  --packages ../cache-checkout/.lake/packages \
+  --workers 2 \
+  --output certificates/runs/local-build
+```
+
+If matching dependencies already exist in this fresh checkout's `.lake/packages`, omit `--packages`. The runner accepts one through 64 workers. Start with two on a 24 GB laptop; independently measured machines can use a different limit, for example `--workers 8`. Each Lean process uses `-j1`.
+
+The runner compiles the 2,743 registered project modules and the `EulerLean` aggregate in import order. It invokes Lean directly through `lake env lean`, preserving the library's `autoImplicit=false` and `relaxedAutoImplicit=false` options. It never invokes `lake build`, package targets, native evaluation, or a dependency source compiler. Missing imported objects cause failure. The `lake env` wrapper supplies the pinned search path; it does not compile imports.
+
+A run starts without project objects. Existing project build artifacts and nonempty evidence directories are rejected. Use a new checkout/output directory for another clean run. The runner deliberately does not resume old module stamps.
+
+`certificates/runs/local-build` contains:
+
+- `inputs.json`: source revision, toolchain, locked package revisions and production source/configuration hashes;
+- `modules/*.json` and `modules/*.log`: actual command, exit code, elapsed time, source/object/log hashes for each compiled module;
+- tool version logs and `build-certificate.json`.
+
+A successful `build-certificate.json` has `status: "PASS"`. A failed or interrupted run writes `status: "PARTIAL"`, records the actual error and exits nonzero. A build PASS certifies the source compilation only. Run the kernel/trust checks separately.
+
+## Check types, axioms and the kernel evidence
+
+```sh
+python3 scripts/release_verify.py \
+  --build-evidence certificates/runs/local-build \
+  --output certificates/runs/local-verify
+```
+
+The verifier checks all successful build stamps and object/source/log hashes, source screening, all public axiom requests, the exact theorem type, all 36 named results, four transitive release closures, their union, named defining-module kernel replays and isolated negative controls. Its output includes `verification-certificate.json`, `ELABORATED_TYPES.txt`, generated audit sources, inventories and original logs. See [KERNEL_CERTIFICATE.md](KERNEL_CERTIFICATE.md) for the distinction between inspecting stored dependency bodies and rechecking imported proofs.
+
+For the stronger replay of the aggregate together with all its imports:
+
+```sh
+python3 scripts/release_verify.py \
+  --build-evidence certificates/runs/local-build \
+  --output certificates/runs/local-verify-fresh \
+  --kernel-mode fresh
+```
+
+This is kernel replay of cached objects; it does not rebuild public dependency sources. It can take substantially longer than named replay. It uses Lean's kernel, rather than an independent implementation of that kernel.
+
+To run an updated audit script against an earlier unchanged proof checkout, specify `--project /path/to/checked-project` and `--build-evidence /path/to/evidence`. The production source/configuration hashes must still match. The certificate records the build and verification Git revisions separately. The verifier itself need not be copied into the checked checkout.
+
+## Measurements and publication
+
+Wall time is measured with a monotonic clock. Platform, Python version, logical CPU count and available physical-memory information are recorded. `largest_child_maxrss_bytes` is the largest child's high-water RSS from `getrusage(RUSAGE_CHILDREN)`; it is **not** simultaneous aggregate memory usage. Parallel module elapsed times overlap and must not be interpreted as CPU time.
+
+The historical full-manuscript invocation recorded 5,643.115 seconds for 2,744 project modules including the aggregate, using reused dependency caches. Its original stamps do not contain peak aggregate memory, CPU utilization or authenticated machine metadata. New certificates report their own measured values; the historical duration is not a prediction for another machine.
+
+Keep original local evidence unchanged. Verification JSON explicitly encodes absolute checkout/evidence prefixes as `$PROJECT`/`$EVIDENCE`; hashes cover the unchanged artifact bytes. Historical build JSON can contain absolute local paths. For public distribution, publish a documented sanitized receipt together with the original evidence hashes, and retain the original evidence privately. Do not rewrite a log and continue to label its old hash as the hash of the rewritten bytes.
+
+The intended public summary locations are `certificates/KERNEL_CERTIFICATE.json` and `certificates/ELABORATED_TYPES.txt`. They are copied or assembled only from completed observed checks. A running or failed check remains PARTIAL.

@@ -1,0 +1,728 @@
+{
+  "compressed_closure_sha256": "6dc8c5d519188025e41322164cbf7761cc0ecbdaa339d558bb47e0b3f516fbb1",
+  "historical_manifests": {
+    "reports/PRIVATE_COMPACT_INTEGRAL_PROVENANCE.json": "160c8952dfd428dbc440b0ab3b9af2b73f0bdeb644f7a9ab31d851d100800f79",
+    "reports/PRIVATE_FLOW_PROVENANCE.json": "87d15f4b7694f81219382f65c7d9649236600136942f3292111beeb831fd1e05",
+    "reports/PRIVATE_JOINT_INTEGRAL_PROVENANCE.json": "fedf558471c41ab57bc84847e254a2ca1fe1632a2d96947c5293ae6f52f6521d",
+    "reports/PRIVATE_L2_PROVENANCE.json": "9c1bbf7138e06ea7d7e79c41651e7c6548935f799be05cffb0a69e5be95f567a",
+    "reports/PRIVATE_MAXIMAL_PROVENANCE.json": "634da8f6d652f5d9e31d5f0beb497b9159874d0243668764298a2dfd1a40ae25",
+    "reports/PRIVATE_OSGOOD_PROVENANCE.json": "e351574e85a96daa23652a2f878520e0f825e831e7929b002c3ef4636bd46bd9",
+    "reports/PRIVATE_PRESSURE_PROVENANCE.json": "3dde016ed95807513fa6f861872e37762836a1d51f7d2163988d795cff1cbceb",
+    "reports/PRIVATE_WEAK_POISSON_PROVENANCE.json": "10d61f7125f5a812e1dfbbdaf90f94589a7b1821555c3ff9ca29bf33a61a7060"
+  },
+  "license_sha256": "5c9817c129b98e7bb966bca028c43c19107102ef8e03fe799bffb4354f4ef015",
+  "ported_and_credited_modules": {
+    "EulerLean.Euler.CalderonZygmundStopping": {
+      "cited_private_sources": [
+        "PDE/Analysis/BoxIntegral/Partition/Stopping.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 8,
+        "theorem": 18
+      },
+      "sha256": "64ed7537d16912c000bef9f37e8d2816e675ac9960a18bd67729d7ebc2b15f9a"
+    },
+    "EulerLean.Euler.CanonicalLpPressure": {
+      "cited_private_sources": [],
+      "reachable_declarations_by_kind": {},
+      "sha256": "ebd2ebe4d9e2056fea1eb562639627ceefd478e948219bfefd02c3d40b0659a3"
+    },
+    "EulerLean.Euler.L2PressurePoisson": {
+      "cited_private_sources": [
+        "PDE/Analysis/MeasureTheory/Lp/EuclideanFields.lean",
+        "PDE/Fluid/NavierStokes/RieszPressure.lean",
+        "PDE/Fluid/NavierStokes/RieszPressure/Sobolev.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "definition": 4,
+        "theorem": 20
+      },
+      "recorded_port_sha256": "e11c1648d104aec49be1077e7cfc3b92979552958b87c03b60e4a03447a4834f",
+      "sha256": "e11c1648d104aec49be1077e7cfc3b92979552958b87c03b60e4a03447a4834f"
+    },
+    "EulerLean.Euler.OsgoodCauchy": {
+      "cited_private_sources": [
+        "PDE/Analysis/Calculus/Osgood.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 1
+      },
+      "sha256": "95decf61dc07277afa9f3a485aab496a8b8e7cd0ef678b2026decaef4f264f64"
+    },
+    "EulerLean.Euler.OsgoodModulus": {
+      "cited_private_sources": [
+        "PDE/Analysis/Calculus/Osgood.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 1,
+        "theorem": 15
+      },
+      "sha256": "0508d641681edc76cec78696cf2e1b312a5f4c0f34630985a2136f137d682c71"
+    },
+    "EulerLean.Euler.OsgoodStability": {
+      "cited_private_sources": [
+        "PDE/Analysis/Calculus/Osgood.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 7
+      },
+      "sha256": "9ecc99fad00fa377d6c1dfc01c5fc7984501bd3f184e50a222ad5ab898f5be79"
+    },
+    "EulerLean.Euler.RealRieszSymmetry": {
+      "cited_private_sources": [
+        "PDE/Analysis/Fourier/L2Multiplier.lean",
+        "PDE/Analysis/MeasureTheory/Lp/MultiplierPairing.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 3
+      },
+      "sha256": "387fcc7730f876fd6400b0e2ba210ff68bb5f9f880ee783f8703591ef83849c7"
+    },
+    "EulerLean.Euler.RegularizedLagrangianField": {
+      "cited_private_sources": [
+        "PDE/Analysis/Evolution/ODE/Nonautonomous/Lipschitz.lean",
+        "PDE/Analysis/ODE/Volterra.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 3,
+        "theorem": 11
+      },
+      "sha256": "7706b5a78350ed64340abca7ca8263140aeb4a84495bdf297259757f7af3db06"
+    },
+    "EulerLean.Euler.RieszLpDuality": {
+      "cited_private_sources": [
+        "PDE/Analysis/MeasureTheory/Lp/Duality.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 8
+      },
+      "sha256": "a1054998629ba79b8f89f441a8312c01f3e9b8f39ab97beda6aa06dfeac7d447"
+    },
+    "EulerLean.Foundation.ClassicalBallDivergence": {
+      "cited_private_sources": [
+        "PDE/Analysis/Approximation/EndpointFlattening.lean",
+        "PDE/Analysis/Calculus/EuclideanBall/NormalCutoff.lean",
+        "PDE/Analysis/Calculus/IntegrationByParts/CompactSupport.lean",
+        "PDE/Analysis/Calculus/SmoothTransitionDerivatives.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 5,
+        "theorem": 20
+      },
+      "sha256": "02289ef7efe2624124a963166db6d82723d9c48d04b205ed815d7213f74be66f"
+    },
+    "EulerLean.Foundation.ClassicalBallRetractionObstruction": {
+      "cited_private_sources": [
+        "PDE/Analysis/FixedPoint/Brouwer/SmoothObstruction.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 1,
+        "theorem": 2
+      },
+      "sha256": "34540e7a5f38be7ad8504da0d9600513bff9ef7c78660cca819ba1b48182479a"
+    },
+    "EulerLean.Foundation.ClassicalBrouwerClosedBall": {
+      "cited_private_sources": [
+        "PDE/Analysis/FixedPoint/Brouwer/ClosedBall.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 2
+      },
+      "sha256": "e907d4c7bf99c7228e6c347e8ffe3b094f6ac596548d6d8444f7a2c35fc95b9c"
+    },
+    "EulerLean.Foundation.ClassicalBrouwerCompactConvex": {
+      "cited_private_sources": [
+        "PDE/Analysis/FixedPoint/Brouwer/CompactConvex.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 2
+      },
+      "sha256": "d788a30e7158b7fe202ad09bc51b2211dab776b2f019dc1f058b57ddc5ade67f"
+    },
+    "EulerLean.Foundation.ClassicalCofactorFlux": {
+      "cited_private_sources": [],
+      "reachable_declarations_by_kind": {
+        "definition": 2,
+        "theorem": 4
+      },
+      "sha256": "d128148c0006a135e4538aeb00b87223cb6b1d50fc7c58e68cee22505bb8a469"
+    },
+    "EulerLean.Foundation.ClassicalDeterminantAction": {
+      "cited_private_sources": [],
+      "reachable_declarations_by_kind": {
+        "definition": 1,
+        "theorem": 5
+      },
+      "sha256": "78650b1a1e4a7953803422f0cf59d02595c03251797e85178f072174c916da79"
+    },
+    "EulerLean.Foundation.ClassicalJacobianPiola": {
+      "cited_private_sources": [
+        "PDE/Analysis/Calculus/Jacobian/Basic.lean",
+        "PDE/Analysis/Calculus/Jacobian/Piola.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 4,
+        "theorem": 12
+      },
+      "sha256": "1eae85614c7097ff0a30e51bb961841e8d3b707f9783b33bb8dcc7401bf6404c"
+    },
+    "EulerLean.Foundation.ConvexMetricRetraction": {
+      "cited_private_sources": [
+        "PDE/Analysis/Convex/Projection/Retraction.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 1
+      },
+      "sha256": "0f6ff8d18f90e2f9aa99bf3ff3e1ce63267eb8fb997f986c67a128f59c2435b1"
+    },
+    "EulerLean.Foundation.DirectionalSpatialDerivative": {
+      "cited_private_sources": [
+        "PDE/Analysis/Calculus/IteratedFDerivSymmetry.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 3
+      },
+      "sha256": "49c3ad3707ed04d5de68c2ee1dda3d358dd7e586e50fe07a0be05561a236db71"
+    },
+    "EulerLean.Foundation.FiniteENNRealYoungConvolution": {
+      "cited_private_sources": [
+        "PDE/Analysis/Integration/Convolution/Young.lean"
+      ],
+      "reachable_declarations_by_kind": {},
+      "sha256": "c4ad02b54858411d1a04040837c6da4770f96dc2cd3c90d75f7f1d91cff89bb8"
+    },
+    "EulerLean.Foundation.JointRepresentativeFiniteLp": {
+      "cited_private_sources": [
+        "PDE/Analysis/MeasureTheory/Lp/Fubini.lean"
+      ],
+      "reachable_declarations_by_kind": {},
+      "sha256": "d2805be5ab50acfc188a3737938d0c577e4e364e1a3e5105659c136fec647b4e"
+    },
+    "EulerLean.Foundation.LocalACScalarComposition": {
+      "cited_private_sources": [
+        "PDE/Analysis/Evolution/Time/LocalChainRule.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 1
+      },
+      "sha256": "c9f68b7001a38fd58c9e92e72b22da431b388606c5cd70f8d41da0e80a0404c5"
+    },
+    "EulerLean.Foundation.MatrixDeterminantDerivative": {
+      "cited_private_sources": [
+        "PDE/Analysis/Matrix/Determinant/Derivative.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 2,
+        "theorem": 7
+      },
+      "sha256": "9717e126bdbac7c30b59fcc8a8003ec62a317023604392950c5969c92802c23f"
+    },
+    "EulerLean.Foundation.PlaneMaximalStrong": {
+      "cited_private_sources": [
+        "PDE/Analysis/MeasureTheory/Integral/Layercake.lean",
+        "PDE/Analysis/MeasureTheory/Maximal/Interval/Strong.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 2,
+        "theorem": 23
+      },
+      "sha256": "018dfd89f9e269ee1ba2d2928ed14456c0fb39497deed47322c54030c1201e66"
+    },
+    "EulerLean.Foundation.PlaneMaximalWeak": {
+      "cited_private_sources": [
+        "PDE/Analysis/MeasureTheory/Maximal/Interval/Weak.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 2,
+        "theorem": 12
+      },
+      "sha256": "0563472337643abb4c30f0f0b4f09f52690d9d872bf5217a5ebf77ac94af3703"
+    },
+    "EulerLean.Foundation.SmoothBallRayExit": {
+      "cited_private_sources": [
+        "PDE/Analysis/Convex/Ball/RayExit.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "definition": 2,
+        "theorem": 5
+      },
+      "sha256": "a2d6f33ebb3e1bdb6a8233cfca9cc6711118a0bd794855fa5c61e204221f78e9"
+    },
+    "EulerLean.Foundation.SphereJacobianSingularity": {
+      "cited_private_sources": [
+        "PDE/Analysis/Calculus/Jacobian/Sphere.lean",
+        "PDE/Analysis/InnerProductSpace/Calculus/Sphere.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 2
+      },
+      "sha256": "2ccaf728960c5b2412ee3cdbe37a3084a5d1e567bf6ca2ee59fde179fd58d03c"
+    },
+    "EulerLean.Foundation.StrictBallSmoothApproximation": {
+      "cited_private_sources": [
+        "PDE/Analysis/Approximation/Smooth/ClosedBall.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 2
+      },
+      "sha256": "ac54b9b8f71d74d8055b019829da594e0387ec7047b3ae94a0905fe46059817d"
+    },
+    "EulerLean.Foundation.TimeSpaceDerivative": {
+      "cited_private_sources": [
+        "PDE/Analysis/Integration/ParametricIntervalSmooth/Local.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 2
+      },
+      "sha256": "467c3459ff3bef59ad5d1a2d117405744dd6cce877a7c805558e24b75037e31e"
+    },
+    "EulerLean.Foundation.WeakTimeFTC": {
+      "cited_private_sources": [
+        "PDE/Analysis/Evolution/Time/WeakDerivative/AbsolutelyContinuous.lean",
+        "PDE/Analysis/Evolution/Time/WeakDerivative/Basic.lean",
+        "PDE/Analysis/Evolution/Time/WeakDerivative/Bounded.lean",
+        "PDE/Analysis/Evolution/Time/WeakDerivative/LocalConstant.lean",
+        "PDE/Analysis/Evolution/Time/WeakDerivative/Primitive.lean",
+        "PDE/Analysis/Evolution/Time/WeakDerivative/Representative.lean"
+      ],
+      "reachable_declarations_by_kind": {
+        "theorem": 9
+      },
+      "sha256": "be6812257f10e7a804cb41b24cfbe13276f84c2493802c1ba16c4f4c5b6e010a"
+    },
+    "EulerLean.Imported.LeanPDE.CompactFamilyBound": {
+      "cited_private_sources": [
+        "PDE/Analysis/Topology/CompactFamilyBound.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 1
+      },
+      "recorded_port_sha256": "6c1d0b0a09f9822ace2a811c9db3388b216579fe6cb1f2ac0fc4cd0f0a7117c6",
+      "sha256": "6c1d0b0a09f9822ace2a811c9db3388b216579fe6cb1f2ac0fc4cd0f0a7117c6"
+    },
+    "EulerLean.Imported.LeanPDE.CompactParametricIntegral": {
+      "cited_private_sources": [
+        "PDE/Analysis/Calculus/CompactParametricIntegral.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 4
+      },
+      "recorded_port_sha256": "765ff600cc666b0f7666a783565c6c469beb3877de81aedeb427b9ba32ebbed3",
+      "sha256": "765ff600cc666b0f7666a783565c6c469beb3877de81aedeb427b9ba32ebbed3"
+    },
+    "EulerLean.Imported.LeanPDE.CompactParametricRegularity": {
+      "cited_private_sources": [
+        "PDE/Analysis/Calculus/CompactParametricIntegral/ContDiff.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 4
+      },
+      "recorded_port_sha256": "179a759f6bfe317c1293344812c5a9a9f0d37679f9f2e67a66db10995f4ce279",
+      "sha256": "179a759f6bfe317c1293344812c5a9a9f0d37679f9f2e67a66db10995f4ce279"
+    },
+    "EulerLean.Imported.LeanPDE.CoordinateDifferentialCore": {
+      "cited_private_sources": [
+        "PDE/FDeriv/Operators.lean",
+        "PDE/FDeriv/PartialDeriv.lean",
+        "PDE/FDeriv/PartialDeriv/Support/Iterated.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "definition": 5,
+        "theorem": 4
+      },
+      "recorded_port_sha256": "2d406e3cb82a9e964d6768ecd3adf557419c30edae60a3d77304eed99baf2aab",
+      "sha256": "2d406e3cb82a9e964d6768ecd3adf557419c30edae60a3d77304eed99baf2aab"
+    },
+    "EulerLean.Imported.LeanPDE.DoubleRieszCore": {
+      "cited_private_sources": [
+        "PDE/Analysis/Fourier/DoubleRiesz.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "definition": 3,
+        "theorem": 14
+      },
+      "recorded_port_sha256": "367054de88d44798483f722ae2dcb2402fc81958e9633b2e416c27a61a6609c1",
+      "sha256": "367054de88d44798483f722ae2dcb2402fc81958e9633b2e416c27a61a6609c1"
+    },
+    "EulerLean.Imported.LeanPDE.DoubleRieszWeakPoisson": {
+      "cited_private_sources": [
+        "PDE/Analysis/Fourier/DoubleRiesz.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "definition": 2,
+        "theorem": 19
+      },
+      "recorded_port_sha256": "6088c2a44e1bfb4c6f78f768d9cbbe9168f325b1c09e707a65d9f7b56b2ef80b",
+      "sha256": "6088c2a44e1bfb4c6f78f768d9cbbe9168f325b1c09e707a65d9f7b56b2ef80b"
+    },
+    "EulerLean.Imported.LeanPDE.FlowAuxiliary": {
+      "cited_private_sources": [
+        "PDE/Analysis/Evolution/ODE/Nonautonomous/Lipschitz.lean",
+        "PDE/Analysis/ODE/Volterra.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 5
+      },
+      "recorded_port_sha256": "c1e33aa217c5fd672a5b15403b344a69e213a0f2db0656fe82da7c52f5d248dd",
+      "sha256": "c1e33aa217c5fd672a5b15403b344a69e213a0f2db0656fe82da7c52f5d248dd"
+    },
+    "EulerLean.Imported.LeanPDE.IntegralMinkowski": {
+      "cited_private_sources": [
+        "PDE/Analysis/MeasureTheory/Integral/Minkowski.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 9
+      },
+      "recorded_port_sha256": "8a2c3606bd324cc45dc61c533380ebf5f3535ef7cf4adeac06de45a26b8d676c",
+      "sha256": "8a2c3606bd324cc45dc61c533380ebf5f3535ef7cf4adeac06de45a26b8d676c"
+    },
+    "EulerLean.Imported.LeanPDE.JointRepresentative": {
+      "cited_private_sources": [
+        "PDE/Analysis/MeasureTheory/Lp/JointRepresentative/Basic.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 2
+      },
+      "recorded_port_sha256": "ffae4bd304e14bab7d166094ab4ef2bfbac2f68c4b6ab9cae0f9eb524a337200",
+      "sha256": "ffae4bd304e14bab7d166094ab4ef2bfbac2f68c4b6ab9cae0f9eb524a337200"
+    },
+    "EulerLean.Imported.LeanPDE.JointRepresentativeFubini": {
+      "cited_private_sources": [
+        "PDE/Analysis/MeasureTheory/Lp/Fubini.lean",
+        "PDE/Analysis/MeasureTheory/LpNorm.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 3
+      },
+      "recorded_port_sha256": "ccc00febd8cc62b36dd8072fefb38988f6efe912d87feaa2fd10e46062c3ca77",
+      "sha256": "ccc00febd8cc62b36dd8072fefb38988f6efe912d87feaa2fd10e46062c3ca77"
+    },
+    "EulerLean.Imported.LeanPDE.L2MultiplierCore": {
+      "cited_private_sources": [
+        "PDE/Analysis/Fourier/L2Multiplier.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "definition": 1,
+        "theorem": 19
+      },
+      "recorded_port_sha256": "f871d50beac2ebbbf2a9b323b1f0dcc560a6d87264102ecd39221a6c321a9891",
+      "sha256": "f871d50beac2ebbbf2a9b323b1f0dcc560a6d87264102ecd39221a6c321a9891"
+    },
+    "EulerLean.Imported.LeanPDE.LipschitzFlow": {
+      "cited_private_sources": [
+        "PDE/Analysis/ODE/Flow/Basic.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "constructor": 1,
+        "definition": 1,
+        "inductive": 1,
+        "theorem": 18
+      },
+      "recorded_port_sha256": "7c941d4cd4ef181cc7e245c752e8fe2a72424ab98508f6ca27ea85acede95719",
+      "sha256": "7c941d4cd4ef181cc7e245c752e8fe2a72424ab98508f6ca27ea85acede95719"
+    },
+    "EulerLean.Imported.LeanPDE.MaximalContinuation": {
+      "cited_private_sources": [
+        "PDE/Analysis/Evolution/ODE/MaximalContinuation.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 1
+      },
+      "recorded_port_sha256": "2115f17e896587150efa9505f6da2af674b251f79e31e8ff1f256e859f811985",
+      "sha256": "2115f17e896587150efa9505f6da2af674b251f79e31e8ff1f256e859f811985"
+    },
+    "EulerLean.Imported.LeanPDE.ParametricFlow": {
+      "cited_private_sources": [
+        "PDE/Analysis/ODE/Flow/Parametric.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 7
+      },
+      "recorded_port_sha256": "cd6cc83feb871e856cae90fa98c1a14c21192945f4d9d80d50c69f5c5d69eee3",
+      "sha256": "cd6cc83feb871e856cae90fa98c1a14c21192945f4d9d80d50c69f5c5d69eee3"
+    },
+    "EulerLean.Imported.LeanPDE.PartialRegularity": {
+      "cited_private_sources": [
+        "PDE/Analysis/Calculus/PartialRegularity.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "theorem": 3
+      },
+      "recorded_port_sha256": "e94d9a991a399f3258cff9729a72f55bb7d34b64c9a4b3c83a544a9771886b81",
+      "sha256": "e94d9a991a399f3258cff9729a72f55bb7d34b64c9a4b3c83a544a9771886b81"
+    },
+    "EulerLean.Imported.LeanPDE.ProductL2Sections": {
+      "cited_private_sources": [
+        "PDE/Analysis/MeasureTheory/Lp/Fubini.lean",
+        "PDE/Analysis/MeasureTheory/Lp/JointRepresentative.lean",
+        "PDE/Analysis/MeasureTheory/Lp/SectionReconstruction.lean",
+        "PDE/Analysis/MeasureTheory/StronglyMeasurable/Distance.lean"
+      ],
+      "reachable_declarations_by_kind": {},
+      "sha256": "fa5b3155b00d2d4eb8c2456f316620a689886356c90ad37b7f08b0f075a4b447"
+    },
+    "EulerLean.Imported.LeanPDE.SmoothVariation": {
+      "cited_private_sources": [
+        "PDE/Analysis/ODE/Flow/Variation.lean"
+      ],
+      "matches_recorded_port": true,
+      "reachable_declarations_by_kind": {
+        "constructor": 1,
+        "definition": 1,
+        "inductive": 1,
+        "theorem": 15
+      },
+      "recorded_port_sha256": "7c28f7315403cf3efd223172764c648c215bb7d4301765d4713a849cd8d2d541",
+      "sha256": "7c28f7315403cf3efd223172764c648c215bb7d4301765d4713a849cd8d2d541"
+    }
+  },
+  "private_checkout_clean": true,
+  "private_revision": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "private_sources": {
+    "PDE/Analysis/Approximation/EndpointFlattening.lean": {
+      "blob": "a2784886e85269c7fa28c3779818e26a715e48ad",
+      "sha256": "9adfb8baea2c47417697eaf0f526a337a9fec3925876f15eab3e8d438d95f8af"
+    },
+    "PDE/Analysis/Approximation/Smooth/ClosedBall.lean": {
+      "blob": "d7adccfc6907236055e9477278c70f024c9258c8",
+      "sha256": "5a977aef5b630c199efd455acf2d0f48f39a1dbb548cdb4edf9d7499bcae2583"
+    },
+    "PDE/Analysis/BoxIntegral/Partition/Stopping.lean": {
+      "blob": "e0b73f46b61e43c664cdb2f97db76e78bcd22d48",
+      "sha256": "0c81d9bf18500f159b0854924249ac9dabe9aaae8e29f25742b35d8a3e43c528"
+    },
+    "PDE/Analysis/Calculus/CompactParametricIntegral.lean": {
+      "blob": "151828b3fa65b4523397d6bcd1530c86997d844b",
+      "sha256": "b31420dbc013245c6d5669c489db0b9d7756b0f224eddf4020db0668b454ffd3"
+    },
+    "PDE/Analysis/Calculus/CompactParametricIntegral/ContDiff.lean": {
+      "blob": "e34f0332020a9a4b727249edb7ac52542e551b82",
+      "sha256": "2c5042ab7784cf46a6bca464e522dbc57a609636843745fd3ba2c403a55ba43d"
+    },
+    "PDE/Analysis/Calculus/EuclideanBall/NormalCutoff.lean": {
+      "blob": "1df11f2be47cf01ffd6c462448cdd00f095d685f",
+      "sha256": "1ac820f7aa186697f07551ce6ecd9f41042c3a42aba789c17f4f6e0968c8f79f"
+    },
+    "PDE/Analysis/Calculus/IntegrationByParts/CompactSupport.lean": {
+      "blob": "962d9b6051f995eda52ffe429a4127cdea2fe311",
+      "sha256": "a440a04c68efd42ee53a1a4306cd022b7050ff56148b92a175d79b55ab5051a4"
+    },
+    "PDE/Analysis/Calculus/IteratedFDerivSymmetry.lean": {
+      "blob": "0f077c89a09d773258ee4c6a0eb59cd2583f2095",
+      "sha256": "97e2e56cb1107d17ca9694916a2845f46fa953ec5253b70f9668fccf40029b06"
+    },
+    "PDE/Analysis/Calculus/Jacobian/Basic.lean": {
+      "blob": "87a16c2521e31e85f42d3b665ed034de122b9137",
+      "sha256": "f09e96dcda5367bd90da51102ac057f65124ceee7aafeccf8988eefae210de0d"
+    },
+    "PDE/Analysis/Calculus/Jacobian/Piola.lean": {
+      "blob": "e5a854bb324907232c5ff6c615ae94a3368f91ab",
+      "sha256": "c5b036991b4d984147e8a1795a4583101628f8c0d646b2901791dd78350ac272"
+    },
+    "PDE/Analysis/Calculus/Jacobian/Sphere.lean": {
+      "blob": "cd79660051923397cef8ef60d2912b4c80527c91",
+      "sha256": "cd870159ec1122f973f155d7d2f0ad8996efc9e941d8f4eea2f1ee52eeaa4659"
+    },
+    "PDE/Analysis/Calculus/Osgood.lean": {
+      "blob": "5aa2b37030f50fa6d2be3739e3d8ba197784abd0",
+      "sha256": "057e67ae3f48d26800df37766e90e23f16715f7e3548852c3cd3e67a4d274b91"
+    },
+    "PDE/Analysis/Calculus/PartialRegularity.lean": {
+      "blob": "881eb93f9625d44cfc33574efab1f630a402028a",
+      "sha256": "c3a6da189a8d2ff913bee62ca93cf326d237efd972d4f27f4ee64f613cd23f0d"
+    },
+    "PDE/Analysis/Calculus/SmoothTransitionDerivatives.lean": {
+      "blob": "0b39da81b8edd73a4339c693e23a89a9ccbf065b",
+      "sha256": "9038e74e3b14b4405173d6747b4da0054b5718ff930fc66d4d835d6f91d5bd4d"
+    },
+    "PDE/Analysis/Convex/Ball/RayExit.lean": {
+      "blob": "f5be309450ee59164fdd5f24b526e264c41283dd",
+      "sha256": "e8cc3d8fbbaf7b0bf0e8bd8c2a49b8cbdeb470d94dd9f484d0cf26fa94b4241a"
+    },
+    "PDE/Analysis/Convex/Projection/Retraction.lean": {
+      "blob": "ed5cae29a00aff07c0d274622b9c54a89f36f79d",
+      "sha256": "ed29293812fd63a3274d76bb9393eab08275ed6bb81a50a18f0793f4b9b7bef8"
+    },
+    "PDE/Analysis/Evolution/ODE/MaximalContinuation.lean": {
+      "blob": "d27da3d2986f59ad11653e6eec88a512e4338622",
+      "sha256": "2115f17e896587150efa9505f6da2af674b251f79e31e8ff1f256e859f811985"
+    },
+    "PDE/Analysis/Evolution/ODE/Nonautonomous/Lipschitz.lean": {
+      "blob": "c2530d9be17dbfe8ac2e6ed330c5a30e9bb7869e",
+      "sha256": "ddaae2736d3c32d37589f0349426339298aa50a49c9e52b16015b41f808963dc"
+    },
+    "PDE/Analysis/Evolution/Time/LocalChainRule.lean": {
+      "blob": "ed84910645b08d42dc194664717f173edcbadd37",
+      "sha256": "2f3d88c61febe98e41b3901d16312fe775fccc84f8e1f9376c518c49eeb73de7"
+    },
+    "PDE/Analysis/Evolution/Time/WeakDerivative/AbsolutelyContinuous.lean": {
+      "blob": "17338830f7fcd22b24b0b5c8de3671e704887410",
+      "sha256": "95c70f1abddf84c2d2842ff2f69d03b2d823d750c812b50f57cd0e36c10f6db5"
+    },
+    "PDE/Analysis/Evolution/Time/WeakDerivative/Basic.lean": {
+      "blob": "7f548cf250d7858ef3dd470341b134d675c97f58",
+      "sha256": "f01995a4702fa1644758a257690125db5b9f7aa8fcb0cd95115e9ce488968795"
+    },
+    "PDE/Analysis/Evolution/Time/WeakDerivative/Bounded.lean": {
+      "blob": "2d2fb798641ac9a81e68dcaa532130c3f4c83ed3",
+      "sha256": "c0b15ca5deabc294140cab718dc3d0271eb9ac2f3853885f789970d3c5495ec7"
+    },
+    "PDE/Analysis/Evolution/Time/WeakDerivative/LocalConstant.lean": {
+      "blob": "6b3c1a07cbad4afe7e7bf010a8756f89bbee6dc7",
+      "sha256": "13e56c383346cc38f5436bf63b62a245bdc00d96596ee8b244647721486d912b"
+    },
+    "PDE/Analysis/Evolution/Time/WeakDerivative/Primitive.lean": {
+      "blob": "55daa816e00eeae3a6d0fc3a50b18f2d2dd057b0",
+      "sha256": "579649abc03eb7e0378ea2a0af254a1bb65e391321418de06c8ca63d215b00b6"
+    },
+    "PDE/Analysis/Evolution/Time/WeakDerivative/Representative.lean": {
+      "blob": "e0cd74dab271cb613d2db84ee2e79be48ffae69a",
+      "sha256": "447260e10b963a1549bb1c09ed18535d824fa155471f21740b524315b48dc5e2"
+    },
+    "PDE/Analysis/FixedPoint/Brouwer/ClosedBall.lean": {
+      "blob": "69c49d1e8d571764a1f258eb0e99153c472f2f18",
+      "sha256": "7d448fe05773ef704e5e3a12dcca034513637bde0bb2fb7cb287a72d8bffc40d"
+    },
+    "PDE/Analysis/FixedPoint/Brouwer/CompactConvex.lean": {
+      "blob": "06e05991fe15d3d1ff3da4e6d9a41c4efc9dea7a",
+      "sha256": "6bf0eb1082675945b85e8144d7c1fbd3ec96f47c6c83548108980191c98b5faa"
+    },
+    "PDE/Analysis/FixedPoint/Brouwer/SmoothObstruction.lean": {
+      "blob": "1e1823a80b729a02506ac0ebef66351725e91277",
+      "sha256": "142182cc18f078eeb588a480bddd00c82905bd03afc23106ea77993c4f6d86ea"
+    },
+    "PDE/Analysis/Fourier/DoubleRiesz.lean": {
+      "blob": "08499dc763b37ec123a410f16ea03baff550d339",
+      "sha256": "364efb947dc6720d0c0825703c7a0c17f063a5e511de41b4e275dc28ccf1d09a"
+    },
+    "PDE/Analysis/Fourier/L2Multiplier.lean": {
+      "blob": "ad51da58c9b9110b8b6ee17664d2e7a079f53e31",
+      "sha256": "973ba1d5dad15bd0a9a20f4f9607b5a58123ea6ed2d23430a44c51bbcb26fc64"
+    },
+    "PDE/Analysis/InnerProductSpace/Calculus/Sphere.lean": {
+      "blob": "0ac2d7c76fdafd702748dbe31950f9ca42273eb1",
+      "sha256": "328d367b455e362e628fbb1333da6a318e4a7866dc5928ef017d5b6a7a851b0f"
+    },
+    "PDE/Analysis/Integration/Convolution/Young.lean": {
+      "blob": "2206c44dc583b884bf142a3254fe4c43402b8f01",
+      "sha256": "a2feb0240334430820ffa91b3c4f8a35264114d85f13ccacb949c7d22db24723"
+    },
+    "PDE/Analysis/Integration/ParametricIntervalSmooth/Local.lean": {
+      "blob": "e1ed3b052a6f448dbdb0614b26626d023662a4e9",
+      "sha256": "78165bcf84637773204e8e2d94077d493c8bc97eec506b6ca5737690dad4a9cf"
+    },
+    "PDE/Analysis/Matrix/Determinant/Derivative.lean": {
+      "blob": "51d0aaefa05f42e6f39488d3617714f3cf72a425",
+      "sha256": "aa6d0a8692b48a748233075e583b0ce3e00c0d6bdea16860818639709f8fc8c0"
+    },
+    "PDE/Analysis/MeasureTheory/Integral/Layercake.lean": {
+      "blob": "780ea38f7e11ae286808a68b02b3cc8b24465ce7",
+      "sha256": "e575c8ee69327e4e494acb59584faea249d6776c5118fcf943f1f593a7dec170"
+    },
+    "PDE/Analysis/MeasureTheory/Integral/Minkowski.lean": {
+      "blob": "4cf5fe21120e9c8b8d5b6c843a0a2ef014784d4b",
+      "sha256": "702810ec5d59c7eeef97e8e81ebd343b9da701dcd4056520d1150e507b3ff798"
+    },
+    "PDE/Analysis/MeasureTheory/Lp/Duality.lean": {
+      "blob": "bb66b6b986f74b1ce2a43141e6bb14f25c4ca49c",
+      "sha256": "30b138235617d73f6a93363218bc8466a176e943d15be50be6c1df44676a5586"
+    },
+    "PDE/Analysis/MeasureTheory/Lp/EuclideanFields.lean": {
+      "blob": "46484041e9a8ecff17010f35ce184d13915d29ff",
+      "sha256": "80ba9ccefecaebe0b57d41c08bba249dea31db5f95def2ac996f4d89729047b6"
+    },
+    "PDE/Analysis/MeasureTheory/Lp/Fubini.lean": {
+      "blob": "73450eeb65bd4f5f4fb952072c4974c539b58969",
+      "sha256": "78f495b5a55294f125a8314bc05b8eec8f75fb2487005a98d1196be71cf2d9f0"
+    },
+    "PDE/Analysis/MeasureTheory/Lp/JointRepresentative.lean": {
+      "blob": "e3ec743c0dd6cd67ef63c19c6a384be22be26257",
+      "sha256": "4fd9655bc23a75d9c4afcfa9ef7b55b372a1dc21b049ba161549b05870a49488"
+    },
+    "PDE/Analysis/MeasureTheory/Lp/JointRepresentative/Basic.lean": {
+      "blob": "40ac0092947ec9675beeb88a1d2f77fdd6140157",
+      "sha256": "8045374690eef0f9fa182782b85a01745468da9097eea7701b2596c6904485b1"
+    },
+    "PDE/Analysis/MeasureTheory/Lp/MultiplierPairing.lean": {
+      "blob": "6fd33b8c1b51fc102bc43fb05ef12dd757b5a2c5",
+      "sha256": "23e717292578cea62854f67b10f707a0bc8556e95268a90f2ff1629a404d0c5f"
+    },
+    "PDE/Analysis/MeasureTheory/Lp/SectionReconstruction.lean": {
+      "blob": "a3a9a4a9f9fe0638e5a55fef39015de9dd5be606",
+      "sha256": "ef8b017703244775f410c730230316f40e92ab16261f79105e079d9103ef6221"
+    },
+    "PDE/Analysis/MeasureTheory/LpNorm.lean": {
+      "blob": "637034d53074188fea0df7ea6f1fe50ea8396a7b",
+      "sha256": "abc23315b48269ffe176ecf11db719c4f0bd1612a8ebf5238102f8af8199b67e"
+    },
+    "PDE/Analysis/MeasureTheory/Maximal/Interval/Strong.lean": {
+      "blob": "8a5530db1f6c832c733c7ee00c5efd9ec07b7fa8",
+      "sha256": "4aeb3b98ac025afa7e5b499155269ecca3179d1e1b34908bc549c2187961d9c5"
+    },
+    "PDE/Analysis/MeasureTheory/Maximal/Interval/Weak.lean": {
+      "blob": "90ffd18bf24baed6b93c5eb229e18ea405293e61",
+      "sha256": "7ee830f267b0b8864c5b93e6beced689070a928f533b941a04ec4e43f77e9db0"
+    },
+    "PDE/Analysis/MeasureTheory/StronglyMeasurable/Distance.lean": {
+      "blob": "21e486166b95537ec021d888e36d4449dc8d7ce2",
+      "sha256": "3c9ad51e3efb3adeb76b14bfdd74d87a604fe6ed39605e309ad66ee47f73f425"
+    },
+    "PDE/Analysis/ODE/Flow/Basic.lean": {
+      "blob": "e938613bac1716d4c956ca33fb9885769fc7aec3",
+      "sha256": "8d1ccb64a4a6fe22855b6c5a0fee22cb5723ebb2073c484b26b532f288ce5a9f"
+    },
+    "PDE/Analysis/ODE/Flow/Parametric.lean": {
+      "blob": "9d5629a7a46285e8d4adacad59e99aec838a2b64",
+      "sha256": "c2fdfc3ab8a3d81e8ab3e2179aa08d41a5f9e2170f03b542a89380a496a9f7d3"
+    },
+    "PDE/Analysis/ODE/Flow/Variation.lean": {
+      "blob": "a697c77bcc3c3e8e52701052fb91332ee7f18faf",
+      "sha256": "ae648a5d35bdc337ebf733a67683e35e81380a2ca26b6d9d66919a9ea20cf612"
+    },
+    "PDE/Analysis/ODE/Volterra.lean": {
+      "blob": "715d330bb0c331570dd70ee48700ffb8036427b3",
+      "sha256": "a2f0fdf64ebd31dd1271302f8086b24daf3a173b6175dc211731603044093bf7"
+    },
+    "PDE/Analysis/Topology/CompactFamilyBound.lean": {
+      "blob": "61382cc31de953cf39e497e55f0d62dac46ebc28",
+      "sha256": "d721116a6b0fb94dcc64e46d24a0a5dc9253bf00bf1e79a706244b83a662f89c"
+    },
+    "PDE/FDeriv/Operators.lean": {
+      "blob": "837d8264e6fd49f8f2df300af7fad9cb6f612dfc",
+      "sha256": "6922594f4d9924819623ccecb5dff640fa67687cd08f224f5fa4251eea128464"
+    },
+    "PDE/FDeriv/PartialDeriv.lean": {
+      "blob": "c5c2e1b21c363356568307f19088165446914aec",
+      "sha256": "0e0fc407311df987f7cab04d7b8b2517248e40117d3fa9ba477e4fb8b0db9dab"
+    },
+    "PDE/FDeriv/PartialDeriv/Support/Iterated.lean": {
+      "blob": "2c13caf21e8fa4d13971054cc003c869d4234b29",
+      "sha256": "fbece0f3ce00af05914e7f9bf47f0d49f2e97065854c23d23495b5dacaf3d231"
+    },
+    "PDE/Fluid/NavierStokes/RieszPressure.lean": {
+      "blob": "7d1b8706e145d0377b85207317e23b6bbc48302a",
+      "sha256": "56b17d2ef27b542a632ccfabec06616db85cebebd6ab662f2299097aead4cc56"
+    },
+    "PDE/Fluid/NavierStokes/RieszPressure/Sobolev.lean": {
+      "blob": "19c191150ce60cd2c455da9690199b94f0573e13",
+      "sha256": "12d8826b305dfbf52eebf5b8a68c2b4c1c141a1aaf3fa90d33a6aa248628629d"
+    }
+  },
+  "project_revision": "580132621977afd08b1aba605008c330a0e99df3"
+}

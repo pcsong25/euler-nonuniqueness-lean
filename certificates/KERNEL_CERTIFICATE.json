@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "PARTIAL",
+  "scope": "Publication preparation checkpoint; no new complete kernel certificate yet",
+  "original_certified_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+  "checked_source_baseline": "ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "package_revisions": {
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
+  },
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "observed_release_axioms": null,
+  "release_roots": [
+    "EulerLean.Euler.definition11_iff_distribution_momentum",
+    "EulerLean.Euler.theorem12",
+    "EulerLean.Patch.Proposition46.realize",
+    "EulerLean.Patch.proposition_4_6"
+  ],
+  "fresh_build_status": {
+    "macbook": "RUNNING",
+    "mac_pro": "RUNNING"
+  },
+  "kernel_verification_status": "PENDING",
+  "semantic_correspondence_status": "Proposition 4.6 scope clarified by author; further full-scope approvals pending",
+  "historical_certificate": "ORIGINAL_MANUSCRIPT_CERTIFICATE.json",
+  "source_manifest": "SOURCE_MANIFEST.json",
+  "updated_utc": "2026-12-02T17:23:42.835585+00:00"
+}

@@ -1,0 +1,10 @@
+:root { --navy:#17344a; --teal:#176a7a; --paper:#fafbfc; }
+body { background:var(--paper); color:#203340; font-family:Georgia,serif; line-height:1.65; }
+header, h1, h2, h3, .toc { font-family:system-ui,sans-serif; color:var(--navy); }
+header { border-bottom:3px solid var(--teal); }
+.content { max-width:980px; }
+a { color:var(--teal); }
+.theorem, .proposition, .lemma, .definition, .corollary { margin:1.6rem 0; padding:1.15rem 1.4rem; border:1px solid #d9e2e8; border-left:4px solid #a1b4c0; border-radius:4px; background:white; }
+.thmheading { font-family:system-ui,sans-serif; }
+code, tt { font-size:.83em; overflow-wrap:anywhere; }
+#Legend { background:white; border:1px solid #d9e2e8; border-radius:5px; }

@@ -1,0 +1,20 @@
+{
+  "private_pin": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "originals": [
+    {
+      "path": "PDE/Analysis/InnerProductSpace/Calculus/Sphere.lean",
+      "sha256": "328d367b455e362e628fbb1333da6a318e4a7866dc5928ef017d5b6a7a851b0f"
+    },
+    {
+      "path": "PDE/Analysis/Calculus/Jacobian/Sphere.lean",
+      "sha256": "cd870159ec1122f973f155d7d2f0ad8996efc9e941d8f4eea2f1ee52eeaa4659"
+    }
+  ],
+  "compatible_file": "EulerLean/Foundation/SphereJacobianSingularity.lean",
+  "compatible_sha256": "2ccaf728960c5b2412ee3cdbe37a3084a5d1e567bf6ca2ee59fde179fd58d03c",
+  "proof_bodies_byte_identical_after_notation_expansion": true,
+  "private_read_only": true,
+  "private_built_or_imported": false,
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "certifies_brouwer_or_main": false
+}

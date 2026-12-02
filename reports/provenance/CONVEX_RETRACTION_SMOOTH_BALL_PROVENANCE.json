@@ -1,0 +1,29 @@
+{
+  "private_pin": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "private_toolchain": "leanprover/lean4:v4.35.0",
+  "workspace_toolchain": "leanprover/lean4:v4.33.0",
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "changes": [
+    "mechanical module/public/expose surface removal",
+    "EulerLean namespaces",
+    "local proved retraction import for strict approximation",
+    "explicit autoImplicit false and provenance documentation"
+  ],
+  "files": [
+    {
+      "source": "PDE/Analysis/Convex/Projection/Retraction.lean",
+      "source_sha256": "ed29293812fd63a3274d76bb9393eab08275ed6bb81a50a18f0793f4b9b7bef8",
+      "target": "EulerLean/Foundation/ConvexMetricRetraction.lean",
+      "target_sha256": "0f6ff8d18f90e2f9aa99bf3ff3e1ce63267eb8fb997f986c67a128f59c2435b1",
+      "proof_body_byte_identical": true
+    },
+    {
+      "source": "PDE/Analysis/Approximation/Smooth/ClosedBall.lean",
+      "source_sha256": "5a977aef5b630c199efd455acf2d0f48f39a1dbb548cdb4edf9d7499bcae2583",
+      "target": "EulerLean/Foundation/StrictBallSmoothApproximation.lean",
+      "target_sha256": "ac54b9b8f71d74d8055b019829da594e0387ec7047b3ae94a0905fe46059817d",
+      "proof_body_byte_identical": true
+    }
+  ],
+  "scope": "only these two adapted proofs; no claim that the private Brouwer closure is kernel-audited"
+}

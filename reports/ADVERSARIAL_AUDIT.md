@@ -1,0 +1,34 @@
+# Independent adversarial publication audit
+
+Reference proof revision: `be1e0bd72a02c235be7976cf669f308792eea52a`. This audit preserves the frozen proof. Publication evidence must distinguish direct observations, original certificates, new compiler checks and remaining semantic work.
+
+## Findings
+
+| ID | Severity | Affected assertion | Finding and disposition |
+| --- | --- | --- | --- |
+| S1 | High finding; intent clarified | Exact standalone Proposition 4.6 | `Proposition46.AtScale` applies to `Prepared` Section 6.2 pairs. `Result` and `Both` retain contact/phase-admission conditions beyond quiet persistence. The literal page-38 statement needs a precise reconciliation with the phase condition stated on page 39. The author subsequently confirmed those inherited restrictions; the correspondence must retain them explicitly. No theorem was weakened or repaired. |
+| S2 | Medium; documented specialization | Arbitrary initial phases | Prepared quiet centers fix the lower phases, while the broader Section 5 statement permits arbitrary common lower phases. The wrapper is nonvacuous and useful for the constructed family, but that does not establish a general separately quantified result. |
+| T1 | Medium; corrected audit terminology | Transitive proof-body checking | Original traversals inspect stored bodies and axiom dependencies. Named module replay rechecks that module against imported environments. Neither alone establishes fresh replay of every imported body. New reports distinguish inspection from fresh-environment replay and record actual successful coverage. |
+| R1 | Medium; corrected reproduction procedure | Clean builds | Reusing an existing snapshot name resumes previous object files. A new checkout/output directory is required. The release builder rejects existing project outputs and invokes Lean directly, preventing dependency source compilation. |
+| R2 | Medium; publication tooling | Whole-manuscript certificate | Original final JSON assembly depended on temporary local scripts/logs. Curated original evidence is preserved, and new portable release scripts record actual commands, source hashes and exit codes. Successful new verification remains a separate gate. |
+| P1 | Low; corrected export | Personal filesystem locations | Three production comments contained an absolute private checkout path. Only those comments were redacted. Original/export hashes record every change; mathematical source tokens are preserved. |
+| D1 | Positive evidence, not a defect | Private-library independence | All 2,744 aggregate source modules resolve to committed files; all 36 named results map to 50 declarations. Required LeanPDE adaptations are included with Apache attribution. No private package/path import or hidden local source was found. Runtime isolation is checked separately. |
+| B1 | Environmental; diagnosed | Remote cache setup | The remote Mac Pro's initial soft descriptor limit was 256. Cache extraction reported `Too many open files`; the same pinned download is retried with a process-local higher limit. No package version or source theorem changed. |
+
+## Main theorem and finite construction
+
+The independently expanded main target has only `p : ℝ` and `1 < p` as universal mathematical inputs. It constructs a real compactly supported common datum, two canonical unforced Euler evolutions, actual strong `Lp` paths, invertible measure-preserving flows, exact transport, renormalization/invariants and one positive-time signed observable difference. The unrestricted-pressure equivalence preserves velocity and forward/inverse maps literally and the vorticity class at every closed time.
+
+The inspected finite cascade uses one original shooting function on nested parameter intervals and chooses the hierarchy scale before all cutoffs. Its assembly constructs finite data and selected crossings from earlier theorems. The final theorem does not depend on the later named Proposition 4.6 wrapper. The author's clarification resolves the intended source scope. The scope finding therefore does not itself show the main theorem is false or that its cascade is assumed.
+
+This is a focused independent review, not a claim that every one of the 82,189 reachable proof declarations or all 36 broad source statements was newly read by a human. The unreviewed correspondence obligations remain explicit. See [detailed findings](ADVERSARIAL_SEMANTIC_REVIEW.md), [focused correspondence](../docs/SEMANTIC_CORRESPONDENCE.md) and [all-result mapping](RESULT_MAP.json).
+
+## Integrity and code quality
+
+The production source scanner passed on the sanitized export before the new build. It rejects forbidden proof placeholders, postulates, native-evaluation shortcuts, unsafe code and Scratch imports after stripping comments and strings. This is supplementary source screening, not a proof of the dependency graph's safety. The actual closure traversals and kernel commands provide the complementary compiled-environment evidence.
+
+No proof optimization or import refactor was attempted. The export retains the original aggregate closure, includes only required audit Scratch files, and excludes untracked experiments, development notes, transcript history, compiled artifacts and 27 other production-tree files outside the frozen aggregate (the two audit modules outside that aggregate are retained). Exact counts and hashes are in the import and source manifests. Curating the release reduces navigation and history overhead; no measured compilation speedup is claimed.
+
+## Release judgment
+
+The repository cannot yet be described as fully publication-ready. In particular, passing Lean compilation cannot resolve S1/S2 or make unreviewed source correspondences green. See [the readiness report](../RELEASE_READINESS_REPORT.md) for the latest independently evidenced gate results and remaining author actions.

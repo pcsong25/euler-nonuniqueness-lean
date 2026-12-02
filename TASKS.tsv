@@ -1,0 +1,9 @@
+TASK	STATUS	NEXT_ACTION
+Source export	VERIFIED_STATIC	Compare final manifests before push
+Dependencies and license	VERIFIED_STATIC	Complete runtime isolated build
+Laptop source build	RUNNING	Inspect .lake/reproductions/macbook/build-driver.log
+Remote source build	RUNNING	Inspect authorized SSH reproduction directory
+Kernel verification	PENDING_BUILD	Run scripts/release_verify.py with actual evidence
+Semantic correspondence	UNRESOLVED	Await author scope interpretation; review remaining nodes
+Blueprint	IN_PROGRESS	Compile web/PDF and actual name check
+Private GitHub and CI	CREATED_PRIVATE	Push sanitized candidate and inspect workflow runs

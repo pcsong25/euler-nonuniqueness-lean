@@ -1,0 +1,43 @@
+{
+  "revision": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "private_root": "LeanPDE",
+  "original_unchanged": true,
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "audit": "All public declarations are in the complete standard-only transitive audit; private dependencies covered transitively.",
+  "sources": [
+    {
+      "path": "PDE/FDeriv/PartialDeriv.lean",
+      "sha256": "0e0fc407311df987f7cab04d7b8b2517248e40117d3fa9ba477e4fb8b0db9dab"
+    },
+    {
+      "path": "PDE/FDeriv/PartialDeriv/Support/Iterated.lean",
+      "sha256": "fbece0f3ce00af05914e7f9bf47f0d49f2e97065854c23d23495b5dacaf3d231"
+    },
+    {
+      "path": "PDE/FDeriv/Operators.lean",
+      "sha256": "6922594f4d9924819623ccecb5dff640fa67687cd08f224f5fa4251eea128464"
+    },
+    {
+      "path": "PDE/Analysis/Fourier/DoubleRiesz.lean",
+      "sha256": "364efb947dc6720d0c0825703c7a0c17f063a5e511de41b4e275dc28ccf1d09a"
+    }
+  ],
+  "targets": [
+    {
+      "path": "EulerLean/Imported/LeanPDE/CoordinateDifferentialCore.lean",
+      "sha256": "2d406e3cb82a9e964d6768ecd3adf557419c30edae60a3d77304eed99baf2aab"
+    },
+    {
+      "path": "EulerLean/Imported/LeanPDE/DoubleRieszWeakPoisson.lean",
+      "sha256": "6088c2a44e1bfb4c6f78f768d9cbbe9168f325b1c09e707a65d9f7b56b2ef80b"
+    }
+  ],
+  "adaptations": [
+    "Keep actual coordinate partial/iterated/laplacian definitions; replace notation-dispatch smoothness proof with primary mathlib fderiv calculus",
+    "Keep original final theorem type, real-test class and real-inner proof blocks",
+    "Replace broad private general weak-derivative/Fourier graph with proved concrete C-infinity compact Schwartz-test Fourier derivative identities from primary mathlib",
+    "Explicitly prove both tested densities integrable by actual L2 Holder"
+  ],
+  "review": "Fresh bounds_review independently verified all source hashes, retained types/proofs and primary Schwartz Fourier sign/normalization, genuine tested integrabilities and lack of totalized class fallback. Author audited all20public declarations plus private real-inner helper directly.",
+  "scope": "Genuine L2 double-Riesz weak-Poisson pairing only. No general real-q CZ, physical derivative identification, pressure-L3 or Euler momentum is claimed."
+}

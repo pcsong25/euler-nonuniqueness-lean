@@ -1,0 +1,85 @@
+EulerLean: Lean formalization of the supplied Euler nonuniqueness manuscript
+Frozen source revision: be1e0bd72a02c235be7976cf669f308792eea52a
+
+This code export is distributed under Apache License 2.0; see LICENSE.
+Existing source notices identify the original contributors. No new copyright
+holder is asserted by this notice.
+
+INCORPORATED LEANPDE MATERIAL
+Copyright (c) 2026 LeanPDE Team. All rights reserved.
+Released under Apache 2.0 license. Authors: LeanPDE Team.
+
+The following 46 included files copy, adapt or credit material from historical
+LeanPDE revision 188c7213dc6d05ac2eb37bfaa612fac638d51d4e. Their existing
+headers retain attribution and document adaptations. The 16 files under
+EulerLean/Imported/LeanPDE are isolated source ports; the remaining files include
+adaptations and new proofs built on them. The original upstream root had no
+NOTICE according to the retained historical comparison. The Apache license is
+preserved in LICENSES/LeanPDE-Apache-2.0.txt.
+
+  EulerLean/Euler/CalderonZygmundStopping.lean
+  EulerLean/Euler/CanonicalLpPressure.lean
+  EulerLean/Euler/L2PressurePoisson.lean
+  EulerLean/Euler/OsgoodCauchy.lean
+  EulerLean/Euler/OsgoodModulus.lean
+  EulerLean/Euler/OsgoodStability.lean
+  EulerLean/Euler/RealRieszSymmetry.lean
+  EulerLean/Euler/RegularizedLagrangianField.lean
+  EulerLean/Euler/RieszLpDuality.lean
+  EulerLean/Foundation/ClassicalBallDivergence.lean
+  EulerLean/Foundation/ClassicalBallRetractionObstruction.lean
+  EulerLean/Foundation/ClassicalBrouwerClosedBall.lean
+  EulerLean/Foundation/ClassicalBrouwerCompactConvex.lean
+  EulerLean/Foundation/ClassicalCofactorFlux.lean
+  EulerLean/Foundation/ClassicalDeterminantAction.lean
+  EulerLean/Foundation/ClassicalJacobianPiola.lean
+  EulerLean/Foundation/ConvexMetricRetraction.lean
+  EulerLean/Foundation/DirectionalSpatialDerivative.lean
+  EulerLean/Foundation/FiniteENNRealYoungConvolution.lean
+  EulerLean/Foundation/JointRepresentativeFiniteLp.lean
+  EulerLean/Foundation/LocalACScalarComposition.lean
+  EulerLean/Foundation/MatrixDeterminantDerivative.lean
+  EulerLean/Foundation/PlaneMaximalStrong.lean
+  EulerLean/Foundation/PlaneMaximalWeak.lean
+  EulerLean/Foundation/SmoothBallRayExit.lean
+  EulerLean/Foundation/SphereJacobianSingularity.lean
+  EulerLean/Foundation/StrictBallSmoothApproximation.lean
+  EulerLean/Foundation/TimeSpaceDerivative.lean
+  EulerLean/Foundation/WeakTimeFTC.lean
+  EulerLean/Imported/LeanPDE/CompactFamilyBound.lean
+  EulerLean/Imported/LeanPDE/CompactParametricIntegral.lean
+  EulerLean/Imported/LeanPDE/CompactParametricRegularity.lean
+  EulerLean/Imported/LeanPDE/CoordinateDifferentialCore.lean
+  EulerLean/Imported/LeanPDE/DoubleRieszCore.lean
+  EulerLean/Imported/LeanPDE/DoubleRieszWeakPoisson.lean
+  EulerLean/Imported/LeanPDE/FlowAuxiliary.lean
+  EulerLean/Imported/LeanPDE/IntegralMinkowski.lean
+  EulerLean/Imported/LeanPDE/JointRepresentative.lean
+  EulerLean/Imported/LeanPDE/JointRepresentativeFubini.lean
+  EulerLean/Imported/LeanPDE/L2MultiplierCore.lean
+  EulerLean/Imported/LeanPDE/LipschitzFlow.lean
+  EulerLean/Imported/LeanPDE/MaximalContinuation.lean
+  EulerLean/Imported/LeanPDE/ParametricFlow.lean
+  EulerLean/Imported/LeanPDE/PartialRegularity.lean
+  EulerLean/Imported/LeanPDE/ProductL2Sections.lean
+  EulerLean/Imported/LeanPDE/SmoothVariation.lean
+
+The historical source inventory identifies 57 upstream source files. Detailed
+relative source names, source hashes and adaptation records are in
+reports/provenance/. Their review statements are historical; current source
+hashes are in reports/SOURCE_IMPORT_INVENTORY.json. Three source-comment
+redactions remove an absolute checkout prefix without changing Lean code.
+
+PUBLIC DEPENDENCIES
+The separately fetched public dependencies are pinned in lake-manifest.json.
+mathlib, plausible, LeanSearchClient, importGraph, proofwidgets, aesop, Qq and
+batteries are Apache-2.0 licensed. Cli is MIT licensed; its LICENSE credits
+Copyright (c) 2021 mhuisi. Source URLs and exact license hashes are recorded in
+docs/DEPENDENCIES.md and reports/SOURCE_IMPORT_INVENTORY.json.
+
+MANUSCRIPT ATTRIBUTION
+Thomas Y. Hou, Xiang Qin, Peicong Song and Wenhan Zhang,
+Nonuniqueness of the 2D Euler Evolutions with L1 intersection Lp Vorticity,
+arXiv:2610.40553v1, 29 October 2026, https://arxiv.org/abs/2610.40553v1.
+The manuscript PDF and extracted text are not bundled. The software license
+does not assert redistribution rights in the manuscript.

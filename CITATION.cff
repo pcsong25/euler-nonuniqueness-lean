@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the manuscript in preferred-citation. The named people are
+  credited here as manuscript authors; source-code attribution is preserved
+  in NOTICE and individual file headers.
+type: software
+title: "EulerLean: Lean formalization of Euler nonuniqueness"
+version: "be1e0bd72a02c235be7976cf669f308792eea52a"
+license: Apache-2.0
+authors:
+  - family-names: Hou
+    given-names: "Thomas Y."
+  - family-names: Qin
+    given-names: Xiang
+  - family-names: Song
+    given-names: Peicong
+  - family-names: Zhang
+    given-names: Wenhan
+preferred-citation:
+  type: article
+  title: "Nonuniqueness of the 2D Euler Evolutions with L¹ ∩ Lᵖ Vorticity"
+  authors:
+    - family-names: Hou
+      given-names: "Thomas Y."
+    - family-names: Qin
+      given-names: Xiang
+    - family-names: Song
+      given-names: Peicong
+    - family-names: Zhang
+      given-names: Wenhan
+  year: 2026
+  month: 10
+  date-published: 2026-10-29
+  version: v1
+  url: "https://arxiv.org/abs/2610.40553v1"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.40553v1"

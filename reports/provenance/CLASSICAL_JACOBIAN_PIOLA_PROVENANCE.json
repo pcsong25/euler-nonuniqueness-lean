@@ -1,0 +1,30 @@
+{
+  "pin": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "files": [
+    {
+      "path": "PDE/Analysis/Calculus/Jacobian/Basic.lean",
+      "sha256": "f09e96dcda5367bd90da51102ac057f65124ceee7aafeccf8988eefae210de0d",
+      "matches_pin": true,
+      "lines": 74
+    },
+    {
+      "path": "PDE/Analysis/Calculus/Jacobian/Piola.lean",
+      "sha256": "c5b036991b4d984147e8a1795a4583101628f8c0d646b2901791dd78350ac272",
+      "matches_pin": true,
+      "lines": 206
+    },
+    {
+      "path": "PDE/FDeriv/PartialDeriv.lean",
+      "sha256": "0e0fc407311df987f7cab04d7b8b2517248e40117d3fa9ba477e4fb8b0db9dab",
+      "matches_pin": true,
+      "lines": 1386
+    },
+    {
+      "path": "PDE/FDeriv/Calculus.lean",
+      "sha256": "e7ec78cac6419c1dcf5884116f696436a9a21ab5c9f6072287e6ee4d1680da54",
+      "matches_pin": true,
+      "lines": 872
+    }
+  ],
+  "private_import_build_edit": false
+}

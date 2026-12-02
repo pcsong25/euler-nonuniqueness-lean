@@ -1,0 +1,31 @@
+{
+  "revision": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "private_root": "LeanPDE",
+  "original_unchanged": true,
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "sources": [
+    {
+      "path": "PDE/Analysis/MeasureTheory/Lp/EuclideanFields.lean",
+      "sha256": "80ba9ccefecaebe0b57d41c08bba249dea31db5f95def2ac996f4d89729047b6"
+    },
+    {
+      "path": "PDE/Fluid/NavierStokes/RieszPressure.lean",
+      "sha256": "56b17d2ef27b542a632ccfabec06616db85cebebd6ab662f2299097aead4cc56"
+    },
+    {
+      "path": "PDE/Fluid/NavierStokes/RieszPressure/Sobolev.lean",
+      "sha256": "12d8826b305dfbf52eebf5b8a68c2b4c1c141a1aaf3fa90d33a6aa248628629d"
+    }
+  ],
+  "target": "EulerLean/Euler/L2PressurePoisson.lean",
+  "target_sha256": "e11c1648d104aec49be1077e7cfc3b92979552958b87c03b60e4a03447a4834f",
+  "adaptations": [
+    "Restrict domain to actual real Euclidean Fin2 plane",
+    "Every product/pressure class requires actual MemLp velocity4; omit unconditional product fallback and continuous-representative selection",
+    "Use audited local double-Riesz/weak-Poisson proofs and primary mathlib Holder",
+    "Explicitly derive both tested integrabilities and finite norm bound"
+  ],
+  "review": "Root read every L2PressurePoisson proof; fresh library_audit independently read all223 lines and verified original full SHAs. Fresh scale_parameters independently reviewed all213 physical-plane adapter lines and actual volume/isometry/Hessian/Laplacian normalization.",
+  "audit": "All20 L2 pressure and19 physical-plane declarations have standard-only aggregate transitive closures.",
+  "scope": "Genuine fixed-time real L2 pressure/Poisson identity from actual L4 velocity. No spacetime pressure-representative measurability, source L3/general-q CZ or full momentum assertion."
+}

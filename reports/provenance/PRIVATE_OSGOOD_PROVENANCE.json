@@ -1,0 +1,43 @@
+{
+  "source_path": "LeanPDE/PDE/Analysis/Calculus/Osgood.lean",
+  "source_revision": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "source_sha256": "057e67ae3f48d26800df37766e90e23f16715f7e3548852c3cd3e67a4d274b91",
+  "workspace_module": "EulerLean/Euler/OsgoodModulus.lean",
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "scope": "Actual scalar modulus and monotone integral uniqueness proof before the original Cauchy-iterate theorem; no private module imported",
+  "adaptations": [
+    "New project namespace EulerLean.Euler.Osgood",
+    "Drop Lean4.35 module/public import syntax",
+    "Omit unused DominatedConvergence import",
+    "Explicitly import FundThmCalculus for primitive continuity",
+    "Two convert steps changed to convert! for Lean4.33 real instances",
+    "Expose two scalar composition helpers for reuse and explicit audit"
+  ],
+  "original_modified": false,
+  "review": "Fresh bounds_review compared scalar proof body and original SHA/license; actual AC/running-supremum application reviewed independently",
+  "audit": "All 16 modulus declarations and 8 trajectory application declarations have only propext, Classical.choice, Quot.sound; aggregate evidence reports/LEAF_AXIOMS.txt",
+  "limitations": [
+    "No nonlinear Euler uniqueness or existence",
+    "Same prescribed pointwise canonical field only",
+    "No rough inverse-flow compactness"
+  ],
+  "additional_reuse": {
+    "workspace_module": "EulerLean/Euler/OsgoodCauchy.lean",
+    "source_theorem": "forall_le_of_le_integral_osgoodModulus",
+    "scope": "Remaining actual tail-supremum/dominated-convergence Cauchy proof at the end of the same pinned source",
+    "adaptations": [
+      "Project namespace/imports",
+      "Explicit inherited real A binder because autoImplicit is false"
+    ],
+    "proof_review": "Root independently read the complete actual scalar Cauchy proof and all actual Picard applications; no recurrence or convergence assumption remains in trajectory existence theorem",
+    "audit": "Cauchy one theorem; Picard13 theorems/2 definitions; standard-only aggregate closures"
+  },
+  "stability_extension": {
+    "workspace_module": "EulerLean/Euler/OsgoodStability.lean",
+    "sha256": "9ecc99fad00fa377d6c1dfc01c5fc7984501bd3f184e50a222ad5ab898f5be79",
+    "scope": "New perturbed scalar barrier proof adapting the pinned scalar comparison; carries the true nonzero initial offset through primitive and initial barrier. Actual trajectory stability is derived from ODEs and FTC.",
+    "adaptations": "New mathematical extension; not a byte-exact copy. Original Apache header/path/pin/SHA preserved.",
+    "review": "Fresh scale_parameters independently read all14 stability/flow/canonical continuity proofs; quantifier order, reversed field, genuine cocycle and actual same-field hypotheses are correct.",
+    "limitations": "Same bounded prescribed field only; not inverse compactness across cutoffs with diverging Linfinity bounds."
+  }
+}

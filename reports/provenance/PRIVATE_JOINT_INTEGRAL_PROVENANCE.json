@@ -1,0 +1,46 @@
+{
+  "revision": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "private_root": "LeanPDE",
+  "original_unchanged": true,
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "sources": [
+    {
+      "path": "PDE/Analysis/MeasureTheory/Lp/JointRepresentative/Basic.lean",
+      "sha256": "8045374690eef0f9fa182782b85a01745468da9097eea7701b2596c6904485b1"
+    },
+    {
+      "path": "PDE/Analysis/MeasureTheory/Lp/Fubini.lean",
+      "sha256": "78f495b5a55294f125a8314bc05b8eec8f75fb2487005a98d1196be71cf2d9f0"
+    },
+    {
+      "path": "PDE/Analysis/MeasureTheory/LpNorm.lean",
+      "sha256": "abc23315b48269ffe176ecf11db719c4f0bd1612a8ebf5238102f8af8199b67e"
+    },
+    {
+      "path": "PDE/Analysis/MeasureTheory/Integral/Minkowski.lean",
+      "sha256": "702810ec5d59c7eeef97e8e81ebd343b9da701dcd4056520d1150e507b3ff798"
+    }
+  ],
+  "targets": [
+    {
+      "path": "EulerLean/Imported/LeanPDE/JointRepresentative.lean",
+      "sha256": "ffae4bd304e14bab7d166094ab4ef2bfbac2f68c4b6ab9cae0f9eb524a337200"
+    },
+    {
+      "path": "EulerLean/Imported/LeanPDE/JointRepresentativeFubini.lean",
+      "sha256": "ccc00febd8cc62b36dd8072fefb38988f6efe912d87feaa2fd10e46062c3ca77"
+    },
+    {
+      "path": "EulerLean/Imported/LeanPDE/IntegralMinkowski.lean",
+      "sha256": "8a2c3606bd324cc45dc61c533380ebf5f3535ef7cf4adeac06de45a26b8d676c"
+    }
+  ],
+  "adaptations": [
+    "Joint representative: remove module/public/expose syntax; locked-version if_pos/if_neg substitutions and explicit Lp.aestronglyMeasurable argument. Retain theorem types and summably accurate simple approximations, measurable absolute-convergence cutoff and every-parameter AE section agreement.",
+    "Fubini: retain only actual Lp norm-power identities and genuine product-L2 membership from joint AE measurability/section agreement, with unchanged types/proofs. Omit unrelated private import graph.",
+    "Minkowski: retain weighted Holder/Tonelli, finite sigma-finite truncation, actual AE-representative transport and actual section-integrability proofs. Add explicit CompleteSpace E to both vector norm-integral theorems, restricting original generic scope; pure ENNReal and section-integrability types unchanged. Remove obsolete measurability arguments and supply explicit old-version parameters."
+  ],
+  "review": "Root read original joint-representative and Minkowski proofs and retained Fubini proof; fresh bounds_review independently reviewed joint representative/Fubini/actual pressure application and verified source hashes and clean original pin. Primary mathlib-only imports; Apache header retained.",
+  "audit": "Every public declaration is included in exact aggregate source/request/output transitive axiom audit. Private proof dependencies covered transitively.",
+  "scope": "Actual joint representative for strongly measurable Lp paths, genuine product-L2 criterion, and integral Minkowski/AE section integrability. No unproved pressure representative measurability, L3/general-q CZ or full momentum inferred."
+}

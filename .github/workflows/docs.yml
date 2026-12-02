@@ -1,0 +1,72 @@
+name: Documentation and blueprint
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs-and-blueprint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Check out this revision
+        uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Check release integrity without Lean caches
+        run: python3 scripts/check_release.py --output certificates/runs/ci-docs-static.json
+      - name: Run Python tests
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -m unittest discover -s tests -v 2>&1 | tee certificates/runs/ci-docs-tests.log
+      - name: Reproduce blueprint sources and check the conservative result map
+        shell: bash
+        run: |
+          python3 blueprint/generate.py
+          git diff --exit-code -- blueprint
+          python3 scripts/check_blueprint.py
+      - name: Install maintained TeX and graph tools
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends graphviz libgraphviz-dev pkg-config latexmk texlive-latex-extra texlive-fonts-recommended texlive-xetex python3-venv
+      - name: Install the pinned blueprint generator
+        shell: bash
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --requirement blueprint/requirements.txt
+      - name: Build PDF and web blueprint
+        shell: bash
+        run: |
+          set -o pipefail
+          export PATH="$PWD/.venv/bin:$PATH"
+          .venv/bin/leanblueprint pdf 2>&1 | tee certificates/runs/ci-docs-pdf.log
+          .venv/bin/leanblueprint web 2>&1 | tee certificates/runs/ci-docs-web.log
+          test -s blueprint/print/print.pdf
+          test -s blueprint/web/index.html
+      - name: Reject personal paths in evidence and rendered documents
+        id: artifact-privacy
+        if: always()
+        shell: bash
+        run: |
+          python3 scripts/check_release.py --check-artifacts certificates/runs --output certificates/runs/ci-docs-artifact-privacy.json
+          if test -d blueprint/web; then python3 scripts/check_release.py --check-artifacts blueprint/web; fi
+          if test -d blueprint/print; then python3 scripts/check_release.py --check-artifacts blueprint/print; fi
+      - name: Preserve rendered blueprint and documentation evidence
+        if: always() && steps.artifact-privacy.outcome == 'success'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: docs-and-blueprint-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            certificates/runs/ci-docs-*
+            blueprint/print/
+            blueprint/web/
+          if-no-files-found: error
+          retention-days: 14
+          include-hidden-files: false

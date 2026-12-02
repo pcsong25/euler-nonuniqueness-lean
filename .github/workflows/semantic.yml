@@ -1,0 +1,39 @@
+name: Semantic readiness
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  semantic-completion:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out this revision
+        uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Require all 36 semantic correspondence decisions
+        shell: bash
+        run: |
+          mkdir -p certificates/runs
+          set -o pipefail
+          python3 scripts/check_blueprint.py --require-complete 2>&1 | tee certificates/runs/ci-semantic-readiness.log
+      - name: Reject personal paths before uploading review diagnostics
+        id: artifact-privacy
+        if: always()
+        run: python3 scripts/check_release.py --check-artifacts certificates/runs --output certificates/runs/ci-semantic-artifact-privacy.json
+      - name: Preserve semantic readiness diagnostics
+        if: always() && steps.artifact-privacy.outcome == 'success'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: semantic-readiness-${{ github.run_id }}-${{ github.run_attempt }}
+          path: certificates/runs/ci-semantic-*
+          if-no-files-found: error
+          retention-days: 14
+          include-hidden-files: false

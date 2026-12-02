@@ -1,0 +1,89 @@
+name: Source and kernel
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source-and-kernel:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      LEAN_NUM_THREADS: "1"
+    steps:
+      - name: Check out this revision
+        uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Record and enforce resource preflight
+        shell: bash
+        run: |
+          mkdir -p certificates/runs
+          python3 - <<'PY'
+          import json, os, pathlib, shutil
+          memory = os.sysconf('SC_PHYS_PAGES') * os.sysconf('SC_PAGE_SIZE')
+          disk = shutil.disk_usage('.').free
+          report = {'memory_bytes': memory, 'free_disk_bytes': disk,
+                    'minimum_memory_bytes': 6 * 1024**3,
+                    'minimum_free_disk_bytes': 22 * 1024**3,
+                    'lean_workers': 1, 'runner': 'ubuntu-24.04'}
+          pathlib.Path('certificates/runs/ci-resources.json').write_text(json.dumps(report, indent=2) + '\n')
+          print(json.dumps(report, indent=2))
+          if memory < report['minimum_memory_bytes'] or disk < report['minimum_free_disk_bytes']:
+              raise SystemExit('Standard runner has insufficient resources; no build was skipped or certified')
+          PY
+      - name: Check source receipts and documentation
+        run: python3 scripts/check_release.py --output certificates/runs/ci-static.json
+      - name: Run failure-control tests
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -m unittest discover -s tests -v 2>&1 | tee certificates/runs/ci-tests.log
+      - name: Install pinned Lean and bootstrap public mathlib caches only
+        uses: leanprover/lean-action@498ce7030982ff0e0cecd98a8f5a7c90615b4e41
+        with:
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          mk_all-check: "false"
+          use-github-cache: "false"
+          use-mathlib-cache: "true"
+          check-reservoir-eligibility: "false"
+          leanchecker: "false"
+          lean4checker: "false"
+          nanoda: "false"
+          axiom-audit: "false"
+      - name: Fresh project source build with no dependency-source build
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 scripts/release_build.py --workers 1 --output certificates/runs/ci-build 2>&1 | tee certificates/runs/ci-source-build.log
+      - name: Four-root axiom, dependency, fresh kernel and negative-control checks
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 scripts/release_verify.py --build certificates/runs/ci-build/build-certificate.json --output certificates/runs/ci-verify --kernel-mode fresh 2>&1 | tee certificates/runs/ci-proof-verification.log
+      - name: Check all manuscript declarations against compiled source
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 scripts/check_blueprint.py --checkdecls --lean-project "$GITHUB_WORKSPACE" 2>&1 | tee certificates/runs/ci-blueprint-declarations.log
+      - name: Reject personal paths before uploading evidence
+        id: artifact-privacy
+        if: always()
+        run: python3 scripts/check_release.py --check-artifacts certificates/runs --output certificates/runs/ci-artifact-privacy.json
+      - name: Preserve build and proof evidence, including failures
+        if: always() && steps.artifact-privacy.outcome == 'success'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: source-and-kernel-${{ github.run_id }}-${{ github.run_attempt }}
+          path: certificates/runs/ci-*
+          if-no-files-found: error
+          retention-days: 14
+          include-hidden-files: false

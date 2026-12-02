@@ -1,0 +1,16 @@
+{
+  "private_pin": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "source": "PDE/Analysis/Convex/Ball/RayExit.lean",
+  "source_sha256": "e8cc3d8fbbaf7b0bf0e8bd8c2a49b8cbdeb470d94dd9f484d0cf26fa94b4241a",
+  "target": "EulerLean/Foundation/SmoothBallRayExit.lean",
+  "target_sha256": "a2d6f33ebb3e1bdb6a8233cfca9cc6711118a0bd794855fa5c61e204221f78e9",
+  "license": "LICENSES/LeanPDE-Apache-2.0.txt",
+  "changes": [
+    "mechanical module/public/expose surface removal",
+    "EulerLean namespace",
+    "original root ContDiff.ballRayExit exported as contDiff_ballRayExit with unchanged mathematical type",
+    "explicit autoImplicit false and provenance documentation"
+  ],
+  "proof_bodies_byte_identical_after_export_rename": true,
+  "scope": "only this actual finite-calculus module; not the remaining private Brouwer closure"
+}
