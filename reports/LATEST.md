@@ -1,7 +1,9 @@
 # Latest publication checkpoint
 
-Publication work continues in this dedicated export. Read ../STATE.md and ../HANDOFF.md. Original parent repository tracked files remain unchanged.
+The fresh M4 build and complete `verification-v4` are PASS: 2,744 modules in 4,767.596175 seconds, followed by named-mode verification in 185.541998 seconds. The [actual kernel certificate](../certificates/KERNEL_CERTIFICATE.json) covers all 36 results / 50 declarations, 51 expanded predicates, the 85,904-declaration union, three named replays and four trust negative controls. Imported bodies were not independently replayed by this run.
 
-PrivateGitHub source at9e2d899, docsCIreallypassed; fullproofCI46933997513 stillrunning. Laptop/remote sourcebuilds active. All36 mathematicalstatementreview reports exist; authorqualified4.6 contextisrecorded. Kernelcertificate isstillPARTIAL.
+The canonical 82,189-declaration inventory matches the frozen bytes exactly; the 19 aggregate ownership changes preserve exact type/proof expressions. All 66 tooling tests pass with the real certificate. The blueprint gate passes 36 statement and 34 nondefinition proof marks; local 14-page PDF/web/graph generation and rendered review are complete. The [M4 evidence index](../certificates/evidence/macbook/EVIDENCE_INDEX.json) records 5,531 sanitized files with separate original/export hashes and privacy PASS; independent review verified all 5,531 pairs, all 33 raw artifact hashes and promoted-certificate field identity. The actual elaborated-type transcript matches its receipt hash.
 
-Critical toolingreview P1/P2 fixes inprogress, never treat intentional redTDD tests or temporary reviewcounts as finishedproofstatus. Sourceproofsnotmodified.
+The private candidate remains NOT READY. Remote compilation was last observed at 2,564/2,744, with fresh replay queued and finalized tools refreshed. Source CI [46946168843](https://github.com/pcsong25/euler-nonuniqueness-lean/actions/runs/46946168843) at pushed core `90ff2ec` is still running, last observed in Fresh project source build. Earlier docs/semantic passes are for `5e95`; this documentation checkpoint includes the license, guide, sanitized evidence and promoted certificate updates. Its proof-green documentation CI run and final candidate gates remain pending.
+
+Read [STATE.md](../STATE.md), [HANDOFF.md](../HANDOFF.md), [BLOCKERS.md](../BLOCKERS.md) and [the readiness report](../RELEASE_READINESS_REPORT.md). Mathematical Lean source remains unchanged. No public release or site is deployed.

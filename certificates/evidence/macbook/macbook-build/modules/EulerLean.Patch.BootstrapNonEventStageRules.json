@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f56c6e13e5b1208c17b3a9dda457c3e32ab6df5ad4c466487c30a1594091f932",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapNonEventStageRules.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapNonEventStageRules.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapNonEventStageRules.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapNonEventStageRules",
+  "object_sha256": "252cefcbc4e23261e0ba288d91f7cc802aa9990003fbcc148d8e83ce9083c887",
+  "seconds": 2.659656,
+  "source_sha256": "fba247298f8a7fda38d21b1f350ba4e0481e1ad9829b378267da00d065e26ef9",
+  "started_utc": "2026-12-02T18:24:51.484371+00:00"
+}

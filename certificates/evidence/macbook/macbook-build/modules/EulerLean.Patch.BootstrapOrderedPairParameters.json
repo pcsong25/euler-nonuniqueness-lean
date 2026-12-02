@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9429cd86de8e5576673ff944826e1e067f375c227e97eb0b44d7c968ecde1a73",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapOrderedPairParameters.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapOrderedPairParameters.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapOrderedPairParameters.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapOrderedPairParameters",
+  "object_sha256": "6a485115fe741e41c60707fede9c08c33347e27214d5f94b0d947b4b6576abb4",
+  "seconds": 3.312908,
+  "source_sha256": "2a917dbb52b0c76951fea3fd3f1aa9996fb8516db0f3585b6363fb68146d8984",
+  "started_utc": "2026-12-02T18:30:17.891577+00:00"
+}

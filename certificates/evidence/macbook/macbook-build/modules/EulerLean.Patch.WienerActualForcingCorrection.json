@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0ebfe0f715065d72e4954d661598c7aeadf0271b4f615801877b6f32216275b1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerActualForcingCorrection.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerActualForcingCorrection.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerActualForcingCorrection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerActualForcingCorrection",
+  "object_sha256": "a6a4ba625472bbb14b633b20425e807ec4697a346a91e1f8631d83a7f3308bdd",
+  "seconds": 2.865684,
+  "source_sha256": "9170e3246b83cceb23c8a0fbd11341e73d0b88f5df19333019cb375f3df77a76",
+  "started_utc": "2026-12-02T17:49:05.125783+00:00"
+}

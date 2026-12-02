@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8c500ce538c93e913ca3ab9b3062f36e47dde9b6626bb153f81ebcf03bd85660",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerSelfCoefficientLimit.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerSelfCoefficientLimit.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerSelfCoefficientLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerSelfCoefficientLimit",
+  "object_sha256": "96d418ae85ba7ad4e7e04667db3443683c35a9ac3e6809e5ea5ff4f5179a5c0d",
+  "seconds": 3.266366,
+  "source_sha256": "bc622dc1db2794dc4682eaaf6c2e943cbb0a6225b3d4f40681f7321f30061d00",
+  "started_utc": "2026-12-02T17:44:32.680574+00:00"
+}

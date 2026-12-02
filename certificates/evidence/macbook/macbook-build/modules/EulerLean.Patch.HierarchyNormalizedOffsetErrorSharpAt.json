@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "98112f9d1475450a27e32caa28e35ccd0c473adc4ee1f0eafa6b43649e428316",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyNormalizedOffsetErrorSharpAt.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyNormalizedOffsetErrorSharpAt.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyNormalizedOffsetErrorSharpAt.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyNormalizedOffsetErrorSharpAt",
+  "object_sha256": "70aa7445d7968b7ccfcbcd438b9adc868b10ed3ac9ee99964f24a2c27c508f30",
+  "seconds": 3.451551,
+  "source_sha256": "f980923b23732c22a854a1a7204671c6bc2f4fddbec45205eaad7a2d6068314d",
+  "started_utc": "2026-12-02T17:58:02.792933+00:00"
+}

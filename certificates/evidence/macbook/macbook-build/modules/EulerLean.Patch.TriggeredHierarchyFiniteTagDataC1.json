@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "35cbae763f1ee47602fa275f8e86ab3a45b2229a1213c329d2e00773fdfc4f9a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/TriggeredHierarchyFiniteTagDataC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/TriggeredHierarchyFiniteTagDataC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.TriggeredHierarchyFiniteTagDataC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TriggeredHierarchyFiniteTagDataC1",
+  "object_sha256": "901efa2daa944d3d268b42d97380606c274d2292a14713f485b092aa9f6495e1",
+  "seconds": 2.613879,
+  "source_sha256": "3113246d139d23a394ba77a100b70546c006c5260fa450ad098d508fca34c930",
+  "started_utc": "2026-12-02T18:05:08.773811+00:00"
+}

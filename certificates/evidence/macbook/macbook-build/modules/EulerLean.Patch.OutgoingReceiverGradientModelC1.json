@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "80a448978b5bab8d671c68e37c49e99e099fa39d3a14f490b563e735ea00d20f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OutgoingReceiverGradientModelC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OutgoingReceiverGradientModelC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OutgoingReceiverGradientModelC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OutgoingReceiverGradientModelC1",
+  "object_sha256": "c57552a5325df4b59db02e722cdc6571019e1af95c40a2565f9b7f564396cdea",
+  "seconds": 5.954308,
+  "source_sha256": "81d9291a3cad9687a40acff9c743b1de3024865f9ea1fe3c0c3bbde3c1fda484",
+  "started_utc": "2026-12-02T18:07:02.520259+00:00"
+}

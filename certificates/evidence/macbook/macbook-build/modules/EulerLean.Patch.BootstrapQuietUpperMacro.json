@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a4411c51c5d398efb67603aa3df6bb044c2b92e580fac41f8831646d3a3e0fd9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapQuietUpperMacro.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapQuietUpperMacro.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapQuietUpperMacro.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapQuietUpperMacro",
+  "object_sha256": "580463467dd3a2be3c558e10a13fed1cc2787cbc61c702345eb347d97d761289",
+  "seconds": 3.899208,
+  "source_sha256": "8a411ecea57dd7dde3a3bba49997d2b8193bca8b6e7c12aafae1423e81c579f8",
+  "started_utc": "2026-12-02T18:28:19.063820+00:00"
+}

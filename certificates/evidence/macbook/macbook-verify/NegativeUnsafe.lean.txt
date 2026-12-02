@@ -1,0 +1,60 @@
+import EulerLean
+import Lean.Util.CollectAxioms
+
+unsafe def release_negative_unsafe : Nat := 0
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let allowed := #[`propext, `Classical.choice, `Quot.sound]
+  let groups : Array (String × Array Name) := #[
+    ("negativeUnsafe", #[``release_negative_unsafe])]
+  for (label, roots) in groups do
+    let mut pending := roots
+    let mut visited : Std.HashSet Name := {}
+    for root in roots do visited := visited.insert root
+    let mut rows : Array String := #[]
+    let mut axioms : Array Name := #[]
+    while !pending.isEmpty do
+      let name := pending.back!
+      pending := pending.pop
+      let some info := env.checked.get.find? name | throwError "Missing checked declaration {name}"
+      if info.isUnsafe || info.isPartial then throwError "Unsafe or partial dependency {name}"
+      let body := info.value? true
+      if info.type.hasMVar || info.type.hasFVar || body.any (fun value => value.hasMVar || value.hasFVar) then
+        throwError "Open type or body {name}"
+      let mut children := info.type.getUsedConstants
+      if let some value := body then children := children ++ value.getUsedConstants
+      let kind ← match info with
+        | .axiomInfo _ => do
+          unless allowed.contains name do throwError "Unapproved axiom {name}"
+          axioms := axioms.push name
+          pure "axiom"
+        | .thmInfo _ => pure "theorem"
+        | .defnInfo _ => pure "definition"
+        | .opaqueInfo _ => do
+          unless body.isSome do throwError "Missing opaque body {name}"
+          pure "opaque-with-value"
+        | .quotInfo _ => pure "quotient"
+        | .ctorInfo _ => pure "constructor"
+        | .inductInfo value => do
+          children := children ++ value.ctors.toArray
+          pure "inductive"
+        | .recInfo value => do
+          for rule in value.rules do children := children.push rule.ctor ++ rule.rhs.getUsedConstants
+          pure "recursor"
+      let some index := env.getModuleIdxFor? name | throwError "Missing defining module {name}"
+      let moduleName := env.header.moduleNames[index.toNat]!
+      rows := rows.push (moduleName.toString ++ "\t" ++ kind ++ "\t" ++ name.toString)
+      for child in children do
+        unless visited.contains child do
+          visited := visited.insert child
+          pending := pending.push child
+    let mut compilerAxioms : Std.HashSet Name := {}
+    for root in roots do
+      for axiomName in (← collectAxioms root) do compilerAxioms := compilerAxioms.insert axiomName
+    unless axioms.qsort Name.lt == compilerAxioms.toArray.qsort Name.lt do
+      throwError "Body traversal and compiler axioms differ for {label}"
+    IO.FS.writeFile ("../verification-v4/inventories" ++ "/" ++ label ++ ".tsv")
+      ("module\tkind\tdeclaration\n" ++ String.intercalate "\n" (rows.qsort (· < ·)).toList ++ "\n")
+    logInfo m!"RELEASE_CLOSURE {label}: {visited.size} declarations, axioms {axioms.qsort Name.lt}"

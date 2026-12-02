@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0376269ea9bf9e4b0a073f97b9dbe3265dc9e4a32a205d7bc481b109c8e1187a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyMatchedLowerMeanIncrementC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyMatchedLowerMeanIncrementC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyMatchedLowerMeanIncrementC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMatchedLowerMeanIncrementC1",
+  "object_sha256": "2aada8b10145723e13d1844dbd0f95c17aa8a8c088633f98ef9ca29eda15ef1b",
+  "seconds": 3.939965,
+  "source_sha256": "ad63a27ec9973390850d717915b2ec4232c1f2765750f6a6ef2deef3c554ac9d",
+  "started_utc": "2026-12-02T18:00:00.897989+00:00"
+}

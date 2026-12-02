@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8cc6899e45d3f6cd8ae632a5d6034c253d8f81a17d4a3f4a3ca174498ad455d5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PresectionDonorCoverage.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PresectionDonorCoverage.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PresectionDonorCoverage.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PresectionDonorCoverage",
+  "object_sha256": "3a5cc758e48a99cb65b9ec05d1f38119a47d88365d4d9aa9e2d82d72bacc0c31",
+  "seconds": 2.829681,
+  "source_sha256": "2bdf394d48ccdd57b0cd649631aca83bf5787fac9c32315d9cd14424652ac136",
+  "started_utc": "2026-12-02T18:10:23.639157+00:00"
+}

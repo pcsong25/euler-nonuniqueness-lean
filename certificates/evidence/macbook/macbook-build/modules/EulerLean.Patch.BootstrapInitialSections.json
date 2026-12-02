@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e0f89fd6d6f410e2cb7d44a073c918cf2e3c8c25d62dc31b2fc71a68bb7c3138",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapInitialSections.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapInitialSections.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapInitialSections.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapInitialSections",
+  "object_sha256": "9f5bc765c9988489683388f7bbb289c83ae57417f792230fa9f9212d69fa4fc5",
+  "seconds": 3.037673,
+  "source_sha256": "39033f932e638ae2f5d7f4d54f08365484d80c2015b57890e74f273e5f8d61c6",
+  "started_utc": "2026-12-02T18:23:37.928004+00:00"
+}

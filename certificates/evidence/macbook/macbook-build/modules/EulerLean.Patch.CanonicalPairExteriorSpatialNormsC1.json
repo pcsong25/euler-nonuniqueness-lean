@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c97c3882d06b219b5c8e759b96b5dd077deb6fadf466997ba17e3a3081a605ce",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairExteriorSpatialNormsC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalPairExteriorSpatialNormsC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalPairExteriorSpatialNormsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairExteriorSpatialNormsC1",
+  "object_sha256": "7e88ca81da3d720b0655f0405e0dd848c9cac80f807f16c305092fded34a8296",
+  "seconds": 3.315065,
+  "source_sha256": "5fbd12655be262476a06362ca41665667d7f50a55ca86ed32fc42c27cc91560a",
+  "started_utc": "2026-12-02T17:39:36.653648+00:00"
+}

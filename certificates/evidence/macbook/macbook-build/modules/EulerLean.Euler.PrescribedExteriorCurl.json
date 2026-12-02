@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "13679d8769a5e9ab52eef46fe7b06fed492f3f906fd65ec3b06741d70060c4ca",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/PrescribedExteriorCurl.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/PrescribedExteriorCurl.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.PrescribedExteriorCurl.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PrescribedExteriorCurl",
+  "object_sha256": "acc61583de1fc3207e70f2f6b979fbdd754043864f8fcea54e17c4d7080a7353",
+  "seconds": 2.697763,
+  "source_sha256": "0ad54ef50651d82766bbf4dd7bd451b1f81d7ca8c6cd7e5d09abd06aab67674a",
+  "started_utc": "2026-12-02T17:27:04.163733+00:00"
+}

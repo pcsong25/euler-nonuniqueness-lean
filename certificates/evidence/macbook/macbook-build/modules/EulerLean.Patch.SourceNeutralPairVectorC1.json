@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cc10d3955de756e4d7886e6e415c7e237f0c03a78da18592810409354904e6f5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceNeutralPairVectorC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceNeutralPairVectorC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceNeutralPairVectorC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceNeutralPairVectorC1",
+  "object_sha256": "b302774a8c52d8f5f6a1a1dadcde7bd084ca459ecbb952f9c3bcdaa9263d50a4",
+  "seconds": 3.21177,
+  "source_sha256": "8a09bf0a519f4a5149a61ff3b9bb2346e6f50921873abbab83316d862ab997fc",
+  "started_utc": "2026-12-02T18:33:14.610321+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d7042084c12e1b83631b704170e99ea4a2d0a024519ef9b944b6da44a011a0bc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerLocalRadialEvolution.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerLocalRadialEvolution.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerLocalRadialEvolution.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerLocalRadialEvolution",
+  "object_sha256": "b386625980fcf917092279263996ede53fae8603dfea179c3b36f73d50a8564b",
+  "seconds": 2.831446,
+  "source_sha256": "2c10ca63457bc496cc131e17ae52b64b67e7a4b617c9c3878ef07639df75cbca",
+  "started_utc": "2026-12-02T17:46:18.779156+00:00"
+}

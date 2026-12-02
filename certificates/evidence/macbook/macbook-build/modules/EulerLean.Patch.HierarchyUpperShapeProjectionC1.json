@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "711ded28bf3154e73016ec64844fa8eff6e965c6e00c01e5054a09162a0474e7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyUpperShapeProjectionC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyUpperShapeProjectionC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyUpperShapeProjectionC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyUpperShapeProjectionC1",
+  "object_sha256": "031a6bdd7530d613f8590cedf0e8edd08b9cd098327b2dc496465fad953e9af5",
+  "seconds": 2.998628,
+  "source_sha256": "7a9c5106241756562bbf624af23578630b4939754133157fe10d65601bb1ba25",
+  "started_utc": "2026-12-02T18:06:54.391116+00:00"
+}

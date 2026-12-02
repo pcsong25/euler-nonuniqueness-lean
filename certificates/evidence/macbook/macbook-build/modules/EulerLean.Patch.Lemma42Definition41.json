@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a33d84b6252f7d59296dcf82348b5d839fae27a9c3ce04d0d3e99f410e2d1f39",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/Lemma42Definition41.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/Lemma42Definition41.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.Lemma42Definition41.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.Lemma42Definition41",
+  "object_sha256": "94afca1e5313896da71fc515299d03e401e89bb6c144f43e1f67f0d3fa77b768",
+  "seconds": 3.453615,
+  "source_sha256": "3dc7c9afebb9ae7e30769dabbc24788bed21e70f8b1a0c27b24ad5012eed3202",
+  "started_utc": "2026-12-02T18:25:10.112718+00:00"
+}

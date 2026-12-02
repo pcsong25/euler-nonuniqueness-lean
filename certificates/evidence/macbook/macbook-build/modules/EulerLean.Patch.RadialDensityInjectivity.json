@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6160b1ca3c8d5ecd5dafa711a80329d1d8d5d7611cd2076d6c7db4c53c78830c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RadialDensityInjectivity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RadialDensityInjectivity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RadialDensityInjectivity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialDensityInjectivity",
+  "object_sha256": "f5faf5926dc5c88e790839ff16bfbcb73fbf4a0338d13413b86e07fcf3764b4d",
+  "seconds": 2.174356,
+  "source_sha256": "59520987046e423e5beb28928d1ad81b2fe73dd19b64e6af0ba611abcae2ec45",
+  "started_utc": "2026-12-02T17:23:11.303265+00:00"
+}

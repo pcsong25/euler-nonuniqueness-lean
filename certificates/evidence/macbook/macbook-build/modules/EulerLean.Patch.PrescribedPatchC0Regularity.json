@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6248e8f294a2ffaa49a71ab8d7c689f80ec30ce46de26310232047f6336eb2f1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PrescribedPatchC0Regularity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PrescribedPatchC0Regularity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PrescribedPatchC0Regularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PrescribedPatchC0Regularity",
+  "object_sha256": "c4b886a2a84a42a366a2812395e80cfeb298fe764f0fd0e35c010f56ee6fd0fe",
+  "seconds": 3.272056,
+  "source_sha256": "0f02dc370ada2210bc08ca0af9be7277613a2b81ed1b16db321a90d21fea7b20",
+  "started_utc": "2026-12-02T17:35:03.195451+00:00"
+}

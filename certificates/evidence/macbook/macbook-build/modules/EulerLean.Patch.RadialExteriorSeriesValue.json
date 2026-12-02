@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e4c10bbf39bfac866d6aeb734d4447048b57a465022d97c38f77f83b51cf6655",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RadialExteriorSeriesValue.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RadialExteriorSeriesValue.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RadialExteriorSeriesValue.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialExteriorSeriesValue",
+  "object_sha256": "79c5a055ad2a1c42130d359db74268c9e48b8a64ca1e11683a9bdf24050ce579",
+  "seconds": 2.874891,
+  "source_sha256": "7a2051958efc8278184c60ff91c7469e82c3927db7fc450cc7334c5cab2edc67",
+  "started_utc": "2026-12-02T17:42:52.593634+00:00"
+}

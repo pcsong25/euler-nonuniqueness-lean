@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4cd8674fea55882ac7c851a0b4b6731f9f2c7d4b6e6c78268bd71de7cb6e7e47",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualCoarseUpperPhaseIntegral.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualCoarseUpperPhaseIntegral.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualCoarseUpperPhaseIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCoarseUpperPhaseIntegral",
+  "object_sha256": "b249977225e64cb9addad4dc5530f0862f3d9dcaf6a5e21f5b118898bd938088",
+  "seconds": 4.035494,
+  "source_sha256": "f7e79fba2de9abbf73d946b506856b70b13bb6b0643fdb8f5091130d37b1de0a",
+  "started_utc": "2026-12-02T18:13:17.757851+00:00"
+}

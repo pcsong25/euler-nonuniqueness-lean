@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "244e0045be61a3d821d703c74a6c8a9113904602e80fdea847d4571f7805e5a6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/RegularFlowFieldCongruence.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/RegularFlowFieldCongruence.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.RegularFlowFieldCongruence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RegularFlowFieldCongruence",
+  "object_sha256": "9cf3b7276037206f72edf9315998369471d1df341d2eb01fa9163bd0c38a5c92",
+  "seconds": 2.333835,
+  "source_sha256": "d5d4707b79fd4b5dcca713f537191916f54222307247eed19c696cae3c3bdb9b",
+  "started_utc": "2026-12-02T17:18:43.361501+00:00"
+}

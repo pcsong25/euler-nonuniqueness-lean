@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "983308e958c1521baffe0613839f35dc4359b0d0f0e5025aad94cb11c1e4581c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapMeasuredPhysicalDeadline.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapMeasuredPhysicalDeadline.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapMeasuredPhysicalDeadline.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapMeasuredPhysicalDeadline",
+  "object_sha256": "36008fb5f3962358d259d86f62c6e458156e09417d6b1c685b2f759338aff6a3",
+  "seconds": 3.38699,
+  "source_sha256": "679b793d0c40efca49c65ef318fd96f7041604821e012dde189b5beeb76f62ea",
+  "started_utc": "2026-12-02T18:33:26.526731+00:00"
+}

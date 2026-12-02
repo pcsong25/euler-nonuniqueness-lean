@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7486bd6226d3531bfe94ffe38a47d2d0e12705fe59e07ac047ebc806c15cf5b3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/SourceShapeReferenceProjection.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/SourceShapeReferenceProjection.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.SourceShapeReferenceProjection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceShapeReferenceProjection",
+  "object_sha256": "516035f05de5941f9a09e6125141145b74721900b08c89b53d77c6b9525c0700",
+  "seconds": 2.865105,
+  "source_sha256": "65cfa775efa0c3b83241beb21441db43ba1a27979fc1308188928f96fc463f83",
+  "started_utc": "2026-12-02T18:06:58.149858+00:00"
+}

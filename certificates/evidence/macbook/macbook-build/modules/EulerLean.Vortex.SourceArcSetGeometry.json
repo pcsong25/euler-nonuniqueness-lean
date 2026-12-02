@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c5a790833868ec2e048250bd815b5fc15b57fecc8dbb3b8ef75a32f329cc04ff",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/SourceArcSetGeometry.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/SourceArcSetGeometry.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.SourceArcSetGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceArcSetGeometry",
+  "object_sha256": "ae80d39e47fde320037dc6eb0db999e265484147a2f5e993261f5961745fbd3a",
+  "seconds": 2.167157,
+  "source_sha256": "4bc564f45aadc01755f989c5375e8a09ac9a3c3212387f2dada4d94c2aa36226",
+  "started_utc": "2026-12-02T17:57:01.137489+00:00"
+}

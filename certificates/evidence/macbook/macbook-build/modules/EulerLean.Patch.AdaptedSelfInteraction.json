@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "38b03b329c1c168b6b46d79672d587d94a01cd5bda8d0b441786b201e1006784",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/AdaptedSelfInteraction.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/AdaptedSelfInteraction.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.AdaptedSelfInteraction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedSelfInteraction",
+  "object_sha256": "84a7b043894891f1e3e3e696c1a2a5174a97362e52335f25f443660656f51cb6",
+  "seconds": 3.604888,
+  "source_sha256": "ce48b37569d4ca12b63b4e7ecde04db49d34e3220e7a28e6a29cd15a88346a77",
+  "started_utc": "2026-12-02T17:33:24.709322+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "57d28988cda118317d6450b66d25734462853b0933253f0d410f724907e3dbf0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/RestartedCanonicalFieldRegularity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/RestartedCanonicalFieldRegularity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.RestartedCanonicalFieldRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RestartedCanonicalFieldRegularity",
+  "object_sha256": "69d6d8fb42aa0cf60488976e47ab5dfe51c24f3de07cccae0e5735b0a5f7abb2",
+  "seconds": 2.408271,
+  "source_sha256": "94882ba6a657c62f2002e23de984457d461f636d8954ae3d798ccf99c504c475",
+  "started_utc": "2026-12-02T17:26:18.146826+00:00"
+}

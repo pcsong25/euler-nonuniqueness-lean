@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a2e9c95ac5c0b319228497b2c968506a1bfc8cb64b8718aaa26ad4478b7a7e1b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/StoppedReceiverEffectiveRate.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/StoppedReceiverEffectiveRate.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.StoppedReceiverEffectiveRate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.StoppedReceiverEffectiveRate",
+  "object_sha256": "49c11dd01d27ddef6fee5905214b5b4e30588e85c7f130eb672a148a33d261ac",
+  "seconds": 3.864437,
+  "source_sha256": "c06a323ca2864a762530a6954eb2fa951e55254f22d75a3d5bd0ba8acd96b2e2",
+  "started_utc": "2026-12-02T18:06:04.247079+00:00"
+}

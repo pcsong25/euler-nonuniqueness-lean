@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "39b6e0d5d7d76d7c685ac392e380db18cdd7168755f663de22125fb79401afd7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CenteredDensityEstimate.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CenteredDensityEstimate.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CenteredDensityEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CenteredDensityEstimate",
+  "object_sha256": "ed7fb3a61dc0ce60de80ffa921b8ede29366544a629ec56a52565b21d9041ae8",
+  "seconds": 2.883318,
+  "source_sha256": "c00bd520b2d23f1be2a42a95df68278f520eff2c33b7f3ccab15eb3df5280a29",
+  "started_utc": "2026-12-02T17:32:57.441777+00:00"
+}

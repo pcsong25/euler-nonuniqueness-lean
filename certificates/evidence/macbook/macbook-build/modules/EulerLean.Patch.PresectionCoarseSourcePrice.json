@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b4634e214d3c89cfdf6f38f74ca9dddf4d123275e99c4a5e31ac7667a8fe333d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PresectionCoarseSourcePrice.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PresectionCoarseSourcePrice.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PresectionCoarseSourcePrice.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PresectionCoarseSourcePrice",
+  "object_sha256": "0288532e9c98beb9ee192ca7688d22b332dab791c2d70db7e20579eb3a6bff55",
+  "seconds": 3.768969,
+  "source_sha256": "3ffddb48294bff7746e2e595340f213f1bbdb3f193574b7feb5f11038f623bbf",
+  "started_utc": "2026-12-02T18:14:52.074063+00:00"
+}

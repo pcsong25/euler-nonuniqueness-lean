@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "559952381589892ee4cd1bfd292d74496bb4ce732d6089accadbf0f224c52817",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalDonorScaleChoice.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalDonorScaleChoice.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalDonorScaleChoice.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalDonorScaleChoice",
+  "object_sha256": "3bb8fe15fc3f08a25a6dafac1d7abc8082b2cb9d3ad9c81c01cf4706de67eab7",
+  "seconds": 3.55992,
+  "source_sha256": "57202c98305adda36c846004fcba2d4532a6851d982b7da03b6bba568f79e942",
+  "started_utc": "2026-12-02T18:07:21.333746+00:00"
+}

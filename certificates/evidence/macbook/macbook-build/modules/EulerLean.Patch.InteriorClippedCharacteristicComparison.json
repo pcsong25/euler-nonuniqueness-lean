@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c429b973f1b891a711c0b6f0a5e8ef122725690c87853e5aca6322ce8805e5ff",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/InteriorClippedCharacteristicComparison.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/InteriorClippedCharacteristicComparison.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.InteriorClippedCharacteristicComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.InteriorClippedCharacteristicComparison",
+  "object_sha256": "f6fd2ce807e98ce11de245625eafefff7cc593f053216752c3612cf381ceac2a",
+  "seconds": 2.23561,
+  "source_sha256": "5ce6542542756d3e8893c3c4bbe02a1bd8e5e495a5740a93044bae68acfdc907",
+  "started_utc": "2026-12-02T17:54:44.866531+00:00"
+}

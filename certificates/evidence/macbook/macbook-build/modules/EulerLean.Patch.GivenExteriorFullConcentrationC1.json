@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6bddeb310490ea748e953fdb18a7b6606d4c61dc9fc8310bdbaa1253e707ccad",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/GivenExteriorFullConcentrationC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/GivenExteriorFullConcentrationC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.GivenExteriorFullConcentrationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.GivenExteriorFullConcentrationC1",
+  "object_sha256": "24209bf705c4ab3a3f39d3f82b1c746e31041f80353b79a6d61caa7c88a2113c",
+  "seconds": 4.131449,
+  "source_sha256": "e39f255397bb93b5a8cce68b2f55b283334b9db488a83e4c7a6b4bc1dabff8ca",
+  "started_utc": "2026-12-02T17:55:31.684104+00:00"
+}

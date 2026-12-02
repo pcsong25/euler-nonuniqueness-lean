@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c164dc5d1d48811814217abab207bf4a61180c288a4cc048a0c1098daa859daf",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/NeutralPairDefectCost.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/NeutralPairDefectCost.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.NeutralPairDefectCost.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralPairDefectCost",
+  "object_sha256": "f6d076f38de0ab016c5c32cbfa659ea6447410564cdc08b7c95e036197fabba1",
+  "seconds": 3.429544,
+  "source_sha256": "295a602eaf439abb07ddbced896dddb870f321452ccf9ccc8ee51e72ff90c4ef",
+  "started_utc": "2026-12-02T17:41:29.588543+00:00"
+}

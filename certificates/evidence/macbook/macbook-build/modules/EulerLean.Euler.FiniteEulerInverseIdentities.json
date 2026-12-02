@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ed4cbacd8271e6f3e92550ab8a3d5fe0e94bd97d6708f13223e034048b45df01",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/FiniteEulerInverseIdentities.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/FiniteEulerInverseIdentities.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.FiniteEulerInverseIdentities.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FiniteEulerInverseIdentities",
+  "object_sha256": "9c4c4cdda508ed8759fe06bc4f9a49b33ec4886adf6b3cf40a0046cb74b590b1",
+  "seconds": 2.717486,
+  "source_sha256": "07d237dfa13bf6202a119619479374674bf3cb13fb144ff2416770d995bc4567",
+  "started_utc": "2026-12-02T17:30:27.874587+00:00"
+}

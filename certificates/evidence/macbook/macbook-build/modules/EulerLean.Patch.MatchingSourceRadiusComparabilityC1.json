@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0ea60f3cd989ae962908fe038dfeafbeae397b8218552fa9a9a1e3c72b8dd0ae",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MatchingSourceRadiusComparabilityC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MatchingSourceRadiusComparabilityC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MatchingSourceRadiusComparabilityC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchingSourceRadiusComparabilityC1",
+  "object_sha256": "8dbfeaa6025e904f4a2bf4d71f1a6750d75abe5f1eb792da83c5a6ab7e7ddc86",
+  "seconds": 2.431919,
+  "source_sha256": "7b4f5293abb005cb7af89cd10b86cc683c99be7c9d0e1e77d81b74cf897e24cb",
+  "started_utc": "2026-12-02T17:54:32.411996+00:00"
+}

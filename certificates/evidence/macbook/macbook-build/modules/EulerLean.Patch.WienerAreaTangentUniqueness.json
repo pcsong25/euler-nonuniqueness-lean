@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8c8c6b90d2e0d8fe0db379c18d423d5ef098aeb294f46b812aa98d2578f1ba8c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerAreaTangentUniqueness.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerAreaTangentUniqueness.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerAreaTangentUniqueness.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAreaTangentUniqueness",
+  "object_sha256": "9cfd18c6e88eee927936f9ea405f8d272aad5e6d63ae5e3b9da1286d88671ba7",
+  "seconds": 3.88844,
+  "source_sha256": "64f4a552abe36ea15440213b12dfb2eba08bceb50a0ddd531bcee9a80a4f9a76",
+  "started_utc": "2026-12-02T17:46:40.515919+00:00"
+}

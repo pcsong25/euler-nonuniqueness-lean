@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1aecaaab559dbf003d901df55a5687bab3ad6f55ab984f85b6bbd187e260d128",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyQuietImpulseGrowthC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyQuietImpulseGrowthC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyQuietImpulseGrowthC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyQuietImpulseGrowthC1",
+  "object_sha256": "f0fc9e2548768140ab1667bc9f3411bdcaf5dea9b9e5b603d8fb7424dad7bcb1",
+  "seconds": 3.427402,
+  "source_sha256": "bcfe832f389c72b9c9932b74d74b45ae0acef8b81cad839503126806182e4052",
+  "started_utc": "2026-12-02T18:05:05.344192+00:00"
+}

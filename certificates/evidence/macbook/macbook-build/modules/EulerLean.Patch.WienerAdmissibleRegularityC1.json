@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "40cfd76b8c490f730fd0a4c8d592c3519d970ca4397b04e925d5992040679957",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerAdmissibleRegularityC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerAdmissibleRegularityC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerAdmissibleRegularityC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAdmissibleRegularityC1",
+  "object_sha256": "9de1c4a31fc575fdd970a5b046b863f447f21ffcef60bd3d9d9e1276c568a5c2",
+  "seconds": 3.042492,
+  "source_sha256": "ca846afd4d1b36752cf43ab3904c965fcdebbda09eb7c94bb0e7a45b53c9dc64",
+  "started_utc": "2026-12-02T17:52:35.329840+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6c4b296de5d45e7af1af456ce5fece5c164f981c4b4cd8b2ccc8e87ab2ff3856",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerGalerkinInitialGrowth.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerGalerkinInitialGrowth.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerGalerkinInitialGrowth.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGalerkinInitialGrowth",
+  "object_sha256": "add7b0c1e41ec0583f5311f815225e817a219f4433630f25adf81decbf363a1d",
+  "seconds": 2.766705,
+  "source_sha256": "82056848bc25c162306eeb8835e891af719ad6a2355b3083d536f325afe84717",
+  "started_utc": "2026-12-02T17:45:15.945936+00:00"
+}

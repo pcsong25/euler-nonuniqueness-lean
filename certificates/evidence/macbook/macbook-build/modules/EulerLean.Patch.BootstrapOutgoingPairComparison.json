@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8f8a2e1982722c158524985e3bf4643e2eb644647957d77daf9ec9cf240208f6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapOutgoingPairComparison.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapOutgoingPairComparison.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapOutgoingPairComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapOutgoingPairComparison",
+  "object_sha256": "b242c8948eab068f1b7c4fdaf30af0d14e94fa3788378e008b8533b8be94e503",
+  "seconds": 2.990103,
+  "source_sha256": "8c3bb0ead1a7fca2ee369cfc6507524b50c2cff6d89d9d51bbeeadf0cbd32391",
+  "started_utc": "2026-12-02T18:27:49.812622+00:00"
+}

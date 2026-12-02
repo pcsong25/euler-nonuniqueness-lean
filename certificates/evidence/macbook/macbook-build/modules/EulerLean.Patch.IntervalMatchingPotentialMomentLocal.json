@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "13e4487f8b6836597fcb2e6b22ab24c5f401d149b3f891207f0dd386315e3683",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/IntervalMatchingPotentialMomentLocal.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/IntervalMatchingPotentialMomentLocal.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.IntervalMatchingPotentialMomentLocal.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalMatchingPotentialMomentLocal",
+  "object_sha256": "5c70653092831a85f810b06a40273773cb2618512059e603b74c4c40d2c544f0",
+  "seconds": 2.431875,
+  "source_sha256": "fa55b32bf7664d9dd47e90adacaa88cf919e0fe2c3c35b4c5997af67d9af0db4",
+  "started_utc": "2026-12-02T17:35:43.395865+00:00"
+}

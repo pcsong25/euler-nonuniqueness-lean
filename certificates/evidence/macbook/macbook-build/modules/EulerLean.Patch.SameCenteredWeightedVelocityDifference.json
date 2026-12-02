@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ce051eb1f5bedaff531cbbde2527b0ce992f6eb831412849f950528c8183b983",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SameCenteredWeightedVelocityDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SameCenteredWeightedVelocityDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SameCenteredWeightedVelocityDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SameCenteredWeightedVelocityDifference",
+  "object_sha256": "e0930c18ae129480bf199b8f0d7104dea6716e99a01b4b1ec7cc9c14c5d15fef",
+  "seconds": 2.702396,
+  "source_sha256": "6a768fa468c2864071a9c4c03690306df11f1526f90bf2aafb8fbaee40779666",
+  "started_utc": "2026-12-02T17:47:24.083395+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1697bcad110c790674320804b6a696006f509e8ae64dd375ad4f2ea60b746b5b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/SourceArcTrajectoryComparison.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/SourceArcTrajectoryComparison.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.SourceArcTrajectoryComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceArcTrajectoryComparison",
+  "object_sha256": "45d9a7da7abe4fbdb6ef687cc2c803888494209a73c5613dafff9ef522490a27",
+  "seconds": 2.380783,
+  "source_sha256": "db0abda4343e7c2c6ca04aeb3cd181c038121800e939adc14e3dc67f491d67f3",
+  "started_utc": "2026-12-02T18:00:53.720542+00:00"
+}

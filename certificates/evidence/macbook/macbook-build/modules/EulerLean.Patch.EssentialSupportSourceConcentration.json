@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "669850227296e825795487f96f33cf114d108699d8f94f4f25156195f158a55b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/EssentialSupportSourceConcentration.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/EssentialSupportSourceConcentration.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.EssentialSupportSourceConcentration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.EssentialSupportSourceConcentration",
+  "object_sha256": "4a1548b111180fd232641befa8d13b98d3e1d5a856873e67be0470b99afc7663",
+  "seconds": 4.900741,
+  "source_sha256": "29d92636d58146ec6189a7ff40b01a7b1a2395120492f441d29f4b4b29b2f943",
+  "started_utc": "2026-12-02T17:56:35.440759+00:00"
+}

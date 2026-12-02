@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "92da69e5d68460ba77dd0ddb52aa31d71a327a31de5dbc34d48f320385be1f7d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualCoarseAlignedCenterSharpPayment.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualCoarseAlignedCenterSharpPayment.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualCoarseAlignedCenterSharpPayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCoarseAlignedCenterSharpPayment",
+  "object_sha256": "c198bc02f511467141c7b1a6a7d4abf079f1b7df1702d5e8de241e14e50e497c",
+  "seconds": 12.806064,
+  "source_sha256": "23a8e349e168603e9f00337a4e943060926415ab2ebc6f1a1b2973b225cc0a0c",
+  "started_utc": "2026-12-02T18:14:37.419559+00:00"
+}

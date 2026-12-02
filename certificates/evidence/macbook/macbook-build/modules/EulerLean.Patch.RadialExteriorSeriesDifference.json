@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "024a1deb5363abe11d1c37498b7d5e4f6999f86f6140e3be0bd95c2cad968e09",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RadialExteriorSeriesDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RadialExteriorSeriesDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RadialExteriorSeriesDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialExteriorSeriesDifference",
+  "object_sha256": "3dfcbb75bc6f02fbb2e1ca8bbd5d9ec424fea35fa354b6ac9dc3700c7ab4ecda",
+  "seconds": 2.942226,
+  "source_sha256": "a6bb5e62da34be3977a8d0487d14beb74de99c53d5cfd5175ed1c81b4b609627",
+  "started_utc": "2026-12-02T17:43:30.590541+00:00"
+}

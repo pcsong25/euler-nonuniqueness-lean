@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "81075f44ef6502de4914a9c3ce4cfed333479eb9a6337942074b09eaa188740e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerOsgoodBoundaryImage.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerOsgoodBoundaryImage.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerOsgoodBoundaryImage.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerOsgoodBoundaryImage",
+  "object_sha256": "e556768096074df4cd99d81b6f51548f98869693386587cf0291d9a19429954d",
+  "seconds": 2.489793,
+  "source_sha256": "7ad4015e00650b23ca8f3e36e79d2fba6840ca7e83d0158566a6365a11b26ff1",
+  "started_utc": "2026-12-02T17:46:58.914378+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c4744b5178da204370f9218667b141541fe2d56054549e73a37006ce9ec37fb8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PreparedReceiverSignedProjection.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PreparedReceiverSignedProjection.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PreparedReceiverSignedProjection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PreparedReceiverSignedProjection",
+  "object_sha256": "c798034523a7b4d88eacda7d4701394decb5a915cf338c2e4c3ed39d401db080",
+  "seconds": 6.132289,
+  "source_sha256": "aa819d1846ec2eecbeec5a4789831446a66ee71302c6dbab53044d458cd76f39",
+  "started_utc": "2026-12-02T18:16:22.690988+00:00"
+}

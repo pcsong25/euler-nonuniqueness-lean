@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cf7254fb1cdd22c9497b305895f599a232fd8e9527a7fd6cebbe89bdf0bc2a8a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchySourceGlobalPhaseResidualC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchySourceGlobalPhaseResidualC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchySourceGlobalPhaseResidualC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySourceGlobalPhaseResidualC1",
+  "object_sha256": "daacddb050d09cfcfe9737191d9d0b51f973c54d2b6751f2c7b1ac6c1358dfbc",
+  "seconds": 3.826162,
+  "source_sha256": "e9a352335fc54fde150b8820237c080eeb8bcb7d629df98f15cd583ca917d28c",
+  "started_utc": "2026-12-02T18:03:47.604773+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f9733bf2c610a737d383f342810522df5fc051ab300f6ba97f398bdfe865bb3a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/MeasurableContinuousCurves.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/MeasurableContinuousCurves.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.MeasurableContinuousCurves.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.MeasurableContinuousCurves",
+  "object_sha256": "29071521a6950917a4d9662bc2f9ff406967d2e52ac1ec51ad278b18ca3467a0",
+  "seconds": 1.889872,
+  "source_sha256": "17defc44fd17cd54a48c07db5ce525b44ad2f7eed122d23f75bee3d070444c06",
+  "started_utc": "2026-12-02T17:16:25.858136+00:00"
+}

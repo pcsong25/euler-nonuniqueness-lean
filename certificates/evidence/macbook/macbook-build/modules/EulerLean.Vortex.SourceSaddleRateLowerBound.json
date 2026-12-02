@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7971edde375d2acca6286dcfc56dcb026108fbc44c8ae7f3a21c500e035d646b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/SourceSaddleRateLowerBound.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/SourceSaddleRateLowerBound.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.SourceSaddleRateLowerBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceSaddleRateLowerBound",
+  "object_sha256": "b6a2157be5314fdd0c63aabd4b7cebf71bb67683a87b9a6ebe5c45b32fc687bf",
+  "seconds": 2.385156,
+  "source_sha256": "342cca70ec9033f964ec6bea4d92afe45a3ca5c11860ef5ef205071a6324c3a3",
+  "started_utc": "2026-12-02T17:59:34.034300+00:00"
+}

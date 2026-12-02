@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "47b953fc7eb49808f89a9e1d6636dcd8244b563047ed4361c373d80594af88ba",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SelectedPresectionOriginalRows.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SelectedPresectionOriginalRows.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SelectedPresectionOriginalRows.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedPresectionOriginalRows",
+  "object_sha256": "9306d104e48d5332442c057e035175dd247ee6cfb94adc924fc933627b27d5f9",
+  "seconds": 2.942629,
+  "source_sha256": "afff4b49f93f3558c2604f8a32b7fc2eb03798b1f16b3628c6deb75140078f7c",
+  "started_utc": "2026-12-02T18:18:05.051697+00:00"
+}

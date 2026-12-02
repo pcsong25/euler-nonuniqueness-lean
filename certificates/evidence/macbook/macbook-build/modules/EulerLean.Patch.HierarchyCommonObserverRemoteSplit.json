@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f3f5e6d02060d91123c833d4929ec7cee707045de0c4b0c5a3f85600c435b55d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyCommonObserverRemoteSplit.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyCommonObserverRemoteSplit.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyCommonObserverRemoteSplit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyCommonObserverRemoteSplit",
+  "object_sha256": "97869dab322281bb7501b6d9a2bdd856ebe7b58a6117415e27aa02097627cdee",
+  "seconds": 2.250556,
+  "source_sha256": "e2fd33b7803e49fe5dd11d2cc0b03d70864afd4ea9e72e80019fd8ea6ded5ac6",
+  "started_utc": "2026-12-02T17:58:33.053231+00:00"
+}

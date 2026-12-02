@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d698e08f8dd8598e02f6a2dce385ee5fbaed97b493a0ed83f1e917257af04dc3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/SelectedStrongTransport.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/SelectedStrongTransport.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.SelectedStrongTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SelectedStrongTransport",
+  "object_sha256": "567c726cb32f4e92f9ecf14ed93cc307282c7dadd3fa0ecb852ca477a1bd7bfe",
+  "seconds": 2.827958,
+  "source_sha256": "adcb1100f26fe610c76a818456a16944ae4ae2f53a738654e750bd68bd7a2e75",
+  "started_utc": "2026-12-02T17:30:54.968003+00:00"
+}

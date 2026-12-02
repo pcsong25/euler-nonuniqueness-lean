@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4cb08b99a119a58ada6a28143c818a1d11318c00859c20463c597c7c2ab12921",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairOutgoingMaterialBoundsC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalPairOutgoingMaterialBoundsC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalPairOutgoingMaterialBoundsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairOutgoingMaterialBoundsC1",
+  "object_sha256": "cc78fe3e715bc686755a3446566127e788a7ddffcbd414ccee70379a7fd1ea53",
+  "seconds": 2.738071,
+  "source_sha256": "ceaf8865cf20bfb4d62b875ff965ad0f4aeadce74a629540d7568bea4680ce03",
+  "started_utc": "2026-12-02T17:58:18.148441+00:00"
+}

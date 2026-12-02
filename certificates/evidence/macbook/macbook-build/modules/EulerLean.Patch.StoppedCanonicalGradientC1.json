@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a8f249040b0aed9db8d7fa13f922afe9d7018cf20647286df53c024521a1e547",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/StoppedCanonicalGradientC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/StoppedCanonicalGradientC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.StoppedCanonicalGradientC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.StoppedCanonicalGradientC1",
+  "object_sha256": "4ede7a7bc6c1189f3e3c57ab60c12d40330d2f189439cd706817acf7d0f2ec85",
+  "seconds": 2.213722,
+  "source_sha256": "2365e8814360e7a7a064d2f2f3f5288ba42a934589ed50087eaa525b9a1a88e3",
+  "started_utc": "2026-12-02T17:36:25.022118+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3fcf06096c8beddbc69a6b47ebab088b85925680e73e29c7bc8df9d0e8abd9d4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapUnitTriangularAbsorption.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapUnitTriangularAbsorption.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapUnitTriangularAbsorption.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapUnitTriangularAbsorption",
+  "object_sha256": "a17437ff702e7652bd20d8e97a76ec35ef6caa3faf70c37b2fcb012678ebe83e",
+  "seconds": 3.280511,
+  "source_sha256": "1935518a6158440864733a920ff1061d28e47b7036d85e2d204bfc202bc13e2c",
+  "started_utc": "2026-12-02T18:18:48.660037+00:00"
+}

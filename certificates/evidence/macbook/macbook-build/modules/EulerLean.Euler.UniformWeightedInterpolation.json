@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "45b2dd6af140c43f0291c369a045ad257b6b521e598f9780d5ceca7fa5c40a89",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/UniformWeightedInterpolation.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/UniformWeightedInterpolation.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.UniformWeightedInterpolation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.UniformWeightedInterpolation",
+  "object_sha256": "706a2d1575357f136cd2a55cf9bfafa78be479932c89f27d8a8802462e9e0cac",
+  "seconds": 2.038653,
+  "source_sha256": "e19e04db903913d40d9cef78cac6c29617c2f74f1e8b0ebddcb1da8648a618a7",
+  "started_utc": "2026-12-02T17:18:10.093004+00:00"
+}

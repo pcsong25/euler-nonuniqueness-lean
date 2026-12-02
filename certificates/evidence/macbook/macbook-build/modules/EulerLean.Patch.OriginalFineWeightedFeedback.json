@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "35e36c61ff7943cda6d692f88004219d2d5e0661a31065c743316aca4d8ac7b1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalFineWeightedFeedback.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalFineWeightedFeedback.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalFineWeightedFeedback.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFineWeightedFeedback",
+  "object_sha256": "e3ca015e236c3e423b8e5cf817b63561a0b3547bd7b411de8bf1350a989dbe63",
+  "seconds": 4.403106,
+  "source_sha256": "ae45b5f31b4af345a855f1aa4122ea337c3b7e51960bee3da9adf21320a24bac",
+  "started_utc": "2026-12-02T18:18:34.265375+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "11d733d61a94e088ab3ddf7492408c4375306425750384dfa1ee2a9d6d8707e4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/IntervalInteriorParameterTransport.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/IntervalInteriorParameterTransport.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.IntervalInteriorParameterTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalInteriorParameterTransport",
+  "object_sha256": "0519078d3df64fd5bc03131fe65fd81454243107c9bff88076cfa650f26d0cc8",
+  "seconds": 2.398545,
+  "source_sha256": "7f9b2c5cacbebe6a12e9baeaedbfbf553a3c84e6193371b83f0c81c61feff242",
+  "started_utc": "2026-12-02T17:35:51.778492+00:00"
+}

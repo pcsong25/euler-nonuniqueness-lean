@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5226e99095d7989d3ea673499da4412bd09cb46aed55052b49d1aa5ff07c9c9f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MatchingSourcePhysicalMomentGrowthC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MatchingSourcePhysicalMomentGrowthC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MatchingSourcePhysicalMomentGrowthC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchingSourcePhysicalMomentGrowthC1",
+  "object_sha256": "bcb94249d38dbb615bafbcdc68a24a219db85a1ea96b7303873a18cddf1f9e26",
+  "seconds": 3.102248,
+  "source_sha256": "57b690662fe0b9178c118d5efa353b0869f53f6d821c31ed8588c77fc887817e",
+  "started_utc": "2026-12-02T17:54:46.118131+00:00"
+}

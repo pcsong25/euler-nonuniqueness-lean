@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7d18ea4ea8ec879ed098752e584e6dca534e5f96563e62f79a9810724074396e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyNeutralPairVarianceConcentrationC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyNeutralPairVarianceConcentrationC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyNeutralPairVarianceConcentrationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyNeutralPairVarianceConcentrationC1",
+  "object_sha256": "e5d2e52ea9d1b0d22cff47e31b878b9b54c232a8c04915031647d47f262cd280",
+  "seconds": 4.245056,
+  "source_sha256": "5aa3cc545525032095d2bd8c9f09f70a78cea828e7e040ba955faa2a95f5422b",
+  "started_utc": "2026-12-02T17:58:49.009208+00:00"
+}

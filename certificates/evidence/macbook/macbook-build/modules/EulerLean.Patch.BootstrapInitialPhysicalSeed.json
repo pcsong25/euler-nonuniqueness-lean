@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "15c0921e80183fb7d0f9fae3ddddce06d998fcd180b16cdd48c572ee960c2d2f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapInitialPhysicalSeed.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapInitialPhysicalSeed.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapInitialPhysicalSeed.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapInitialPhysicalSeed",
+  "object_sha256": "579c85ae2e1326dbf17b84bb84567b09e4d802a4d027ed92a421e80a1e6fa44b",
+  "seconds": 3.51096,
+  "source_sha256": "08a7b3f044b021132beda1107148e22eb004ae0fb7d777eae27d5c4868078177",
+  "started_utc": "2026-12-02T18:25:49.342601+00:00"
+}

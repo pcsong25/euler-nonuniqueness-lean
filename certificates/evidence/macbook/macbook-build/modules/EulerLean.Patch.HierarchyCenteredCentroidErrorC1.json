@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3893d5a0bf23b02450ee58b23ab06d5493bb2f26a929994dfbdd9663b16110a2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyCenteredCentroidErrorC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyCenteredCentroidErrorC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyCenteredCentroidErrorC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyCenteredCentroidErrorC1",
+  "object_sha256": "975b9df6ba94b55f3498cd960e223b998f9e52d6f1ae2a4479e467fcf2da19e7",
+  "seconds": 2.901226,
+  "source_sha256": "864cbd418e8d036d82a7a5acbfc0e4a658d7dc4a4cd894f27920bc0ecdf4bace",
+  "started_utc": "2026-12-02T18:01:26.602711+00:00"
+}

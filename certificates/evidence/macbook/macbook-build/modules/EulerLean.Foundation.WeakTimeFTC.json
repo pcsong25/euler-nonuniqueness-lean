@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2d08e439fe62fbef620d7e89873fb5114e747970e0e134f99550a0748ed3d929",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/WeakTimeFTC.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/WeakTimeFTC.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.WeakTimeFTC.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.WeakTimeFTC",
+  "object_sha256": "0a3a31f68c18114166f69fc42bf62cbbf779be15e6e48b041b213f563cee5106",
+  "seconds": 4.411581,
+  "source_sha256": "2d76ce0fae6c519fba41758bc78714a6915215c32d8a8f5daf452396268c88d6",
+  "started_utc": "2026-12-02T17:19:55.724339+00:00"
+}

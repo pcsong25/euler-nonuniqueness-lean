@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9feb02ccb75cd9caed9ce61c5739bdf4aaf54a8a4df613a918cc6023bcdb2c32",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/TriggeredOutgoingInitialParameters.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/TriggeredOutgoingInitialParameters.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.TriggeredOutgoingInitialParameters.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.TriggeredOutgoingInitialParameters",
+  "object_sha256": "7f6d40991c50d12917bc42b2851626b131851ae392b593fcd541bd0b1c5ae35f",
+  "seconds": 2.376376,
+  "source_sha256": "1f684f270171b25056f095a5833899153bd599fdd65bc4daaf5a2f1683b8700f",
+  "started_utc": "2026-12-02T17:44:32.498707+00:00"
+}

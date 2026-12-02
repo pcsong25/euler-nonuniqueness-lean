@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9fc541d3edb202189cd9f73e9d4dcf12277bd2870faeb941d7c029b936a8885b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalClusterExteriorReferenceRestrictionC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalClusterExteriorReferenceRestrictionC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalClusterExteriorReferenceRestrictionC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalClusterExteriorReferenceRestrictionC1",
+  "object_sha256": "9002d568b5434184edc6c88f28c59002bb28dc5aa92ea602b344997bf528a32a",
+  "seconds": 2.258668,
+  "source_sha256": "e423cd2df53f2957e683012ab3bfee7fa817e85551a00cb64dd21c3e8ed1b180",
+  "started_utc": "2026-12-02T17:44:57.042975+00:00"
+}

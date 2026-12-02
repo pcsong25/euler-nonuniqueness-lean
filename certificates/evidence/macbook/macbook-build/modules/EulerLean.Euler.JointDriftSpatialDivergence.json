@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0e53a18770257e58c4e88a07e1945279d0ec7b2dc6ad7c25435f00acff184297",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/JointDriftSpatialDivergence.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/JointDriftSpatialDivergence.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.JointDriftSpatialDivergence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.JointDriftSpatialDivergence",
+  "object_sha256": "6282fe6ef41206e3ef51fef6546b68738f1ed4bbe721c5bd89c73ae508be6eee",
+  "seconds": 3.273535,
+  "source_sha256": "1ffa0300ea2f746d3a918c90196f65ddc727ce4d511458bc42a9ce6911556da4",
+  "started_utc": "2026-12-02T17:21:47.939958+00:00"
+}

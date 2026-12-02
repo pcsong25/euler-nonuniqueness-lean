@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d9dc5241d10e335c8838bd637208b623b10ec2586b33a87b99065777337d2060",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/InteriorScalarTransportFTC.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/InteriorScalarTransportFTC.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.InteriorScalarTransportFTC.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.InteriorScalarTransportFTC",
+  "object_sha256": "9f742c13aedd7b7fe5f08ef566106b82843fae4232735000cb32e62300c5c39f",
+  "seconds": 2.210714,
+  "source_sha256": "31e42479f0c9536137a19517ef2e9a8b26df8369cb6bd2341ad94e10cd06011b",
+  "started_utc": "2026-12-02T17:34:29.014535+00:00"
+}

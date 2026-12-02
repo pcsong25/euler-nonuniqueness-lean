@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ca3d18c00abb4d5ad7eb555f832d08c410c59222bd0a152e9353eff9dd90ae64",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PrescribedPatchC0RelativePrimitive.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PrescribedPatchC0RelativePrimitive.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PrescribedPatchC0RelativePrimitive.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PrescribedPatchC0RelativePrimitive",
+  "object_sha256": "1cfd4daa12fde1177ec5202d2c1ca995f9ec0abdc6618fe7a788282c3d46536e",
+  "seconds": 2.348831,
+  "source_sha256": "544862e3773de7c77c2fa21f27a2c67c6ad029ba70176464eb62cdcde60a12e0",
+  "started_utc": "2026-12-02T17:35:14.855304+00:00"
+}

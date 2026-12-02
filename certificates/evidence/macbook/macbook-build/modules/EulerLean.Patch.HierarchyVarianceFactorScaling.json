@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "51a39555b0a7511f806735a8c781edc63d42e9bc748b60ddc069c93f0c71d6af",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyVarianceFactorScaling.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyVarianceFactorScaling.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyVarianceFactorScaling.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyVarianceFactorScaling",
+  "object_sha256": "34dc1dc078e5a7e3c651a2f22d81dcb3c42902d9b8e459d3736d0f543e08019f",
+  "seconds": 2.493165,
+  "source_sha256": "5eaac1b84ef697f536d95b6c73c2fa2e03824b967f5669d2885681cc98d2f68a",
+  "started_utc": "2026-12-02T17:48:04.418355+00:00"
+}

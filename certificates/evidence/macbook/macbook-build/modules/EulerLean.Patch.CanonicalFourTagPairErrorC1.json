@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c9f3440c264b432daf0a66c8b003f875da1c28a6ad63eee66793f8c460c2635d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalFourTagPairErrorC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalFourTagPairErrorC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalFourTagPairErrorC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalFourTagPairErrorC1",
+  "object_sha256": "edb92442aca5ac2f2890e71d4b204218107dad331baa378d34f9ccd92f6e9408",
+  "seconds": 2.692183,
+  "source_sha256": "8d9fc30401c7dfc776b709633d4da7d5d0187ef8d4f7dbbfe45afb1bd6fa5121",
+  "started_utc": "2026-12-02T17:44:59.302841+00:00"
+}

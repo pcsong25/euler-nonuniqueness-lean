@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "392191eba52d17ba018b30de1d064918429fccec71da93392c66823a04f6bf3a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/CompactLabelTransport.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/CompactLabelTransport.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.CompactLabelTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CompactLabelTransport",
+  "object_sha256": "3bac2aff0dbac53aee393ee68cb7f44b13dce2ad6c59be9e980b65a7e653152b",
+  "seconds": 2.700445,
+  "source_sha256": "fd8e0d8f9262a2a97dba7f5efd754fd5e3e2c791d9542b9ced2e03e4d9ffcb6d",
+  "started_utc": "2026-12-02T17:20:19.823976+00:00"
+}

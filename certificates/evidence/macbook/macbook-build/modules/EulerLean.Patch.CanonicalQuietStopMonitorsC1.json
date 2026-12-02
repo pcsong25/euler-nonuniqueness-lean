@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8927bad9729c2c1e076ecd6e42d6cbe887fea899ae104007e3a75b93771822ad",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalQuietStopMonitorsC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalQuietStopMonitorsC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalQuietStopMonitorsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalQuietStopMonitorsC1",
+  "object_sha256": "6cc5847be3d1b58f494fff72381b63c8a5441f36a51d35ca44e170b6af5a85aa",
+  "seconds": 2.79488,
+  "source_sha256": "b26ba648e5336f8d280e19a90cea62d5c513274746bcd324fc312c6bf1e11c31",
+  "started_utc": "2026-12-02T18:02:27.198266+00:00"
+}

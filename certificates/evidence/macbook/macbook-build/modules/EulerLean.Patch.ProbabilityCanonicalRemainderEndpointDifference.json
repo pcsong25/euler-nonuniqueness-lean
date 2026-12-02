@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "34340822071863b5d62a981c8715ce1c00610926ceddaaba6c2b1447e82cc2f4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ProbabilityCanonicalRemainderEndpointDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ProbabilityCanonicalRemainderEndpointDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ProbabilityCanonicalRemainderEndpointDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ProbabilityCanonicalRemainderEndpointDifference",
+  "object_sha256": "70b96a1f4b2301e2ed22f754600aa7245af09472af192a5014d76ed3f95d0554",
+  "seconds": 3.049977,
+  "source_sha256": "8abd19b657c7c41afd2f5ee3701f9286b928a78e00c4442e6b61adf193d398b8",
+  "started_utc": "2026-12-02T17:44:20.521726+00:00"
+}

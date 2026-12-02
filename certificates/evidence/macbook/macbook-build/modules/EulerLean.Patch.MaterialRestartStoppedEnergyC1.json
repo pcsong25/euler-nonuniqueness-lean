@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "09fd630c1566407045c82777942013041a986118c6626b71745c1c73d7f15eb4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MaterialRestartStoppedEnergyC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MaterialRestartStoppedEnergyC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MaterialRestartStoppedEnergyC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialRestartStoppedEnergyC1",
+  "object_sha256": "8b718741ead20b13fbd0ee6aa574916763149f0c8fbf76742abede1148b27573",
+  "seconds": 4.728133,
+  "source_sha256": "bef2a4a10435f58576dd215736b9f98ae6ea81fb72b485cd55634a07ff6e2dc2",
+  "started_utc": "2026-12-02T17:50:49.886575+00:00"
+}

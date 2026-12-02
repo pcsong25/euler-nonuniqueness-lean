@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "eb7c5f46e3f77b80b53af04ecebabd4118c85c7cf6fa295935745abbdc6e253b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalRelativeWork.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/CanonicalRelativeWork.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.CanonicalRelativeWork.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalRelativeWork",
+  "object_sha256": "1c6745e57f860e8cbdf4c3f49d72e6d200bfef7380b3b16a89ec7c5f1b7a9ed2",
+  "seconds": 3.018125,
+  "source_sha256": "4c96530d98e1883e896f87cab4277a11dda5c09c71850871e4cf6c84445049fb",
+  "started_utc": "2026-12-02T17:30:52.090368+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cbb4702a9532efa1548223554aaa7dd9d24265bdf3f63b9ab21c88c8e06099de",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapSectionTurnAtContact.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapSectionTurnAtContact.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapSectionTurnAtContact.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapSectionTurnAtContact",
+  "object_sha256": "d8e1d8adb9f6a5807c71f6eaccff6d9f646a6f40c7873a6a11a2a139b7161d57",
+  "seconds": 2.865262,
+  "source_sha256": "a9e748a7d22ebd06dae6e5a8581982a11e73dea7e436c7fd69b3687f91c1e136",
+  "started_utc": "2026-12-02T18:24:48.617969+00:00"
+}

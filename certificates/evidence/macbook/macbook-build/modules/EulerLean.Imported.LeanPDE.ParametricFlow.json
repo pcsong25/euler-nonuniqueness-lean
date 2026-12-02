@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7d9c6902279782847d036011398e69fdc5ff6ff94480a4de279ca76b4c2dd992",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/ParametricFlow.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Imported/LeanPDE/ParametricFlow.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Imported.LeanPDE.ParametricFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.ParametricFlow",
+  "object_sha256": "f06709c9eda5c40455e9de601cca8828587b593987f08e275d57e0fd8fd0afcf",
+  "seconds": 3.748344,
+  "source_sha256": "cd6cc83feb871e856cae90fa98c1a14c21192945f4d9d80d50c69f5c5d69eee3",
+  "started_utc": "2026-12-02T17:20:55.346850+00:00"
+}

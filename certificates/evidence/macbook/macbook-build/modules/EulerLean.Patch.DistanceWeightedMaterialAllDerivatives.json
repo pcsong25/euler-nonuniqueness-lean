@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f2f618d7b1dbddc5157e43379036bbc8c560615eac32d18386ecda4f29f992ef",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/DistanceWeightedMaterialAllDerivatives.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/DistanceWeightedMaterialAllDerivatives.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.DistanceWeightedMaterialAllDerivatives.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DistanceWeightedMaterialAllDerivatives",
+  "object_sha256": "ea60c9857ad15375622b19be0d8e00b9fbe0ecd8b9a9e362d1bed002804e4cf1",
+  "seconds": 2.827021,
+  "source_sha256": "ed1c5ec35114bcfd682bbc839b84f898df42c059232afd4f217402148d616ce9",
+  "started_utc": "2026-12-02T17:32:01.543528+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8555bf52b4fae2146de0801822ae850886a534aa70ffa57e279423a5c2410df8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ComplexMomentTensorCenterChange.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ComplexMomentTensorCenterChange.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ComplexMomentTensorCenterChange.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ComplexMomentTensorCenterChange",
+  "object_sha256": "6dcd85ad9b33797b6f9fada79d5fc21d28406c86d79648fa4814a8420bcec42b",
+  "seconds": 2.356608,
+  "source_sha256": "8864119219bf4c42b0c3a8da9fe330d17f6ec1d847a9fa8e2ad31f534224dc1d",
+  "started_utc": "2026-12-02T17:57:19.653778+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ded904e6af05d3298b8c7d5ecdeee2703de39b9f9108436eb91c39a049a42215",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/IntervalFlowRestriction.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/IntervalFlowRestriction.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.IntervalFlowRestriction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.IntervalFlowRestriction",
+  "object_sha256": "c02bf117922db2aab010e7483640760c0cf016ff2844551fc8715ba79b9afa14",
+  "seconds": 2.129434,
+  "source_sha256": "efccf5ee03c00253993c0aeb1ef52dbdf26db87032d15a891f180c76e513ba64",
+  "started_utc": "2026-12-02T17:15:41.895681+00:00"
+}

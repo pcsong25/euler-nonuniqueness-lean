@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3a9dbe4d30f0ba01af98bf46f72b5388aaf725af605962d50c83aec6fdb23517",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/EssentialInitialGivenNeutralPairVarianceConcentrationC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/EssentialInitialGivenNeutralPairVarianceConcentrationC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.EssentialInitialGivenNeutralPairVarianceConcentrationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.EssentialInitialGivenNeutralPairVarianceConcentrationC1",
+  "object_sha256": "81e85f199ccf43488bc124afc8f639ad3330c2e2eba87cce47c874af6083aec3",
+  "seconds": 2.400183,
+  "source_sha256": "13c6a6ef1b04798d9066ba48272ed497fdbf6e37ef659152cd46e2c001fb596c",
+  "started_utc": "2026-12-02T17:41:35.275498+00:00"
+}

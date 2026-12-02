@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bae030fcc776a37154c5e0f3b89d83857de40d641e3dee0fe6c560a717eb956f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapAdjacentReceiverMoment.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapAdjacentReceiverMoment.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapAdjacentReceiverMoment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapAdjacentReceiverMoment",
+  "object_sha256": "314e5122fdd0355cb43a04498bd0ef80df1961fbf94f0227e5c0f8b7e85037b4",
+  "seconds": 3.172689,
+  "source_sha256": "1ca2aca306fbd4d41e497a81dc04022e4f4d799de60e33f451057fa0b8777cc3",
+  "started_utc": "2026-12-02T18:29:31.801460+00:00"
+}

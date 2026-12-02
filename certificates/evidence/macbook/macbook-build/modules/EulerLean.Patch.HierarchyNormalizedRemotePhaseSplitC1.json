@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "27d9c62aedcd05cd53a32641398cf52b65ed91aeef766060f3ce7cf5b5d21b49",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyNormalizedRemotePhaseSplitC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyNormalizedRemotePhaseSplitC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyNormalizedRemotePhaseSplitC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyNormalizedRemotePhaseSplitC1",
+  "object_sha256": "ec1e27d2257503132bb211a2ebde40f1ec6ef65cb4cdf84ee4030deabef91cf6",
+  "seconds": 2.201853,
+  "source_sha256": "2462259de4e1248d9367e74fec763a2b9124f87e8e5c687ac7653b2cd592c6be",
+  "started_utc": "2026-12-02T17:59:22.166733+00:00"
+}

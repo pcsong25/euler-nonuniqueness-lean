@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "76eb4a8d99ed44ee731403f7e94d10814b68a00fc51152c43fe201874f0c77a6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalReceiverStoppedCharts.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalReceiverStoppedCharts.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalReceiverStoppedCharts.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalReceiverStoppedCharts",
+  "object_sha256": "2fefdba9fefe80b7515cab396fe1b3f4190fbba37d6067729ef9874e35f4bf8f",
+  "seconds": 3.526562,
+  "source_sha256": "ac6c3e2d7b6c883aecfddb06f72d0358e0861ba2fd13c34ea9e50221775cfb7a",
+  "started_utc": "2026-12-02T18:16:06.572963+00:00"
+}

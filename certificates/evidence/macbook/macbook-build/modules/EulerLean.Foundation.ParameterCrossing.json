@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "442bc304344a2ba70237a45cb9a58b0e32a453774d062e68c2c46eae470a0260",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/ParameterCrossing.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/ParameterCrossing.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.ParameterCrossing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ParameterCrossing",
+  "object_sha256": "ec2f11537aaca55026a0468b07fb6b4f22bc5f3c5cdf70aaf737e4f6d604fd16",
+  "seconds": 2.415681,
+  "source_sha256": "fde14d9d699d930c66a4df0da91b898508fc4132a408163ad7cddc2482bf4345",
+  "started_utc": "2026-12-02T17:19:49.253935+00:00"
+}

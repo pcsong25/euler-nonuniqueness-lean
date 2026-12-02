@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5d64e377e07bd6200fea3ebbb209a189591b543f3c8809017155c2a7188aa344",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalFixedOrdinaryArcFamily.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalFixedOrdinaryArcFamily.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalFixedOrdinaryArcFamily.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFixedOrdinaryArcFamily",
+  "object_sha256": "fd21aa2def6408eec32b346a8653b3934c742e8b548a9fb291e81caf456d4239",
+  "seconds": 3.09441,
+  "source_sha256": "808e820da2e44a7819e07c68bd6e4774fa35c5e02a18fe6ed77dc60143377061",
+  "started_utc": "2026-12-02T18:17:39.859059+00:00"
+}

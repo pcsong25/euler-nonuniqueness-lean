@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a8172eb044e2fdd2c93240a8b9e5e7cff33bbf951a7040c884303569a4af7b3a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MovingFrameCanonicalGradientC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MovingFrameCanonicalGradientC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MovingFrameCanonicalGradientC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MovingFrameCanonicalGradientC1",
+  "object_sha256": "1141b23e834c268bc180ac5d330fc2587d97bdb61f9e1664182cc7efce954009",
+  "seconds": 2.700192,
+  "source_sha256": "46cd93e2dd81716a4a36d48d7138095b24c6d9c2b69241a26d7eceb18ea014ad",
+  "started_utc": "2026-12-02T17:36:45.146504+00:00"
+}

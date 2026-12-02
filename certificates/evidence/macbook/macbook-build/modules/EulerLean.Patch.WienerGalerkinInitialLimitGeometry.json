@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bc61d1ddef71a4dd7956cf30024aec588b32cdc3bec915b4a2bf79efa34ad6a6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerGalerkinInitialLimitGeometry.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerGalerkinInitialLimitGeometry.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerGalerkinInitialLimitGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGalerkinInitialLimitGeometry",
+  "object_sha256": "fcd86d0214b95fc3fa152e93c4eadbfa20d3821e782cfc90678169aaa00f0a66",
+  "seconds": 2.711047,
+  "source_sha256": "378b127292bc5de96c5013398a7ea964028376d47b0d871ce2b5fb14191bb740",
+  "started_utc": "2026-12-02T17:44:27.408785+00:00"
+}

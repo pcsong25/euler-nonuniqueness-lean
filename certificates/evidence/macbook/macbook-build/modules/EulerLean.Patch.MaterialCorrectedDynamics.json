@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d4ee14a6df81e536b853c998b43331998bc66003e936dbe9353543b4ca672192",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MaterialCorrectedDynamics.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MaterialCorrectedDynamics.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MaterialCorrectedDynamics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialCorrectedDynamics",
+  "object_sha256": "2e6bbeae5a2ed80f751600de1b5d72fa8b46a89cd7c26df6fb599d0682f6997e",
+  "seconds": 3.868537,
+  "source_sha256": "a336dec39bab2413f7b142c4235aa979926d9bf94168a4236689e19577624ce4",
+  "started_utc": "2026-12-02T17:49:10.817241+00:00"
+}

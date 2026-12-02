@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f4ffa5b3132b451e055a1b3702e16b591e00bcd91e830a25a5e8df51b3013e59",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/UnstableACIntegralBound.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/UnstableACIntegralBound.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.UnstableACIntegralBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.UnstableACIntegralBound",
+  "object_sha256": "c42d3154182a5b5b23d66fef6b7dc9373b0e6a5ac97de33e050eb4a40987ee7f",
+  "seconds": 2.338586,
+  "source_sha256": "0f6e7f57d1c8fcbc25ec10ee5e6d94a88b0994d1f2d77dd8ecc52fce2c4d323f",
+  "started_utc": "2026-12-02T17:19:48.538144+00:00"
+}

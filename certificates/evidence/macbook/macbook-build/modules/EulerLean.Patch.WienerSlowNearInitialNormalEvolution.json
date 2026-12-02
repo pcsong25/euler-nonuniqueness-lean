@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2d3daaba450135c397cd71dfe8eac9d0a81c078a557019c00f700f0abd10d840",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerSlowNearInitialNormalEvolution.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerSlowNearInitialNormalEvolution.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerSlowNearInitialNormalEvolution.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerSlowNearInitialNormalEvolution",
+  "object_sha256": "77b7e46f9709e24c0fcf3379fa705eb07ee6f0e506f38f0dfb04840d06fc4335",
+  "seconds": 3.073949,
+  "source_sha256": "036559b9d8e124b0dc4eec2093d780b601c2b37c2279416d722102c530a53c13",
+  "started_utc": "2026-12-02T17:49:06.636200+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c4d4b73019bc7a36dbd856f7504b9dcfd531c6bda89a9e6ba3aa50f93d184be6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/PlanarVorticityConvection.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/PlanarVorticityConvection.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.PlanarVorticityConvection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PlanarVorticityConvection",
+  "object_sha256": "771e88b00a87acf044edf782878ded2fc9258195a0a000e5ba306bc0288188f2",
+  "seconds": 3.288204,
+  "source_sha256": "45cbc149cfc5c370c943396df34320ebf98d8127ad39789fae1547b5d3fa3130",
+  "started_utc": "2026-12-02T17:27:00.874077+00:00"
+}

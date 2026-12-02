@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ec466bd09a03ac0b95236fa12834a4617fadb2ead17d135e2d63c43cedc8b266",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/RepresentedClosedTimeLimit.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/RepresentedClosedTimeLimit.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.RepresentedClosedTimeLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RepresentedClosedTimeLimit",
+  "object_sha256": "0a07bbfc7dd94f57a7a64b912a9ee27876ff4c9ae33c98bf9c6fce428eb6b00c",
+  "seconds": 2.474423,
+  "source_sha256": "d0007559874f0ad2e4e8972ea97dfc3bdc2e83cd5313ee22d3484c0d5479192a",
+  "started_utc": "2026-12-02T17:29:05.435973+00:00"
+}

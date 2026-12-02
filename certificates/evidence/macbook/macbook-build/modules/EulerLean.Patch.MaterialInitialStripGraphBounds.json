@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b37a34180d11ca5bb3a9b1f5404c4354c599caf6a14ce59efeb02d233d76f981",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MaterialInitialStripGraphBounds.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MaterialInitialStripGraphBounds.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MaterialInitialStripGraphBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialInitialStripGraphBounds",
+  "object_sha256": "c9091e591733789d9ff313abdf0ba52f889bdbde99e45f00a22856bd4bbece1b",
+  "seconds": 3.795355,
+  "source_sha256": "47aff529d1fdc1ce9f2f1acf7da5d6ee84a397c518914d558b8afaa75ef80001",
+  "started_utc": "2026-12-02T17:50:42.256760+00:00"
+}

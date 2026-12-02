@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e7c7967b0c1e066dab63b8a0f8911a242fd7b022b0ce5c3930ab998ae5b26527",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/RieszLpWeakPoisson.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/RieszLpWeakPoisson.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.RieszLpWeakPoisson.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RieszLpWeakPoisson",
+  "object_sha256": "75618812588f49c97c78c05e000397e2d09da101f31f41788f446fe22bef2ea6",
+  "seconds": 2.922515,
+  "source_sha256": "83e9f884c7f5dd829ebd94fafcec9967bc1933aa09267fc5af0ee0f046b69081",
+  "started_utc": "2026-12-02T17:28:44.883279+00:00"
+}

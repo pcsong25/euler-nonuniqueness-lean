@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d21ec06fb2453ad0a5ae3fbe4449c72690d35c3ecffdc30342dc91db0048ab3e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalL2Pressure.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/CanonicalL2Pressure.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.CanonicalL2Pressure.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalL2Pressure",
+  "object_sha256": "ecc1a77ccaf4781db42dcaa92a6a8f0d460c8e30afa012e9ff095616eb5b714e",
+  "seconds": 3.3914,
+  "source_sha256": "1f19dfdbba88c3e2c5b825db5cd88754d9e282aafc16b0886d096e70bba9b753",
+  "started_utc": "2026-12-02T17:21:04.688597+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5948ae0117bccf4a653ab99e33858a798033ae477216d80cd2db40875b84acf8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ClosedHierarchyMaterialSourceSum.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ClosedHierarchyMaterialSourceSum.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ClosedHierarchyMaterialSourceSum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClosedHierarchyMaterialSourceSum",
+  "object_sha256": "96ed224a7cfce2a5aa2f667e85ae9ce5d0cdb3cbb58fb427ec7fdf136fcc1062",
+  "seconds": 2.710847,
+  "source_sha256": "9381413fc0b1aa9584dc44cf69e196e546e93b44d381678bf6db5016d8a135da",
+  "started_utc": "2026-12-02T17:40:02.471149+00:00"
+}

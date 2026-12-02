@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d2cc9aaad16ae05dc0c83bf97feee7af29bc363b0f1673613a0715a63b758916",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/JointRepresentativeFubini.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Imported/LeanPDE/JointRepresentativeFubini.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Imported.LeanPDE.JointRepresentativeFubini.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.JointRepresentativeFubini",
+  "object_sha256": "8eca87680ffb8f3ef07d6bbf728d3b948bcad628aa7fd3fbe6d581e73ce73a4d",
+  "seconds": 2.15065,
+  "source_sha256": "ccc00febd8cc62b36dd8072fefb38988f6efe912d87feaa2fd10e46062c3ca77",
+  "started_utc": "2026-12-02T17:20:43.154630+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9e81082a25fcac357f767c0ca64a8fc3f376fd01e7523f99ce14583d997542c3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/CompactParametricRegularity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Imported/LeanPDE/CompactParametricRegularity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Imported.LeanPDE.CompactParametricRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.CompactParametricRegularity",
+  "object_sha256": "31a6f5d8f5d977a79e10153595658d170592d8305f6b39486972261682ff04bc",
+  "seconds": 2.491264,
+  "source_sha256": "179a759f6bfe317c1293344812c5a9a9f0d37679f9f2e67a66db10995f4ce279",
+  "started_utc": "2026-12-02T17:20:12.873564+00:00"
+}

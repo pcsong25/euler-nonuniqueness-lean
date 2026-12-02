@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c15b75d5d46cd0ba7e553c8cf6f5226a97b1a5abf73775da4e6431a0deb73faa",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/LiteralUpperGradientMaterialMeans.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/LiteralUpperGradientMaterialMeans.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.LiteralUpperGradientMaterialMeans.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LiteralUpperGradientMaterialMeans",
+  "object_sha256": "c281727a5647ba74887ffd83493f46604f13371f569431724fb8708313a0682a",
+  "seconds": 4.768515,
+  "source_sha256": "86b9f0eceaec11092c46042e77854ad642c982b381462353f5af27f67cd53cc3",
+  "started_utc": "2026-12-02T18:09:14.319897+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "20a088960aa7f072ca2ec3bf33898bebfba64ad12bd87236fa46cf66628b691f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/SmoothCanonicalL2Kernel.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/SmoothCanonicalL2Kernel.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.SmoothCanonicalL2Kernel.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothCanonicalL2Kernel",
+  "object_sha256": "13b7ee54c733410b5eb7373648e948cef719341dc40be7d9389992bceacef3f8",
+  "seconds": 3.040616,
+  "source_sha256": "35a0c18e2e0b18bf45f36922c165485c8353b0aead93bf4eb0e1de6f3bc5ab80",
+  "started_utc": "2026-12-02T17:27:34.247889+00:00"
+}

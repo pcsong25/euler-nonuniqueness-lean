@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "10418363128224cdda2f94f099243ecfee53fd6ce43ac39e70aa7324093b11c9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/DensityPointContractionComparison.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/DensityPointContractionComparison.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.DensityPointContractionComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DensityPointContractionComparison",
+  "object_sha256": "be475ea45ca939c85c6314271efde43608cc5c111350aa32e3f56dd188271317",
+  "seconds": 2.501546,
+  "source_sha256": "ff1ae08f4b31dfbd3873bcf20ae632e3777260d4e0d85763cb7d68b25d93afc0",
+  "started_utc": "2026-12-02T17:57:20.984077+00:00"
+}

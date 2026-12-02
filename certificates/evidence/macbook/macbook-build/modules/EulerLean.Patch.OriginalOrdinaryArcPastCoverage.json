@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "beed27dd4bb8a29e7ce9b96c502800e7c1434b38d6f331349bb984d1269b832f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalOrdinaryArcPastCoverage.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalOrdinaryArcPastCoverage.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalOrdinaryArcPastCoverage.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalOrdinaryArcPastCoverage",
+  "object_sha256": "f28ac2ddd50620c386c0ab3c1eb26fae264ad62f3fb9e0fa620179f8ee63eaab",
+  "seconds": 3.363887,
+  "source_sha256": "3b4420dd8d724dbc3d3e4b14e8f417f56b2387e9b5b52c6c414c26e394c678de",
+  "started_utc": "2026-12-02T18:17:36.493594+00:00"
+}

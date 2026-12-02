@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "174abf96d84e2cf535cd675510cfb3f6e123263d1f5b7cd77b807e80a46b1ce9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/NonselfMaterialCentroidCorrection.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/NonselfMaterialCentroidCorrection.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.NonselfMaterialCentroidCorrection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfMaterialCentroidCorrection",
+  "object_sha256": "338dc227a5919e1bb103f6db52d0401d58b5b6623feccf524e90fc4bc3233d53",
+  "seconds": 3.011242,
+  "source_sha256": "9151b3243b6d24966e71dcb064939783ba8fb5e6df389b17d6009db7777157ec",
+  "started_utc": "2026-12-02T17:37:46.717817+00:00"
+}

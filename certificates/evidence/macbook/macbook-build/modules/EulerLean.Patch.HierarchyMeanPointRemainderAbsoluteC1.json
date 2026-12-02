@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a4a47c7186bf227f3106ee6278da1ec524249a6166b6f1a67d655662f4198b60",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyMeanPointRemainderAbsoluteC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyMeanPointRemainderAbsoluteC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyMeanPointRemainderAbsoluteC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMeanPointRemainderAbsoluteC1",
+  "object_sha256": "aeffe1e715c3f728629c2168a64cb5f01ce83dc9e99174aac6f7c281c62fa811",
+  "seconds": 2.850008,
+  "source_sha256": "48fd989fca192ebe08ff1b73d64aea207bdd1cd08db7dcb6a865e62b1deee63f",
+  "started_utc": "2026-12-02T17:59:40.795060+00:00"
+}

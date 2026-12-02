@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6d794508644f68b44a11aee7a2f787e5cea9c8b6cfa1c87bc4ba2c86bd38f279",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ExteriorTaylorCoefficients.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ExteriorTaylorCoefficients.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ExteriorTaylorCoefficients.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ExteriorTaylorCoefficients",
+  "object_sha256": "4466bfc80eae24a4a3c0c16b053eb2708bc55c936ba70305cc9b0046e8d1adc9",
+  "seconds": 2.473483,
+  "source_sha256": "25843da417b1e74018919aac5c9cf62a0e14d8b54c4d480473fbcaeefeddaa1b",
+  "started_utc": "2026-12-02T17:22:28.893344+00:00"
+}

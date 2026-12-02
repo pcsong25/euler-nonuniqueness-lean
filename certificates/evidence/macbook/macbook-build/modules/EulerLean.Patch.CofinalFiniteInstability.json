@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "abb6c5ad2c862fa4627ea7b0ef245c8adf9a3f23d3c1c86323e331a5d4e9827c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CofinalFiniteInstability.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CofinalFiniteInstability.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CofinalFiniteInstability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalFiniteInstability",
+  "object_sha256": "d7c7029d4a3a8b895236f4b015ef16726e7ac794979d747385f051ce4abf6abe",
+  "seconds": 2.54587,
+  "source_sha256": "7ebf28643448008b9269e1a918190ca603979bdffb77af48dd523a564a094587",
+  "started_utc": "2026-12-02T17:44:19.853666+00:00"
+}

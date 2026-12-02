@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8cb62a305cb4ddf2535f8a04d37db6fe8f3768ba20de0cdbf860a93ed2e24963",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/NonnegativeNeutralPairFullConcentration.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/NonnegativeNeutralPairFullConcentration.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.NonnegativeNeutralPairFullConcentration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonnegativeNeutralPairFullConcentration",
+  "object_sha256": "b4d42aa6ba3c99b1d8b432233efb32fd53ee90b36e8c8f83b773b66788538969",
+  "seconds": 3.330591,
+  "source_sha256": "27e90ee782361665fce2de377f75f1621621df759002a928db42efd574379feb",
+  "started_utc": "2026-12-02T17:56:44.546364+00:00"
+}

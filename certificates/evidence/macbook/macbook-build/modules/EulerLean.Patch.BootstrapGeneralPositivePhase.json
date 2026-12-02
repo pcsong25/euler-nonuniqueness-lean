@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "162d9982ccc5fa86ac1c04067c3896b13039a3b2c64294be780aa7b9f0e57d78",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapGeneralPositivePhase.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapGeneralPositivePhase.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapGeneralPositivePhase.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapGeneralPositivePhase",
+  "object_sha256": "0256783d6ac74315953b09a7705efdce185fb768484e47bbd69e6cf393bec5d0",
+  "seconds": 4.088873,
+  "source_sha256": "ef9e333f5e5cbc9ea785d3d9414edacb9e0c27f743e950f2be5e4be3fc9d01c3",
+  "started_utc": "2026-12-02T18:30:48.533628+00:00"
+}

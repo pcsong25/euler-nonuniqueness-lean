@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7344263ce9511297191408a4f4d1e673a1f5dbeade7c40fc722a95bad1dd1b17",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualCoarseNthPhaseIntegral.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualCoarseNthPhaseIntegral.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualCoarseNthPhaseIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCoarseNthPhaseIntegral",
+  "object_sha256": "26192d9d7da0aac1296224338d64468c962200afb01545fca0a5c4593579ca47",
+  "seconds": 4.496323,
+  "source_sha256": "e5e6ecdefd6dc40b294fb52b335282db7c6e0258aba0253f8db9f5e9cd3b46ee",
+  "started_utc": "2026-12-02T18:13:21.795503+00:00"
+}

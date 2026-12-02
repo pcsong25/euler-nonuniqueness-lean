@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ac3797955b61d66b59f679fe6cc410916913582b0d3658aa7ded93c0d93f23a1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/RegularFlowStrongTransport.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/RegularFlowStrongTransport.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.RegularFlowStrongTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RegularFlowStrongTransport",
+  "object_sha256": "27a24badc6d7b2a41a002b7f692fb5ade3c6a3e05e755bbf81d42ac6c4672729",
+  "seconds": 3.040912,
+  "source_sha256": "04a967a8d928765b751358f13a9cf4c1e0693b3f64b187afe21818f10c10cd4f",
+  "started_utc": "2026-12-02T17:18:39.864593+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e6e68c591abc3a17f3a4623fbc59bba450a00fd477a2d0c5f79f242ac059b0ba",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ProbabilityPostQuadraticCovarianceRemainder.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ProbabilityPostQuadraticCovarianceRemainder.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ProbabilityPostQuadraticCovarianceRemainder.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ProbabilityPostQuadraticCovarianceRemainder",
+  "object_sha256": "a475db41a1a65feb747cfa6bf8f64413223746c9f2859b857bca88f92eea404a",
+  "seconds": 3.025851,
+  "source_sha256": "d2e291c66b6b1f6a9547ed7df64bab737162e20247bf46c2ea18bddf253fa939",
+  "started_utc": "2026-12-02T17:33:38.144852+00:00"
+}

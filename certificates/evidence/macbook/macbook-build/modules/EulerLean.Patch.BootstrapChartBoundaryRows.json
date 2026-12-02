@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c0a46e5a25715dc29edff7ab20780c63b0bf0bfaec5907e3ee2907d391a1147c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapChartBoundaryRows.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapChartBoundaryRows.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapChartBoundaryRows.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapChartBoundaryRows",
+  "object_sha256": "909a41f1c8d3b1a5d8ccb6daf3f9016cd4778fdd2900ce7ac9eea0d0a599d493",
+  "seconds": 3.127169,
+  "source_sha256": "64c17dacab63eea39d19450a3e93c2fe3607ff4066da9f3a146a7289b0ad2944",
+  "started_utc": "2026-12-02T18:33:53.532390+00:00"
+}

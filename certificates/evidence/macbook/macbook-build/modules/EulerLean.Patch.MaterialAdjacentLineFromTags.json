@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8b3c41aa9df68921ef9fd3dfa3b82e94e8a9329b1cf32d5a030e378211c85a1e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MaterialAdjacentLineFromTags.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MaterialAdjacentLineFromTags.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MaterialAdjacentLineFromTags.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialAdjacentLineFromTags",
+  "object_sha256": "f6354c9298784ea2be4c8b4f31f014371f666b207857db52e8cb6245c56035dc",
+  "seconds": 3.09269,
+  "source_sha256": "0d9e51bd29b189d00cb5c64c100706d496c05ce2e7ee9e3d1a3a290d696534ec",
+  "started_utc": "2026-12-02T18:15:03.997903+00:00"
+}

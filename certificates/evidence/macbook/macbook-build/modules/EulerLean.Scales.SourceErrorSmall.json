@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "146c84ea06ebcadc02db487dad616fb2b6aaf603847734f00f9b288d143feea9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/SourceErrorSmall.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/SourceErrorSmall.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.SourceErrorSmall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.SourceErrorSmall",
+  "object_sha256": "4eff269d4dc231f6ce192363c26a1e0db94bee72f9e296997f86f249f50a5135",
+  "seconds": 1.85035,
+  "source_sha256": "1a80a0f052c86f240959d2634ca5d58c11a33dce0ad65d12631c9db307cccb07",
+  "started_utc": "2026-12-02T17:25:47.014002+00:00"
+}

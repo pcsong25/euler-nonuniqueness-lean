@@ -41,6 +41,17 @@ All **46 credited or adapted modules**, including **16 isolated port modules**, 
 
 The release preserves that license and attribution. Three source comments replace an absolute private checkout prefix with `LeanPDE`; no Lean code was changed by these redactions. Both hashes are recorded in the inventory and release source manifest. Sanitized [historical provenance](../reports/provenance/README.md) explains retained proof blocks, adaptations and earlier comparisons without bundling the private repository. Original private files are unnecessary to compile or inspect the incorporated proofs. Repeating the historical comparison against upstream itself would require access to that upstream revision.
 
+## Blueprint browser runtime
+
+The generated site carries its complete [runtime notice and source tree](../blueprint/third_party/NOTICE.html), with [exact fingerprints](../blueprint/third_party/ASSET_MANIFEST.json) and a [separate audit](../reports/BLUEPRINT_RUNTIME_LICENSE_AUDIT.md). The generator verifies those source/notice hashes and all 16 rendered static-asset hashes, then copies the complete tree into every web artifact and links its notice visibly.
+
+| Component | Observed provenance | Retained terms |
+| --- | --- | --- |
+| Graphviz browser runtime | Exact official `@hpcc-js/wasm` 0.3.13 assets; Graphviz 2.44.0 and HPCC build source archives accompany the site | Apache-2.0 bindings, EPL-1.0 Graphviz, CPL-1.0 VPSC, and permissive component/runtime notices |
+| Other JavaScript, styles and icons | Exact official package/supplier bytes and SVG geometry comparisons recorded in the manifest | D3 BSD-3-Clause, jQuery/svgxuse MIT, plasTeX MIT, IcoMoon-Free CC-BY-4.0, and supplier Apache-2.0 notices |
+
+The source-identical d3-graphviz versions and the mindmap icon's original designer cannot be uniquely identified from the supplied assets; the exact supplier distribution, license and attribution history are recorded without inventing an identity. The externally requested MathJax major-version CDN URL is a separate, unpinned web dependency; no response bytes are bundled. Root Apache-2.0 terms do not replace these component terms or license the manuscript.
+
 ## Manuscript
 
 The authoritative manuscript is [arXiv:2610.40553v1](https://arxiv.org/abs/2610.40553v1), *Nonuniqueness of the 2D Euler Evolutions with L¹ ∩ Lᵖ Vorticity*, Thomas Y. Hou, Xiang Qin, Peicong Song and Wenhan Zhang, 29 October 2026. The supplied 92-page PDF has SHA-256 `cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2`. The PDF and extracted text are not distributed here; no manuscript redistribution license is inferred from the code license.

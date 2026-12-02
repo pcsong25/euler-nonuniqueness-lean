@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b583bede618187950cdac3bf583e2aa2d70dff8c73e23e78d2e32b11f33dfe42",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/SpatialJetMaterialDerivative.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/SpatialJetMaterialDerivative.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.SpatialJetMaterialDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SpatialJetMaterialDerivative",
+  "object_sha256": "670d111401e7877e5c2eba0c22f46ac8a2d5af4a399bc4774abe2db2dadc80ed",
+  "seconds": 2.452169,
+  "source_sha256": "05c739bd669e24334807540f1fd7a3c4629f289fb2a1195d84870b5c01504abf",
+  "started_utc": "2026-12-02T17:21:07.403603+00:00"
+}

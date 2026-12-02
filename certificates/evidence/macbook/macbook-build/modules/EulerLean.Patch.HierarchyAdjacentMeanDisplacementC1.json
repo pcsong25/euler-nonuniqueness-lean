@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f1e9ddc90142655c4ac760f3064b65d228f06d21444037e6d5c55311dff34ea5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyAdjacentMeanDisplacementC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyAdjacentMeanDisplacementC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyAdjacentMeanDisplacementC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyAdjacentMeanDisplacementC1",
+  "object_sha256": "3d554d7f31a1a035910e1d76728c75acb09750dae6e0b030c6e91173bbb70f61",
+  "seconds": 2.62466,
+  "source_sha256": "c7c8da83319b842b628e206ce2a72f67b8104d3ab0a8fab91c1c34db03a4e482",
+  "started_utc": "2026-12-02T17:40:20.106279+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9ae54b49ff54796b2f4335ac773cc67fb6218bb54161b83b77a38674e3d4224d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceOutgoingQueryGapsC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceOutgoingQueryGapsC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceOutgoingQueryGapsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceOutgoingQueryGapsC1",
+  "object_sha256": "900aa4dbc3d65cfe7be97b8d9db4f2871b8352e7e3bb09fe9c7e373d9948cfdf",
+  "seconds": 2.374187,
+  "source_sha256": "6704073fb348a7a92ac21278ba0f1258cfadf54a2db648f471e0a44a8353e059",
+  "started_utc": "2026-12-02T17:58:07.088929+00:00"
+}

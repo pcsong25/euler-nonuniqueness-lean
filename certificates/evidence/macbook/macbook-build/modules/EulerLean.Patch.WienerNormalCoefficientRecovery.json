@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a9cc403336f7a2a2c4008d75a08443a4b6f9c10264609c1c49ca6868a90aff64",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerNormalCoefficientRecovery.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerNormalCoefficientRecovery.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerNormalCoefficientRecovery.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerNormalCoefficientRecovery",
+  "object_sha256": "92a12d6dcdb5cd044af110a325ff03873785db725aa00723200f7ed4384d6ea3",
+  "seconds": 3.265638,
+  "source_sha256": "adcdb2c50729bb669d6e84c6fa4372c10d05b979f5945e06c37d68f555b57028",
+  "started_utc": "2026-12-02T17:48:40.146537+00:00"
+}

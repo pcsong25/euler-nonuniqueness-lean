@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f8b50c57e81f4ee6f4306e5186ff741d8e7a3705335eb73187ef07da531aadc8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/RelativePatchCorrectionEnergy.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/RelativePatchCorrectionEnergy.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.RelativePatchCorrectionEnergy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RelativePatchCorrectionEnergy",
+  "object_sha256": "d092376a13f932117636c66c10028fd51a19b6e4b2699a1fa0d1e2dbdfb4b31f",
+  "seconds": 2.351631,
+  "source_sha256": "e3882b04f067244f774d2c8da77ad3818507f0656715329f19a7ff1f3a0d44fd",
+  "started_utc": "2026-12-02T17:27:58.647098+00:00"
+}

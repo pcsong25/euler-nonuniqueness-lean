@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "00bbd2c60b6a14930e2ad91045f96fe954e5cc3cd80540c9445781019245e7bf",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/SmoothedMomentumDivergence.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/SmoothedMomentumDivergence.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.SmoothedMomentumDivergence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothedMomentumDivergence",
+  "object_sha256": "5ca3c62b2ded867e75f7f8762855a6050e24aad418dcb422de3077b0745b94ad",
+  "seconds": 3.205222,
+  "source_sha256": "7ee6105d9b8a6b673a0f36bdb7a4a83476cd8eb67791bb13ebecceeceb84bc0b",
+  "started_utc": "2026-12-02T17:27:16.862726+00:00"
+}

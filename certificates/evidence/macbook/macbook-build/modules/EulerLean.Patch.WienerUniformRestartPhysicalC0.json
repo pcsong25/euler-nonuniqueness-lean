@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e2ee31a03650504e3506295d98826a5573777cc10b160920bb8adf8335a3b421",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerUniformRestartPhysicalC0.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerUniformRestartPhysicalC0.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerUniformRestartPhysicalC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerUniformRestartPhysicalC0",
+  "object_sha256": "d90dd9e81eeb884d67e37595f4e9e2ac297ff4df90ff01a0a4d11144ac705116",
+  "seconds": 3.227653,
+  "source_sha256": "4cfcf55e249be7fe0c11d7407cfd0673f74ee9234535abf3c1c47e33885ae1b0",
+  "started_utc": "2026-12-02T17:52:02.970113+00:00"
+}

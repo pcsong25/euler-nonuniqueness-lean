@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f67fb9a21c9cbc5080a5bf16d8361cf81ff0c68c5f49d7eda7958ef114d46a76",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/NeighborScattering.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/NeighborScattering.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.NeighborScattering.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.NeighborScattering",
+  "object_sha256": "9c8692e323fa66cc52b0c92fa81ac35bd4f7e9403ed48ea1e3016ca13926c547",
+  "seconds": 2.675169,
+  "source_sha256": "d71e76467da80c2abe9dfa1327fd6c6507b484a00d9fefbcb83ce9f2891c4529",
+  "started_utc": "2026-12-02T17:54:13.866367+00:00"
+}

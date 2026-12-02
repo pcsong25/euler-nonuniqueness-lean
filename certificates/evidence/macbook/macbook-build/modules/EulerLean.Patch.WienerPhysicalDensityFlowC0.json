@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "03567f990a5c927472d6f98a177c3088f74a1acb7c25ad86a4daf27a69c64506",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerPhysicalDensityFlowC0.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerPhysicalDensityFlowC0.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerPhysicalDensityFlowC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerPhysicalDensityFlowC0",
+  "object_sha256": "336f44902332e5e5fae6047afd6468c64e783676c94ca376eeed3a90d23289d2",
+  "seconds": 2.47522,
+  "source_sha256": "1cde1c6f30276db04c49dd20dd9692fbf2c9c4bb9ef5f954bd1149119bda9b2a",
+  "started_utc": "2026-12-02T17:48:06.912979+00:00"
+}

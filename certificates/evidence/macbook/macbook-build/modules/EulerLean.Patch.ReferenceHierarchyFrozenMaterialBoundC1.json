@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9b2004329ffee6c239148b9bcb86738d7421500e379abec37273a307342fea86",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ReferenceHierarchyFrozenMaterialBoundC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ReferenceHierarchyFrozenMaterialBoundC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ReferenceHierarchyFrozenMaterialBoundC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReferenceHierarchyFrozenMaterialBoundC1",
+  "object_sha256": "117e87af0cb6e3809fff87f71c40c20fade6020a7108472dd1c705aafcbaa29e",
+  "seconds": 2.332206,
+  "source_sha256": "ecbe7808430873632744269941b86849aba7184933045011467c00964f8c858d",
+  "started_utc": "2026-12-02T17:39:27.720133+00:00"
+}

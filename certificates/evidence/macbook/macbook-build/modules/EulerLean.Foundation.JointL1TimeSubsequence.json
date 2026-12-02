@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "afa2547364156bcc1b8234b42c626ded4f6a4502fe0a5f6a191b162985494d65",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/JointL1TimeSubsequence.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/JointL1TimeSubsequence.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.JointL1TimeSubsequence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.JointL1TimeSubsequence",
+  "object_sha256": "74973e385f5f229d4c33d68ac05c9f3b79eb1459f38fc0f4ad53bc32fe81df2b",
+  "seconds": 2.123673,
+  "source_sha256": "b2b4cba0860cc50938ab0d32563a55bbfa1832499104f9631f45257d876d0446",
+  "started_utc": "2026-12-02T17:17:16.210584+00:00"
+}

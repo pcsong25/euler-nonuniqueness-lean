@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0648bccea689afd33216a80ecdfcebe63573b17c7e73fcd05c802241e5b42c3f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/CalderonZygmundDecomposition.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/CalderonZygmundDecomposition.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.CalderonZygmundDecomposition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CalderonZygmundDecomposition",
+  "object_sha256": "a621c7b8d08210047f2ce9176fa3307e618ce6b48d765190be28949f6ce0844b",
+  "seconds": 3.069564,
+  "source_sha256": "def8033fba3b7d1b18b8c030038dd6befce7f63d37369d13654180d2ac7a9177",
+  "started_utc": "2026-12-02T17:17:11.331494+00:00"
+}

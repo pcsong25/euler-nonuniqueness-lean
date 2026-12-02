@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "caafbf53b72a3d6b80f617f51cb988a654846621e7757e3a911ebd1978e4c8a7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/AdaptedPhysicalRateC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/AdaptedPhysicalRateC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.AdaptedPhysicalRateC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedPhysicalRateC1",
+  "object_sha256": "8b6a78ba38353dd348541743e09351f7880d3031f05f18aa2f8c15f395842fc8",
+  "seconds": 2.379461,
+  "source_sha256": "04e5c19f0aa6213a046cf56e2d5858141be5fa221a83c6a26f9e7fc1a248c6c1",
+  "started_utc": "2026-12-02T17:54:24.055886+00:00"
+}

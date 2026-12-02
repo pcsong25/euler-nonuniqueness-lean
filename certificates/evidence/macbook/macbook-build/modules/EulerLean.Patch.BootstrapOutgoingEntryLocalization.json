@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8e8650ca00f38304af25f3faddb145857a5a79d264f4e78730b4dcae3b6d3003",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapOutgoingEntryLocalization.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapOutgoingEntryLocalization.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapOutgoingEntryLocalization.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapOutgoingEntryLocalization",
+  "object_sha256": "979b7a34c812ae5f053757a0b35c6740c0c46697f304e067a5dcd20cb5549453",
+  "seconds": 3.050865,
+  "source_sha256": "a5c8b8994cbc5a44a2b6e0ac173870e68421ca1884dfbf3db077c4285cd0270b",
+  "started_utc": "2026-12-02T18:30:24.123820+00:00"
+}

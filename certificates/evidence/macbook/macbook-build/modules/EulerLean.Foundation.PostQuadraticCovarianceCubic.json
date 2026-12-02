@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "60c8c58ad3d97ad8fe213d5f8e121d8bc54d6680c9586392eb2766dd5fe17f8a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/PostQuadraticCovarianceCubic.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/PostQuadraticCovarianceCubic.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.PostQuadraticCovarianceCubic.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PostQuadraticCovarianceCubic",
+  "object_sha256": "ac5650c6e1eaf7edb11dabe4aa6e2512dc317928f088bc012231e17eee51ca11",
+  "seconds": 2.227545,
+  "source_sha256": "bb46838126853a899401282a33656c0807459d9d24557a80587f4d8ae2b1bdb0",
+  "started_utc": "2026-12-02T17:27:45.857391+00:00"
+}

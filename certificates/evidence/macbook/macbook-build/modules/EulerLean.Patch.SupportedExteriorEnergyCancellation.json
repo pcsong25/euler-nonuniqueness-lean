@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "24e52336b59743e4b252ab16f8ade046891a0a726699802418a614c393c4e1a9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SupportedExteriorEnergyCancellation.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SupportedExteriorEnergyCancellation.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SupportedExteriorEnergyCancellation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SupportedExteriorEnergyCancellation",
+  "object_sha256": "ec647818d38640c1619f47f2954a380f9a114fd5ac1aed8d3f1493a13fd9e196",
+  "seconds": 2.859333,
+  "source_sha256": "94a26c9c7bed62bcea206d261e5acb6cf816d1e945d02be64a6a39ad79d6004d",
+  "started_utc": "2026-12-02T17:35:25.828076+00:00"
+}

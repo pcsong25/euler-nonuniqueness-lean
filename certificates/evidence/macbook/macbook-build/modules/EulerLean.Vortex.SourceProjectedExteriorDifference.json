@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c7acaa9730139fe488e2860edf48eada20dacafc9fae7d790abe7cbf7bb249e2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/SourceProjectedExteriorDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/SourceProjectedExteriorDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.SourceProjectedExteriorDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceProjectedExteriorDifference",
+  "object_sha256": "f61dc77e51fb30e4acb421cde8d85be0f28408e753fe1c8ecbaf825a1a7cad0f",
+  "seconds": 6.449492,
+  "source_sha256": "5b809612d9b7638855761d580d8bb592e2e7bed67192aa2bd4259af4ec7e8c48",
+  "started_utc": "2026-12-02T17:58:24.252816+00:00"
+}

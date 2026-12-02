@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fa679f302a2ab0a61b9027d0f6ca034c62ce241e1ed8d1c809256ee9daf16521",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/StoppedHierarchyTube.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/StoppedHierarchyTube.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.StoppedHierarchyTube.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.StoppedHierarchyTube",
+  "object_sha256": "df04e6cd98bbb31095af37d2b636671dfa2098b2a9737e4d99e436480038fa31",
+  "seconds": 2.250066,
+  "source_sha256": "210f1bd94d8eadcb98ce950ebec03a13c6506f34af89a092f7740f6bb0070786",
+  "started_utc": "2026-12-02T17:36:22.770832+00:00"
+}

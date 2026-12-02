@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fa824da393edc15aa749f75f6a8c59f7f3d51b487850e7da5ccc00ad6f89fe4b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ReceiverSharpImpulseUnitIntegral.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ReceiverSharpImpulseUnitIntegral.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ReceiverSharpImpulseUnitIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReceiverSharpImpulseUnitIntegral",
+  "object_sha256": "897c5c4715a33f6c731a5c0ed158e025f43bf4af3e65565143d3a2f204b7d18b",
+  "seconds": 5.101558,
+  "source_sha256": "860a1917a50700d33118f58876fcd2cfc7cb901510d773b31eca7568343cd8cd",
+  "started_utc": "2026-12-02T18:18:31.192110+00:00"
+}

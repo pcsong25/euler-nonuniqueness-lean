@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cc4234e1c86ae45d3bc4f118eb03da2dd81246de6accf589593bf46c68810fed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OutgoingMeasuredDiscrepancy.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OutgoingMeasuredDiscrepancy.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OutgoingMeasuredDiscrepancy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OutgoingMeasuredDiscrepancy",
+  "object_sha256": "7d6d3fed5caab3685f36943a798ef9f38dcd8da0fcfc3bfd9c4a92d19e88938c",
+  "seconds": 2.926253,
+  "source_sha256": "06d2082e8ac6f44d12e41d243dae8f12c8894b6e0eac8dd3572dc1bba5b2e6f6",
+  "started_utc": "2026-12-02T18:09:02.166105+00:00"
+}

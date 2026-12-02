@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ba4ef89779776a6878a43625432a3430cba596f91cf459814af784b38d98f81c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/OutgoingPairGrowthGuardSmall.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/OutgoingPairGrowthGuardSmall.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.OutgoingPairGrowthGuardSmall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.OutgoingPairGrowthGuardSmall",
+  "object_sha256": "c0eec745990bb50ad4c69af2755a81e6664e6fc65ccabcc7bec7bbef5ba26800",
+  "seconds": 1.943476,
+  "source_sha256": "9a5115afce8b51ef23baa4dc1c34d0a14fabbb082312b70f71c02377cf564824",
+  "started_utc": "2026-12-02T17:25:55.645567+00:00"
+}

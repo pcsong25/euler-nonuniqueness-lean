@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "65dafe13c426988eab2b25560cdc7c76560ecc31fcdf22187cedfa047afe5f2c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/MovingBallInteriorCylinder.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/MovingBallInteriorCylinder.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.MovingBallInteriorCylinder.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.MovingBallInteriorCylinder",
+  "object_sha256": "98cf120725e0c235f3e5fc8868d1f4428d4ac2cfbb6e317d9f3d276838e0fa55",
+  "seconds": 1.563198,
+  "source_sha256": "d18368bf4395e1c08205f6123b663ee8c81a13e4787b4ab616aa2b3b34e43933",
+  "started_utc": "2026-12-02T17:16:27.749428+00:00"
+}

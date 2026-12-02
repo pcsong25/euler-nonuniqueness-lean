@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "aed7e04bb51a16362927a7ef428f87b49c7860d0686e4ef325cc35506b6a7e8f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/KineticEnergyIdentity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/KineticEnergyIdentity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.KineticEnergyIdentity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.KineticEnergyIdentity",
+  "object_sha256": "280f11ab3af11e3f64ce06c927baa286d99b6c75b31706c2f7d54dc199563c2c",
+  "seconds": 2.508007,
+  "source_sha256": "5a25c46159e004e9f07766277b8467216f2488d3688f6af89c11c2ed19d40ee9",
+  "started_utc": "2026-12-02T17:33:00.350683+00:00"
+}

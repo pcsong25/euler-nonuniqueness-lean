@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "42e12f55e2110b556404800492ba65e48fbfdc7061bbe8147e0c168eea4333d9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/ClassicalBrouwerCompactConvex.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/ClassicalBrouwerCompactConvex.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.ClassicalBrouwerCompactConvex.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ClassicalBrouwerCompactConvex",
+  "object_sha256": "ba4bbf6cb809cde2d60ebabccfc6ddc28185965a3288047de12886b622215bfe",
+  "seconds": 2.499815,
+  "source_sha256": "d788a30e7158b7fe202ad09bc51b2211dab776b2f019dc1f058b57ddc5ade67f",
+  "started_utc": "2026-12-02T17:20:07.105881+00:00"
+}

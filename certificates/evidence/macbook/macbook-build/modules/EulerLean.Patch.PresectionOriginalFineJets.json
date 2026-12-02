@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a70a95bb5aae8e0588b146dbe637588d6f164cb1dc161214bf849f80f5b4a542",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PresectionOriginalFineJets.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PresectionOriginalFineJets.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PresectionOriginalFineJets.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PresectionOriginalFineJets",
+  "object_sha256": "edf811a190bdfedb648013e6fc9a95ea5d420ff996cafc62a37c2f753228fa59",
+  "seconds": 3.486682,
+  "source_sha256": "a9ce725910cd0fcfca6b5e2ccd1eef8f6d0caabd3be7f296cbf612a3685db04a",
+  "started_utc": "2026-12-02T18:17:53.269692+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "303d3e0418e9da0029cc826ea35d41447f38c4687c3a7c600c3f56ea60061711",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ReferenceNonselfMixedDerivatives.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ReferenceNonselfMixedDerivatives.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ReferenceNonselfMixedDerivatives.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReferenceNonselfMixedDerivatives",
+  "object_sha256": "db4bdd4ec6a01a4645108695647d08e37ff4d50ecc44b6aea7b141da38e99632",
+  "seconds": 3.550599,
+  "source_sha256": "4ef640d72697c7f17aa88700c457377d049e6eee24349c11afd2dfb26903528e",
+  "started_utc": "2026-12-02T17:38:18.155911+00:00"
+}

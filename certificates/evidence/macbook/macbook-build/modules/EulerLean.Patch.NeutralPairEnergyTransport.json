@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d050635577ba86a5c806b979bab5dc876f03c0af737211e1fbc5e69f27efa3a0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/NeutralPairEnergyTransport.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/NeutralPairEnergyTransport.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.NeutralPairEnergyTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralPairEnergyTransport",
+  "object_sha256": "083207662f4effa54f25be3b0a29f14e548805d0428f5143cd22bb7b2287b1ab",
+  "seconds": 3.501249,
+  "source_sha256": "2806e2afc0181d55f12dee1f3fa879ccf759166b2e6e71e53462d7eb6722efa9",
+  "started_utc": "2026-12-02T17:38:58.349533+00:00"
+}

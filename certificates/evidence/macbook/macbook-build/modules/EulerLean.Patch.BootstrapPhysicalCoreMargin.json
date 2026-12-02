@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b7dab0531dc7feffb263690423bb89d77c3879b9a4ef1710fb7a2cf5e161b957",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapPhysicalCoreMargin.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapPhysicalCoreMargin.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapPhysicalCoreMargin.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPhysicalCoreMargin",
+  "object_sha256": "aebd058dbd03b5ee6d9e20a56548f0c32760e8b654f9c29e43e4646707d00c00",
+  "seconds": 2.886308,
+  "source_sha256": "b877b3083eac5c35895cd655a3b84f1aec590ff5d37bab6c930494ee0f1b42ee",
+  "started_utc": "2026-12-02T18:22:48.650992+00:00"
+}

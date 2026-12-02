@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5a42d177a45a8be1d2c0233c1738ed077a47699693fc8e128c9fb71b010b2bc4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/VariableCoreActiveGaps.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/VariableCoreActiveGaps.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.VariableCoreActiveGaps.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.VariableCoreActiveGaps",
+  "object_sha256": "2d03dc127b08b1ca9b9268389d7d6011893307d9414e9c47e51f5ef2266a2248",
+  "seconds": 2.185471,
+  "source_sha256": "eb4a3d32a9de18bd6051a000c25ac294065ccfd2574d98515838180b86f50b25",
+  "started_utc": "2026-12-02T17:37:58.688620+00:00"
+}

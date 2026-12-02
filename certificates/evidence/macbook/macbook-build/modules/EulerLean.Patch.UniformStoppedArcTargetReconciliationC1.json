@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "27d7abe4ace38878c1f32e129010f7358e04dc8f60759e837824dbee3d62db4e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/UniformStoppedArcTargetReconciliationC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/UniformStoppedArcTargetReconciliationC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.UniformStoppedArcTargetReconciliationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.UniformStoppedArcTargetReconciliationC1",
+  "object_sha256": "a5d949886d68a23639642fc5609fe5753b3e2788e182d7d025a57041d971cffe",
+  "seconds": 3.414339,
+  "source_sha256": "992aab60ed97103d0119f7537b5387f20b7d2588456ebc480d9dae7594825c7f",
+  "started_utc": "2026-12-02T18:01:57.422241+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "287d362d2eeb629dbe8743ad7d89117383f9270088ca995d3570d0c2eb626765",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/FiniteSourceVelocityHessianDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/FiniteSourceVelocityHessianDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.FiniteSourceVelocityHessianDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FiniteSourceVelocityHessianDifference",
+  "object_sha256": "42f3d3dff4cec62882da1eaf017b529be858938fc83f5cd7287ff06e8ca17426",
+  "seconds": 3.368244,
+  "source_sha256": "f643191d73cdcd7eb576fa965c3c49da4053a4b19e5e75ebe2f23f0e273f7b7c",
+  "started_utc": "2026-12-02T17:47:40.001369+00:00"
+}

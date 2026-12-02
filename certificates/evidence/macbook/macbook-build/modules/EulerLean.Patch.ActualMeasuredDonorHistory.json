@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "711c539178194d3b9f4091457ecc316d4582d46e3cb15db7599e892dca0a1edc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualMeasuredDonorHistory.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualMeasuredDonorHistory.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualMeasuredDonorHistory.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualMeasuredDonorHistory",
+  "object_sha256": "56243141475cc4d25d31da3cb3bd0748e45529d5e3ddfa3b01697c7044e9c06f",
+  "seconds": 2.74297,
+  "source_sha256": "881648ef002c2fb63023245280f1f3b638e2257e778bbb6385180edc6e452a74",
+  "started_utc": "2026-12-02T18:20:49.956675+00:00"
+}

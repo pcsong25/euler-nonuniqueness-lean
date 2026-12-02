@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f9c12a5e64069d7bb6ce7dbcc69b241855a19f3d510acc1b9c3b3d09adbd91d4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MatchedOutgoingMomentOrigin.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MatchedOutgoingMomentOrigin.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MatchedOutgoingMomentOrigin.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchedOutgoingMomentOrigin",
+  "object_sha256": "215756888db1b66803cafd6ee8db2775d26f42e3fe5afbca671caff2d36df500",
+  "seconds": 5.037245,
+  "source_sha256": "2135d12c6aaef99814203b7b54bb0567ffa1524e5815d663d34f924bb03a4ac0",
+  "started_utc": "2026-12-02T18:06:08.113922+00:00"
+}

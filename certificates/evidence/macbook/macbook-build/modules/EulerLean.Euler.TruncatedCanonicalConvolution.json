@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2427f6def5ff4d9391bd95d557e78969f25d8b67371de6d08b1011c8a992510a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/TruncatedCanonicalConvolution.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/TruncatedCanonicalConvolution.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.TruncatedCanonicalConvolution.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.TruncatedCanonicalConvolution",
+  "object_sha256": "ceb2a6ba3104631b2c847ec5eec6fc42b73c4166781fc17449647bede4cf6bb4",
+  "seconds": 2.167067,
+  "source_sha256": "b9ae0e2f33fc416bf36e3bf794814a70232c8b51a64f685e2d8ae486d9917036",
+  "started_utc": "2026-12-02T17:20:45.173622+00:00"
+}

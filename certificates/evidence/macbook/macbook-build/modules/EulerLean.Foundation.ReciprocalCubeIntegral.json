@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a9273940507baa54ae3a8b0b9f91e6f07503e0d8e6039eb32eab3f544d00c009",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/ReciprocalCubeIntegral.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/ReciprocalCubeIntegral.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.ReciprocalCubeIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ReciprocalCubeIntegral",
+  "object_sha256": "feafdd8ebaefa406a51d37e3ec5fdb709e2d8dd4a872c1d32641921428f25899",
+  "seconds": 2.28039,
+  "source_sha256": "76fbe41c10ef05c3e7efc12c0575226f88a78c27a0c324c234f7ce6a40438090",
+  "started_utc": "2026-12-02T17:28:14.134449+00:00"
+}

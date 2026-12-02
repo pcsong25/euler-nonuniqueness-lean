@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "939959a2e6c4c23c3a1507b4903e88f0960d0675bbd2582e7691a2b91039f88e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/OutgoingPairMacroMarginSmall.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/OutgoingPairMacroMarginSmall.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.OutgoingPairMacroMarginSmall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.OutgoingPairMacroMarginSmall",
+  "object_sha256": "2c7f98d2feb8562ed02452214f09751ef2b344df7c21b12740c382e2ebe40d58",
+  "seconds": 2.133053,
+  "source_sha256": "d38737531fd9ce3f3097665524650c54305776efb57a4b503d5f4e3749c81da2",
+  "started_utc": "2026-12-02T17:25:35.691416+00:00"
+}

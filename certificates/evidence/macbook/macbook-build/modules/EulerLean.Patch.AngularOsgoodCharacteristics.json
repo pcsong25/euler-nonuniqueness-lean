@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e54471a892f6b97d33196b27f39f9d28269a89be9ea5632dc5c9e859673ebfcb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/AngularOsgoodCharacteristics.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/AngularOsgoodCharacteristics.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.AngularOsgoodCharacteristics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AngularOsgoodCharacteristics",
+  "object_sha256": "2ac79b8dd08b794b160a5e28e7c54946d6cddd2f58adb976058a603957771093",
+  "seconds": 2.302542,
+  "source_sha256": "6959b53e96c020cf9476f1e7557804a84f534b7d9f80bae426ef14b3f4f10547",
+  "started_utc": "2026-12-02T17:22:01.158072+00:00"
+}

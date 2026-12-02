@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "968b75b0e9d0e4a9f24a7e5260418d07b4e99afd47468d137bfca99ac92f0ed3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyQuietSelectedCurrentWeightedC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyQuietSelectedCurrentWeightedC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyQuietSelectedCurrentWeightedC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyQuietSelectedCurrentWeightedC1",
+  "object_sha256": "973f6372bbe4064d756fca8164e7fd8a9b8043eae49e63639a8cfc8b16ed61de",
+  "seconds": 5.568194,
+  "source_sha256": "7d415cc5092074132fa28182d8d246d52a24ffa4aeeb9521996d4235700ec51c",
+  "started_utc": "2026-12-02T18:07:28.086184+00:00"
+}

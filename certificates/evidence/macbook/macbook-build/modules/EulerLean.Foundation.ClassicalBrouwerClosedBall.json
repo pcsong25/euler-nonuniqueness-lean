@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8af8c621fa1ab41f952842e2511c417f744f075bd8af93a9532e33fff022946b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/ClassicalBrouwerClosedBall.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/ClassicalBrouwerClosedBall.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.ClassicalBrouwerClosedBall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ClassicalBrouwerClosedBall",
+  "object_sha256": "5b9bd927c307829e3c078fe0da8a776a837e90e9823522db2936977d444b02db",
+  "seconds": 2.287697,
+  "source_sha256": "e907d4c7bf99c7228e6c347e8ffe3b094f6ac596548d6d8444f7a2c35fc95b9c",
+  "started_utc": "2026-12-02T17:20:04.817012+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f0048b9ff3143c1472d1e0e033c20a6b6a4d08c9bf92413f1be1d6431550beb7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/ReceiverPositiveBand.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/ReceiverPositiveBand.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.ReceiverPositiveBand.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ReceiverPositiveBand",
+  "object_sha256": "8cf55087cfd94ee508c8255d765837851704041d75800c27852409d18e5251aa",
+  "seconds": 2.537135,
+  "source_sha256": "3a5c583dad5cb5a197cba0f4eb40b866cb14a8d927b6f8f213343139daa04897",
+  "started_utc": "2026-12-02T17:57:38.464318+00:00"
+}

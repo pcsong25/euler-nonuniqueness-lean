@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3c24d79d2e0efb89267e083e58053ae64bf50f9fe5adb8f4f149d222d28b3f59",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SublinearMomentRateIntegrability.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SublinearMomentRateIntegrability.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SublinearMomentRateIntegrability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SublinearMomentRateIntegrability",
+  "object_sha256": "0a5bcf78c7faecf7e3ab3cd600ae3d3dd406b2a8375feb4ca0e12ca7dec2376d",
+  "seconds": 1.90598,
+  "source_sha256": "3da822358e15894107a92ac8a456991303a155df83a57ac2335d40771c0a734a",
+  "started_utc": "2026-12-02T17:23:24.722555+00:00"
+}

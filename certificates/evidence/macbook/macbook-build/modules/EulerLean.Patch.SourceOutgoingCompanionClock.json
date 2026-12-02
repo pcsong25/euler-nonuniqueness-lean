@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ac3487b17e3e51a444cc487e7829a3bb86935acb49b8abc6a3e9bc3639c54897",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceOutgoingCompanionClock.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceOutgoingCompanionClock.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceOutgoingCompanionClock.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceOutgoingCompanionClock",
+  "object_sha256": "348f3b258f10609350c2c6370f24e201d08c2f5cca2245123cac25959fd8c6b6",
+  "seconds": 2.353159,
+  "source_sha256": "1542618c4a2ce2c2122197cb8602d6e8d6e3f952b6fef74d73bfe5f869daeafc",
+  "started_utc": "2026-12-02T17:25:21.492238+00:00"
+}

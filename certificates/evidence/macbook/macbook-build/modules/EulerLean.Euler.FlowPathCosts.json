@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2896215d24c6e266395597ca7fb52a4d72b20b461fd4fe9bad4f05188fd8940d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/FlowPathCosts.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/FlowPathCosts.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.FlowPathCosts.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FlowPathCosts",
+  "object_sha256": "4bfbb12f1ed4de0d4518c7f2ddf10ef952fe38aa6cde08695f595e7fc0981614",
+  "seconds": 3.205335,
+  "source_sha256": "fac2555710e7ddcdf8107d3027d186e640415e2fbe9304846ac7d8c62a6a6bb0",
+  "started_utc": "2026-12-02T17:29:12.580195+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cdbafc918c8d905c4b56d0e9d8098b9797abe54dc3f00d26faa32e3b0b408cc3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/NonselfC0TagAuxiliaryFlow.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/NonselfC0TagAuxiliaryFlow.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.NonselfC0TagAuxiliaryFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfC0TagAuxiliaryFlow",
+  "object_sha256": "3a78fa0706868bfa55d70a4f863631e3b5103e298d6f34cb11930755f9009073",
+  "seconds": 2.377748,
+  "source_sha256": "ac82c2dfce1aa91317ac4e19debc10b20e8adaa6fb39b3025aa1773f0f3dc3cf",
+  "started_utc": "2026-12-02T17:38:20.960157+00:00"
+}

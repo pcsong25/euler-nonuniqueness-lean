@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "69ce1e73c8eef04c9ceafb070d0dbc9ba92f7f9328fd4a8fafbbb379f74f8482",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/Lemma42FinitePair.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/Lemma42FinitePair.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.Lemma42FinitePair.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.Lemma42FinitePair",
+  "object_sha256": "2dedc8c3583c7700a997228abd4a8bd9fff56b18e9179ae74b53f2a3386a721e",
+  "seconds": 2.845886,
+  "source_sha256": "d74dd6f3a974e5014f2747b49818e803f92613dd4ec2afb0535839999a7e7279",
+  "started_utc": "2026-12-02T18:25:07.265616+00:00"
+}

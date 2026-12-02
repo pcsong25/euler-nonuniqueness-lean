@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "522a76a6fbdca31eb09c49cfcecd0f672ba05920ddcfef76e65091a37dc7210b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/TranslatedDiskLp.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/TranslatedDiskLp.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.TranslatedDiskLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TranslatedDiskLp",
+  "object_sha256": "85c8b94d0c62b1028a2037e625e52bd7c5b50b2d9a39da670ca2b5eef706e662",
+  "seconds": 6.936831,
+  "source_sha256": "0322ced677bdc363d8d102ae7cbb0a23e2d7874acbc897924ba876a218fd999a",
+  "started_utc": "2026-12-02T17:23:29.429984+00:00"
+}

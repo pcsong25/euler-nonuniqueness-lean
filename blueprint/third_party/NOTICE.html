@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blueprint browser runtime licenses and source</title>
+<style>body{max-width:70em;margin:2em auto;padding:0 1em;font:16px/1.6 system-ui,sans-serif}h1,h2{line-height:1.25}code{overflow-wrap:anywhere}li{margin:.4em 0}</style>
+<main>
+<h1>Blueprint browser runtime licenses and source</h1>
+<p>This notice accompanies the generated blueprint. Project-authored software
+and styling are Apache-2.0. Bundled browser components retain the separate
+licenses below. The manuscript PDF and extracted manuscript source are not
+distributed here; no manuscript redistribution right is inferred from a
+software license.</p>
+
+<h2>Graphviz, bindings and source availability</h2>
+<p>The unchanged <code>hpcc.min.js</code>, <code>graphvizlib.wasm</code> and
+<code>expatlib.wasm</code> exactly match the official npm package
+<code>@hpcc-js/wasm</code> 0.3.13. The bindings are
+<a href="licenses/hpcc-js-wasm-0.3.13-Apache-2.0.txt">Apache-2.0</a>.
+The package's source build recipes select Graphviz 2.44.0, Expat 2.2.9 and
+Emscripten 1.39.8. Graphviz retains
+<a href="licenses/Graphviz-2.44.0-EPL-1.0.txt">EPL-1.0</a>; its VPSC and
+PairingHeap sources specify <a href="licenses/CPL-1.0.txt">CPL-1.0</a> for
+this Graphviz distribution. These terms are not replaced by the bindings'
+Apache license.</p>
+
+<p>Source for the Graphviz program is available directly from this distribution.
+Download and unpack these unchanged source archives with a standard tar/gzip
+tool:</p>
+<ul>
+<li><a href="source/graphviz-2.44.0-6b0de802-source.tar.gz">Graphviz 2.44.0 source,
+including VPSC, PairingHeap, rbtree and Randomkit</a>, commit
+<code>6b0de802c895f86c75360cc67898a07b24f5b5ae</code>, SHA-256
+<code>e9263387b4d589bf6081cbcf187d5e22aa4c0de2cd24eef4701dab4ea80f8eab</code>.</li>
+<li><a href="source/hpcc-js-wasm-0.3.13-421e9a16-source.tar.gz">HPCC bindings,
+custom CMake configuration and dependency download/build scripts</a>, commit
+<code>421e9a16f6f375ad88aadb18a10a8b2a9862e17c</code>, SHA-256
+<code>43872c7f52ef2f4985f1400b985cbbaf02e7773f258b9bdf7e89defbd483e105</code>.</li>
+</ul>
+<p>The original source licenses and copyright notices remain in those archives.
+No changes to Graphviz source or runtime binaries are contributed by this Lean
+release. This release contributes its blueprint content and accompanying
+redistribution documentation. An independent reproducible binary rebuild is
+not claimed.</p>
+
+<p>On behalf of all upstream Contributors, these components are provided
+<strong>AS IS</strong>, without express or implied warranties or conditions,
+including title, non-infringement, merchantability or fitness for a particular
+purpose. All liability of those Contributors for direct, indirect, special,
+incidental or consequential damages, including lost profits, is excluded to
+the extent permitted by the applicable licenses and law. Any different terms
+offered by a distributor are offered by that distributor alone. The complete
+upstream licenses govern.</p>
+
+<p>Additional Graphviz notices:
+<a href="licenses/Graphviz-VPSC-NOTICE.txt">VPSC / Tim Dwyer</a>,
+<a href="licenses/Graphviz-PairingHeap-NOTICE.txt">PairingHeap / Mark Allen Weiss
+and Tim Dwyer</a>,
+<a href="licenses/Graphviz-rbtree-LICENSE.txt">rbtree / Emin Martinian</a>, and
+<a href="licenses/Graphviz-Randomkit-NOTICE.txt">Randomkit / Jean-Sebastien Roy,
+Makoto Matsumoto and Takuji Nishimura</a>.</p>
+
+<h2>Other browser libraries</h2>
+<ul>
+<li>D3 5.15.0, Mike Bostock:
+<a href="licenses/D3-5.15.0-BSD-3-Clause.txt">BSD-3-Clause</a>.</li>
+<li>d3-graphviz, Magnus Jacobsson:
+<a href="licenses/d3-graphviz-BSD-3-Clause.txt">BSD-3-Clause</a>.
+The exact bundle is supplied by plastexdepgraph 0.0.5. Its 36 source-map contents
+match source-identical d3-graphviz 3.0.4-alpha.1, 3.0.4 and 3.0.5; the exact
+version among those releases is not asserted.</li>
+<li>jQuery 1.11.1, jQuery Foundation and contributors:
+<a href="licenses/jQuery-1.11.1-MIT.txt">MIT</a>.</li>
+<li>svgxuse 1.1.20, IcoMoon:
+<a href="licenses/svgxuse-1.1.20-MIT.txt">MIT</a>.</li>
+<li>Expat 2.2.9, Thai Open Source Software Center Ltd, Clark Cooper and Expat
+maintainers: <a href="licenses/Expat-2.2.9-MIT.txt">MIT</a>.</li>
+</ul>
+
+<h2>Templates and icons</h2>
+<p>plasTeX 3.1, Kevin D. Smith and contributors:
+<a href="licenses/plasTeX-3.1-MIT.txt">MIT</a>, with separately licensed
+included software. LeanBlueprint at
+<code>56e066d30fb7b608a63f4241fee80982d7eae3ef</code> and plastexdepgraph 0.0.5:
+<a href="licenses/LeanBlueprint-Apache-2.0.txt">Apache-2.0</a>, with their
+<a href="licenses/LeanBlueprint-NOTICE.txt">LeanBlueprint NOTICE</a> and
+<a href="licenses/plastexdepgraph-0.0.5-NOTICE.txt">plastexdepgraph NOTICE</a>:
+Copyright 2020-2024, Patrick Massot.</p>
+
+<p>The identified icon work is <strong>IcoMoon-Free by Keyamoon / IcoMoon</strong>,
+used under <a href="licenses/CC-BY-4.0.txt">Creative Commons Attribution 4.0
+International</a>, selected from the
+<a href="licenses/IcoMoon-Free-license-choice.txt">upstream dual-license
+offer</a>. <a href="https://github.com/Keyamoon/IcoMoon-Free/tree/d006795ede82361e1bac1ee76f215cf1dc51e4ca">Original source snapshot</a>.
+No endorsement by Keyamoon or IcoMoon is implied. plasTeX selected glyphs,
+rescaled coordinates and combined them into a sprite; this release copies
+that supplied sprite unchanged. Seventeen of eighteen symbols geometrically
+match the pinned IcoMoon-Free source. The separate <code>mindmap</code> symbol
+is supplied as part of the plasTeX MIT-licensed theme; its original artist was
+not independently identified.</p>
+
+<h2>Compiler runtime notices and provenance</h2>
+<p>Conservatively retained runtime licenses and credits:
+<a href="licenses/Emscripten-1.39.8-LICENSE.txt">Emscripten</a>,
+<a href="licenses/Emscripten-1.39.8-AUTHORS.txt">Emscripten authors</a>,
+<a href="licenses/musl-COPYRIGHT.txt">musl</a>,
+<a href="licenses/libcxx-LICENSE.txt">libc++</a>,
+<a href="licenses/libcxx-CREDITS.txt">libc++ credits</a>,
+<a href="licenses/libcxxabi-LICENSE.txt">libc++abi</a>,
+<a href="licenses/libcxxabi-CREDITS.txt">libc++abi credits</a> and
+<a href="licenses/compiler-rt-LICENSE.txt">compiler-rt</a>.
+This retention does not assert that every library function is linked.</p>
+<p><a href="README.md">Detailed notices and source instructions</a>;
+<a href="ASSET_MANIFEST.json">exact asset fingerprints and pinned source URLs</a>;
+<a href="LICENSE_FILE_PROVENANCE.json">license file origins and hashes</a>;
+<a href="SOURCE_COMPARISONS.json">qualified source and icon comparisons</a>.</p>
+</main>
+</html>

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ca729ad4c91c277bfd9b7a05a97a660dc0a40fdfe68c43548a1999809f3820d7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/AdaptedTotalTimeBounds.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/AdaptedTotalTimeBounds.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.AdaptedTotalTimeBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedTotalTimeBounds",
+  "object_sha256": "76c9c68b433ddbbcdeb694a94cf74eba15969eef4271ac5b89cd863e03df21a1",
+  "seconds": 2.594556,
+  "source_sha256": "5f67af65027575184d32bf1aa6445e5c18a1be84c8428caaad491d07e40b8e41",
+  "started_utc": "2026-12-02T17:32:42.767868+00:00"
+}

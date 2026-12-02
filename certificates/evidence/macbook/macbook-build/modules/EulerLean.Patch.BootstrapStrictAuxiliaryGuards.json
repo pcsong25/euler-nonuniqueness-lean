@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "91b5bbcf74ca03680d6d35261a0bdeaf5f2d79a446b2bf2cfd8f1240b730caf3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapStrictAuxiliaryGuards.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapStrictAuxiliaryGuards.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapStrictAuxiliaryGuards.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapStrictAuxiliaryGuards",
+  "object_sha256": "abf09253335b4795aa59cb14efb91603ba82d9bb44cc272fbbdf1acaec25f5af",
+  "seconds": 3.050858,
+  "source_sha256": "04796be0f90bc2076606e4e33c640d2481b1b4e24245566b66ddb1ee2f0fd71f",
+  "started_utc": "2026-12-02T18:33:05.887247+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "65443f2357a370a83e183b9aa8beb2387c92d4e31ce787ac28ae0c1ee3ce79ed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/EvolutionCanonicalFlow.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/EvolutionCanonicalFlow.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.EvolutionCanonicalFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.EvolutionCanonicalFlow",
+  "object_sha256": "0192b66b18b7966bb5f27f9dc5a71635ea6c153046628ff3095b941cfe725cb5",
+  "seconds": 2.363286,
+  "source_sha256": "6744568a84530ace7606b7c525dcf37dda36ab721039d91733a00266b72ca013",
+  "started_utc": "2026-12-02T17:21:33.901152+00:00"
+}

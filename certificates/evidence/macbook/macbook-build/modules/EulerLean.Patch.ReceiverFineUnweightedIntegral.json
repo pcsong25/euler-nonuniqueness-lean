@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "28cd8d61cc9f3ab136fe57c51ea7dc1e7f27f998f32d08cafbf3885321cbd159",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ReceiverFineUnweightedIntegral.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ReceiverFineUnweightedIntegral.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ReceiverFineUnweightedIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReceiverFineUnweightedIntegral",
+  "object_sha256": "1c49e8fcc7d4384490178d466609da4d0773ec62d97ffaa2b166d7691b5c2656",
+  "seconds": 5.005699,
+  "source_sha256": "119851919fc33209c3798fcc83074c6d2ff4517083378741c103c1bc6abef359",
+  "started_utc": "2026-12-02T18:16:07.509699+00:00"
+}

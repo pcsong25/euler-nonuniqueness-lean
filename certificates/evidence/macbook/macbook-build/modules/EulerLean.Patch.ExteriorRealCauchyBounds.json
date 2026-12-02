@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "28fcc58d5885a6d342a6170b6a43bbd2b07a01cc9c84e975e8bd4180a34f0eb9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ExteriorRealCauchyBounds.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ExteriorRealCauchyBounds.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ExteriorRealCauchyBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ExteriorRealCauchyBounds",
+  "object_sha256": "1c8dc86f5f6daa8356cab6ef6385935cfd5467fa25e87907037687ce955a8ed9",
+  "seconds": 2.041301,
+  "source_sha256": "47781b87a58392dc25b255076e6b7b9e543fef189507edb9440ea2b79dcf14c7",
+  "started_utc": "2026-12-02T17:22:26.850975+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ef615bf33499663cbdf5de33babd0e9b5dabdf0bbde59c144cc7830d513884b9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/ConvolutionDirectionalDerivative.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/ConvolutionDirectionalDerivative.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.ConvolutionDirectionalDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.ConvolutionDirectionalDerivative",
+  "object_sha256": "7b2984d89cd07b3b88c6959c7cc6351350dec9852e60e53b00e0ba8104da7f58",
+  "seconds": 2.829008,
+  "source_sha256": "c7d0ba190d6ee148e9cf6774fda5d0cadf2586a640a01e5841171531a07c6ecc",
+  "started_utc": "2026-12-02T17:20:30.169053+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "970bf182e8519cfd5998ceded6b33bbe2439c240cfe34be623cab9715f79a0be",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/LiteralSourceCoefficientBudgetC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/LiteralSourceCoefficientBudgetC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.LiteralSourceCoefficientBudgetC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LiteralSourceCoefficientBudgetC1",
+  "object_sha256": "c8e4233cae2fc58350e5b583574e3addeb8bf81f8485302b56c4432bb9a7f8d6",
+  "seconds": 2.354871,
+  "source_sha256": "7bed3fecf6b3edc119a89b858f694370d5ef9030c8660216612e61b1875b4b4a",
+  "started_utc": "2026-12-02T17:55:46.014096+00:00"
+}

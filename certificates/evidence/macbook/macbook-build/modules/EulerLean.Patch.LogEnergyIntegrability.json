@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "dbf8087f7a9018b6429802fcd2eddfb06b104520f0c1b017d7250e5f6fd3181c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/LogEnergyIntegrability.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/LogEnergyIntegrability.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.LogEnergyIntegrability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LogEnergyIntegrability",
+  "object_sha256": "39b12341aafab9a29fd18915b8b13a0fd9ba83c70842abb6e0812e3e1967c9c2",
+  "seconds": 2.93269,
+  "source_sha256": "c058b52cdeb3376e2fda20136d49a1eaad9ff030b79cc241d92ea94ee078563e",
+  "started_utc": "2026-12-02T17:22:37.230555+00:00"
+}

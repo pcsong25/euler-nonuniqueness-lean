@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "61676f13be9a446e2aec213448bab8fd490e1d0f3b2c5c547788231e7bd5f687",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/SmoothCanonicalGradientLp.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/SmoothCanonicalGradientLp.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.SmoothCanonicalGradientLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothCanonicalGradientLp",
+  "object_sha256": "91d6896dc4971a2d80288cdfcf2d72dfdbfbaf4833ead2d2cb870cdd37a790b8",
+  "seconds": 2.358657,
+  "source_sha256": "a1508df39f28b784abcad0d595a6b34dbfd0161a6016269e8f3b8fe979535890",
+  "started_utc": "2026-12-02T17:21:48.658998+00:00"
+}

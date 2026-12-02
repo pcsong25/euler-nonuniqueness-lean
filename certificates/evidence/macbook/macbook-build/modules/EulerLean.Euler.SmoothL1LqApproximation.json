@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0b28b16f7287ec9a093a36ab0878f16f96efcf4038c314589a37e1e074f0330a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/SmoothL1LqApproximation.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/SmoothL1LqApproximation.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.SmoothL1LqApproximation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothL1LqApproximation",
+  "object_sha256": "2dc9ffb90c585441cef350f697fc7c35c2ef222c5c1d0d1f2ac1029b9122a4d5",
+  "seconds": 2.426393,
+  "source_sha256": "71959f190a5b3e6c14c3b5b7ad50235cae4b3426372949cc39e1997a8e47c7d6",
+  "started_utc": "2026-12-02T17:28:09.489172+00:00"
+}

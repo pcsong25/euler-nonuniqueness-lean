@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "581a56c6ff4d4ed528dc25a266bfebbbcbe12d9ba1ded248328323402cabec23",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/FlowAuxiliary.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Imported/LeanPDE/FlowAuxiliary.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Imported.LeanPDE.FlowAuxiliary.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.FlowAuxiliary",
+  "object_sha256": "a71d610efc1dd0e6dd5b7e152f0cb5c0ad084fd5cae36067bc60c960b8f2b099",
+  "seconds": 2.83215,
+  "source_sha256": "c1e33aa217c5fd672a5b15403b344a69e213a0f2db0656fe82da7c52f5d248dd",
+  "started_utc": "2026-12-02T17:20:14.193056+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "aa5fe423084c11c76b9755680602211e1c335bcd6196d51230af7031d738b690",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/NativeCompanionCostMargins.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/NativeCompanionCostMargins.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.NativeCompanionCostMargins.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.NativeCompanionCostMargins",
+  "object_sha256": "8d6c66cd98ae1b9a6b9a2a8472286d3c423f3211a3a3c36953ed2aff1a59db41",
+  "seconds": 2.965003,
+  "source_sha256": "b7b0291ef3a880591cbc5e261d580b3b72476c7f401f1ebb05381876ff5c0693",
+  "started_utc": "2026-12-02T17:25:29.857745+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5d6866d29951929fe966e7f6bd67d3d4c92ccef11b0ff1a4deebcda2f1bd6d73",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalMeasuredDirectionPayment.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalMeasuredDirectionPayment.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalMeasuredDirectionPayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalMeasuredDirectionPayment",
+  "object_sha256": "8cb785bcc164c93d54e3e1c6658f3250bd9c58266dfec341c72f2d3bf3ec1581",
+  "seconds": 3.473033,
+  "source_sha256": "036f496098518b358fa5b96f7cbb076f8410dd809635c09d3a35ca920aabf37e",
+  "started_utc": "2026-12-02T18:17:30.425160+00:00"
+}

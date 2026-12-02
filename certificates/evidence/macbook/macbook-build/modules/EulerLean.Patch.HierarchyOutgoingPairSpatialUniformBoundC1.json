@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c222675495957ee8e146ca5c3b02719971e708b7cfcca3663b4f349e7ca71973",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyOutgoingPairSpatialUniformBoundC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyOutgoingPairSpatialUniformBoundC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyOutgoingPairSpatialUniformBoundC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyOutgoingPairSpatialUniformBoundC1",
+  "object_sha256": "5f80dbfcd0ec4e7803614c061992e7eda72bc2df45327c71594f15e16c230d01",
+  "seconds": 3.283458,
+  "source_sha256": "3f6fd3926f93f9e82a9bfa3c4f0fbcb08d6b98a2bdf33aa76a9ebde2c9b3bbf9",
+  "started_utc": "2026-12-02T17:58:35.304998+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8c506d42f10be70c3b96920f4e02f1a325c444d00761696438d1c53dc049ec68",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/FinitePlaneACIntegralEquation.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/FinitePlaneACIntegralEquation.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.FinitePlaneACIntegralEquation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.FinitePlaneACIntegralEquation",
+  "object_sha256": "a8d7a852bfb48d05b3aaeb09a0841a4c427bfe0f6f34bbaf85864baa046f0070",
+  "seconds": 2.189181,
+  "source_sha256": "52ca954eaeaf841b37a1d6fe89f042718fd6b534fa7e8b5c78349a85d001e3a5",
+  "started_utc": "2026-12-02T17:18:13.437695+00:00"
+}

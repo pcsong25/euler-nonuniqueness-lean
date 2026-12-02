@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "54c97ae9e83810a30c1cf8c8b02bbf657272ba7d7dbf2c579b0fc5cadd2abbf8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RadialSelfMomentKernel.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RadialSelfMomentKernel.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RadialSelfMomentKernel.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialSelfMomentKernel",
+  "object_sha256": "84a74019cbb2b23dc7c71bdf110b239ab558bc2fd3beedfef364eecbc9de3456",
+  "seconds": 4.847259,
+  "source_sha256": "0b59842ffe3e1ebec4003596d477300615f0616f6435a5d91e4b998f7d86832e",
+  "started_utc": "2026-12-02T17:33:07.857212+00:00"
+}

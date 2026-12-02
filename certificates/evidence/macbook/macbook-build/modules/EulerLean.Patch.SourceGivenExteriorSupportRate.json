@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "58a2f6d6052088e5ee1bbee5c4ab212d589fc1d479aaac3744a62074a3677bfd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceGivenExteriorSupportRate.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceGivenExteriorSupportRate.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceGivenExteriorSupportRate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceGivenExteriorSupportRate",
+  "object_sha256": "b2b4668824dc60c9dd54b8ff41f5a661999535a3dc078ab4bccb4d5a3f52992b",
+  "seconds": 3.586366,
+  "source_sha256": "446a82d8eed73fe6462fe3d406c3d2118bac79f458ebc69412ad010e03e64bba",
+  "started_utc": "2026-12-02T17:55:22.002523+00:00"
+}

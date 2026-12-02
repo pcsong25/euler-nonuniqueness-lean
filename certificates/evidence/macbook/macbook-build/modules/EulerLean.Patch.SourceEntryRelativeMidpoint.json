@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b0ade84231b8dfcc17d10fad57ca5d15649c3189da3735259340e4fa4353b076",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceEntryRelativeMidpoint.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceEntryRelativeMidpoint.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceEntryRelativeMidpoint.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceEntryRelativeMidpoint",
+  "object_sha256": "e1fd6d0b75a35804ca49346d094cc7bb70fe9c0b91f703b30ae19aa1f7a40d44",
+  "seconds": 3.166467,
+  "source_sha256": "183fcbe5a06de76289b6b0e8a6b6f5698acdee34290ae71d6a237f821236cfc3",
+  "started_utc": "2026-12-02T17:53:49.635678+00:00"
+}

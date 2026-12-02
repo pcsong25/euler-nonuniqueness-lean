@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4aed06f1e08b420565c154b1ba4756ff8d82dd5967cb5e45eaf2f715ea6ac9bf",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SameCenteredAllDerivativeBounds.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SameCenteredAllDerivativeBounds.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SameCenteredAllDerivativeBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SameCenteredAllDerivativeBounds",
+  "object_sha256": "32272da5c73ba5e7edc7a2a9d32208fdbafcbea346872a9256957565c46a3c00",
+  "seconds": 3.382292,
+  "source_sha256": "5acfdcebd7b1fc217da48cf3c2175694bb163bcaa2756f04343d1875f3a230bc",
+  "started_utc": "2026-12-02T17:47:25.756226+00:00"
+}

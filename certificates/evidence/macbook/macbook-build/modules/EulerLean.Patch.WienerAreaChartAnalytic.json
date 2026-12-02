@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2c18f07c66e8203010d03aa27ef9cdbe0f447a9571f060b7291ca208daa8f21d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerAreaChartAnalytic.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerAreaChartAnalytic.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerAreaChartAnalytic.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAreaChartAnalytic",
+  "object_sha256": "93d61b53c5187fa3e99f96397fee13c10ef0a7e32302f0fd4ccfb661a3183d0a",
+  "seconds": 5.3501,
+  "source_sha256": "ef619f8644e4c7e1e4e8004bd841608dbfc5540fc3d4fbb82e44fd61119857f2",
+  "started_utc": "2026-12-02T17:46:06.699760+00:00"
+}

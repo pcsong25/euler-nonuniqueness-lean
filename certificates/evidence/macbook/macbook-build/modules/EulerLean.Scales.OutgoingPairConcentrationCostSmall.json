@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2bdf5d25e03dae930986ba88e06cd0e0a4e261ad2218b501fbb8a74dc19972f5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/OutgoingPairConcentrationCostSmall.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/OutgoingPairConcentrationCostSmall.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.OutgoingPairConcentrationCostSmall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.OutgoingPairConcentrationCostSmall",
+  "object_sha256": "866c08b9fe2a90659d2b4c80090b062350657672bd5b26cae8e035c93a5fd615",
+  "seconds": 2.00111,
+  "source_sha256": "56e85207f621527743724eb64067f7a0d5555769570996d22cafd4589cd8efe7",
+  "started_utc": "2026-12-02T17:25:09.311785+00:00"
+}

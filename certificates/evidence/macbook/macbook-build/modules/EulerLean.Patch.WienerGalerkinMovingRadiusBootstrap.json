@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "13ada25aa52895db484d80cdbdb6bd7ad4fede4928a1a8f04f23f838e90aa905",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerGalerkinMovingRadiusBootstrap.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerGalerkinMovingRadiusBootstrap.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerGalerkinMovingRadiusBootstrap.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGalerkinMovingRadiusBootstrap",
+  "object_sha256": "88f3aee7ad14fa4db99d64583c9e876fe194d4f263bd0c3f30497ba0eaaae7dc",
+  "seconds": 2.847002,
+  "source_sha256": "9674aa3219cac62276a1954d176f5aa37ec5b4f04bf9a6b13a9e0ab04a32c548",
+  "started_utc": "2026-12-02T17:43:14.088656+00:00"
+}

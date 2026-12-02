@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7f4d3999cc960edbf5299e03c0590c2fbd2a6ad55132f67ea07c04d3007647ed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapContinuousMaterialMaximum.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapContinuousMaterialMaximum.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapContinuousMaterialMaximum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapContinuousMaterialMaximum",
+  "object_sha256": "443497adca43c39e50c75a9447d66a18e61622e41ec9ff263ca77a4ac4d0f398",
+  "seconds": 2.759855,
+  "source_sha256": "cbbb2c651fc580bd5f07c45c45b0315c29aa2c7a769aa6a0609a631e0e12811d",
+  "started_utc": "2026-12-02T18:25:30.767893+00:00"
+}

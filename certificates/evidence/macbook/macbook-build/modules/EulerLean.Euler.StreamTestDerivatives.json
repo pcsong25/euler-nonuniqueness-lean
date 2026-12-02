@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0c94bd0a16e5151b88e3c41e2447a3faef7fe4206e2f96969f600ce970dfd631",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/StreamTestDerivatives.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/StreamTestDerivatives.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.StreamTestDerivatives.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.StreamTestDerivatives",
+  "object_sha256": "eb98c1156259f4e1b3a611c0140b00990be63019d75fc1e1116141abdd523161",
+  "seconds": 3.336408,
+  "source_sha256": "207fce4371d87d0db290fd02d217d01fb0d98bbbcdcfbefcce84f6310c52881c",
+  "started_utc": "2026-12-02T17:16:53.309207+00:00"
+}

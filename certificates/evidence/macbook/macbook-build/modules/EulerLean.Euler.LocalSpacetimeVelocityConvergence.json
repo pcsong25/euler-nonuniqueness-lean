@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8d1b0caefb731fe275bc4e9c0ba0e0067bb58dcfec20d36df32d0aa721ab35e9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/LocalSpacetimeVelocityConvergence.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/LocalSpacetimeVelocityConvergence.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.LocalSpacetimeVelocityConvergence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.LocalSpacetimeVelocityConvergence",
+  "object_sha256": "f75b0cc00fcd9de979b1935cb1e3d7ee785406ac65e4b4a4d89ffda2381d7880",
+  "seconds": 2.519636,
+  "source_sha256": "67f0a13a1c368527d685f4c3ded6e33032fcf532d53d094005fa0e4baf8d23d5",
+  "started_utc": "2026-12-02T17:29:24.400924+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6d10d8e35105cf3c9531228c78ed6cacac8e0a8a7d9ac1c7ff0a49173606aae6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RadialMeanGraphLipschitz.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RadialMeanGraphLipschitz.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RadialMeanGraphLipschitz.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialMeanGraphLipschitz",
+  "object_sha256": "4b580e5699c4b54c04f82978b3a14b613e9c23492c50b526443ee7b6c0717cbd",
+  "seconds": 2.939931,
+  "source_sha256": "548236d14767ac260896f52c096390a0b1ec4ccd8e33c1bb9e2b86e2cd759dbb",
+  "started_utc": "2026-12-02T17:42:11.398989+00:00"
+}

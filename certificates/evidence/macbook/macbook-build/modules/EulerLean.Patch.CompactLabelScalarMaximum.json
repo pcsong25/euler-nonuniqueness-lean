@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a716f04046662e0cc292cccf312d202ab1a78c71e56e2208dbb5a1ba1f26699b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CompactLabelScalarMaximum.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CompactLabelScalarMaximum.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CompactLabelScalarMaximum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CompactLabelScalarMaximum",
+  "object_sha256": "5e8f6de7886996f210617aa68e58096ec6ed17498ad7467fa53fc16afb1d070b",
+  "seconds": 2.630522,
+  "source_sha256": "93f91c70b59bdfb7a73c1fbc4252954f0b1e825f4905c5f6e7cb9f6b7bd0b415",
+  "started_utc": "2026-12-02T17:34:56.124699+00:00"
+}

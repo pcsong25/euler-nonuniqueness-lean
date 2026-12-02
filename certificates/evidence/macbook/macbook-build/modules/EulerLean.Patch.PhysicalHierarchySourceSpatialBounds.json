@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1507fd0daad737f2e95bef7a9a44c5d1bb5719d290a0d1f34c029a1c075c8ade",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalHierarchySourceSpatialBounds.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PhysicalHierarchySourceSpatialBounds.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PhysicalHierarchySourceSpatialBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalHierarchySourceSpatialBounds",
+  "object_sha256": "88b47032464fdfb8cf272c2d7a10facd2e878fed6b5abd58a02f05d50d60cc9d",
+  "seconds": 2.924274,
+  "source_sha256": "71be04e395a8696d859e7ebc7c746daec0fa862c1b4d000eaf5b4e40e495a655",
+  "started_utc": "2026-12-02T17:39:47.419438+00:00"
+}

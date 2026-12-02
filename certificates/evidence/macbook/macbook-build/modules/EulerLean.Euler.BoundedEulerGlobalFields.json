@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ad80dc0be29ce4efacce74507add445552938230b2f47bcf45a80f2fc841bc1d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/BoundedEulerGlobalFields.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/BoundedEulerGlobalFields.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.BoundedEulerGlobalFields.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedEulerGlobalFields",
+  "object_sha256": "031f48938e0931f97b159f9b154b7cd13b6f4e9924fabafaa18b3f65d0f158fd",
+  "seconds": 2.430759,
+  "source_sha256": "c334453a97dfc89d0bbc5b44335844623de0d3be79c16826c4204e07efebf48b",
+  "started_utc": "2026-12-02T17:27:29.482681+00:00"
+}

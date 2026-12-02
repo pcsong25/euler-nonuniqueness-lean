@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9f1e3f2b37ba47c9402c06d507fdc2dc0cf862924ac275b358a8366c87b7c23a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SelectedOriginalUnitImpulseImprovement.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SelectedOriginalUnitImpulseImprovement.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SelectedOriginalUnitImpulseImprovement.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedOriginalUnitImpulseImprovement",
+  "object_sha256": "e715e518001409b3ea1f5fdbbb94bef779f8775ee41624d810ca9b6ffc2cb058",
+  "seconds": 3.022103,
+  "source_sha256": "4927749451a2727c173893e3634a94a28b5553f328061e436ed311c65994b63e",
+  "started_utc": "2026-12-02T18:20:10.439127+00:00"
+}

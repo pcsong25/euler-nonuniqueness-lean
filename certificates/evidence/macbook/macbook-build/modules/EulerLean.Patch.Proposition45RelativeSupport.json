@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "61a0f1f06878d4af15c949f11c14ca214f95b96496927d6c54d9135b2eb68ac9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/Proposition45RelativeSupport.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/Proposition45RelativeSupport.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.Proposition45RelativeSupport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.Proposition45RelativeSupport",
+  "object_sha256": "1494ed101a12993146453f23e0ecaf03667dc90499c318213b87ebfc9512b849",
+  "seconds": 2.985028,
+  "source_sha256": "5fb9bec962aa3d609bba6731c569b0dd824aa895d04a48e90ca16d7a25960a11",
+  "started_utc": "2026-12-02T18:27:02.855962+00:00"
+}

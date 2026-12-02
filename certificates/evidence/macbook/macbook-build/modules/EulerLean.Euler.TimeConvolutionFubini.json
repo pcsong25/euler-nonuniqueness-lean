@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5b320ea58761104dbfcf7168b53278711806730cc37730930f188e3903ef10ac",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/TimeConvolutionFubini.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/TimeConvolutionFubini.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.TimeConvolutionFubini.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.TimeConvolutionFubini",
+  "object_sha256": "3a3c3a999357c049478e929069fe88e577ae122d835668d0d37325a9b3d4cd83",
+  "seconds": 2.4164,
+  "source_sha256": "c55ceb4adfff1e8fcc7e48d2e07261b406f5ad0a48986d00cafd1a95d925f8bd",
+  "started_utc": "2026-12-02T17:20:38.374468+00:00"
+}

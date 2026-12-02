@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "88bbf10c10bffe4336c53097a03e7adece2d71b223f2c824872e8296ae02399a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/BoundedSobolevFlowUniqueness.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/BoundedSobolevFlowUniqueness.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.BoundedSobolevFlowUniqueness.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedSobolevFlowUniqueness",
+  "object_sha256": "48953ded7f613f4cdbdd4d27900919f8bfb0a9f7d6a1289767b3b5268c632cd4",
+  "seconds": 2.694914,
+  "source_sha256": "f0a2752c91ddce352af9e01ef98dca8dd46e23f1a0a7f7ed1d0b74495b1bcc0b",
+  "started_utc": "2026-12-02T17:30:02.471505+00:00"
+}

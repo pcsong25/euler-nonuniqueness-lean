@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "96394a64db556094d0ffa475d59c48a4dea3e3a93018d88e75809777cfe0cb08",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalFiniteFamilyPartition.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalFiniteFamilyPartition.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalFiniteFamilyPartition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFiniteFamilyPartition",
+  "object_sha256": "c38a84eec154dbccdf41648dfc4dea04b25034e4576b29da148fb873ca8b1e71",
+  "seconds": 3.021065,
+  "source_sha256": "6607cd1c35c3b8ae455e51ba8b8ef1d4953373e57b6a0d9e1bbb7adcb487c7ee",
+  "started_utc": "2026-12-02T18:22:28.119822+00:00"
+}

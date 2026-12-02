@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "942e370fab236a303de6bd43306d6173bf16a0be80a0187fe73e2ba247a7ab47",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerChartRadiusCompatibility.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerChartRadiusCompatibility.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerChartRadiusCompatibility.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerChartRadiusCompatibility",
+  "object_sha256": "d806384181d022f7b6b651b5a9ba9050c148b743b9e9175a45db3b91b7be5339",
+  "seconds": 3.685968,
+  "source_sha256": "8e5e8b154b78fe57eacd0e30ae7817f7aa4575e73efa0cad274d854ef57afcc7",
+  "started_utc": "2026-12-02T17:42:20.403383+00:00"
+}

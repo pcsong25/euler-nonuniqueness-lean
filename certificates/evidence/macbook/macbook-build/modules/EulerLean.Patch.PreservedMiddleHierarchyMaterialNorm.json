@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f66ab74b83db06e88208c07dec7dd79a16fc5945c283565610338e88ddf70ae3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PreservedMiddleHierarchyMaterialNorm.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PreservedMiddleHierarchyMaterialNorm.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PreservedMiddleHierarchyMaterialNorm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PreservedMiddleHierarchyMaterialNorm",
+  "object_sha256": "4e8f250c1eab80d2cff0e67a42d3f1d7f04294e7a584c61df4211246837f00bf",
+  "seconds": 2.640021,
+  "source_sha256": "ca7e1fd9c5bebc52baea2a557aafd43577a1ce3fda0e1c6c885496ce81f9ebbc",
+  "started_utc": "2026-12-02T17:39:59.829863+00:00"
+}

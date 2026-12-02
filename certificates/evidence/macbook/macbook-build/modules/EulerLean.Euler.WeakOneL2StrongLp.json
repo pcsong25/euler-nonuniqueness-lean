@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5a8b8b85896742c75ba143d77315b8cacf84defbb461483d13cdffad82e03cfd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/WeakOneL2StrongLp.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/WeakOneL2StrongLp.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.WeakOneL2StrongLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.WeakOneL2StrongLp",
+  "object_sha256": "f816c611a57b665c408e7b86a01d3fff92e599fd9cae96aff2fd585e9077fc4b",
+  "seconds": 4.974517,
+  "source_sha256": "78f05c3852ccca9f6bed119c4511f74e009b26aa09de923eb3d54f7c5e1bcd61",
+  "started_utc": "2026-12-02T17:28:10.693718+00:00"
+}

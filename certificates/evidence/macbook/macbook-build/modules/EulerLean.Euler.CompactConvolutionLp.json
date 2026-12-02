@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c76e2e6276a097ff4f7ce06522ea950ef2cbb94da38f207eb150a3369e86c423",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/CompactConvolutionLp.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/CompactConvolutionLp.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.CompactConvolutionLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CompactConvolutionLp",
+  "object_sha256": "267a4fa7296191a554d95ea3a6def6f9fd15fc4058bec6c3d4d0fcecfa9c54ea",
+  "seconds": 2.864444,
+  "source_sha256": "3a1399d48d66a9e359aef0d54a8c0ac85f2a12c3506593e22d0cfaabc7687308",
+  "started_utc": "2026-12-02T17:20:27.303288+00:00"
+}

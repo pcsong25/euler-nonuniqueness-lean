@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "295ad8c5f8f864fb86c6d55e173eec1f22f744f570819e1d448c649e1d5d457f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CofinalOriginalDiskLimit.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CofinalOriginalDiskLimit.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CofinalOriginalDiskLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalOriginalDiskLimit",
+  "object_sha256": "d926dc00410a7dfaea2bd5305e1ee0c33dc3453d2d2c47f2be85d5c0b40f770f",
+  "seconds": 3.096366,
+  "source_sha256": "b1de1c24e6e700043fa64bb856a522046ddaad89382da4db3c1116d91a38fc6f",
+  "started_utc": "2026-12-02T18:07:28.085344+00:00"
+}

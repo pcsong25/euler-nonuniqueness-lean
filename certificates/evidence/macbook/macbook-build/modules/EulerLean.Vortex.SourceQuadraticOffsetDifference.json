@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "25e629dbcb4bd9425f87fe0dc4ec9ffaa97bb8f7f492cc045f186477a36e1157",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/SourceQuadraticOffsetDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/SourceQuadraticOffsetDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.SourceQuadraticOffsetDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceQuadraticOffsetDifference",
+  "object_sha256": "96682d5903b0f87acd2ab8843bc0bb826e5074d5306db1db7f730f789b4a7633",
+  "seconds": 4.378459,
+  "source_sha256": "dcb010524ca94fe1a35f13f312bf230806c90da348e2dd7aaf7a0b0d61d61d9a",
+  "started_utc": "2026-12-02T17:59:24.369695+00:00"
+}

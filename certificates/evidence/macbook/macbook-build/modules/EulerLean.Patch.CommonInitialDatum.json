@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6a4b1d51b026277d86baa1d59ebd78de3d49f5dc113f7f22eea1a3a902b3a23e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CommonInitialDatum.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CommonInitialDatum.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CommonInitialDatum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CommonInitialDatum",
+  "object_sha256": "2cccf64c1007ea203ce24f42c5cb525d9b01bc9e6c635bb55f8b2d270f053ae8",
+  "seconds": 2.686893,
+  "source_sha256": "b25e38ccf93464d9d2f2e093230511c6ac4010cdb3ea886e0ac519b8dfaaedb8",
+  "started_utc": "2026-12-02T17:44:09.677575+00:00"
+}

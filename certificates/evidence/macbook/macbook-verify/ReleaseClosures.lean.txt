@@ -1,0 +1,63 @@
+import EulerLean
+import Lean.Util.CollectAxioms
+
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let allowed := #[`propext, `Classical.choice, `Quot.sound]
+  let groups : Array (String × Array Name) := #[
+    ("theorem12", #[``EulerLean.Euler.theorem12]),
+    ("definition11", #[``EulerLean.Euler.definition11_iff_distribution_momentum]),
+    ("proposition46", #[``EulerLean.Patch.proposition_4_6]),
+    ("realize46", #[``EulerLean.Patch.Proposition46.realize]),
+    ("all36-union", #[``EulerLean.Euler.definition11_iff_distribution_momentum, ``EulerLean.Euler.theorem12, ``EulerLean.Vortex.proposition_2_1, ``EulerLean.Vortex.proposition_2_2, ``EulerLean.Vortex.lemma_2_3, ``EulerLean.Vortex.proposition_2_4, ``EulerLean.Scales.lemma_3_1, ``EulerLean.Patch.lemma_3_2, ``EulerLean.Patch.lemma_3_3, ``EulerLean.Patch.lemma_3_3_of_finite_budget, ``EulerLean.Patch.lemma_3_4, ``EulerLean.Patch.Definition41.Regime, ``EulerLean.Patch.BootstrapFinitePair.original, ``EulerLean.Patch.Lemma42Definition41.eventually_all_cutoffs, ``EulerLean.Patch.proposition_4_3, ``EulerLean.Patch.proposition_4_4, ``EulerLean.Patch.Proposition45.eventually_all_cutoffs, ``EulerLean.Patch.proposition_4_6, ``EulerLean.Patch.Proposition46.realize, ``EulerLean.Patch.proposition_5_1, ``EulerLean.Patch.proposition_5_2_measured, ``EulerLean.Patch.lemma_5_3, ``EulerLean.Patch.SourceOutgoingPairComparison.exists_constants, ``EulerLean.Patch.lemma_5_4, ``EulerLean.Patch.proposition_5_5, ``EulerLean.Patch.Proposition55.on_paths, ``EulerLean.Patch.proposition_5_6, ``EulerLean.Patch.lemma_5_7, ``EulerLean.Patch.lemma_5_8, ``EulerLean.Patch.lemma_5_9, ``EulerLean.Patch.lemma_5_10, ``EulerLean.Patch.lemma_5_10_at_phase, ``EulerLean.Patch.BootstrapContinuousScattering.original_family, ``EulerLean.Euler.Proposition61.target, ``EulerLean.Euler.Lemma62.exists_global, ``EulerLean.Euler.SourceVelocityCompactness.exists_limit, ``EulerLean.Euler.lemma_6_4, ``EulerLean.Euler.lemma_6_5, ``EulerLean.Euler.FiniteDiskEulerContinuity.canonical_tags, ``EulerLean.Euler.FiniteDiskParameterContinuity.continuous_paths, ``EulerLean.Euler.FiniteDiskCrossingNeighborhood.local_crossings, ``EulerLean.Patch.OriginalProposition67Global.exists_family, ``EulerLean.Patch.OriginalProposition67ScaleChoice.exists_global_family, ``EulerLean.Patch.OriginalCommonEulerLimit.exists_family, ``EulerLean.Patch.OriginalProposition68.exists_instability, ``EulerLean.Patch.ShapeStatistic.statistic_formula, ``EulerLean.Patch.ShapeStatistic.statistic_eq_max, ``EulerLean.Patch.ShapeStatistic.permutation_invariant, ``EulerLean.Patch.ShapeStatisticBounds.exists_matching_bound, ``EulerLean.Patch.OriginalFixedEulerObservable.exists_family])]
+  for (label, roots) in groups do
+    let mut pending := roots
+    let mut visited : Std.HashSet Name := {}
+    for root in roots do visited := visited.insert root
+    let mut rows : Array String := #[]
+    let mut axioms : Array Name := #[]
+    while !pending.isEmpty do
+      let name := pending.back!
+      pending := pending.pop
+      let some info := env.checked.get.find? name | throwError "Missing checked declaration {name}"
+      if info.isUnsafe || info.isPartial then throwError "Unsafe or partial dependency {name}"
+      let body := info.value? true
+      if info.type.hasMVar || info.type.hasFVar || body.any (fun value => value.hasMVar || value.hasFVar) then
+        throwError "Open type or body {name}"
+      let mut children := info.type.getUsedConstants
+      if let some value := body then children := children ++ value.getUsedConstants
+      let kind ← match info with
+        | .axiomInfo _ => do
+          unless allowed.contains name do throwError "Unapproved axiom {name}"
+          axioms := axioms.push name
+          pure "axiom"
+        | .thmInfo _ => pure "theorem"
+        | .defnInfo _ => pure "definition"
+        | .opaqueInfo _ => do
+          unless body.isSome do throwError "Missing opaque body {name}"
+          pure "opaque-with-value"
+        | .quotInfo _ => pure "quotient"
+        | .ctorInfo _ => pure "constructor"
+        | .inductInfo value => do
+          children := children ++ value.ctors.toArray
+          pure "inductive"
+        | .recInfo value => do
+          for rule in value.rules do children := children.push rule.ctor ++ rule.rhs.getUsedConstants
+          pure "recursor"
+      let some index := env.getModuleIdxFor? name | throwError "Missing defining module {name}"
+      let moduleName := env.header.moduleNames[index.toNat]!
+      rows := rows.push (moduleName.toString ++ "\t" ++ kind ++ "\t" ++ name.toString)
+      for child in children do
+        unless visited.contains child do
+          visited := visited.insert child
+          pending := pending.push child
+    let mut compilerAxioms : Std.HashSet Name := {}
+    for root in roots do
+      for axiomName in (← collectAxioms root) do compilerAxioms := compilerAxioms.insert axiomName
+    unless axioms.qsort Name.lt == compilerAxioms.toArray.qsort Name.lt do
+      throwError "Body traversal and compiler axioms differ for {label}"
+    IO.FS.writeFile ("../verification-v4/inventories" ++ "/" ++ label ++ ".tsv")
+      ("module\tkind\tdeclaration\n" ++ String.intercalate "\n" (rows.qsort (· < ·)).toList ++ "\n")
+    logInfo m!"RELEASE_CLOSURE {label}: {visited.size} declarations, axioms {axioms.qsort Name.lt}"

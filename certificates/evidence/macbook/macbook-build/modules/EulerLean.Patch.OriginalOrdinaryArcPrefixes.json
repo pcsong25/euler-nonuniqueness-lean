@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "925d8196356b16c3be0730744187d352d7f857f7b11e32fa3e8dc25c9c30f2b4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalOrdinaryArcPrefixes.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalOrdinaryArcPrefixes.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalOrdinaryArcPrefixes.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalOrdinaryArcPrefixes",
+  "object_sha256": "d40c3ede44a0d7afe42fdafc0cc2084fa2cf739bcfb49cfe17e2fd32ce47843b",
+  "seconds": 3.990887,
+  "source_sha256": "dab3565ff167ba049adcc708ea011ea82a96f5e29ed6bd4a910cdf11f579d70d",
+  "started_utc": "2026-12-02T18:17:11.012855+00:00"
+}

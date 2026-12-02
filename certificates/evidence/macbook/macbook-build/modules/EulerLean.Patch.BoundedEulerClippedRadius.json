@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6c29a51d332392313e7a5f6821806ba311e1e84bb577907d7a96409792505e55",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BoundedEulerClippedRadius.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BoundedEulerClippedRadius.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BoundedEulerClippedRadius.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BoundedEulerClippedRadius",
+  "object_sha256": "e06ea32d3df08cdc434578d43e3977d8e2735dfc98bd14c693029a8cb27d062b",
+  "seconds": 2.375072,
+  "source_sha256": "e586e2d488348d42269ae6025d53987c96257cc57c4a88fbec1f6841472ba7b5",
+  "started_utc": "2026-12-02T17:54:41.589708+00:00"
+}

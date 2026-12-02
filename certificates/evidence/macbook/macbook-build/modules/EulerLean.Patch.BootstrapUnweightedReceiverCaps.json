@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7fbf033a9a15b60676e3b44f172b13451dd0386dd5fc7752d41ae9ce1a0c93ee",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapUnweightedReceiverCaps.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapUnweightedReceiverCaps.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapUnweightedReceiverCaps.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapUnweightedReceiverCaps",
+  "object_sha256": "1e4bd471afe81d7a15ee14b659c2c92d01ec7183583b62a701f36cf546fd579a",
+  "seconds": 3.406669,
+  "source_sha256": "d3ee2a80e6866992734f4009dbaf012f185581a51f60fb79b394effc48792c0a",
+  "started_utc": "2026-12-02T18:32:39.754060+00:00"
+}

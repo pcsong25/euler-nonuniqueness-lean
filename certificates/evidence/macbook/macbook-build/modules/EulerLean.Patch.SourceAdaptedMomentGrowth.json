@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7f25d2fd2ed17251c6c73952b4070a8820be52e5f74cd516331d799aa98b9663",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceAdaptedMomentGrowth.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceAdaptedMomentGrowth.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceAdaptedMomentGrowth.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceAdaptedMomentGrowth",
+  "object_sha256": "1b981ae4e96be58e4ed15249c58f22f08cf04a82697ef439dc10c6e931f67171",
+  "seconds": 7.059898,
+  "source_sha256": "7862dd21d599c192f64e1ec8e245068e098cf0d036b18e1706e516d042638bc8",
+  "started_utc": "2026-12-02T17:54:58.192741+00:00"
+}

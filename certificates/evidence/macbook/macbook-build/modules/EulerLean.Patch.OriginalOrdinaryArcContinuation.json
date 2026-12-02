@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9188895f41ca803a89e27fa04c06b4d3d8e7a713bb5d0ba6accf528fd40d733c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalOrdinaryArcContinuation.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalOrdinaryArcContinuation.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalOrdinaryArcContinuation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalOrdinaryArcContinuation",
+  "object_sha256": "6f420c85ed81820cfcae6c6b910a0e1e19bc66352ed287fdbdd2301149894a3c",
+  "seconds": 3.324986,
+  "source_sha256": "1cf4c5f8304e9b8552448ce5427fc6f8019a0aa33aa47c38b0298d2d21040e7d",
+  "started_utc": "2026-12-02T18:17:35.343441+00:00"
+}

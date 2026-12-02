@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "02100cfdabcdad9423ff8c0e210cd5c9ceb818c8b5fd198591749df79e5979b5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/SpatialDerivativeProduct.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/SpatialDerivativeProduct.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.SpatialDerivativeProduct.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SpatialDerivativeProduct",
+  "object_sha256": "6aff8a16d02c4d599a6c87d36367066f76570be4c19321442d453b9987d65803",
+  "seconds": 2.765628,
+  "source_sha256": "9c7a1c827ba005f56afc4c808fd53e9ec4dc9e20e0ffa879be82b90188d6bce9",
+  "started_utc": "2026-12-02T17:19:21.608768+00:00"
+}

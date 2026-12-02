@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a22503d8109b06c138b0b622dd0ba6e0d9fe7e93313b062c248eaa3033beba67",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/StrongTransportWeakVorticityIdentification.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/StrongTransportWeakVorticityIdentification.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.StrongTransportWeakVorticityIdentification.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.StrongTransportWeakVorticityIdentification",
+  "object_sha256": "774b629b117aae3936b2966f50d11329b20851b092af2f185bbb95c75b834850",
+  "seconds": 2.531463,
+  "source_sha256": "a283394025ae8780e836b503de70f2b5392a2803ecbdc8bb60ff72f7f10717e5",
+  "started_utc": "2026-12-02T17:29:51.269436+00:00"
+}

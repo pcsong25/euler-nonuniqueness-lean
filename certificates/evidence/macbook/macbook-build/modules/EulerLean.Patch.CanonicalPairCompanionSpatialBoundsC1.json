@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fc58bd1e16810967a78a8d578b19143922259595c489e7c3c7693789aa44bd36",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairCompanionSpatialBoundsC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalPairCompanionSpatialBoundsC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalPairCompanionSpatialBoundsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairCompanionSpatialBoundsC1",
+  "object_sha256": "659d6e017fdc946c44b6d1f6fb493f8441fc8d9fcf4d576ea02f1c2ce3b07718",
+  "seconds": 3.102302,
+  "source_sha256": "0edca8578651ad9d9ecc9edfb437f3ec843e703f0265b8fcadfdbc309be91eab",
+  "started_utc": "2026-12-02T17:36:59.565499+00:00"
+}

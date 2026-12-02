@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8d437a0deb4f1034dfbc52a816d18d2680b2801a0e6aef89a91179bc5d1958ce",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceNormalizedOffsetCancellationC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceNormalizedOffsetCancellationC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceNormalizedOffsetCancellationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceNormalizedOffsetCancellationC1",
+  "object_sha256": "2e8f1e0b65abdaf90a3b7c80ab8da26daf0450ead22d4554a638941bf2d4339a",
+  "seconds": 2.453981,
+  "source_sha256": "7f01d99fc4fcba6a1b442fa480727ecc6bd3ac5406d6350afd2d393ba696a71c",
+  "started_utc": "2026-12-02T17:58:00.337542+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "70d9efa941d03548c1c834a001832330b5e674e783dd5ead195d402c6ed504da",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/MaximalContinuation.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Imported/LeanPDE/MaximalContinuation.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Imported.LeanPDE.MaximalContinuation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.MaximalContinuation",
+  "object_sha256": "b20cddccb28bdd544979cbd55bd24ff163c48a3e04bc1f28393bd979c34f2b04",
+  "seconds": 2.417102,
+  "source_sha256": "2115f17e896587150efa9505f6da2af674b251f79e31e8ff1f256e859f811985",
+  "started_utc": "2026-12-02T17:20:52.928640+00:00"
+}

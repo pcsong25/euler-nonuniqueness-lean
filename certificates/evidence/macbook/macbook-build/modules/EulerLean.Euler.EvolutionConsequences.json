@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "25aeaeeed9b253493df91c86567cdf2eb7a9fde43ed0d15f324a35668bc0cb81",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/EvolutionConsequences.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/EvolutionConsequences.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.EvolutionConsequences.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.EvolutionConsequences",
+  "object_sha256": "c156806797154d1be9ca1a3098cf3b7fcd78376e910fc0699e7b4d5ad576e779",
+  "seconds": 1.985771,
+  "source_sha256": "5da11e749f45ca4b17e88ee722e61109fcf692f9241d69dc36c196b8df944fee",
+  "started_utc": "2026-12-02T17:17:43.477930+00:00"
+}

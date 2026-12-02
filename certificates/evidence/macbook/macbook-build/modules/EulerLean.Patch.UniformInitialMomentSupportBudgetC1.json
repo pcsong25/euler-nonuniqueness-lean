@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2b2579863925d8e971eac5f99f9df787249d3fe7d1f43a745d815a27528b8cf6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/UniformInitialMomentSupportBudgetC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/UniformInitialMomentSupportBudgetC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.UniformInitialMomentSupportBudgetC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.UniformInitialMomentSupportBudgetC1",
+  "object_sha256": "81d29f2299da2e21fce1635714ed42ce3574dedad5313d57a08a2becda3687c4",
+  "seconds": 3.245118,
+  "source_sha256": "acda6e3c147fcdf58d6a0b8f9dcc169be4e73bf0cfa4cda1a8de1b83fb2d993b",
+  "started_utc": "2026-12-02T17:55:39.107731+00:00"
+}

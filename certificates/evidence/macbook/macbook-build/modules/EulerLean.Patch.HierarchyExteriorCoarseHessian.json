@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1f3c99dcf6b1dbcbdb0cce76d189d63def6a9ee71c2aef9b4ddb4f396e1ad973",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyExteriorCoarseHessian.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyExteriorCoarseHessian.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyExteriorCoarseHessian.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyExteriorCoarseHessian",
+  "object_sha256": "955433aa9b389c8411b830c2e5d18131209c8e1324c81cb95ab61d2003992fe6",
+  "seconds": 3.179991,
+  "source_sha256": "e4164c08b8f556c691b6980cf193c577b4e1a2937d3f4f26c03d9f5b4a0667a0",
+  "started_utc": "2026-12-02T17:31:25.469916+00:00"
+}

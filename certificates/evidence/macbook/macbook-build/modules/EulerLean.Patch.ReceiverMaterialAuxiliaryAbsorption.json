@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2ca4e4c8ebe0829f0be03853bfc73116a026782f00cffde7442937a316706c26",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ReceiverMaterialAuxiliaryAbsorption.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ReceiverMaterialAuxiliaryAbsorption.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ReceiverMaterialAuxiliaryAbsorption.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReceiverMaterialAuxiliaryAbsorption",
+  "object_sha256": "fa431d1a3f5fad7677438176598a890da8b84c766fea966b65b3113f6f676208",
+  "seconds": 3.916142,
+  "source_sha256": "6aeb74d42c99c69354dfcc3c05b4120642e90c8588a4459b9358fb4d0dec2c09",
+  "started_utc": "2026-12-02T18:18:51.941966+00:00"
+}

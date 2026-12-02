@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "36e485d932b5d5257cc7dd1a3f279f74bf6ddd0dce8090d511f7ecc770e1a13c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CompactStreamVorticityC0Path.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CompactStreamVorticityC0Path.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CompactStreamVorticityC0Path.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CompactStreamVorticityC0Path",
+  "object_sha256": "8a181f7267918bacd11d0b592cf46196b03fb312d6c717ad91907be0fd571dfe",
+  "seconds": 2.742242,
+  "source_sha256": "f8deefc32b30bb5f1707f4e842d095e8f904b8e4653cbf8973387a04e8472b8b",
+  "started_utc": "2026-12-02T17:22:11.296029+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fa0d4985feed7939625c9aeb69ff82db5dfd6850133b6f64b1c2c22010cdfe01",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PotentialDifferenceEnergy.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PotentialDifferenceEnergy.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PotentialDifferenceEnergy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PotentialDifferenceEnergy",
+  "object_sha256": "bbdddad0eaedb1bcd9638d948ad096929c2c5f5987b4dd38036a50301c430db3",
+  "seconds": 2.120922,
+  "source_sha256": "22e93d718bc97b6a177a56e5798063d11aa15ee6f2c0937e81db163e88956b56",
+  "started_utc": "2026-12-02T17:33:36.274358+00:00"
+}

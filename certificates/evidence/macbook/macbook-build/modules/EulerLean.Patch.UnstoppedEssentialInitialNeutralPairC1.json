@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0682d2c18b904fa2fc58184fa58e885bf8f25efe6121cfc91425f63234ad7488",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/UnstoppedEssentialInitialNeutralPairC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/UnstoppedEssentialInitialNeutralPairC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.UnstoppedEssentialInitialNeutralPairC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.UnstoppedEssentialInitialNeutralPairC1",
+  "object_sha256": "62a9edfb795902956a888279d8618c67ed3dce4e69f0b71ecf2fe5de77de7c8d",
+  "seconds": 3.032058,
+  "source_sha256": "9a87e50a1f51761cde94c863c14ee812b6d599b0767b9fa38b15a5effaa64b19",
+  "started_utc": "2026-12-02T17:55:55.339526+00:00"
+}

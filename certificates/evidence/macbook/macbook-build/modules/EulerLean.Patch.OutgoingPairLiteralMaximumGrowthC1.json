@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "996c7bc55f6d1f821a992a3dc6ca3ea254167cfbc33c8d02636f10b06b7fc59b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OutgoingPairLiteralMaximumGrowthC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OutgoingPairLiteralMaximumGrowthC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OutgoingPairLiteralMaximumGrowthC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OutgoingPairLiteralMaximumGrowthC1",
+  "object_sha256": "1eea4b0dc4d4a3e3ebca43e74cc4c6f93553bcf30f8d2ba2c60088c5d22826f5",
+  "seconds": 3.692679,
+  "source_sha256": "7f0404cd9bb36c9c3ce78ce3a35a1971471b5b88de88c1be2c9eb7debaacd45a",
+  "started_utc": "2026-12-02T18:06:20.885676+00:00"
+}

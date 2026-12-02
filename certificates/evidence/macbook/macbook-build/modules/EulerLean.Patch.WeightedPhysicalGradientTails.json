@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c20e80f0d6806e84bcbc760dc55a762d1c8abd3b0b286f7d75d628f55f1942a7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WeightedPhysicalGradientTails.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WeightedPhysicalGradientTails.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WeightedPhysicalGradientTails.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WeightedPhysicalGradientTails",
+  "object_sha256": "713534cb9b9f56fd8356612f4c7e363a18188facd9b5cc700e84cb2e67a2ccb2",
+  "seconds": 3.354309,
+  "source_sha256": "ed1d1af697dcf7aec361918cfe1a705e0cac5aff65206b2a9a56f6aa59208ad6",
+  "started_utc": "2026-12-02T18:09:33.616487+00:00"
+}

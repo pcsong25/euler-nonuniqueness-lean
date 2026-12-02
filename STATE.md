@@ -1,11 +1,15 @@
 # Publication state
 
-IN PROGRESS, NOT READY. Read RELEASE_READINESS_REPORT.md, HANDOFF.md, TASKS.tsv and reports/LATEST.md.
+IN PROGRESS — PRIVATE REVIEW CANDIDATE NOT READY. The mathematical proof remains frozen at `be1e0bd72a02c235be7976cf669f308792eea52a`. The private repository is `pcsong25/euler-nonuniqueness-lean`, branch `release-preparation`; the pushed core checkpoint is `90ff2ec4334788c18f7ee5185a701a06c328d0f4`. This documentation checkpoint includes the license, guide, sanitized evidence and promoted certificate updates; the source/core input checkpoint remains distinct from documentation HEAD.
 
-Frozen proof be1e0bd72a02c235be7976cf669f308792eea52a is unchanged. Dedicated curated export is this nested Git repository. Current pushed branch release-preparation at9e2d899593e6238444aca7a0e9f99fb9b689b174; GitHub pcsong25/euler-nonuniqueness-lean remains PRIVATE.
+- M4 fresh source build PASS: 2,744 modules, two workers, 4,767.596175 seconds, source baseline `ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121`.
+- Complete M4 `verification-v4` PASS: 185.541998 seconds, all 36 results / 50 declarations, 51 expanded predicates, the 85,904-declaration union, three named kernel replays and four trust negative controls. The promoted `certificates/KERNEL_CERTIFICATE.json` contains the actual receipt. Imported bodies were not independently replayed by this named-mode run.
+- The canonical 82,189-declaration theorem inventory matches the frozen bytes exactly. All 19 import-context owner changes preserve exact stored type and proof expressions.
+- All 36 statement correspondence reviews are approved with their explicit qualifications, including Proposition 4.6's author-confirmed prepared-family and measured-phase scope.
+- All 66 tooling tests passed with the real certificate. The blueprint gate passes 36 statement marks and 34 nondefinition proof marks. Local PDF/web/graph generation passed; the PDF has 14 pages. Rendered PDF review is complete, including native PDFKit checks of pages 1 and 3; the new documentation CI run remains pending this checkpoint push.
+- Sanitized M4 evidence is exported under `certificates/evidence/macbook/`: 5,531 indexed files with separate original/export hashes; privacy scan PASS. Independent review verified all original/export hashes, all 33 raw artifact hashes and promoted-certificate field identity. Inspection and negative fixtures use `.lean.txt`. The actual 2,474,519-byte elaborated-type transcript matches the receipt hash.
+- All 36,290 project/public-package/toolchain object parts were unchanged across verification, totaling 9,167,226,904 bytes. The 2,744 legacy compile receipts bind main objects only; later full-part snapshots do not retroactively change that scope.
+- Remote source build remains active, last observed at 2,564/2,744 on the 768 GiB machine with eight workers. The four finalized audit tools were refreshed at 2,334. Fresh imported-body replay is queued after the build; no remote PASS is claimed.
+- Final source CI `46946168843` at `90ff2ec` is running, last observed in Fresh project source build. Superseded `46943435110` is cancelled. Earlier docs `46940530218` and semantic `46940529866` passed at `5e95`; new proof-green documentation CI is pending this checkpoint push.
 
-Both source builds are active: laptop2workers / remote8workers. Each starts empty and uses public caches. Full verification is queued after each build. No completed new full build or kernel replay claimed yet.
-
-Author confirmed Proposition4.6 inherits prepared-family and measured-phase restrictions. All36 statement reviews have now been written and inspected; all36 approval receipts are integrated and the statement gate passes. This is independent statement correspondence, not a claim every proof body was manually reread.
-
-Fresh tooling review found split-object receipt coverage and Linux-home artifact screening gaps. Both fixes pass the complete56-test suite; production Lean is unchanged. Do not commit WIP failing tooling or call the kernel certificate PASS prematurely.
+Local blueprint evidence is exported under `certificates/evidence/blueprint-final/`. Next: push this documentation/evidence checkpoint, observe remote and CI completion, export their actual evidence, and complete final candidate gates. Read HANDOFF.md, TASKS.tsv, BLOCKERS.md and RELEASE_READINESS_REPORT.md. No public release or site is deployed; the original parent tracked tree remains untouched.

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "421a1e87b31e46f181d05550800f3a0c6028883207c5538aedeaf8e5096bebc6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ObserverWeightedMaterialRate.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ObserverWeightedMaterialRate.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ObserverWeightedMaterialRate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ObserverWeightedMaterialRate",
+  "object_sha256": "3ae4202e897cbba33a67dd37161c6700be6535857aa407992df20774ddf4f027",
+  "seconds": 2.293363,
+  "source_sha256": "9dfab2863bde44f86251f0aaff90ce46c9673b05bebca45df1e81d3cc08a84ba",
+  "started_utc": "2026-12-02T17:31:32.956069+00:00"
+}

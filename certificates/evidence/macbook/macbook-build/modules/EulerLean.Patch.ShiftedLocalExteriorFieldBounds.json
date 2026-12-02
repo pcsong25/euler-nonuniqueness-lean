@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "07508b7f28333b0c10ae37c18e2d0c4240be0a360f0853d5966751f3ae06cccf",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ShiftedLocalExteriorFieldBounds.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ShiftedLocalExteriorFieldBounds.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ShiftedLocalExteriorFieldBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ShiftedLocalExteriorFieldBounds",
+  "object_sha256": "235fbce446fd899f01b65b859ced92ff1f986ace5904140324306753f6f54303",
+  "seconds": 2.143949,
+  "source_sha256": "c8607a70be0f65faed0fe79b1560da73420ca7702e6e58b02f788b49e4abe434",
+  "started_utc": "2026-12-02T17:37:25.355854+00:00"
+}

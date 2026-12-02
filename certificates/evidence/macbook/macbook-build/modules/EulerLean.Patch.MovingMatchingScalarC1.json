@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5f2d3a38868c2f07a02e634f911acdddd1e18bdc1215df1a77f5779ae90a45ab",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MovingMatchingScalarC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MovingMatchingScalarC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MovingMatchingScalarC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MovingMatchingScalarC1",
+  "object_sha256": "1e4a7e8f0bcc507ab57c9f4a0ef1af226a0e2b88f170339e236e650389784da2",
+  "seconds": 2.257649,
+  "source_sha256": "84b2e67bd1f354afa08c883a2e8413dc9315a6cb543cc5ffd9bfa0fe79afb1fa",
+  "started_utc": "2026-12-02T17:35:13.543621+00:00"
+}

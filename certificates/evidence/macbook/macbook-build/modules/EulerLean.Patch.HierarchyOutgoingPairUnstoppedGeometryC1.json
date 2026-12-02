@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "59bf336f98119c4b67f41cc34fb0f755187f4f3c5580753dd53215793642f193",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyOutgoingPairUnstoppedGeometryC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyOutgoingPairUnstoppedGeometryC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyOutgoingPairUnstoppedGeometryC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyOutgoingPairUnstoppedGeometryC1",
+  "object_sha256": "e06d7e6696d78342f932a776af7360c94ee2e620239f315d2afcc6b7cda5616b",
+  "seconds": 3.801921,
+  "source_sha256": "7a20daa9a30d208ff6b69ae7b778a215e75c6ed61a9e3722312d6976f3f5a58f",
+  "started_utc": "2026-12-02T18:02:31.398970+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e41aee6e50a635ad9480ef662859ca3bfe2ddd9c5b8198b2c595fb5ecbcab38a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyFineObserverCoefficients.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyFineObserverCoefficients.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyFineObserverCoefficients.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyFineObserverCoefficients",
+  "object_sha256": "c6b1fdad27d8d7d1a53849acae9de1a8fb1155f2840b12f2a0ce5af2d72b3783",
+  "seconds": 2.268266,
+  "source_sha256": "94946708ef374708bbff20b1532e2a5cf3018db9a3b6b75c8ad24bdf33bff9e2",
+  "started_utc": "2026-12-02T17:25:19.222559+00:00"
+}

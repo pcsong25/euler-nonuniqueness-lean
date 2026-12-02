@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6389d03cbc487c92378e6984b27a0b38018b53ca7ba00e5a7e906f50ccc8d574",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/ExteriorHierarchyCoarseSums.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/ExteriorHierarchyCoarseSums.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.ExteriorHierarchyCoarseSums.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.ExteriorHierarchyCoarseSums",
+  "object_sha256": "08b6b0d4b40af818388908a824e6286e6432e3f4523e730dc0a5ad3aaacd345c",
+  "seconds": 2.023861,
+  "source_sha256": "3edb4baa29f6e63794c6a3752bbeaa43a7b66713782ceb3303551c93b6bca902",
+  "started_utc": "2026-12-02T17:25:23.847123+00:00"
+}

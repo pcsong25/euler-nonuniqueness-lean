@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d1d56e97c48ce4dfe6482e6e7dfaa1f53f3be868f8444e6723d1bef65451f868",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/LocalStreamSpatialContinuity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/LocalStreamSpatialContinuity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.LocalStreamSpatialContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LocalStreamSpatialContinuity",
+  "object_sha256": "2682f500827a0800a36e7bfef2e0e1ebd4e990f820256727dbd65a19a06de6ff",
+  "seconds": 2.320147,
+  "source_sha256": "118560c9938eaf4a0ed3d9a297c32b5ccc8875848a628b48dc7eaabcf2056d66",
+  "started_utc": "2026-12-02T17:22:34.909326+00:00"
+}

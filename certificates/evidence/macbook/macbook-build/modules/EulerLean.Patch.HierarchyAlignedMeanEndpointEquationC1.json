@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9fff305572ab24b140d5f572103e442f8bee5cabf461d5faea1f9905a3be331a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyAlignedMeanEndpointEquationC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyAlignedMeanEndpointEquationC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyAlignedMeanEndpointEquationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyAlignedMeanEndpointEquationC1",
+  "object_sha256": "36e9cf780ee9de7ae0711ce2fb7891db4eabd4e618dd795ccb18eef83b5f274c",
+  "seconds": 2.38634,
+  "source_sha256": "29abc3b07fa29135658254635c3f634212ccf7d300b5bf105135afebced1f99c",
+  "started_utc": "2026-12-02T17:59:58.388308+00:00"
+}

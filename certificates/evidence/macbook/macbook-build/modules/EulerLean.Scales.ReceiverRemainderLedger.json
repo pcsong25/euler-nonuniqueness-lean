@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f6aa795b90949d11ff153fb6af88e886f1c816571f5ddc022b1344c5702d96cd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/ReceiverRemainderLedger.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/ReceiverRemainderLedger.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.ReceiverRemainderLedger.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.ReceiverRemainderLedger",
+  "object_sha256": "48e47e33a13e64af1a6dbbed2f1bdaa227f76343ef1d25b1ec0f33d541f9ca37",
+  "seconds": 3.082453,
+  "source_sha256": "1a813cb9732eaf8875e95309a5dd6066a684f7071e5f6c78543206ea90681dc8",
+  "started_utc": "2026-12-02T17:25:50.828956+00:00"
+}

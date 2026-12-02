@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "978bd8023278990679a559d0658425c3db0acdf8c556a52eec42f6aded1835ca",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerSmallThresholdFamilyCompactness.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerSmallThresholdFamilyCompactness.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerSmallThresholdFamilyCompactness.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerSmallThresholdFamilyCompactness",
+  "object_sha256": "0f04f24e45c5f6cf5647ccb77f7d0fcf503b22bb17c3fb214a668de75ec870eb",
+  "seconds": 3.400488,
+  "source_sha256": "82819b75aa43bf39dede680d75b798a450c9179eb5ce7095a7effb29b82ad1f0",
+  "started_utc": "2026-12-02T17:45:46.719018+00:00"
+}

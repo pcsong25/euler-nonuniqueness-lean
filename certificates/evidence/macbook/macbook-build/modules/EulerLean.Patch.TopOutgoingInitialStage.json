@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "72dd8dd8dcf6693c10dab9df41767f37ecbd74fa6232bb4a3615435294fc98bf",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/TopOutgoingInitialStage.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/TopOutgoingInitialStage.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.TopOutgoingInitialStage.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TopOutgoingInitialStage",
+  "object_sha256": "cbedbf813466b5853744c552ba54738469b57af6a2f8d5ea214b0dbda2dc2268",
+  "seconds": 3.161474,
+  "source_sha256": "13dd5cf0994771341c5e7a1b689ca089fc451d282f201956233e9cffb1c8372c",
+  "started_utc": "2026-12-02T18:07:14.090937+00:00"
+}

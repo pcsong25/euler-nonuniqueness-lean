@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "137b7e5834dcbd50d394a2a7887dbf514b98efa3145daac6e40871b8d79a43e9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/IntervalSourceLabelRegularity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/IntervalSourceLabelRegularity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.IntervalSourceLabelRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalSourceLabelRegularity",
+  "object_sha256": "d8b32b7eede7e80cd83fc1ee00add0f59036faa695450dce5a556a2fde5721cb",
+  "seconds": 3.07411,
+  "source_sha256": "121c8f3eabfee75fab6d679a8d9136866a8fff2783cf5187463d7965bbe8423f",
+  "started_utc": "2026-12-02T17:55:07.516774+00:00"
+}

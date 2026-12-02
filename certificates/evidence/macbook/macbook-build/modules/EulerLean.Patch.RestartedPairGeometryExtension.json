@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "78ed87b38b7a2fa0d6cc493b090e093f1408383671079c9b8454f739309f844c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RestartedPairGeometryExtension.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RestartedPairGeometryExtension.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RestartedPairGeometryExtension.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RestartedPairGeometryExtension",
+  "object_sha256": "5d879b4e02bafb68e7845db20b086262aab9b119b2161f4fd55e68acd53d3c9b",
+  "seconds": 2.273617,
+  "source_sha256": "031f3508f2cf60ee9f88d2b6db9a7bddc4f5c6648f38078a8c4d78080cfd8df3",
+  "started_utc": "2026-12-02T17:37:27.501011+00:00"
+}

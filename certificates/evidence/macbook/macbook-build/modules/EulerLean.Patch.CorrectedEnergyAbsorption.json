@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cf9a25a0de1f843dc0dfd5eddc2e21daa83ba483af7dadb45ef5c72052a1bf73",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CorrectedEnergyAbsorption.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CorrectedEnergyAbsorption.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CorrectedEnergyAbsorption.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CorrectedEnergyAbsorption",
+  "object_sha256": "2ea54384b6ceaa88ffb75d3c7896410d7ad1d3bfa26f38fca0053b45bd0e0de0",
+  "seconds": 3.126975,
+  "source_sha256": "15a27dfbdad58c13a89166a8f5432db4e6e6ee38f15d3a90036fa1cc5bba655c",
+  "started_utc": "2026-12-02T17:38:27.687679+00:00"
+}

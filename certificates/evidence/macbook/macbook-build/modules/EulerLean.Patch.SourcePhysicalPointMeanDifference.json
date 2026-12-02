@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ae8fddab420f1fddb0ed42e0004658b56ff4c473a8380035e0d643c8c5c075fa",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourcePhysicalPointMeanDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourcePhysicalPointMeanDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourcePhysicalPointMeanDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourcePhysicalPointMeanDifference",
+  "object_sha256": "95f6dd5cd830a1d38272d7ee15112c85d7dac2d088c17251ebd18d43ab67c3ef",
+  "seconds": 2.269174,
+  "source_sha256": "aa11d429e8a6f2a1b762a1406e9580083d5f3c4982e3e084d48402a70fe6ddf6",
+  "started_utc": "2026-12-02T18:00:23.180069+00:00"
+}

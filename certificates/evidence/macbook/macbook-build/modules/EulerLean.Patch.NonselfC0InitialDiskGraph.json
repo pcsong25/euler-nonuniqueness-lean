@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9557739c8c2c25303d4fc08f79cb1187909581058709a22752c505793b08071f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/NonselfC0InitialDiskGraph.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/NonselfC0InitialDiskGraph.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.NonselfC0InitialDiskGraph.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfC0InitialDiskGraph",
+  "object_sha256": "768f3f9b57bf6b49bd63e2e44ce700ee3d71af1756813876be8effa590395031",
+  "seconds": 3.260799,
+  "source_sha256": "6ebb40a13d498bcf59ba2bef2bbb82c860c7df98f39c762df2ab24512b23b0c7",
+  "started_utc": "2026-12-02T17:48:59.093864+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "125d22ba2c6d0c9791aa85b2e0fe4291a9560aafdf72cd8ff9a42aa321a853fb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/VariableCoreMaterialWideBall.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/VariableCoreMaterialWideBall.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.VariableCoreMaterialWideBall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.VariableCoreMaterialWideBall",
+  "object_sha256": "ef8f1480ce9e500e29ebd9b8c289c1687be1b1ee8827a5b418f098c4409fba0a",
+  "seconds": 3.589231,
+  "source_sha256": "04632561a644241bf6fb95167c4c5306f3a2afdf1c2d9708f3042627474aa075",
+  "started_utc": "2026-12-02T17:38:25.793915+00:00"
+}

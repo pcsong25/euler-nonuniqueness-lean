@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a18ee1fa55efb25ee6f9af3ba81283ad0e36b6b8e80de964d1d2bb7e5ded83ba",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourcePhaseCoefficientPaths.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourcePhaseCoefficientPaths.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourcePhaseCoefficientPaths.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourcePhaseCoefficientPaths",
+  "object_sha256": "22d8a1ca7e8033966cec7fe5616d300f74e2df25b1e375c2486ad9426952f6f9",
+  "seconds": 6.790391,
+  "source_sha256": "42267a8be8dbcf0e331a47519f1afa8a99543a4bdf99e7d68aa26dc9fd6e1f2b",
+  "started_utc": "2026-12-02T18:03:57.906557+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "dd98f37e2800b4a000e4ee1c653f87161b586864ecc54f8f5ec9c6d35db984a6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PreparedWeightedUpperGradient.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PreparedWeightedUpperGradient.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PreparedWeightedUpperGradient.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PreparedWeightedUpperGradient",
+  "object_sha256": "a3a289986af47373de0c71b3a4b7c58d9f2b869ea0e530245ecfd88c4a126a8c",
+  "seconds": 6.088386,
+  "source_sha256": "f281bece8f7ac067e8f369a9ff0391fbcdbb8cb870847b49eb7d0f14ae615a4a",
+  "started_utc": "2026-12-02T18:15:13.902257+00:00"
+}

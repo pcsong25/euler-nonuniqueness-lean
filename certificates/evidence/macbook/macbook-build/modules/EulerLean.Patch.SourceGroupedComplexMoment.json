@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "feba1993cbb484e1f1f76fda6291072e27f70366e189ddf7e017d7cd90af65ff",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceGroupedComplexMoment.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceGroupedComplexMoment.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceGroupedComplexMoment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceGroupedComplexMoment",
+  "object_sha256": "09fbb079ff3c6ca8569fa9669e3520b1de58a42fc5b3ba72a93ea7c1c0eee02c",
+  "seconds": 2.434211,
+  "source_sha256": "ea5987748dd41d8020eccd3e384aadcfeb64ccd42159f0ff927dd3f78b8cd67c",
+  "started_utc": "2026-12-02T17:57:04.586943+00:00"
+}

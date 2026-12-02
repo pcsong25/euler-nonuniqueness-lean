@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b34999f5d7b50c371795fc5f20f973438b431dbbc5494a0203fea138656d1f6d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/FiniteCoreCentroidBounds.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/FiniteCoreCentroidBounds.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.FiniteCoreCentroidBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FiniteCoreCentroidBounds",
+  "object_sha256": "cdfb72ac4f23c4e0a800c4e22a706b6d4f93234c559c6435170381e75b85962e",
+  "seconds": 2.750523,
+  "source_sha256": "4029e20152fcae3881cae3d9825869a9ae1b145744b604d9378b5dafe7fe67ed",
+  "started_utc": "2026-12-02T17:38:50.359271+00:00"
+}

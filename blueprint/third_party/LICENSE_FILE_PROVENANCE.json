@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "license_files": [
+    {
+      "path": "licenses/hpcc-js-wasm-0.3.13-Apache-2.0.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "origin": {
+        "npm_package": "@hpcc-js/wasm@0.3.13",
+        "member": "package/LICENSE"
+      }
+    },
+    {
+      "path": "licenses/Graphviz-2.44.0-EPL-1.0.txt",
+      "bytes": 11514,
+      "sha256": "cc07bd2bd6ba843a9a2865ed891d5a3b5835a64bab6fa90945403ee53965d46f",
+      "origin": {
+        "archive": "graphviz-source-6b0de802.tar.gz",
+        "member": "graphviz-6b0de802c895f86c75360cc67898a07b24f5b5ae/LICENSE"
+      }
+    },
+    {
+      "path": "licenses/CPL-1.0.txt",
+      "bytes": 11613,
+      "sha256": "7b47225a5b77cb7825efc6a4d7e0ac57864c790542cf92f5080ec2bf310c00e5",
+      "origin": {
+        "archive": "graphviz-source-6b0de802.tar.gz",
+        "member": "graphviz-6b0de802c895f86c75360cc67898a07b24f5b5ae/plugin.demo/xgtk/COPYING"
+      }
+    },
+    {
+      "path": "licenses/Graphviz-rbtree-LICENSE.txt",
+      "bytes": 1048,
+      "sha256": "fcb423209a3a3909f41e629a4973eab3995ceb93136dd72485fb12ad3de29dfc",
+      "origin": {
+        "archive": "graphviz-source-6b0de802.tar.gz",
+        "member": "graphviz-6b0de802c895f86c75360cc67898a07b24f5b5ae/lib/rbtree/LICENSE"
+      }
+    },
+    {
+      "path": "licenses/Graphviz-Randomkit-NOTICE.txt",
+      "bytes": 3133,
+      "sha256": "63690f47ffd8bd800fe4a87fd7c2c3e641d35a95c3d982e50053474689e30e9f",
+      "origin": {
+        "archive": "graphviz-source-6b0de802.tar.gz",
+        "member": "graphviz-6b0de802c895f86c75360cc67898a07b24f5b5ae/lib/neatogen/randomkit.c",
+        "extraction": "complete leading notice comments"
+      }
+    },
+    {
+      "path": "licenses/Graphviz-VPSC-NOTICE.txt",
+      "bytes": 716,
+      "sha256": "3faab4636f8bf45e9ef2ebecc9ebbdf579f9cfb3bf7b3d9866efba2d9a6294ef",
+      "origin": {
+        "archive": "graphviz-source-6b0de802.tar.gz",
+        "member": "graphviz-6b0de802c895f86c75360cc67898a07b24f5b5ae/lib/vpsc/block.cpp",
+        "extraction": "complete leading notice comments"
+      }
+    },
+    {
+      "path": "licenses/Graphviz-PairingHeap-NOTICE.txt",
+      "bytes": 797,
+      "sha256": "80efa7d5b21d31c6b0da3bfc2db43d746218b9146244a477fda18e574e673723",
+      "origin": {
+        "archive": "graphviz-source-6b0de802.tar.gz",
+        "member": "graphviz-6b0de802c895f86c75360cc67898a07b24f5b5ae/lib/vpsc/pairingheap/PairingHeap.cpp",
+        "extraction": "complete leading notice comments"
+      }
+    },
+    {
+      "path": "licenses/Expat-2.2.9-MIT.txt",
+      "bytes": 1144,
+      "sha256": "46336ab2fec900803e2f1a4253e325ac01d998efb09bc6906651f7259e636f76",
+      "origin": {
+        "archive": "expat-2.2.9.tar.gz",
+        "member": "libexpat-R_2_2_9/expat/COPYING"
+      }
+    },
+    {
+      "path": "licenses/Emscripten-1.39.8-LICENSE.txt",
+      "bytes": 5093,
+      "sha256": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86",
+      "origin": {
+        "archive": "emscripten-1.39.8.tar.gz",
+        "member": "emscripten-1.39.8/LICENSE"
+      }
+    },
+    {
+      "path": "licenses/Emscripten-1.39.8-AUTHORS.txt",
+      "bytes": 21739,
+      "sha256": "2c88afbc7d65c0dedc8cd74372107f1835d4b047de9f9e61e33a291eed1f3d52",
+      "origin": {
+        "archive": "emscripten-1.39.8.tar.gz",
+        "member": "emscripten-1.39.8/AUTHORS"
+      }
+    },
+    {
+      "path": "licenses/musl-COPYRIGHT.txt",
+      "bytes": 5927,
+      "sha256": "70ca142d257e2690a1f8eda8a296e64a6d1b16d8aee6784f8ddcf67f3163635d",
+      "origin": {
+        "archive": "emscripten-1.39.8.tar.gz",
+        "member": "emscripten-1.39.8/system/lib/libc/musl/COPYRIGHT"
+      }
+    },
+    {
+      "path": "licenses/libcxx-LICENSE.txt",
+      "bytes": 3493,
+      "sha256": "c3b21ee90de785b9e45590253fd08fb22b269abccaadb175c4d96d7f420340cd",
+      "origin": {
+        "archive": "emscripten-1.39.8.tar.gz",
+        "member": "emscripten-1.39.8/system/lib/libcxx/LICENSE.TXT"
+      }
+    },
+    {
+      "path": "licenses/libcxx-CREDITS.txt",
+      "bytes": 3173,
+      "sha256": "20c25563258c0e4c7dde6aa0c55ab74dfaf5f2bae4fbc3372ec92127a3e7f2ff",
+      "origin": {
+        "archive": "emscripten-1.39.8.tar.gz",
+        "member": "emscripten-1.39.8/system/lib/libcxx/CREDITS.TXT"
+      }
+    },
+    {
+      "path": "licenses/libcxxabi-LICENSE.txt",
+      "bytes": 3499,
+      "sha256": "4ce86cf966c41a381f04ae1c82e22ea13043cd693fd726e26872620d49e94580",
+      "origin": {
+        "archive": "emscripten-1.39.8.tar.gz",
+        "member": "emscripten-1.39.8/system/lib/libcxxabi/LICENSE.TXT"
+      }
+    },
+    {
+      "path": "licenses/libcxxabi-CREDITS.txt",
+      "bytes": 1660,
+      "sha256": "a259fff28a51623f14917dd68f97f3af7804984087ddc1bfd8196d08ebb75b83",
+      "origin": {
+        "archive": "emscripten-1.39.8.tar.gz",
+        "member": "emscripten-1.39.8/system/lib/libcxxabi/CREDITS.TXT"
+      }
+    },
+    {
+      "path": "licenses/compiler-rt-LICENSE.txt",
+      "bytes": 16708,
+      "sha256": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d",
+      "origin": {
+        "archive": "emscripten-1.39.8.tar.gz",
+        "member": "emscripten-1.39.8/system/lib/compiler-rt/LICENSE.TXT"
+      }
+    },
+    {
+      "path": "licenses/plastexdepgraph-0.0.5-Apache-2.0.txt",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "origin": {
+        "python_distribution": "plastexdepgraph==0.0.5",
+        "member": "LICENSE"
+      }
+    },
+    {
+      "path": "licenses/plastexdepgraph-0.0.5-NOTICE.txt",
+      "bytes": 36,
+      "sha256": "c9fa60b939bcab7a3ef341bfa8aeafb21e8d4412f99daeed1e6780ac89b340b6",
+      "origin": {
+        "python_distribution": "plastexdepgraph==0.0.5",
+        "member": "NOTICE"
+      }
+    },
+    {
+      "path": "licenses/D3-5.15.0-BSD-3-Clause.txt",
+      "bytes": 1475,
+      "sha256": "7a3cb0e5055874e67db9aa2d5fe26de23204fa994ffbad198901ffe9c812a717",
+      "origin": {
+        "npm_package": "d3@5.15.0",
+        "member": "package/LICENSE"
+      }
+    },
+    {
+      "path": "licenses/d3-graphviz-BSD-3-Clause.txt",
+      "bytes": 1475,
+      "sha256": "a947ac7373ed178e084036e186132eb919f740760db74f0944eb08285f78578f",
+      "origin": {
+        "npm_package": "d3-graphviz@3.0.4",
+        "member": "package/LICENSE",
+        "qualification": "Source-content match; exact bundled version ambiguous among3.0.4-alpha.1,3.0.4,3.0.5; identical license texts."
+      }
+    },
+    {
+      "path": "licenses/jQuery-1.11.1-MIT.txt",
+      "bytes": 1099,
+      "sha256": "44254c9a91a4647b9192584f17b2d27bf43696ba1ea16b0e88ac7bd6bf0780f1",
+      "origin": {
+        "npm_package": "jquery@1.11.1",
+        "member": "package/MIT-LICENSE.txt"
+      }
+    },
+    {
+      "path": "licenses/svgxuse-1.1.20-MIT.txt",
+      "bytes": 1082,
+      "sha256": "3b94433da99215db73f1fafd56ce28f14d7c7267e2ee3c6c46029fe6069205c8",
+      "origin": {
+        "npm_package": "svgxuse@1.1.20",
+        "member": "package/license"
+      }
+    },
+    {
+      "path": "licenses/plasTeX-3.1-MIT.txt",
+      "bytes": 1247,
+      "sha256": "1422601f6b190f33382e66e3c11a79edaecbe70fe4a6b1122d87476d73ba74e2",
+      "origin": {
+        "python_distribution": "plasTeX==3.1",
+        "member": "plasTeX-3.1.dist-info/LICENSE"
+      }
+    },
+    {
+      "path": "licenses/IcoMoon-Free-license-choice.txt",
+      "bytes": 157,
+      "sha256": "c968bcba0160bc24a97ff4644ef8fb23e82dfeb50c502cfc8cc4e2a1c895da8f",
+      "origin": {
+        "url": "https://raw.githubusercontent.com/Keyamoon/IcoMoon-Free/d006795ede82361e1bac1ee76f215cf1dc51e4ca/License.txt",
+        "selected_option": "CC-BY-4.0"
+      }
+    },
+    {
+      "path": "licenses/LeanBlueprint-Apache-2.0.txt",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "origin": {
+        "repository": "https://github.com/PatrickMassot/leanblueprint",
+        "commit": "56e066d30fb7b608a63f4241fee80982d7eae3ef",
+        "member": "LICENSE"
+      }
+    },
+    {
+      "path": "licenses/LeanBlueprint-NOTICE.txt",
+      "bytes": 36,
+      "sha256": "c9fa60b939bcab7a3ef341bfa8aeafb21e8d4412f99daeed1e6780ac89b340b6",
+      "origin": {
+        "repository": "https://github.com/PatrickMassot/leanblueprint",
+        "commit": "56e066d30fb7b608a63f4241fee80982d7eae3ef",
+        "member": "NOTICE"
+      }
+    },
+    {
+      "path": "licenses/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "origin": {
+        "url": "https://raw.githubusercontent.com/creativecommons/cc-legal-tools-data/main/docs/licenses/by/4.0/legalcode.txt",
+        "official_legalcode_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "version": "4.0 International"
+      }
+    }
+  ]
+}

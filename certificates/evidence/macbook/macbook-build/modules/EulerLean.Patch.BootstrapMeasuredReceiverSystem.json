@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4790f4842f64a767dcdcc033dddae01962df36be1916b0fa75a0109c9bbd040f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapMeasuredReceiverSystem.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapMeasuredReceiverSystem.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapMeasuredReceiverSystem.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapMeasuredReceiverSystem",
+  "object_sha256": "008f842fe6e2607e1a0ee6aa20f3a2d47e7d0e74ccc2bb3ebd41b33bfe229b0c",
+  "seconds": 3.434737,
+  "source_sha256": "3a84db30ac29244929dd3250551330e358f424784ea64e6c6bcf090ff3cd1e65",
+  "started_utc": "2026-12-02T18:30:48.246105+00:00"
+}

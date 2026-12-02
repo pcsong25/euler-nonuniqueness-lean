@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "17630726d45d10dd3b6dd19304d3093cfdbc6fc3808ba1ccb12c513fe41fe3e7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/KernelReciprocalTaylor.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/KernelReciprocalTaylor.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.KernelReciprocalTaylor.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelReciprocalTaylor",
+  "object_sha256": "7e87e37b4c89e92fe7f39d5547fe12ddcad653a0b7631bc969837a7a015552ea",
+  "seconds": 2.691808,
+  "source_sha256": "159ea3ac4290a8036e1100f047d3beaeda391c6e43947222502c4cedeec201d7",
+  "started_utc": "2026-12-02T17:26:34.268965+00:00"
+}

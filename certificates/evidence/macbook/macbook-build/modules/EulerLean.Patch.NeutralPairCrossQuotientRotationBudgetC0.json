@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d89343f2354d1ee79e285b01683ff3372a920b3e0eace5fef94615aa165f7749",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/NeutralPairCrossQuotientRotationBudgetC0.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/NeutralPairCrossQuotientRotationBudgetC0.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.NeutralPairCrossQuotientRotationBudgetC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralPairCrossQuotientRotationBudgetC0",
+  "object_sha256": "42099aa88e824f43c7624af3945ee2d2d936478248701451258ce563639c1e12",
+  "seconds": 2.60758,
+  "source_sha256": "4e8acdceb5c6a1ab1113cfbb0a28ba3dd47a8e3d944c238d2b2c1b581697414a",
+  "started_utc": "2026-12-02T17:41:35.670491+00:00"
+}

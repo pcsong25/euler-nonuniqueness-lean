@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "45f96709a8721399b5afa6fa65a1b531583d5d38a79c942c3906e8a0a9778b71",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PositiveAdaptedMaximum.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PositiveAdaptedMaximum.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PositiveAdaptedMaximum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PositiveAdaptedMaximum",
+  "object_sha256": "c3dea8fed106754ce23d0b2638b449c39e7256eefbf708d0f92123d1fed594bf",
+  "seconds": 2.412829,
+  "source_sha256": "631f65a5c7b42b242f36e9337b9ea376b88d2b6f63b8a5f88259fd6ecc5f7c2b",
+  "started_utc": "2026-12-02T17:54:34.845203+00:00"
+}

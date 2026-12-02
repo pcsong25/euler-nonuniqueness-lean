@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "193f9461b871bb6ecd0a81ed64f7b15e0843083d3c653a535e73c33344cfd320",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RigidEnergyRateEstimateC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RigidEnergyRateEstimateC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RigidEnergyRateEstimateC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RigidEnergyRateEstimateC1",
+  "object_sha256": "27afb5ab9272d69fea7e77345550df41faacd697617563fdd856e1e33ab5689f",
+  "seconds": 2.735919,
+  "source_sha256": "5f2c6cbfffd5a095fd08c8f33fd5f3f79dbe2663a023432423ba766318eaea5c",
+  "started_utc": "2026-12-02T17:39:01.212888+00:00"
+}

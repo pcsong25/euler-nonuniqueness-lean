@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c8a3ff5c37dbcbcdc7ed905932de909d2bd76364bad96a24ab21ae28d507be02",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/LipschitzCurveCauchy.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/LipschitzCurveCauchy.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.LipschitzCurveCauchy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.LipschitzCurveCauchy",
+  "object_sha256": "4558a2bc88d233395fa061d23d977c6b44d5b1f8c868ad9c842f57705fa92643",
+  "seconds": 2.104063,
+  "source_sha256": "0a73fa7715f509055e8f751f2546e476c25337af2f1db533471279b5b7d7b5f6",
+  "started_utc": "2026-12-02T17:16:15.169645+00:00"
+}

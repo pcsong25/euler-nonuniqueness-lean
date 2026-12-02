@@ -1,0 +1,7 @@
+# Fresh laptop build and named-kernel audit
+
+The [build receipt](macbook-build/build-certificate.json) records the actual fresh 2,744-module build. The [verification receipt](macbook-verify/verification-certificate.json) records complete named-mode PASS for all 36 results, 50 declarations, transitive body/axiom checks, three kernel replays and four negative controls. The separate resource records include actual elapsed times and largest-child resident-memory high-water marks.
+
+[The index](EVIDENCE_INDEX.json) records original and exported SHA-256 values, path encoding and transformations. Embedded command/log/artifact fingerprints refer to the unmodified originals. Sanitized JSON objects additionally carry `_evidence_export`; they are evidence copies, not raw verifier inputs. The raw local files remain unchanged. The top-level kernel certificate preserves the actual verifier fields and adds explicit publication provenance.
+
+Generated inspection and negative-control Lean fixtures are published as `.lean.txt`. Their actual bytes and original filenames are recorded; the suffix prevents them from being mistaken for production sources or automatically rerun. Negative-control errors are expected evidence, not production theorem failures. The build's legacy main-object-only compilation receipts are explicitly distinguished from the later complete before/after split-object snapshots. Named replay does not independently replay imported bodies.

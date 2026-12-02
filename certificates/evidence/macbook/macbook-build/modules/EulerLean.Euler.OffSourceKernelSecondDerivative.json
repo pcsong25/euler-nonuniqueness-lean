@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f65a080d6aa41365f7bf655a049dc56df18c24ac20c9733c2138463e1e8b2ef2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/OffSourceKernelSecondDerivative.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/OffSourceKernelSecondDerivative.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.OffSourceKernelSecondDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.OffSourceKernelSecondDerivative",
+  "object_sha256": "9e99ff3145472aeb158d5d51661b194ee1b1f5cb444df120c5e2e83bef449607",
+  "seconds": 3.253222,
+  "source_sha256": "b0b5b7f4bac5e4394225d5df4811ebba87662ceee69fc033f1785d1118488d62",
+  "started_utc": "2026-12-02T17:27:14.219929+00:00"
+}

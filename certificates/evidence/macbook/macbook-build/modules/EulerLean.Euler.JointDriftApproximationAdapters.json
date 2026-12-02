@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e22cad5961b1d9babf072925d92f158248df1e94125b141c45f7b3876ceb4240",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/JointDriftApproximationAdapters.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/JointDriftApproximationAdapters.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.JointDriftApproximationAdapters.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.JointDriftApproximationAdapters",
+  "object_sha256": "c0aa7cc9dca4b10870f050e50a37b324b715b9d4a1eeae8ede79388bf5dfedbe",
+  "seconds": 2.581629,
+  "source_sha256": "bad507dde56920db32e52aebc2b6ff39eb741426bea135eee4d089c68441e03d",
+  "started_utc": "2026-12-02T17:30:07.149073+00:00"
+}

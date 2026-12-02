@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "843418fac77957e5a0f22eb1efa2b7ad2d4591430243f4611e6ea0c4ebb90389",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualFourProbabilityPostQuadraticRemainder.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualFourProbabilityPostQuadraticRemainder.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualFourProbabilityPostQuadraticRemainder.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualFourProbabilityPostQuadraticRemainder",
+  "object_sha256": "26d63850b2b6a020cd484b284fb88d6ebbf7173423d7f3a7d0b71a22c68797ba",
+  "seconds": 5.277448,
+  "source_sha256": "db73593432d98269ab2a5826b1720df812bfe408be56464ffe65e0d76c77388c",
+  "started_utc": "2026-12-02T17:57:29.800506+00:00"
+}

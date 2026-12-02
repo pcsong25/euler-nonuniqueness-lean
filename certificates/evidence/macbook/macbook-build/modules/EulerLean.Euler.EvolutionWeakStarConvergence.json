@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e4f83f7f81a4462e0afb125f9f3df00460c2c9c96f1ab0285775895f845cead3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/EvolutionWeakStarConvergence.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/EvolutionWeakStarConvergence.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.EvolutionWeakStarConvergence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.EvolutionWeakStarConvergence",
+  "object_sha256": "e57ebfc6269ae0736317777f87cb3b7f24601ce290dfe16bd07678ff1ab78b4b",
+  "seconds": 2.198484,
+  "source_sha256": "861549315888c5e52ab09e60c7ff1e8529cd6953e30bcc0827e9bafc58e8983f",
+  "started_utc": "2026-12-02T17:18:11.238012+00:00"
+}

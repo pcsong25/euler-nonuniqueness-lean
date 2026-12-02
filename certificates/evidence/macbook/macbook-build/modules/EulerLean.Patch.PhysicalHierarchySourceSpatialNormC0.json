@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9a9858e01dfe86cad00a7fea96f5cc886acd014f0a1889861882673edad4b99c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalHierarchySourceSpatialNormC0.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PhysicalHierarchySourceSpatialNormC0.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PhysicalHierarchySourceSpatialNormC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalHierarchySourceSpatialNormC0",
+  "object_sha256": "3d345ffbc3ac36bb0048c9f1b62f7e16f317ebe788ac0c0ec64f1905d17b299e",
+  "seconds": 2.510918,
+  "source_sha256": "d41fbe46082b7826f3cd5debba7fbb17dc03bc427545bc5940855762bfec83d0",
+  "started_utc": "2026-12-02T17:39:41.935143+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d449004c920fa50eab01c46dc81c322d46fc2279e09e828801bb3edddb35d84e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/InversePowerSecondJets.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/InversePowerSecondJets.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.InversePowerSecondJets.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.InversePowerSecondJets",
+  "object_sha256": "fff709acee7ecba06bcb3c10ad93c276fbbc5dd23a14590e2aa1171bf81b1f87",
+  "seconds": 3.130619,
+  "source_sha256": "98c138c83d5a8e846644c4b3ce2cdea50c0b8ed217e78f7a3072dc6128b375b2",
+  "started_utc": "2026-12-02T17:46:28.651876+00:00"
+}

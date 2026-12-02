@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6a99a7c24e14264def40852eea48d0f6939c3c4e65cf63777bf2097d390ba92b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/ConvexMetricRetraction.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/ConvexMetricRetraction.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.ConvexMetricRetraction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ConvexMetricRetraction",
+  "object_sha256": "c25d2d9753a6c6944cbcec7032d9dbc62fad33fe6aa28775226bbacc6ca9089e",
+  "seconds": 1.823774,
+  "source_sha256": "0f6ff8d18f90e2f9aa99bf3ff3e1ce63267eb8fb997f986c67a128f59c2435b1",
+  "started_utc": "2026-12-02T17:15:51.390043+00:00"
+}

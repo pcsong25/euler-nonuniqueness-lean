@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "224fd138f243019ab779ecb17854ef74fe466ae7a623bc5fb8be42895997a393",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ClusterSourceEnergyRateC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ClusterSourceEnergyRateC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ClusterSourceEnergyRateC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClusterSourceEnergyRateC1",
+  "object_sha256": "abea9b9f116f04cfc9590a964e208b4d824497bccd27d56212d16a4f8da506b3",
+  "seconds": 2.426971,
+  "source_sha256": "6babce0db6ada6ca8a67cc394fcf40a67dfc9aaf5f1f9cda789dfe2e6d6a37cb",
+  "started_utc": "2026-12-02T17:36:05.165914+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "271c4c96d82d5e371461f79fbf99ad4b39f1c45f29c383db1dca7ccd33b02498",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualMatchingAdaptedMomentTransport.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualMatchingAdaptedMomentTransport.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualMatchingAdaptedMomentTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualMatchingAdaptedMomentTransport",
+  "object_sha256": "e08629f4f9d7a42c4a2ce64c6e5a8b681180179e81c8e18b54be44f05b543494",
+  "seconds": 2.395165,
+  "source_sha256": "7f1470c981bfb224db7995775028b3614c9a13df6b7e0fa645dc82fbc3c7369a",
+  "started_utc": "2026-12-02T17:35:50.194679+00:00"
+}

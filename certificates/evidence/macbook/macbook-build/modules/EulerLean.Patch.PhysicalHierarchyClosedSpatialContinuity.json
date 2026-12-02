@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "448302bb80b9cb90b0ca5cc2dd9ef834231bf203bb04eefa120364c2f466aed9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalHierarchyClosedSpatialContinuity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PhysicalHierarchyClosedSpatialContinuity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PhysicalHierarchyClosedSpatialContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalHierarchyClosedSpatialContinuity",
+  "object_sha256": "ee08da42f96c2f5f32bbb084b4aeb671f8f11249faf46ccb8e810ba2b49cba7a",
+  "seconds": 2.474445,
+  "source_sha256": "0b5f69a0cce19c0c752b142d3141b352e6b9ebcbc8a3b791de9efa0a27c8b410",
+  "started_utc": "2026-12-02T17:37:12.312036+00:00"
+}

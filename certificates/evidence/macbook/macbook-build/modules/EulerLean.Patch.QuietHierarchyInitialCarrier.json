@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "336372adfc224973349177c43bb1fc4cef5b870f09b114fe5d7ab9e751ddacda",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/QuietHierarchyInitialCarrier.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/QuietHierarchyInitialCarrier.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.QuietHierarchyInitialCarrier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.QuietHierarchyInitialCarrier",
+  "object_sha256": "8dd5b4b3fd520edb05601fbabe0e3098dc64559ef596a1bcef18f53c79e1c9ad",
+  "seconds": 3.048383,
+  "source_sha256": "865d6aeb835765857950e6083bdfa0202fa52a1cdbf3ef49062a8b8c64f46eec",
+  "started_utc": "2026-12-02T17:48:31.556906+00:00"
+}

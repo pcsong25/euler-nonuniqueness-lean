@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "feaa4dc5f550c91d570b3d0614498917d7f3c9b7c49461032c2cb4473c52ea8a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PrescribedExteriorC0LocalProfileGraph.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PrescribedExteriorC0LocalProfileGraph.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PrescribedExteriorC0LocalProfileGraph.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PrescribedExteriorC0LocalProfileGraph",
+  "object_sha256": "cc291af22833b3efb52feae2e2a8b27a8ca54e39fab55059a0c8c19d33eb0846",
+  "seconds": 3.485721,
+  "source_sha256": "b9adcecd3ce1222eb7ec0edf62c47c3ed76d5ba6910ef9c18d96da3cc2e44b4c",
+  "started_utc": "2026-12-02T17:51:13.219216+00:00"
+}

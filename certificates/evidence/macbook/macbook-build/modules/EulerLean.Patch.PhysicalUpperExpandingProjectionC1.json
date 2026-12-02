@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "07fd5e6ff545cc4087feabb45a4051c6bd1d82e06e0beca981255a712e95a9c0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalUpperExpandingProjectionC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PhysicalUpperExpandingProjectionC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PhysicalUpperExpandingProjectionC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalUpperExpandingProjectionC1",
+  "object_sha256": "dc995a6617cf0cae5c517a2135cdcc160d13b206139e479da68c0014610bf8a9",
+  "seconds": 5.496746,
+  "source_sha256": "c575f1fb5d68c49112875c7d35408c3d103e7a965ff3f5c79838950cc75fd6c7",
+  "started_utc": "2026-12-02T18:08:43.032556+00:00"
+}

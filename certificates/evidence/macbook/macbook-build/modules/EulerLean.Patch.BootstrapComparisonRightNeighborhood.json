@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5e975fe9aac36e928ecd5dd5d44a5ffb61c8440f0e4dd7fe9a74b4463dee62b1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapComparisonRightNeighborhood.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/BootstrapComparisonRightNeighborhood.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.BootstrapComparisonRightNeighborhood.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapComparisonRightNeighborhood",
+  "object_sha256": "bbf2dce49d2e9ce0d4815ac2f76f089742418faaf6e805a0c9dd099f5a1d4074",
+  "seconds": 2.985933,
+  "source_sha256": "a405f5e5ee503ef5f166106def9c5c6f5deac3d7ebcf9e3c7c89e876ded34e54",
+  "started_utc": "2026-12-02T18:34:26.388077+00:00"
+}

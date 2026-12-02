@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ac183d6ea5fb7d8c5cfe95a6b9604df9a58b8b7b7e9f87821812539432e9c737",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/LiteralNormNeutralPairSeparation.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/LiteralNormNeutralPairSeparation.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.LiteralNormNeutralPairSeparation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LiteralNormNeutralPairSeparation",
+  "object_sha256": "8fa998b8fdad4ca64bdb0f1cc6b7819bc4d48d8ffacca8b9f265a69254ec1402",
+  "seconds": 2.747243,
+  "source_sha256": "51b8abf202354b8d017c7420be54ddd559513e044ab41b40efcb2895729fdf0b",
+  "started_utc": "2026-12-02T17:41:43.638913+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "23b3ac71c48c5c91c58f0a6472f519e60a693545d36777f5c98e841c172b7780",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SelectedQuietPhaseDriftC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SelectedQuietPhaseDriftC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SelectedQuietPhaseDriftC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedQuietPhaseDriftC1",
+  "object_sha256": "66555dc6981956c4d3360c3b072be6a30b3bbd08717f3cc0fe14a46e7cee8df6",
+  "seconds": 5.18005,
+  "source_sha256": "38aa38b314320ad614447a1983e1b935c3c08f82ef0b42b2d40af2d8cd7523ee",
+  "started_utc": "2026-12-02T18:11:35.217914+00:00"
+}

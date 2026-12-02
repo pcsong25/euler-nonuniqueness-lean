@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "907cad5140766b07d3788d2590cc1f53b7bf2d43e486651454dbdf4306f4ef44",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/LocalACScalarComposition.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/LocalACScalarComposition.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.LocalACScalarComposition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.LocalACScalarComposition",
+  "object_sha256": "3e3fb24e3cc6e240a9f4714c7d697fdc918b63682cb3ddd795dad83f20b8560d",
+  "seconds": 1.949098,
+  "source_sha256": "c9f68b7001a38fd58c9e92e72b22da431b388606c5cd70f8d41da0e80a0404c5",
+  "started_utc": "2026-12-02T17:16:16.992788+00:00"
+}

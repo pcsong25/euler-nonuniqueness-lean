@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c4bdad512102c1b9203f070bfd1676d951dd2f98fa68b2d9703dfeeb65d2d325",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalAmplificationMeasuredArc.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalAmplificationMeasuredArc.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalAmplificationMeasuredArc.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalAmplificationMeasuredArc",
+  "object_sha256": "46c3664bf4276d8cdc6a3c31b0f034ec4f71d4d3de0594167b9e2b20cae3269a",
+  "seconds": 2.928119,
+  "source_sha256": "d3bd3d45c8315f6c9f5601887f8d47f6c8428c666703fc0a4246ecd997489d1b",
+  "started_utc": "2026-12-02T18:26:29.071822+00:00"
+}

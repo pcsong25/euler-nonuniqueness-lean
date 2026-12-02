@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7be2d5118659a82e37ed5be614dc2b7469551ff8a236902db5efff57f33e1779",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualReceiverMeanMomentOriginWeightedC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualReceiverMeanMomentOriginWeightedC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualReceiverMeanMomentOriginWeightedC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualReceiverMeanMomentOriginWeightedC1",
+  "object_sha256": "0f7b70eb2fc152ff4b846e8e84e557c51252499ea4689144b8b0b93e0a471a39",
+  "seconds": 4.626057,
+  "source_sha256": "eee3809b38762329b3496b546deaf668e3f90afc680936bda94a0ac3048a8ba3",
+  "started_utc": "2026-12-02T18:06:13.152996+00:00"
+}

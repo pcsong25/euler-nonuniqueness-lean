@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d81651245dd435ec4414622b5e5062e8d1dd0f001a95657e95a1c281e35cb0b6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/LogarithmicFlowEstimate.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/LogarithmicFlowEstimate.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.LogarithmicFlowEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.LogarithmicFlowEstimate",
+  "object_sha256": "b0912f580cfcd40e15a027866027ed16b5c554ecdb98ba35996b3eb82fa2d777",
+  "seconds": 2.80867,
+  "source_sha256": "00cff2c6bae16e93e0f00ac532e154e1ee908e7a3f99afd6e27b388612133211",
+  "started_utc": "2026-12-02T17:29:25.005940+00:00"
+}

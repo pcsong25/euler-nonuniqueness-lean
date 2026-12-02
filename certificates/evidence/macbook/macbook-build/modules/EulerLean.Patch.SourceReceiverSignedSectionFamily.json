@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ebe9482b89d4a7dffda848c12fbe5a152268b8b470887a488e1eb51c27688fd5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceReceiverSignedSectionFamily.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceReceiverSignedSectionFamily.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceReceiverSignedSectionFamily.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceReceiverSignedSectionFamily",
+  "object_sha256": "ce4c2d90bdc77a842fddbae489e4c00b00b12a3cffcc8c1b863dcdbaa21534f5",
+  "seconds": 5.058582,
+  "source_sha256": "9a58abeb8cd299343562ea33ee3eeed196097a863238168fd70880621b7a1f1d",
+  "started_utc": "2026-12-02T18:34:21.326789+00:00"
+}

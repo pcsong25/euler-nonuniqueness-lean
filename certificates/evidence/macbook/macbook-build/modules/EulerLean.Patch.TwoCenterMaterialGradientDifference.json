@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "943640815c85297bf0e02b141d6a7b934690024981b302f3b6ecbf65b13a20b9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/TwoCenterMaterialGradientDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/TwoCenterMaterialGradientDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.TwoCenterMaterialGradientDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TwoCenterMaterialGradientDifference",
+  "object_sha256": "ddf3134d19a09810b1701eaf43f7e0a37daf03c998c944f4fd57ff91111cfa1a",
+  "seconds": 4.46449,
+  "source_sha256": "f5ee545fa1de0ebee40fed25082bc4269987e97ff99b49a3a6cc9fb222c8a3b7",
+  "started_utc": "2026-12-02T17:47:26.787027+00:00"
+}

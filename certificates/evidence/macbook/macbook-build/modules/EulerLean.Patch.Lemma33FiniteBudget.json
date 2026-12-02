@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1be256bde2ce9bd8f8593f368cb8b0e9d23ad416ae8cdb6f6d6b72fee9d29257",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/Lemma33FiniteBudget.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/Lemma33FiniteBudget.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.Lemma33FiniteBudget.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.Lemma33FiniteBudget",
+  "object_sha256": "0b76517c0a13cc46a51fd15f3ac6cd0ddb2703a3467c66454f67f5ba3cd32b34",
+  "seconds": 2.508256,
+  "source_sha256": "fd1bca145e997378438d7cc19fdd307c9d8766f0b10393b71f53538b5410d0c1",
+  "started_utc": "2026-12-02T17:56:39.131346+00:00"
+}

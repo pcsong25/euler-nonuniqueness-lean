@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3deee392e4283a0edc909807a9aead01c9a4a0ccd59ee70e78ee2115ecb6b554",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PlaneOperatorScalarLaws.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PlaneOperatorScalarLaws.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PlaneOperatorScalarLaws.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PlaneOperatorScalarLaws",
+  "object_sha256": "c4de1e3722511143b9e0a922a05856f8c59f8529a5db3c3d22f4ce5297b7a8c7",
+  "seconds": 2.629387,
+  "source_sha256": "7c5201ec254334625e6970c40d58b4173d5cd9bff8541dfbfdd487ed3726a715",
+  "started_utc": "2026-12-02T17:35:52.591034+00:00"
+}

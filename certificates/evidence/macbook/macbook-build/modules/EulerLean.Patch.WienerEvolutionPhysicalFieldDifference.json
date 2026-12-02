@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a553ee4ffe65185f487e67983ea255efff6bdf47e5ccbc96cdd10700f77dd010",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerEvolutionPhysicalFieldDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerEvolutionPhysicalFieldDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerEvolutionPhysicalFieldDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerEvolutionPhysicalFieldDifference",
+  "object_sha256": "4a6c57a1ce26cf18119af2cbbd677efbb979fafabc1a9060739e3ee1e136b2db",
+  "seconds": 3.90581,
+  "source_sha256": "65f7f864561c0bedcad515c69c6da4554b879b154022a8026f28d595aa2688e5",
+  "started_utc": "2026-12-02T17:53:02.838124+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e8884fa353e16e01d470523088f9176b8761e3eac52be577a1b047a11bf102bb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/StrictCoupledSupportStop.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/StrictCoupledSupportStop.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.StrictCoupledSupportStop.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.StrictCoupledSupportStop",
+  "object_sha256": "76fb637a6bac59a836a6ab7b54addd30b7af1bafe576f72d81cea5bfd122aac1",
+  "seconds": 1.771107,
+  "source_sha256": "3b196e2d8acf8cfa73643b4cb8c1122a9ab861bdf77e304f6af1b9146adcd6ff",
+  "started_utc": "2026-12-02T17:19:28.991109+00:00"
+}

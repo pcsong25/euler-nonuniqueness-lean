@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "70060bdeaf2ec9acc4a58a9a08cdee3d2a00daf74812acddf06e8fc4225dfbd3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairNormalizedNormRegularityC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalPairNormalizedNormRegularityC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalPairNormalizedNormRegularityC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairNormalizedNormRegularityC1",
+  "object_sha256": "fba966e834f341cc2506fa272a1f4e8c316676da39872f3c4c25e3441c032824",
+  "seconds": 2.57071,
+  "source_sha256": "7b562e8398ee664d61668fb0f5e5d60e7c329bd4314d8dc2fdff97cbf4afdfb8",
+  "started_utc": "2026-12-02T17:40:38.828688+00:00"
+}

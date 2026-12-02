@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5ab6fcb735aacc58e16ee724e10bdee4458894daf98c2bfd9cd7c4482d724394",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CofinalMeasuredFirstReceiver.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CofinalMeasuredFirstReceiver.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CofinalMeasuredFirstReceiver.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalMeasuredFirstReceiver",
+  "object_sha256": "2031b51e107502960257293677f67c6965deb63523b5f9c164b0b5dd79445e01",
+  "seconds": 100.606635,
+  "source_sha256": "abaff27da34d7ee3afcad4f44c74214d4c7d1bc59ce386c3c0ff4e2a24714b60",
+  "started_utc": "2026-12-02T18:22:15.234770+00:00"
+}

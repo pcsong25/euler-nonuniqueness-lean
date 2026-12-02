@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "35363cdc0038d994f43a7248bb6dd243e48e5dbb2d6515b43b8518c928ffb744",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/IntervalAngleLift.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/IntervalAngleLift.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.IntervalAngleLift.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.IntervalAngleLift",
+  "object_sha256": "cedcfdde591cfb9d14f5cc1190db8a3afad429d6ce8fcf6873b9ec6bec64cf8c",
+  "seconds": 2.312002,
+  "source_sha256": "00d06c74b8b4c5ad31f61e6436d9b28bbb196a67ac4c2a6d2d73f74cde0a987c",
+  "started_utc": "2026-12-02T17:25:58.448767+00:00"
+}

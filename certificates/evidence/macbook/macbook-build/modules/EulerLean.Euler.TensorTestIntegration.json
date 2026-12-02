@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5460dfdcf7bea91697bd5984728fe3a07ded22e2ca3b59fa93622262e8d41a29",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/TensorTestIntegration.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/TensorTestIntegration.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.TensorTestIntegration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.TensorTestIntegration",
+  "object_sha256": "d198c8a63d859af5264e1fe1e13a3ee4c1e8445a08a61458cd7b39b6d814acd2",
+  "seconds": 4.016594,
+  "source_sha256": "c1e9fdd69d83fd674cd20ad0a03496f1b0919a522a86e312e61a80302d3e000c",
+  "started_utc": "2026-12-02T17:21:57.140196+00:00"
+}

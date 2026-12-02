@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "26542a567a0a3f84e21aaf5c2ef55e94b8128449300fbdb083cce1a01687ee6d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerSquaredRadiusConstraints.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerSquaredRadiusConstraints.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerSquaredRadiusConstraints.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerSquaredRadiusConstraints",
+  "object_sha256": "60906ab8c82f95bbe9a2c74dfddfd491295fe7a46f287e7ddd8ec8657c144e1b",
+  "seconds": 2.578116,
+  "source_sha256": "ed2f762678f50c400117a4d790350a81697049c8cd750c430a188db71d124a04",
+  "started_utc": "2026-12-02T17:42:24.090771+00:00"
+}

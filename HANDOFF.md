@@ -1,38 +1,27 @@
-# Publication preparation handoff
+# Publication handoff
 
-Original checkout is immutable reference; work is in this dedicated nested Git repository.
-Original proof: be1e0bd72a02c235be7976cf669f308792eea52a.
-Original report HEAD: 022a13ff1b895f94fea35f0b0c8840b9be8c0b67.
-Read docs/RELEASE_PLAN.md and RELEASE_READINESS_REPORT.md when available.
-New independent audit identified Proposition 4.6 source-scope qualifications (prepared family and admitted measured phase); do not mark full semantic equivalence green pending resolution.
-GitHub keyring authentication works only outside sandbox. Private repository created and visibility confirmed: https://github.com/pcsong25/euler-nonuniqueness-lean . Push/CI pending.
+Continue only in this dedicated private export. Preserve proof revision `be1e0bd72a02c235be7976cf669f308792eea52a`; the original parent tracked tree is unchanged. Repository: `pcsong25/euler-nonuniqueness-lean`, branch `release-preparation`, pushed core `90ff2ec4334788c18f7ee5185a701a06c328d0f4`. This documentation checkpoint includes the license, guide, sanitized evidence and promoted certificate updates. The private candidate remains NOT READY.
 
-Local two-worker fresh build: .lake/reproductions/macbook/project; evidence ../evidence; driver ../build-driver.log; resource ../resource.log. Tool exec session 68729. Build source commit ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121.
+## Completed evidence
 
-Remote spc uses /tmp/euler-publication-20261202/project with source snapshot f2720e6fb4ce34b9e1cd764a24f6dbce90fd632b; eight-worker direct build started, pid in ../build.pid, evidence ../evidence, logs ../build-driver.log and ../resource.log. Pinned toolchain4.33 installed; cache retry succeeded after raising per-process file limit8192.
+- Fresh M4 source build: `.lake/reproductions/macbook/evidence/build-certificate.json`, PASS for 2,744 modules in 4,767.596175 seconds with two workers, baseline `ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121`. Do not restart this completed build.
+- Integrated M4 verifier: `.lake/reproductions/macbook/verification-v4/verification-certificate.json`, PASS in 185.541998 seconds. All 36/50 mapped declarations and 51 predicates were checked; the all-result closure has 85,904 declarations. Three named replays and four negative controls passed. The top-level kernel certificate is promoted from this actual receipt, with named scope and imported-body replay explicitly false.
+- Canonical theorem closure: 82,189 declarations, exact 7,090,707-byte match to the frozen inventory. Separate 19-owner comparison retains exact type/proof expressions. Sanitized context evidence is under `certificates/evidence/object-context/`.
+- M4 evidence export: `certificates/evidence/macbook/EVIDENCE_INDEX.json`, 5,531 files, separate original/export hashes and privacy PASS. Fixtures are `.lean.txt`; raw evidence remains local. Independent review verified all 5,531 original/export hash pairs, all 33 raw artifact hashes and promoted-certificate field identity. `certificates/ELABORATED_TYPES.txt` is the actual 2,474,519-byte transcript matching the verifier hash.
+- Input stability: 36,290 main/server/private object parts, 9,167,226,904 bytes, unchanged before/after. All 2,744 compilation receipts are explicitly legacy main-only; preserve this qualification.
+- All 66 tooling tests passed with the real receipt. Blueprint completeness passes 36 statement and 34 nondefinition proof marks. Local PDF/web/graph generation PASS is recorded in `.lake/blueprint-local-final/verification.json`; PDF length is 14 pages. Rendered review is complete, including native PDFKit inspection of pages 1 and 3. Exported local documentation evidence is in `certificates/evidence/blueprint-final/`. Retain named replay and manual-review limits in the legend.
 
-Run updated scripts/release_verify.py from export against completed checked project and evidence; source hashes must match. Need copy latest verifier+dependencies to remote before verification; original archive predates it. Original source checkout is untouched.
+## Active jobs and current CI
 
-Blueprint PDF/web generated locally; semantic gate remains two statement-approved,33 pending,Prop46 unresolved. Async author clarification is pending. Never forge blanket green status.
+- Remote workroot `/tmp/euler-publication-20261202`, SSH alias `spc`: eight-worker source build last observed at 2,564/2,744 on the 768 GiB machine. Independent source snapshot `f2720e6fb4ce34b9e1cd764a24f6dbce90fd632b`. Four finalized audit tools were refreshed at 2,334. Fresh aggregate replay remains queued after compilation; preserve its eventual actual scope and resource records.
+- Source and named-kernel CI: run `46946168843`, core `90ff2ec`, running at the latest Fresh project source build observation. Run `46943435110` is cancelled and superseded. Do not infer success from dispatch.
+- Earlier docs/blueprint run `46940530218` and statement gate `46940529866` passed at `5e95`. The new full-proof-green documentation CI run remains pending this checkpoint push.
 
+## Next gates
 
-## Live checkpoint (2 December2026)
+1. Push this documentation checkpoint, including the license, guide, sanitized evidence, certificate and status updates; mathematical Lean source remains unchanged. Observe the new documentation and semantic CI results.
+2. Observe final source CI and remote source/fresh verification outcomes. Preserve failed or incomplete receipts separately; export only observed evidence with distinct original/export hashes.
+3. Reconcile resource benchmarks and the remaining readiness records, run final static/link/privacy/license checks, and obtain the final independent candidate review.
+4. Prepare the private RC tag only when remote, CI and final candidate gates pass. Public visibility, Pages and public release remain outside the current scope.
 
-Current pushed publication commit9e2d899593e6238444aca7a0e9f99fb9b689b174, privatebranchrelease-preparation. Original rootmain022a13f remainsunchanged. Dedicatedexportonly contains freshcuratedhistory, no originaldevelopmenthistory.
-
-Local freshbuild toolsession68729, sourcebaselineea5bcf0. Local verification waiter toolsession23660: when evidence/build-certificate.json appears it invokes CURRENT export scripts/release_verify.py --project .lake/reproductions/macbook/project --build-evidence .../evidence --output .../verification --kernel-mode named, privateLeanPDEread-denial inherited. Waiter stdout .../verification-driver.log and stderrresource .../verification-resource.log.
-
-Remote spc buildroot /tmp/euler-publication-20261202 (sourceproject ./project, independentevidence ./evidence, builddriver/resource onelevelup). Sourcearchivebaselineea5bcf0 was re-committed asf2720e6fb4ce34b9e1cd764a24f6dbce90fd632b, no historytransferred. Cachefirstattempt had256FDlimit; retry8192succeeded. Build8workerspid storedbuild.pid. Verificationwaiter ./verify-when-ready.py waitsforbuildcertificate thenuses ./audit-tools/scripts/release_verify.py --project ./project --build-evidence ./evidence --output ./verification --kernel-mode fresh. Copiesof4scripts currently from6ad6804 era. MUST refresh audited verifier/buildsupport scripts after ongoing split-objectpartsfix and before queuedverificationfires. Narrowtar only (never allhistorybundle).
-
-ActualCI: docs46933729272(6ad6804)PASS; docs46933997596(9e2d899)PASS; duplicate46933812335cancelled. Source46933729373failed diskpreflight with12,850,601,984freebytes and8,317,911,040RAMbytes; localdownloaded artifacts.lake/ci/46933729373. Revisedsource46933997513 passednarrowephemeralSDKcleanup+unchanged22GiB/6GiBpreflight+statics/tests andwasbootstrappingpubliccachesatlastinspection. Semantic46933997518failedoldreviewstateasexpected. No Pagesexists(API404), no publicreleaseauthorized.
-
-Authorreply4.6: 'It inherits those restrictions; document the scope precisely.' See reports/AUTHOR_SCOPE_CLARIFICATION.md. No Lean/PDFchanged. Reports nowcover all36 statement scopes: Sections2_3_4DEF(9), Sections4_5(10), LATE_SECTION_5(4), SECTION_6(10), plusoriginalprincipal3(Def1.1,Theorem1.2,Prop4.6). Parentinspectedallreports; JSONreceiptsforeachgroupareauthorized. Semanticagentintegratingfinal10=>36, preservingPrepared/InitialGap/phase/availableprefix/interiorderivative/genericcompanionqualifications. KernelproofmarksMUSTstaywhitewhilePARTIAL.
-
-Freshrelease_review foundonly2importanttoolingissues: P1module receipthashedonlymain.olean, notsplitserver/private. certificate_auditagentimplementing futurecompileallpartsreceipts plus verificationBEFORE/AFTER snapshots ALL project/publicpackage/toolchainobjectparts. Existingknownfreshbuilds areNOT restarted: oldmain-onlycompile receipts explicitlyqualified, fullsplitinputidentityboundatverificationandfreshaggregateactualreplay. Revieweragrees this isfair. P2check_release privacyregexpignoredLinuxhome; dependency_auditagentfixingwithnegativecontrolsandnarrowhostedworkspaceexception. Awaitbothagents'green tests beforecommit.
-
-Next: finishfixes; refreshremote4scripts; integrate36blueprintdecisions; pushverifiedfollowupwithoutneedlesslyduplicatingexpensiveCI; awaitbuild/kernelresults; compiledblueprintcheck; export_evidence sanitizedlogs+distinctraw/exporthashes; publishactualELABORATED_TYPES/KERNELCERTIFICATE; updatebenchmarks/readiness/STATE/HANDOFF; finalindependentreview/PASSgates; privateRCtagonlyifappropriate. CurrentcertificateELABORATED_TYPES isEXPLICITLYlabelledhistoricaloriginaltheoremtranscript, notnewall50output. ReplacethatONLYwithactualnewverifieroutput.
-
-
-## Verified follow-up slice ready
-
-Both tooling fixes now pass56tests and statics. P1 adds source-header guard for loss of BOTH split companions; latest4supportscripts recopied toremoteaudit-tools after finalguard. All36statementreceiptsintegrated, gatepasses; proofmarksremainwhite underPARTIAL. ExactupstreamLeanBlueprintLICENSE wasdirectlycheckedandisApache2(notinitialmistakenMIT); retainedLICENSES/LeanBlueprint-Apache-2.0.txt andLeanBlueprint-NOTICE.txt (Copyright2020–2024PatrickMassot), correctedNOTICE/templates/readme. Sourceworkflownewpathfilters triggerLean/audit/tool/test changes, avoidunnecessarydoc-only proof rebuilds. Nextcommitincludesall36reviews/P1/P2/tools/attribution/syncdocs; runfreshchecks, commit, pushprivate; revisedCIwillrebuildwithallpartcompile receipts. Cancelonlysupersededoldsourcejob46933997513afternewjobregistered (no ongoingpersonalbuildrestart). LastobservedoldCIwasactuallybuildingprojectsource, noPASSetyet.
+The generated browser distribution must retain its component licenses, notices and corresponding source. Run `blueprint/generate.py` after rendering to install those files. Earlier failed harness attempts remain preserved; their corrected issues did not change the mathematics.

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1217e614212c349b19ff7570f90a43e94dd6e235517ed0fe2b63e91e3a5a9394",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/StrongTransportCanonicalIdentification.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/StrongTransportCanonicalIdentification.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.StrongTransportCanonicalIdentification.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.StrongTransportCanonicalIdentification",
+  "object_sha256": "d926371d64474787a7305ac4fdc393e96f580b9fc66d4bf4a1a1c59b87f6d9ef",
+  "seconds": 2.509716,
+  "source_sha256": "934ce9ac3dcfec990d9fbd3083a25a9fe7a47a560d944a9dbef7eaff6f5522a1",
+  "started_utc": "2026-12-02T17:29:48.756935+00:00"
+}

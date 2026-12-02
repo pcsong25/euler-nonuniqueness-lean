@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f6605b22f6ee5d2b584b9b215c6a722023006dcd49677f59ae1bc1faa245794f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/DifferingReceiverCenteredFields.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/DifferingReceiverCenteredFields.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.DifferingReceiverCenteredFields.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DifferingReceiverCenteredFields",
+  "object_sha256": "4dec936f8bc81aa6def8a5929113431b16bf03c822de7aba71c9a0ceec0837b9",
+  "seconds": 4.272483,
+  "source_sha256": "b4d9163e253a6a2b0a68b07f43917c042fa334c3fc8b8a9341a92de50f38dd62",
+  "started_utc": "2026-12-02T18:09:29.342610+00:00"
+}

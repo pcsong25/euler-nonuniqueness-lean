@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6530c85e8165abc20b1df97a8a9ae3a817a0d86508bc8cb69ab422c1841ded3d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalHierarchyMaterialNorm.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PhysicalHierarchyMaterialNorm.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PhysicalHierarchyMaterialNorm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalHierarchyMaterialNorm",
+  "object_sha256": "694308ab4734a36e81e02f0ee65ab1fd850059af8a8728ffae9f837c4370db8c",
+  "seconds": 2.319167,
+  "source_sha256": "9f54fec9b578a0bce2f57b72f901523969528c4bd2c76fd19fbde83193c3d484",
+  "started_utc": "2026-12-02T17:37:07.519351+00:00"
+}

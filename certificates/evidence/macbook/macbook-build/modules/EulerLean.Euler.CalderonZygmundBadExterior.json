@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6e7abd92b11708c59e8da597ba86c9d208c1e9e999d978f7fb65aae9b36b2a2e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/CalderonZygmundBadExterior.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/CalderonZygmundBadExterior.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.CalderonZygmundBadExterior.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CalderonZygmundBadExterior",
+  "object_sha256": "9d1575aadf58d1bde8827c4ac1bede85543a92d1c6f66ce4a88a893f83bca04a",
+  "seconds": 4.30887,
+  "source_sha256": "951a3e0a48dc8ae621027ffaf10971b7e022bafb7db4575a2021194c4d85a3da",
+  "started_utc": "2026-12-02T17:27:54.982738+00:00"
+}

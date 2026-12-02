@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "035fe5b3705b233d61fae1334aeab5f00d627d847e8d985cecf51ee148c33d3b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalLocalL2SmallExponent.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/CanonicalLocalL2SmallExponent.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.CanonicalLocalL2SmallExponent.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalLocalL2SmallExponent",
+  "object_sha256": "3380ecc0a59ac9ba2293304acb7f5cfc1b6a4d5a0192bbd2f8ef5e676cb38bbf",
+  "seconds": 2.648525,
+  "source_sha256": "a6333a1c9964626fe35ad29c398238b9947147d380483a462e2d6c303ffacbe6",
+  "started_utc": "2026-12-02T17:17:26.887857+00:00"
+}

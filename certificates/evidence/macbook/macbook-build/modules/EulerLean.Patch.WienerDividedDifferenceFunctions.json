@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bfec8c15c03477ff0fe641e81201437a751c5cffa0b5da6553f201c151e28643",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerDividedDifferenceFunctions.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerDividedDifferenceFunctions.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerDividedDifferenceFunctions.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerDividedDifferenceFunctions",
+  "object_sha256": "ce07ce9e73717548601a1c3e4a41ed14c53d062a784f204bfe52db33b9c11f6f",
+  "seconds": 3.188055,
+  "source_sha256": "90399e8cf5937ee46c42b5545a03e24cbcea1d420cafb92b4903bffc7021fc1d",
+  "started_utc": "2026-12-02T17:24:06.187870+00:00"
+}

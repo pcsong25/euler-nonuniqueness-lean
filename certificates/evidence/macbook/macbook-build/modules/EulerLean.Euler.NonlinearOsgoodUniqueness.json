@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b7ef7e489eca303ed5c21472867ff1092e37a7912b8135c8fe6d771e8d165b78",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/NonlinearOsgoodUniqueness.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/NonlinearOsgoodUniqueness.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.NonlinearOsgoodUniqueness.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.NonlinearOsgoodUniqueness",
+  "object_sha256": "d0264c65bb78cbc8cb91ba53965a4a621012129449cb0ff3b498d1caa07dad1e",
+  "seconds": 2.974983,
+  "source_sha256": "d8f51e9d1b6d7b17648f8641da934fc1c54c308b67f1878354e960203f7cfc3b",
+  "started_utc": "2026-12-02T17:20:23.110849+00:00"
+}

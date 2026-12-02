@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3fdf9de4b8b3a45f7bed60213934b619891addb9a6e48258a5c9955ab481236c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ReceiverAuxiliaryFeedbackPayment.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ReceiverAuxiliaryFeedbackPayment.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ReceiverAuxiliaryFeedbackPayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReceiverAuxiliaryFeedbackPayment",
+  "object_sha256": "670d5f94f7b14f2cf6ea521db4d44b6a0af119b6c76c2bb22a6d8f66cfaa6861",
+  "seconds": 3.558155,
+  "source_sha256": "39f201b5acb6116344dd519d192110f76bbf8ed86507857c6f5e2e65f4338387",
+  "started_utc": "2026-12-02T18:18:38.670269+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "afa1105c9fd7f72576d0bab03eb824e20e5732003f1631729000094785ac417b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/FiniteBoxNoRetraction.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/FiniteBoxNoRetraction.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.FiniteBoxNoRetraction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.FiniteBoxNoRetraction",
+  "object_sha256": "b61d523b7f69d2bc1c7703cc834e3f9db0b7f864664b614eb40e8142f22b9c09",
+  "seconds": 2.367769,
+  "source_sha256": "ccadc19cbbc3a26f32be5cf44b3dcb28c0e418f67428b42dda8ce9c3ac4a8532",
+  "started_utc": "2026-12-02T17:20:09.606995+00:00"
+}

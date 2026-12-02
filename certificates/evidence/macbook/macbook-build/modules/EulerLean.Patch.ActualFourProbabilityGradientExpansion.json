@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4796e5ca1b7f11802896ebac8eb03de47f126f632a7737a66e77bc72d57315a4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualFourProbabilityGradientExpansion.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualFourProbabilityGradientExpansion.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualFourProbabilityGradientExpansion.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualFourProbabilityGradientExpansion",
+  "object_sha256": "22512b8e3602d36671d5032e2afac4b56a462657cb450962ae673019c40c4b9a",
+  "seconds": 6.311964,
+  "source_sha256": "655b6cd71692990f1489b617fb28695eeae74722b8a9650f6f201aabd80bac1d",
+  "started_utc": "2026-12-02T17:57:23.486907+00:00"
+}

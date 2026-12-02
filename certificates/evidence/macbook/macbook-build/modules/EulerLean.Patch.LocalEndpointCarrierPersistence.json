@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "23ff8738115e8e15fb36e5fa2d07235b982becd1506509c292e2504cc0c9ffb7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/LocalEndpointCarrierPersistence.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/LocalEndpointCarrierPersistence.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.LocalEndpointCarrierPersistence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LocalEndpointCarrierPersistence",
+  "object_sha256": "33567105b17a770add4de277f04719be93ee46da97aa43a5c99fc2c9f191cb26",
+  "seconds": 2.799665,
+  "source_sha256": "4ecac818262c935945a4b771ff5fd5011b44a5eb1fe2a0c69c61f0b1fefd5c88",
+  "started_utc": "2026-12-02T17:36:39.772846+00:00"
+}

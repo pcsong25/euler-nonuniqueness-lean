@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "864a2fecf8ce3917aa91ff8680ddf02f4556ba55ee50501b27c9d5880a59fea8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalRearrangedNeutralPairConcentration.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalRearrangedNeutralPairConcentration.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalRearrangedNeutralPairConcentration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalRearrangedNeutralPairConcentration",
+  "object_sha256": "caafcd42336d509eeae4ce4c29022d1023be2059ad70441a6617255f327f6dfd",
+  "seconds": 4.772489,
+  "source_sha256": "193cdd3d6a52abf218c68f890e10bdcbcc3b666d4080cd71451a84a1c24f9a52",
+  "started_utc": "2026-12-02T17:56:47.878405+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9d94056f96b76ac3eec226395f25c09a39a8ed9ed0539a3aaa72b316d9a5d8f2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/UniformOutgoingPairMacroFromConcentrationC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/UniformOutgoingPairMacroFromConcentrationC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.UniformOutgoingPairMacroFromConcentrationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.UniformOutgoingPairMacroFromConcentrationC1",
+  "object_sha256": "4adb33ce3fd1d366e644be6ae85ec5458844a7a34d8b03b4b4c61f0d3b0e9271",
+  "seconds": 4.640409,
+  "source_sha256": "ace95b29308c461493fda3fe064d595f376fd6bbf70a82085b2c8dc9afdc5c0a",
+  "started_utc": "2026-12-02T18:02:09.602667+00:00"
+}

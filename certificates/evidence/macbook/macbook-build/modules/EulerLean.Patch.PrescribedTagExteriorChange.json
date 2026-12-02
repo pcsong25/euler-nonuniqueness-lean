@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ebb7ed19d304245ebeb71efcd44aecabbd5b4268f3cc46443b19eb9d552611b9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PrescribedTagExteriorChange.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PrescribedTagExteriorChange.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PrescribedTagExteriorChange.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PrescribedTagExteriorChange",
+  "object_sha256": "280f3036fe712aa8a249d5dd71c34b7c8b5fe6faac2e76522aa5e1839f891e7c",
+  "seconds": 2.763628,
+  "source_sha256": "e091625e00fd80ef05d4d2c9c00e0ca178881908f05bf34da4045f55e7b64ea4",
+  "started_utc": "2026-12-02T17:47:12.219942+00:00"
+}

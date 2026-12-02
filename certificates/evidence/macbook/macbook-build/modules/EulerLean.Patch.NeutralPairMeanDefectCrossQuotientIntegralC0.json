@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0aed813e1c87b3fb7824b5880e3d622d22fe8fb50c40571222e3a3746aed364c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/NeutralPairMeanDefectCrossQuotientIntegralC0.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/NeutralPairMeanDefectCrossQuotientIntegralC0.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.NeutralPairMeanDefectCrossQuotientIntegralC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralPairMeanDefectCrossQuotientIntegralC0",
+  "object_sha256": "a97bc0df9d9a8ef15afb166b1f3c6d55872bcaec28eb0c53e2b00c4c641e8626",
+  "seconds": 2.717284,
+  "source_sha256": "56f7d3a23be7bd2c08a1ad9da66ce8f02bf97b0a1a235f1ae2ae6c1e90e21944",
+  "started_utc": "2026-12-02T17:39:46.898269+00:00"
+}

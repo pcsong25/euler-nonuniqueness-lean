@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3f545819e08d749f3383df8c63489833b0ffd5606dd9a3b2b6da9a639c1adbdc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/MaterialDirectionSpatialDerivative.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/MaterialDirectionSpatialDerivative.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.MaterialDirectionSpatialDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.MaterialDirectionSpatialDerivative",
+  "object_sha256": "1c07fd0de6b48f4caee274012a67ef66abcae4f5dc8d2195c0260f1d0d0169ce",
+  "seconds": 2.476053,
+  "source_sha256": "fb856ddf03ed438723a40d58e8b0da456dc142e7aa8dba9375946bea9b145dce",
+  "started_utc": "2026-12-02T17:21:04.926338+00:00"
+}

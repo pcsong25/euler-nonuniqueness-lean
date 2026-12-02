@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b794adf8797fdfdb0a393e51c5e59c9e189f406b5d049778d3f4ada2189888d2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/TopPhysicalUpperStart.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/TopPhysicalUpperStart.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.TopPhysicalUpperStart.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TopPhysicalUpperStart",
+  "object_sha256": "fbdf0cf4bb595e003fefc62b332f03328e67e8d005dcf57640cb9a2b252148f5",
+  "seconds": 4.722625,
+  "source_sha256": "bd7662a7fc3de38344e788586cf574162ddfcc3ecb3a34ac6b05b79aa54e33d9",
+  "started_utc": "2026-12-02T18:08:57.440606+00:00"
+}

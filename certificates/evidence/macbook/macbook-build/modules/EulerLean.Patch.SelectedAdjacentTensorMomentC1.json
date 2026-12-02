@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5a0332cea2b6cb1ce69de109055ba1f4464890331d41117ba1ff3b05c3b68b70",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SelectedAdjacentTensorMomentC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SelectedAdjacentTensorMomentC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SelectedAdjacentTensorMomentC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedAdjacentTensorMomentC1",
+  "object_sha256": "3340d0f63246e68c531f1ed66e9ec1f9e818aa67f261363e423a90469df58fdd",
+  "seconds": 7.233345,
+  "source_sha256": "e8c65558072fd17ff3930a4d0b25b1c3327b42492259d6808bd357acfbdf6a92",
+  "started_utc": "2026-12-02T18:03:10.864361+00:00"
+}

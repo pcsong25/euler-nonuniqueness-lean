@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "27aceaa009a139091f18a4b3fb4dba65bb3aebfbcf507dcb4aa9156ae0b111a8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SeparatedCanonicalDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SeparatedCanonicalDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SeparatedCanonicalDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SeparatedCanonicalDifference",
+  "object_sha256": "96dd264ce610f22719b162da2fb7fd462dfd05650b9f955fe342d6ccd9fe618b",
+  "seconds": 2.304313,
+  "source_sha256": "537f8a023bb9383db44b6fc0b128be69a1a4f24bbd77ebd85786420d5748c31f",
+  "started_utc": "2026-12-02T17:31:35.250580+00:00"
+}

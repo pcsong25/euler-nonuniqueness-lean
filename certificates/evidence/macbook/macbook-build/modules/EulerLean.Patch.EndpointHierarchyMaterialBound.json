@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "aafdc01e2497d73b03fc99904d776c92985fee74eaf7614f6eb5d0099273cf3a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/EndpointHierarchyMaterialBound.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/EndpointHierarchyMaterialBound.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.EndpointHierarchyMaterialBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.EndpointHierarchyMaterialBound",
+  "object_sha256": "994650fa52c5bdcb319079b8477c9a86465156c13b43948b6a1f3baa17f282bd",
+  "seconds": 2.987829,
+  "source_sha256": "50f830e4b7006e9a902cd73ca698cc2fb0acce389bcee42401c65ee06969a998",
+  "started_utc": "2026-12-02T17:37:08.423109+00:00"
+}

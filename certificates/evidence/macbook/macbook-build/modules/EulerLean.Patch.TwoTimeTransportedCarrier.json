@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7a38c1f961d12cd519e9077c82a976d0cf68e4d0ead7dd0757fe05b7c091f2ae",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/TwoTimeTransportedCarrier.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/TwoTimeTransportedCarrier.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.TwoTimeTransportedCarrier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TwoTimeTransportedCarrier",
+  "object_sha256": "3503e1010b43f52d8740118fe1248226588efd85c69e97c368017f3d8374d5f7",
+  "seconds": 2.52581,
+  "source_sha256": "6bd5cd1b7a13d8e3013aa3beab0b5465b902bd20e70031cd1e31d009e8eb97c9",
+  "started_utc": "2026-12-02T17:32:24.987267+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a6c3c5265261e9c00cd6db44d049f7c4358c646b8e7b6a427ef4f121b4835569",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PointwiseClusterReplacement.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PointwiseClusterReplacement.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PointwiseClusterReplacement.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PointwiseClusterReplacement",
+  "object_sha256": "cf0f8a07dd8b2561cce59f917d094fd3077ae0b663ea595ff299fd786bb25e70",
+  "seconds": 2.690193,
+  "source_sha256": "99daf0a53d47e6dabf65afda6769d2b0520699741ffa67c24c16a5c4fddca951",
+  "started_utc": "2026-12-02T17:33:33.256448+00:00"
+}

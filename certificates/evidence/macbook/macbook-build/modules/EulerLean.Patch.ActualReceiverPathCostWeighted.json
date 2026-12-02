@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "77e3f0b942ab2e5dc192b1bc6363c0df7b0bd023472b384bbaadebc6c0924421",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualReceiverPathCostWeighted.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualReceiverPathCostWeighted.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualReceiverPathCostWeighted.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualReceiverPathCostWeighted",
+  "object_sha256": "adf788bbede9d6d18e22f73659ef8e3f08ec1beb5bd6ce504b0e6d884b3cba55",
+  "seconds": 5.15802,
+  "source_sha256": "a3dc7c7ac692b2011e036a11e6530f534c8649500a2ae33e570fec786c6d4194",
+  "started_utc": "2026-12-02T18:15:30.106499+00:00"
+}

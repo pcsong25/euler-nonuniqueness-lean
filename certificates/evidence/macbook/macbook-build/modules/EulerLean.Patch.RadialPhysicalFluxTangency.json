@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f061c263a8611cc3003861d3d733a7707c15137ffa4a206ac5986a21eaf0d50e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RadialPhysicalFluxTangency.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RadialPhysicalFluxTangency.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RadialPhysicalFluxTangency.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialPhysicalFluxTangency",
+  "object_sha256": "5c03149ad848d0deb3ba770a28b24cc6c998f2c395df3e5db31886fcd2a41dc0",
+  "seconds": 2.470916,
+  "source_sha256": "6f8739a69ae2adf3bf0287adc00a30f1ddeb836f2a552c602688be06da2d5d29",
+  "started_utc": "2026-12-02T17:46:57.906165+00:00"
+}

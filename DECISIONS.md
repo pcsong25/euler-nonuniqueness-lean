@@ -6,5 +6,5 @@
 - Use direct Lean compilation against pinned public caches; missing objects fail instead of rebuilding dependencies.
 - Separate original evidence, new build evidence, stored-body inspection, named replay, fresh replay and semantic review.
 - No green semantic node based solely on declaration existence.
-- Automatic approval rejected all-history bundle transfer; use narrow current-file archive for remote reproduction, no development history.
+- Transfer only the sanitized current-file archive for remote reproduction; exclude original development history.
 - GitHub remains private; no Pages, public release or paid compute.

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ae4005547cac74310591b23a2f4559c409841f02236e9a441683470faf4e6929",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchySourceUncappedRotationPrefixC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchySourceUncappedRotationPrefixC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchySourceUncappedRotationPrefixC1.log",
+  "log_sha256": "3b49579c7a22cf6fad85eb5e8d285d87dd872c3ebf6b463a2a3112ed3297acb9",
+  "module": "EulerLean.Patch.HierarchySourceUncappedRotationPrefixC1",
+  "object_sha256": "0e935b686a80543ce6ddb17a2cdf5c8ffe51ae8d527dcf0457740fb249cbf84c",
+  "seconds": 3.320863,
+  "source_sha256": "14b07764c6bb530debd6d05f3c9e812a04796a74ca395014d023cffc80ada48a",
+  "started_utc": "2026-12-02T18:02:50.060502+00:00"
+}

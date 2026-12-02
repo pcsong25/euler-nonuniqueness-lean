@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d67b5641a13e588eed6dcce17a0da3a6c9bfa770e4a506f4ff6c05f17ab299b5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/SphereJacobianSingularity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/SphereJacobianSingularity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.SphereJacobianSingularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SphereJacobianSingularity",
+  "object_sha256": "3bb5e69a23ecb81edfbf804e704d23e68a6a0fa1dd85d4ba28bf8a824c7d1b63",
+  "seconds": 2.348453,
+  "source_sha256": "2ccaf728960c5b2412ee3cdbe37a3084a5d1e567bf6ca2ee59fde179fd58d03c",
+  "started_utc": "2026-12-02T17:19:26.641448+00:00"
+}

@@ -60,6 +60,7 @@ jobs:
           export PATH="$PWD/.venv/bin:$PATH"
           .venv/bin/leanblueprint pdf 2>&1 | tee "$GITHUB_WORKSPACE/certificates/runs/ci-docs-pdf.log"
           .venv/bin/leanblueprint web 2>&1 | tee "$GITHUB_WORKSPACE/certificates/runs/ci-docs-web.log"
+          python3 blueprint/generate.py
           test -s blueprint/print/print.pdf
           test -s blueprint/web/index.html
           mkdir -p "$GITHUB_WORKSPACE/blueprint/print" "$GITHUB_WORKSPACE/blueprint/web"

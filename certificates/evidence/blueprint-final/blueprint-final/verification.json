@@ -1,0 +1,74 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7d8ecb057b08d9c127f020ec710ccdae3a4d2dac7853a7a5e42abba0c41a91cc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "artifacts_sha256": {
+    "blueprint/print/print.pdf": "640be837427e92a599c020b5376aa77986e8d638bfb801a100e8f3c8f87646f8",
+    "blueprint/web/dep_graph_document.html": "057c4370d3e44c64c69b09d9bae80727e7b4e26bfa2e72ab8a2bd238eafc0250",
+    "blueprint/web/index.html": "1e29eaa8bb0215517095e4751547cea026065030734b2f0e6a75aade58075884",
+    "certificates/KERNEL_CERTIFICATE.json": "e4757902a0d40d15af6b61dc2cffe69dbdec672badbe7157fcd155077311e3f5"
+  },
+  "commands": [
+    {
+      "command": [
+        ".venv/bin/leanblueprint",
+        "pdf"
+      ],
+      "cwd": "$PATH_1/publication/euler-nonuniqueness-lean",
+      "exit": 0,
+      "label": "pdf",
+      "log": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/blueprint-local-final/pdf.log",
+      "log_sha256": "4a0514b25b9faf1bad4dbfe8e94c82a782ccad10aca2f6f3dc67469b1240e325",
+      "seconds": 0.180424,
+      "started_utc": "2026-12-02T19:06:02.779723+00:00"
+    },
+    {
+      "command": [
+        ".venv/bin/leanblueprint",
+        "web"
+      ],
+      "cwd": "$PATH_1/publication/euler-nonuniqueness-lean",
+      "exit": 0,
+      "label": "web",
+      "log": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/blueprint-local-final/web.log",
+      "log_sha256": "addb6f8f5d7bfdad036424ad468350ed6bd7bf282990d99467031feb182c2f87",
+      "seconds": 1.144721,
+      "started_utc": "2026-12-02T19:06:02.960368+00:00"
+    },
+    {
+      "command": [
+        "python3",
+        "blueprint/generate.py"
+      ],
+      "cwd": "$PATH_1/publication/euler-nonuniqueness-lean",
+      "exit": 0,
+      "label": "source-and-notices",
+      "log": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/blueprint-local-final/source-and-notices.log",
+      "log_sha256": "cba74d20c6a7e0f092edd8fdb8d30b905727681b95c52484662a651195d62f73",
+      "seconds": 0.304391,
+      "started_utc": "2026-12-02T19:06:04.105277+00:00"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/check_blueprint.py",
+        "--require-complete"
+      ],
+      "cwd": "$PATH_1/publication/euler-nonuniqueness-lean",
+      "exit": 0,
+      "label": "complete-gate",
+      "log": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/blueprint-local-final/complete-gate.log",
+      "log_sha256": "407757bca16fbcdd306e85a527d97d269187a7159c256b0af64e56b6c370f85e",
+      "seconds": 0.269881,
+      "started_utc": "2026-12-02T19:06:04.409852+00:00"
+    }
+  ],
+  "imported_bodies_independently_replayed": false,
+  "kernel_replay_mode": "named",
+  "requirements_sha256": "cb1f6031543578b43fc5d0df69bf61c9b86f7308134dd7219eb84546be62a702",
+  "scope": "Actual local LeanBlueprint14-pagePDF/web/graph;36statementnodes and34nondefinitionproofmarks authorized by named-mode kernel receipt",
+  "status": "PASS"
+}

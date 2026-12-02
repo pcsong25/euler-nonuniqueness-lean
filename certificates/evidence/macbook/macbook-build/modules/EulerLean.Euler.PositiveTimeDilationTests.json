@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f6bafadd76bade8087884bf90bdd38eb76ae81f5bd55b263aaa92c00943ac4a1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/PositiveTimeDilationTests.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/PositiveTimeDilationTests.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.PositiveTimeDilationTests.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PositiveTimeDilationTests",
+  "object_sha256": "201bc5b560a299a3b99cabb9f2c0a28299f5e8a80fee3e5b6f42a5897ae5dc59",
+  "seconds": 2.476385,
+  "source_sha256": "67e7685ef3708e06cd3d153471fa62e6032a37f088204430d655e36412ac6796",
+  "started_utc": "2026-12-02T17:16:49.557032+00:00"
+}

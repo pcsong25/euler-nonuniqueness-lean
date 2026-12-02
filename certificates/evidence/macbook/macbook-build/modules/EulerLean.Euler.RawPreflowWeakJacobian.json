@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "71e29cc112b792abfc63139ecca7d770d0652d98d5ce91eba6e389bf0dfd75ab",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/RawPreflowWeakJacobian.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/RawPreflowWeakJacobian.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.RawPreflowWeakJacobian.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RawPreflowWeakJacobian",
+  "object_sha256": "66943ac62b9c0ba8bad2b5f08220574aafa3947cc9d4b8a90321df65a5a62cfe",
+  "seconds": 2.668054,
+  "source_sha256": "3a1298b784868ee003f2c95caa685dd84fea920edd3914ff71a5d886e2bcabe9",
+  "started_utc": "2026-12-02T17:28:39.814799+00:00"
+}

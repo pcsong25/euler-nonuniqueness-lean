@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "afa9cad0903a31bf0e61b2d3fa167588ba12dadebf955d9357dc7b0de6224557",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalOutgoingPairGrowthUnderBudgetsC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalOutgoingPairGrowthUnderBudgetsC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalOutgoingPairGrowthUnderBudgetsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalOutgoingPairGrowthUnderBudgetsC1",
+  "object_sha256": "4d70f31d0fb9e4c78e6a014c846fa504b90bd1aa0fa464a66162436309945f53",
+  "seconds": 2.913415,
+  "source_sha256": "08da5f7ba224a2a658530b735a252c1faed4c96598977932a6ec776388778e7f",
+  "started_utc": "2026-12-02T18:01:01.526430+00:00"
+}

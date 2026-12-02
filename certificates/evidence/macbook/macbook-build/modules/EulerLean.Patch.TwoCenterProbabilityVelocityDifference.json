@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d47414837c2253041beeadd312762da2004d750b44ffbe94028f98b30477b21a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/TwoCenterProbabilityVelocityDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/TwoCenterProbabilityVelocityDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.TwoCenterProbabilityVelocityDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TwoCenterProbabilityVelocityDifference",
+  "object_sha256": "48eaa2798ac4c2b4ead270773e6921248804a7e11de6577ca25ded58313a1e4c",
+  "seconds": 2.67232,
+  "source_sha256": "d0c0b0d3a87a60496f0eaac8cb3b403b48569b174ac466d759de602fb7946e1a",
+  "started_utc": "2026-12-02T17:44:22.401549+00:00"
+}

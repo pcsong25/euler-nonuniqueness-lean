@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1fe67a2a75845a9cb528715c05a9ef05c0569a5a5cc82c6b5249d3eddf6ca700",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MovingRadialStreamC0.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MovingRadialStreamC0.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MovingRadialStreamC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MovingRadialStreamC0",
+  "object_sha256": "bcbce73b937ad4d3a0ecd2b796ba509a4753520633b1f01f7315bd57b02f6ddb",
+  "seconds": 2.263135,
+  "source_sha256": "55b4bcad80e3ffe63ab536b047d9c51f98ecf4716e0428e0270ba42dd2b59e95",
+  "started_utc": "2026-12-02T17:22:45.493621+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "798b39a06efd13f91a96b59134bb2aef2e5838abc16e2b702ec150b10990f860",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/HierarchyNeutralTailWeights.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/HierarchyNeutralTailWeights.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.HierarchyNeutralTailWeights.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.HierarchyNeutralTailWeights",
+  "object_sha256": "f89ce19e55f4699acb951259e112e00fd67eb2028b52443fdcdcfba99028edcc",
+  "seconds": 2.985641,
+  "source_sha256": "2f0c1b61289dcb75e6b23ed85abe0206b3cf84216db44d2429f6119bf8835006",
+  "started_utc": "2026-12-02T17:25:29.738586+00:00"
+}

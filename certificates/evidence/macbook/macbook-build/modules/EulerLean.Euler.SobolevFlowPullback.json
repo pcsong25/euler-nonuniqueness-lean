@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "744fd3e6e2524d1d52bdc7ca985a677f29a3ba30ca81cbaf95c1513aa372eb27",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/SobolevFlowPullback.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/SobolevFlowPullback.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.SobolevFlowPullback.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SobolevFlowPullback",
+  "object_sha256": "7a1e5f024a35a1138dfc4aec1ffc085231e830b558a8daf97bf2f56c31a8e625",
+  "seconds": 3.084974,
+  "source_sha256": "fe5280f575dd8409b0b9795bc6f960c29c5b10fe4bbbf3534d4bdef3d65ef590",
+  "started_utc": "2026-12-02T17:29:04.280517+00:00"
+}

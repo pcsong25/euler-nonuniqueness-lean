@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5c9af1cc5df9d71667a17b491c8d8f4bd8d4e99eb5af1f96d73909dd4e29789b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/InteriorIntervalAE.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/InteriorIntervalAE.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.InteriorIntervalAE.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.InteriorIntervalAE",
+  "object_sha256": "6d518925f1803e98c2b724c16ba6ed19fbfd99434d204ecf61832562c4b9b4a7",
+  "seconds": 1.613971,
+  "source_sha256": "7e077ec86e1fdaf96dbb2b40f178eb36e1af965f3be931093fe1e57e04e90e34",
+  "started_utc": "2026-12-02T17:16:11.493761+00:00"
+}

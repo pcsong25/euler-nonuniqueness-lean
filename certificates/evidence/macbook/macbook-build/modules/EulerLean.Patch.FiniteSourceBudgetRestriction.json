@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "23d9521238c8b24326a539e90cbe55b9358f3225d656f558adcd79ce5bf6a8c7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/FiniteSourceBudgetRestriction.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/FiniteSourceBudgetRestriction.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.FiniteSourceBudgetRestriction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FiniteSourceBudgetRestriction",
+  "object_sha256": "aec1cf4f03f0c988fbdde35a0941ba6ac781dfee88b58eae0184786fc3043280",
+  "seconds": 2.028092,
+  "source_sha256": "71cb8849f7744d1ac3817f9906cb35a2490a7e98da7b2bc9fb5c8b76e0b20071",
+  "started_utc": "2026-12-02T17:39:52.476844+00:00"
+}

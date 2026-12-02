@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a1c1195e28ef19b0d8feaab0bc52e041b936aaa00200a93ab11d523d1093c1d0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/CompactBallEssentialNorm.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/CompactBallEssentialNorm.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.CompactBallEssentialNorm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.CompactBallEssentialNorm",
+  "object_sha256": "31ff7d48ad63109d307d516d6f59f2a19c1694583ac1ea2db93e6a2c1cb8da0a",
+  "seconds": 2.238079,
+  "source_sha256": "2e4858d9c91386470eeb475e8906d0f5fb2204e0f99f0756acc1e12ebad6af3d",
+  "started_utc": "2026-12-02T17:17:14.402257+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "efbfe93a6e5df9ad81bce3b81f8ca14d946347d06f01e8c70d8d5b65a1f724a8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/MovingL1CarrierIntegral.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/MovingL1CarrierIntegral.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.MovingL1CarrierIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.MovingL1CarrierIntegral",
+  "object_sha256": "d4562e2891fe053aa4577c737ee3c98b5c62cc18bdf49508906f9b67eba9d4bf",
+  "seconds": 2.369648,
+  "source_sha256": "d3a71c94cb2e6c3449c0e840aa1539ed4c716ead94d8807edc6c4914f2dba0e6",
+  "started_utc": "2026-12-02T17:19:10.458373+00:00"
+}

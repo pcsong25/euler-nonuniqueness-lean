@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "40597120f057ee551cb6d9cb50895f21d20d917abaacd5c1858754fed272e651",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/HarmonicLpLiouville.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/HarmonicLpLiouville.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.HarmonicLpLiouville.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.HarmonicLpLiouville",
+  "object_sha256": "7b08eec0791b3af9ccec2c90f29fe7140c7c6b73c0a9a4d952eddaa92b631c3a",
+  "seconds": 2.167692,
+  "source_sha256": "9b5780478ad37c4d921764f48dd3dafaac54196207fe1f589f23a7f213d2fbbc",
+  "started_utc": "2026-12-02T17:17:11.487287+00:00"
+}

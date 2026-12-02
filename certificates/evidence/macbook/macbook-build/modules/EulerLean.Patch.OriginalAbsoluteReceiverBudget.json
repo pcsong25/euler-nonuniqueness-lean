@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e6d41cff055ce0599d5bcb1c4e7c937de98cba356595f04264dfe8a192837e45",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/OriginalAbsoluteReceiverBudget.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/OriginalAbsoluteReceiverBudget.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.OriginalAbsoluteReceiverBudget.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalAbsoluteReceiverBudget",
+  "object_sha256": "1027cc0b298a26eba1662087b36dafdfcf4ca3709ff34b8b7b2ec28bb0dec779",
+  "seconds": 3.382023,
+  "source_sha256": "789dbfec60e7287d44b095ece666fea4446e25f39acb87d586c69ab90422c373",
+  "started_utc": "2026-12-02T18:16:01.305695+00:00"
+}

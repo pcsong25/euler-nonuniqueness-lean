@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7da214447669852a285a1d987d9dae0120ef322e4bee425e225ae3ded84128e3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CofinalInheritedReceiverFamily.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CofinalInheritedReceiverFamily.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CofinalInheritedReceiverFamily.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalInheritedReceiverFamily",
+  "object_sha256": "792435ee22188da045c78f523ed1e7dcaa77df161cfb960b6e7a12bc4e3d2cac",
+  "seconds": 7.692657,
+  "source_sha256": "6dc3bcc2593d8003b99109c6a680032d18e8aa3669e4121a25378b53f2e45fe1",
+  "started_utc": "2026-12-02T18:18:15.193897+00:00"
+}

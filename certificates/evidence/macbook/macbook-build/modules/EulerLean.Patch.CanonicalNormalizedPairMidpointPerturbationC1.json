@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5abb141ee448f1b5eaa140a94cdbc1e2def520c177c08ff4d57f45e24dfd8f9b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalNormalizedPairMidpointPerturbationC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalNormalizedPairMidpointPerturbationC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalNormalizedPairMidpointPerturbationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalNormalizedPairMidpointPerturbationC1",
+  "object_sha256": "0dafbec16ff8f57e94d8b52c024dd940da645eb225250ba6e3dadd45415a1262",
+  "seconds": 2.84692,
+  "source_sha256": "6e74dc561164fa6c69779fd82ec0425aa101c1b31ec6f9acf7fe729fb69712eb",
+  "started_utc": "2026-12-02T17:45:04.864897+00:00"
+}

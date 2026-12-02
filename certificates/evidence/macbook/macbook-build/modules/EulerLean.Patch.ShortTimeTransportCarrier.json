@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "acea971d7ad4998bb22a9c587a9c971eaf2e7cdb7203e616a0ca21e7a9dd001a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ShortTimeTransportCarrier.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ShortTimeTransportCarrier.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ShortTimeTransportCarrier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ShortTimeTransportCarrier",
+  "object_sha256": "af419d3ce8f9940e66f745039eb41aaa758bd6fe7849d9e350944f95f0b09121",
+  "seconds": 2.295812,
+  "source_sha256": "48fdf6745af02e953ef9e1309c2ad72d00822dc568ab66360c9c12b9607edd40",
+  "started_utc": "2026-12-02T17:33:44.871521+00:00"
+}

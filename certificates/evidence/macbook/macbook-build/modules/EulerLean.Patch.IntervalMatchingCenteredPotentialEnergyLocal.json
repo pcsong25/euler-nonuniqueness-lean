@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4a4a654d4556cb30a646b5366339ad33ecf631b10ac80f0c41ff946da8b55e22",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/IntervalMatchingCenteredPotentialEnergyLocal.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/IntervalMatchingCenteredPotentialEnergyLocal.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.IntervalMatchingCenteredPotentialEnergyLocal.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalMatchingCenteredPotentialEnergyLocal",
+  "object_sha256": "ee15ed3d5cb6a687b10667c821d77192dd2d9b9489153fd4eadd60f2af999796",
+  "seconds": 2.372022,
+  "source_sha256": "b07633144b9fba2abc094fc1f4d5017ec5bd8269feeba519da1ccf4922f2f797",
+  "started_utc": "2026-12-02T17:36:02.792633+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "55355d40df4f19de35e8dc4b0f45f53572291e40caa5f7b463d6c9b8e91d9179",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/PlaneMaximalStrong.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/PlaneMaximalStrong.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.PlaneMaximalStrong.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PlaneMaximalStrong",
+  "object_sha256": "c53e9e4b3d74b91c683712d3aea52647a3c7150ea9c3128ac9e4c5e32360c2a6",
+  "seconds": 3.341355,
+  "source_sha256": "018dfd89f9e269ee1ba2d2928ed14456c0fb39497deed47322c54030c1201e66",
+  "started_utc": "2026-12-02T17:17:08.144653+00:00"
+}

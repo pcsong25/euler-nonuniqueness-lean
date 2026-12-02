@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "695da0367cdfbea6e3ced3c677a0f292eeb8b30f0ead1ae14354ac110e25d526",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/OutwardBoxFirstExit.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/OutwardBoxFirstExit.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.OutwardBoxFirstExit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.OutwardBoxFirstExit",
+  "object_sha256": "0b5c8927e66d0eaf7c00f1a23f04b727ea22aa7e4bfcb1a85eabbe6a4e08d934",
+  "seconds": 4.658598,
+  "source_sha256": "c03fe37daa5d08a7e3ace87b6adcb2def52625d39502f4485bf8eb8c065b8d60",
+  "started_utc": "2026-12-02T17:16:31.532636+00:00"
+}

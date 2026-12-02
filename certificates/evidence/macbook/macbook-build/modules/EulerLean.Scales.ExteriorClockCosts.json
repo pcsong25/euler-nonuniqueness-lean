@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6eff0f81e4b5f71445bab3b97b91a1c10a8c41a58a2f6cdc65e4c92f5108d01b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/ExteriorClockCosts.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/ExteriorClockCosts.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.ExteriorClockCosts.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.ExteriorClockCosts",
+  "object_sha256": "78f64f6cd912fa05ea5d2b925c717091189b70983bb8106365d126a418974c67",
+  "seconds": 2.830953,
+  "source_sha256": "ef4bfc58b152b1da99c057e4a90e75c5a6cd52bc445b3fe3ac774a5071cd692d",
+  "started_utc": "2026-12-02T17:25:16.389967+00:00"
+}

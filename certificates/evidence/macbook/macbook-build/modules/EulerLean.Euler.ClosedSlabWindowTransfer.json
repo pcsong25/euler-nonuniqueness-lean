@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1c35abb5e1cfccf3843016d6158225eca9fb36e5f5ed447e6107a6064831f901",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/ClosedSlabWindowTransfer.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/ClosedSlabWindowTransfer.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.ClosedSlabWindowTransfer.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.ClosedSlabWindowTransfer",
+  "object_sha256": "620450b914f771bc90a96ad5722d0710e60860ee6e85ebb303c9a11f835debe6",
+  "seconds": 2.185367,
+  "source_sha256": "16cbafb37077d172c4a3f57ed404bf75ce0cd8b12596b5d4de95df92878ac266",
+  "started_utc": "2026-12-02T17:20:33.245375+00:00"
+}

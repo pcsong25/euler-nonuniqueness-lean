@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9af0aa3470a232c23fff2462cc4dd7d47a710075ed75ec6b83148587d68e80db",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/GlobalForwardFlowCurveLimit.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/GlobalForwardFlowCurveLimit.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.GlobalForwardFlowCurveLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.GlobalForwardFlowCurveLimit",
+  "object_sha256": "45525fdef9e2d7e7c70e75a31ba78a1473dd99522ac6d5d2dc775a5b9ba14b5e",
+  "seconds": 2.637648,
+  "source_sha256": "d8aa9ed173ef7a962161368b140f5712d3ea248285916ff5532c217fc9e7ae2d",
+  "started_utc": "2026-12-02T17:30:12.387969+00:00"
+}

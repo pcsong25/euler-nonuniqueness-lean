@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "78630ffac5d526dc9342847a125f364184348ceeb45de8ef8fce197a9350e85e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/GivenTriggeredOutgoingFullAgeImpulseC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/GivenTriggeredOutgoingFullAgeImpulseC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.GivenTriggeredOutgoingFullAgeImpulseC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.GivenTriggeredOutgoingFullAgeImpulseC1",
+  "object_sha256": "0ab34ca84896c74c0a2959f1934c5b0e32fd4228cd93f5e2ed2a449c9e32ae81",
+  "seconds": 4.328886,
+  "source_sha256": "cc046f57f91e66aded73b8ea96a86a2f591ba995d7b1fa231422dc560956b39b",
+  "started_utc": "2026-12-02T18:05:37.084317+00:00"
+}

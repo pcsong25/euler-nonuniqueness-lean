@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "909ced0f4178e6cb07256e599a4027f0ef5c6ccc72dec44481327d218e452f31",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/SmoothCanonicalWeakPoisson.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/SmoothCanonicalWeakPoisson.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.SmoothCanonicalWeakPoisson.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothCanonicalWeakPoisson",
+  "object_sha256": "6ee92b8fa5d8b5feea2e32b710e4cabb76f2157ba4c9de8b795ad1953d4c5dc8",
+  "seconds": 2.821134,
+  "source_sha256": "77302471519141e9614eeb5e7ed8bfd37df0b5804f6923b6c3875bbf105ea2a7",
+  "started_utc": "2026-12-02T17:27:27.563204+00:00"
+}

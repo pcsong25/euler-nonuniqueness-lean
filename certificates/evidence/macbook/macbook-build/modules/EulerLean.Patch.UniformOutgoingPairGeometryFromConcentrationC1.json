@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "dc00c2910c870c4e32eab4b141d2cac708f6da99439c257443ae8333e5692a36",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/UniformOutgoingPairGeometryFromConcentrationC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/UniformOutgoingPairGeometryFromConcentrationC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.UniformOutgoingPairGeometryFromConcentrationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.UniformOutgoingPairGeometryFromConcentrationC1",
+  "object_sha256": "98ff4baf1c396a25c2eb25809a974cd1d944f45ed735fb12978454352eea9eab",
+  "seconds": 3.632822,
+  "source_sha256": "fa5068b630facb020b5a20dc0cfb9c7b93e06bf66c93959fae0471b0e8f4876a",
+  "started_utc": "2026-12-02T18:02:05.968319+00:00"
+}

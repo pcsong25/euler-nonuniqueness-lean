@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "81065a762765085b849b1c197bef335ac114373c644c3dca05f886ecaf9c399d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/WienerGlobalPhysicalComparisonC0.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/WienerGlobalPhysicalComparisonC0.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.WienerGlobalPhysicalComparisonC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGlobalPhysicalComparisonC0",
+  "object_sha256": "8a222acc0fdc60c1ed058c9b0bc2aff37629d52e4669f2419cc2d0301e7c88cc",
+  "seconds": 3.24594,
+  "source_sha256": "01dc8e2bbfe6cbebf0110916883d7b2ba1b65582dd4df79bc0b2922b6ed5731d",
+  "started_utc": "2026-12-02T17:51:46.404891+00:00"
+}

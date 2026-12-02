@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "990472c023ae3c14e4e2c542e0298eb6e800a7125947bebbe4b5c3c69a4b59b4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RadialSelfVelocityExpansion.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RadialSelfVelocityExpansion.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RadialSelfVelocityExpansion.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialSelfVelocityExpansion",
+  "object_sha256": "1a4019df30dbc5f225e4b331928bb576e31c8ab1852eb6a52ca909957b35a993",
+  "seconds": 2.519711,
+  "source_sha256": "998bc5e8d3bf038bbec478539600cd7e119a7c8242de58c2b2cc590b8e06ee22",
+  "started_utc": "2026-12-02T17:33:49.530437+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "88548ee455b16c9da0e87988cb986d3f505f3ee957198ecdade1ff1f71455ef8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/SpacetimeConvolutionOperator.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/SpacetimeConvolutionOperator.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.SpacetimeConvolutionOperator.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SpacetimeConvolutionOperator",
+  "object_sha256": "56a15c8a5d210452d6dede33a16666f9327f0cd9633df32fb308b52a60f73d94",
+  "seconds": 2.855267,
+  "source_sha256": "3190f6c0cfce99aebe6c2d2bac07b452207b987b83381611a2c7fcc005f44690",
+  "started_utc": "2026-12-02T17:20:47.341873+00:00"
+}

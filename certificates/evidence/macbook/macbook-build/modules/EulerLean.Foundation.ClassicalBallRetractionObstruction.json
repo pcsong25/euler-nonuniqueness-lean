@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "28d0360a2f0e8414fec164b7e64e720cbe2eb04789c71c41395a7ceff2d7ed0c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/ClassicalBallRetractionObstruction.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/ClassicalBallRetractionObstruction.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.ClassicalBallRetractionObstruction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ClassicalBallRetractionObstruction",
+  "object_sha256": "12a2e7875de1a3194ffe75414f1d23057fd457954fcf61f6f5c79fe407fa20eb",
+  "seconds": 2.41815,
+  "source_sha256": "34540e7a5f38be7ad8504da0d9600513bff9ef7c78660cca819ba1b48182479a",
+  "started_utc": "2026-12-02T17:20:02.397344+00:00"
+}

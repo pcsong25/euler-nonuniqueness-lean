@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b1a14462d2eeb088ef55a2599e5a705e012d22a525a45ef80042b4d3938865d6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/UniformOutgoingPairSevenStopGeometryC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/UniformOutgoingPairSevenStopGeometryC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.UniformOutgoingPairSevenStopGeometryC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.UniformOutgoingPairSevenStopGeometryC1",
+  "object_sha256": "982c04034c5a0a7fdad823fafa3d0022ce65f4497668817c87114cfe1d31a25b",
+  "seconds": 10.053837,
+  "source_sha256": "e7f897e4b5a49ba50dd6fda6a778e38f4f07a4e9f03fdd01c7c45d51f7d1cbd7",
+  "started_utc": "2026-12-02T18:04:02.434649+00:00"
+}

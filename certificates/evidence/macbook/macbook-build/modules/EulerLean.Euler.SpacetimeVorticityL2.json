@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "074f37497dc821828413b62dab8b15c2aa18668d6c1840966d50ec09839f6ba6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/SpacetimeVorticityL2.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/SpacetimeVorticityL2.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.SpacetimeVorticityL2.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SpacetimeVorticityL2",
+  "object_sha256": "b3d3118ed4963d071170e6ed1ea743b0326a91dfd1b47cc0aa6b194de10e7f9e",
+  "seconds": 2.348699,
+  "source_sha256": "04cc538ce193ba9301fab3cafd53015320d53e15ca3e81b9ba75aee257e03ffa",
+  "started_utc": "2026-12-02T17:27:09.284917+00:00"
+}

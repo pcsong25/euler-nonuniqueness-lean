@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cab7219755942c13fc07303e6a1dd18870d78d56a400ea93523c4472eef865f7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ReferenceVariableCoreMaterialJetBound.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ReferenceVariableCoreMaterialJetBound.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ReferenceVariableCoreMaterialJetBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReferenceVariableCoreMaterialJetBound",
+  "object_sha256": "2cf7fff80d1170858bc32191e2c37018c7b2d9c4c30a7d317ab3fe44867b5671",
+  "seconds": 2.657334,
+  "source_sha256": "ea6a50e87049c7aefae05dd015af3cafe40cc7b99d303ff8a424de164ef30d59",
+  "started_utc": "2026-12-02T17:38:29.384569+00:00"
+}

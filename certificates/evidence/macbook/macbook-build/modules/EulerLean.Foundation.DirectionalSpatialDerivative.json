@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "70c3cdab7b4ff52dc5e3e8f660b14c4d2ade41794af85f29a676586a23c44366",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/DirectionalSpatialDerivative.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/DirectionalSpatialDerivative.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.DirectionalSpatialDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.DirectionalSpatialDerivative",
+  "object_sha256": "99b5f3f473b82ca33224232fa3835e9e1d8095f20a3d3746cdefe28b9ebe980d",
+  "seconds": 2.730121,
+  "source_sha256": "49c3ad3707ed04d5de68c2ee1dda3d358dd7e586e50fe07a0be05561a236db71",
+  "started_utc": "2026-12-02T17:15:53.450972+00:00"
+}

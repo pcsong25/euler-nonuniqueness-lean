@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "01c8fc35288b3f7f343538a3db5edc18f7f15e38f1b4fc2f395c6b60ba066c4c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalOutgoingPairMaximumDiniC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/CanonicalOutgoingPairMaximumDiniC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.CanonicalOutgoingPairMaximumDiniC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalOutgoingPairMaximumDiniC1",
+  "object_sha256": "c62a7da4ad88af60bd6ecea383b520ac880f184bd320ef3efae9544e3ed823f1",
+  "seconds": 4.552753,
+  "source_sha256": "a69b34935cc4993bf68349126729e707a02b1b35f066915657049acb36d20584",
+  "started_utc": "2026-12-02T18:01:04.283925+00:00"
+}

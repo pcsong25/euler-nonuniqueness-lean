@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d7e8760287f211aba33842206b6694c908a1a2b0226ffa0cc780d05d39234d87",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SourceFourProbabilitySpatialFarfield.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SourceFourProbabilitySpatialFarfield.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SourceFourProbabilitySpatialFarfield.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceFourProbabilitySpatialFarfield",
+  "object_sha256": "7f3869a0d958b58e882051e17499035bbdd435f482a2ea266af3997d59f21132",
+  "seconds": 4.323468,
+  "source_sha256": "b649e9a3dac10886c79e375f644805a79b3e7ebf12b3cb0daa3e06bd5a2e8c03",
+  "started_utc": "2026-12-02T17:46:36.222474+00:00"
+}

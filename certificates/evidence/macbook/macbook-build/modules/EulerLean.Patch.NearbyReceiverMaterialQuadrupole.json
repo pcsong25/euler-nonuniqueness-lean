@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4f1f29b1f228452a4bbea117325dd8557ef82620435b5910274b537cfde7b1e9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/NearbyReceiverMaterialQuadrupole.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/NearbyReceiverMaterialQuadrupole.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.NearbyReceiverMaterialQuadrupole.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NearbyReceiverMaterialQuadrupole",
+  "object_sha256": "d6b095f289e998e962ae4a96bed82de85fa153aab45814de897fc3e75e0f01a1",
+  "seconds": 5.685256,
+  "source_sha256": "60dafa0ea68558356e9e3ebed3b478f7bc31fdcf5261f4312a3e63d8315befbd",
+  "started_utc": "2026-12-02T18:09:19.091169+00:00"
+}

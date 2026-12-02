@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "61976e388a88c2bc48975f39fed2d0f04b94c42bc28903a6addba5ff05815584",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/OutgoingAsymptotics.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/OutgoingAsymptotics.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.OutgoingAsymptotics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.OutgoingAsymptotics",
+  "object_sha256": "e218fb6a9bfc5f129e0a906b938c5aa000cdb8763ca608e029328cc77bd8584d",
+  "seconds": 14.790319,
+  "source_sha256": "ef225ca06842a80baeee169cc9d6c9bb30e0c0aaa052efff4442345e0805ec5c",
+  "started_utc": "2026-12-02T17:53:28.986507+00:00"
+}

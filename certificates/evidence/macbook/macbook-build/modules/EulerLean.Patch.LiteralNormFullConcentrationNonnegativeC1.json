@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4f9b8ba925a9c5f7581081c1fd18c304a896b6d591dc42bd2d9b4c037bd9fb87",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/LiteralNormFullConcentrationNonnegativeC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/LiteralNormFullConcentrationNonnegativeC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.LiteralNormFullConcentrationNonnegativeC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LiteralNormFullConcentrationNonnegativeC1",
+  "object_sha256": "8b7f173609553a62752358e38e706eaa0da83422ea3cd6923f87b8cceec5bde9",
+  "seconds": 2.979227,
+  "source_sha256": "ac0f52fdc756ab5da66aa293fd5dd11f261220ef10b9b0cd5bb0a79500eb283c",
+  "started_utc": "2026-12-02T17:55:45.520854+00:00"
+}

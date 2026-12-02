@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9bd69b56f1a03a8c1e176ae9493ce63a2817ce757a1719966ba7eb6239ef5b77",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/RoughSobolevPointwise.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/RoughSobolevPointwise.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.RoughSobolevPointwise.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RoughSobolevPointwise",
+  "object_sha256": "c8243d87682aaa9caa438e6fe93321fe7478d553f947c2ca36ce91594b9704ac",
+  "seconds": 3.809867,
+  "source_sha256": "34ab252c53fa32a34e7511ee5758fe55c539745f5370a866f9007d3ca5c13858",
+  "started_utc": "2026-12-02T17:29:00.469147+00:00"
+}

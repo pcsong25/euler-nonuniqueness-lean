@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c0a4069441b19960de83b5326e3491137510e6e2261a74470668f565ec4ca4cd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyQuietSelectedRotationNumericalC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyQuietSelectedRotationNumericalC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyQuietSelectedRotationNumericalC1.log",
+  "log_sha256": "fa874823fc45653bd30f828cdf3c135e147294fce7c2013e5f79727fac893044",
+  "module": "EulerLean.Patch.HierarchyQuietSelectedRotationNumericalC1",
+  "object_sha256": "5a2f51b8a4821e246a75291a9099f78f7947652d61bba2e539034f98b8c5cf61",
+  "seconds": 3.441929,
+  "source_sha256": "b45bfd301486505335d846798f55b226018162d1be35c720f4dc64193ec84b48",
+  "started_utc": "2026-12-02T18:08:48.531061+00:00"
+}

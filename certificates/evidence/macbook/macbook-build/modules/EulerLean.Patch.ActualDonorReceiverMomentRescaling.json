@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "df69f0f99416b10f099c2ac03478467ffe22447d790665395be1a8822e669e61",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualDonorReceiverMomentRescaling.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualDonorReceiverMomentRescaling.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualDonorReceiverMomentRescaling.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualDonorReceiverMomentRescaling",
+  "object_sha256": "c334ae160359c548734fa59a550a9d6ad74da8eac0c422ec116fedfa32d989cd",
+  "seconds": 3.217757,
+  "source_sha256": "ba605e5f6ef5428508d75d4d5bf7c1d1dac2bd8e2bca17bc9aecdfc89679bce6",
+  "started_utc": "2026-12-02T17:57:17.764812+00:00"
+}

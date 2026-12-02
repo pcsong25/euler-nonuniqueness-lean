@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8725d35639e98127f4751c3ef09d79db1a9d0be45db2af10ae7d3f29eebb01b6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyWienerPhysicalVolterraC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/HierarchyWienerPhysicalVolterraC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.HierarchyWienerPhysicalVolterraC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyWienerPhysicalVolterraC1",
+  "object_sha256": "5e1d3649b481ec4b7a03bcb769edde1ebd0f4cc11bfcfc5cf3e3f6ed96283054",
+  "seconds": 2.965293,
+  "source_sha256": "29e8002636055c160874bf18560f97fcf308a6db9e0e29ef8ccfbf9cd2c13b55",
+  "started_utc": "2026-12-02T17:59:13.739105+00:00"
+}

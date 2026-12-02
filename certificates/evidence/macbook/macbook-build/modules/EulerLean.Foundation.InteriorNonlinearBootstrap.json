@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8f9314353610753862e72d05891fff0e7849d4ebad1bd4b5eb13a18c7fcd7a14",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/InteriorNonlinearBootstrap.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/InteriorNonlinearBootstrap.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.InteriorNonlinearBootstrap.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.InteriorNonlinearBootstrap",
+  "object_sha256": "c2b8e3be955a38bf08d4f51160d1e6d7c76785d7fdeee0873be809d0c7631780",
+  "seconds": 2.343046,
+  "source_sha256": "9c764fcb5ad8b170d8d0e1da5756acf6a4b18a9cacc0377813385da0df8aacb0",
+  "started_utc": "2026-12-02T17:16:12.419504+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "462042611d304ea5c62a619740146a9876d275a11bbbe848fb20ae782bb7ddc9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ArcSourceDefectAlgebra.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ArcSourceDefectAlgebra.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ArcSourceDefectAlgebra.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ArcSourceDefectAlgebra",
+  "object_sha256": "275726938ff74473e0cad3a7322257f6808008eb4b0a45c0c6bf55ceccb06b1b",
+  "seconds": 2.450841,
+  "source_sha256": "26a6008f585e898ff78308595b0ec3fd7d918a61b6c94d2c317f27475f3b306e",
+  "started_utc": "2026-12-02T18:01:24.150376+00:00"
+}

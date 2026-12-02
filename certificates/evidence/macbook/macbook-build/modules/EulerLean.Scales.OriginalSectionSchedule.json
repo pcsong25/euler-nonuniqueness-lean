@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "139edf35d78e01c1b76407bf81bd993afcec7ef74f047bd431cc20ac27295926",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Scales/OriginalSectionSchedule.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Scales/OriginalSectionSchedule.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Scales.OriginalSectionSchedule.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.OriginalSectionSchedule",
+  "object_sha256": "bec4cee3237c87ee5593e2e4f10fe9447e197ab7262516065e6540f02edf49e6",
+  "seconds": 1.989508,
+  "source_sha256": "d378dad73d9d0b74cd24459d3d8f762ee99769fc6e8c216c13259297b28a6811",
+  "started_utc": "2026-12-02T17:25:35.164869+00:00"
+}

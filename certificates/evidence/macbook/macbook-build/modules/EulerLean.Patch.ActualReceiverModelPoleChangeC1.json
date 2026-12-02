@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "49bfaf9c1dd8b5ddd1475a1bba301aee8772d6beb156faf0a7c33b9dd088c1a3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualReceiverModelPoleChangeC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualReceiverModelPoleChangeC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualReceiverModelPoleChangeC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualReceiverModelPoleChangeC1",
+  "object_sha256": "360844adf4033039275fd1c244d20c4c2c0a8084d8f878cb0a00f8b899c088ad",
+  "seconds": 10.252514,
+  "source_sha256": "e2000e0f48b2a93f0ae2dd1fcb9297462472f085df26ece8ecfcd96a1734e1b3",
+  "started_utc": "2026-12-02T18:07:02.519303+00:00"
+}

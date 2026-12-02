@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "12df0c9e57eee6c6d26e264924d178ab92e7ceaba60f681d758837d4cf1775ab",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Vortex/PerturbedSourceShapeRate.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Vortex/PerturbedSourceShapeRate.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Vortex.PerturbedSourceShapeRate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.PerturbedSourceShapeRate",
+  "object_sha256": "1ac3c0ae565cebac7b4302083590651ec6b1666025554fe250d7a0c95c1f5efa",
+  "seconds": 3.392456,
+  "source_sha256": "3877f3d4418332d225c65240b9ef4a542f2653f1fc2a2d7304ff4410389c08b7",
+  "started_utc": "2026-12-02T17:54:02.009323+00:00"
+}

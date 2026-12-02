@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8764b024a2801c75b5297c523546e2531cdac0a181a25c7b4808796309eae727",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/OutgoingMidpointIntegratingFactor.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/OutgoingMidpointIntegratingFactor.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.OutgoingMidpointIntegratingFactor.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.OutgoingMidpointIntegratingFactor",
+  "object_sha256": "4d9b33c4954fcdd3d09c9e878eeb70b957c523138c80c87bc6f686fa7c99d933",
+  "seconds": 2.417234,
+  "source_sha256": "4c6fa1bdcff7b96e2187cea4c9de1a00066b51a9655662eac18763ecff6d8d1f",
+  "started_utc": "2026-12-02T17:19:38.215656+00:00"
+}

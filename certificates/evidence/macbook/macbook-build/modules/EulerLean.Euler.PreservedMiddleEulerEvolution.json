@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "24cc9183e8cc8bd4d03fc94e993fe4344fe4473fcd41e0b3c0eb0e52572d6783",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/PreservedMiddleEulerEvolution.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/PreservedMiddleEulerEvolution.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.PreservedMiddleEulerEvolution.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PreservedMiddleEulerEvolution",
+  "object_sha256": "3fbfaab7563a4b4a78dcf0f4784929d560dba18fc77879b914c3f08cdb1957cf",
+  "seconds": 2.383407,
+  "source_sha256": "49edddf47b8a2b752e7550d27222c844e06d3677ea8f85e2bdabd777af0b68a5",
+  "started_utc": "2026-12-02T17:29:46.372318+00:00"
+}

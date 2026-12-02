@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "02c85b34e6846c7e8ad01f21fa9adabbc02bf675a3e1f771acd7f5590db51f45",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ClosedHierarchyReceiverMaterialNorm.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ClosedHierarchyReceiverMaterialNorm.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ClosedHierarchyReceiverMaterialNorm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClosedHierarchyReceiverMaterialNorm",
+  "object_sha256": "2fb93f34b9d532ae4c04b900df5ec5915d0d4e066f78c1d4bbf76a2edbac1fe5",
+  "seconds": 2.738468,
+  "source_sha256": "6c82b76d9b82eb453924be79fa599c7ca74d5102a184cc9d0967793a15e63044",
+  "started_utc": "2026-12-02T17:39:57.090139+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "94b3ff9663c7a4afd9dfd1c32f58b8c9c00e6bae7d622adfce749998943052ed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualCurrentImpulseDipolePaymentC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualCurrentImpulseDipolePaymentC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualCurrentImpulseDipolePaymentC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCurrentImpulseDipolePaymentC1",
+  "object_sha256": "853e4e71e56e17c9c517f84bc1e387270a91509b68039183902dfd2f172920f0",
+  "seconds": 3.494637,
+  "source_sha256": "8c5f9b27ac206118a2643728fa8339720a6aee029ba9e58f982b2ab71edca05f",
+  "started_utc": "2026-12-02T18:05:41.414799+00:00"
+}

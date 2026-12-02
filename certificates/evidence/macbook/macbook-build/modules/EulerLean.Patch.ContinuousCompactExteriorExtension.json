@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b5e177fb1a47f657510660075685f617f033dbe83045315f5d9086ac0e849c83",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ContinuousCompactExteriorExtension.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ContinuousCompactExteriorExtension.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ContinuousCompactExteriorExtension.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ContinuousCompactExteriorExtension",
+  "object_sha256": "c2f2b24dd286febe218a22ce27f47f87153e97d3dcd511b3225d6c6d142654b8",
+  "seconds": 2.400743,
+  "source_sha256": "c2ddbccdc1bfcc8b2909114c3c554bf147b3b9c2c2e3857e674e1b2f0bda15d3",
+  "started_utc": "2026-12-02T17:34:46.720287+00:00"
+}

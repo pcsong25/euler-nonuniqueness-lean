@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e82e365e2f8fa1b6c34f4f48f963afbdb39e5548a342066771bbaeb2f9fd3dd0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RestartedCanonicalTagData.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RestartedCanonicalTagData.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RestartedCanonicalTagData.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RestartedCanonicalTagData",
+  "object_sha256": "1fdaa49d3aa2d39bb741eb62b4f0949405df15f719f501ff5fe30fc30b6f6e47",
+  "seconds": 2.549529,
+  "source_sha256": "99b27c46383fe7bb2e6de139e1098758082e37236cbe733522ebd003353ce986",
+  "started_utc": "2026-12-02T17:26:20.556389+00:00"
+}

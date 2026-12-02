@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cb08c0b59e94f6f28999f5d66741203528bc17611478e449b1ac5e2524768e0e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/VarianceConcentrationThreshold.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/VarianceConcentrationThreshold.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.VarianceConcentrationThreshold.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.VarianceConcentrationThreshold",
+  "object_sha256": "6a35f70711af167e74f98142538ca1b7822be65327f909f6e431756638ca08a9",
+  "seconds": 2.079911,
+  "source_sha256": "f4b9c056f6753fda59b8f78c7bb599fa30933aa46a7300bcf82a5e9c5af9c1e1",
+  "started_utc": "2026-12-02T17:41:13.878676+00:00"
+}

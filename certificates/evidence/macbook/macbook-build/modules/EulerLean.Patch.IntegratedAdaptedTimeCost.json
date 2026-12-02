@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "dff0a4d243ff121ff461531ccd93b85912114c2df5c4c53dbc4d3939876a1c06",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/IntegratedAdaptedTimeCost.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/IntegratedAdaptedTimeCost.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.IntegratedAdaptedTimeCost.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntegratedAdaptedTimeCost",
+  "object_sha256": "68d4b5e2af44e4d4aaa3deff4a33b8b5112423720dccc3f02eeb02f07181a5c8",
+  "seconds": 2.685531,
+  "source_sha256": "a3a37c18b446bdbbc8f8433cfb6c2e6a112813d0cc9bce8c1a752dba14a9b492",
+  "started_utc": "2026-12-02T17:38:53.111164+00:00"
+}

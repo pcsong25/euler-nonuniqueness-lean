@@ -2,8 +2,10 @@
 """Generate actual LeanBlueprint inputs and local declaration-source navigation."""
 from __future__ import annotations
 import html
+import hashlib
 import json
 from pathlib import Path
+import shutil
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,6 +18,44 @@ from check_blueprint import kernel_proof_coverage
 def tex(text: str) -> str:
     return "".join({"\\": r"\textbackslash{}", "_": r"\_", "%": r"\%", "&": r"\&",
                     "#": r"\#", "{": r"\{", "}": r"\}"}.get(c, c) for c in text)
+
+
+def runtime_notices() -> None:
+    """Carry the audited runtime notices and corresponding sources into HTML."""
+    destination = BP / "web/third_party"
+    shutil.copytree(BP / "third_party", destination, dirs_exist_ok=True)
+    manifest = json.loads((destination / "ASSET_MANIFEST.json").read_text())
+    licenses = json.loads((destination / "LICENSE_FILE_PROVENANCE.json").read_text())
+    for row in manifest["source_artifacts"] + licenses["license_files"]:
+        path = destination / row.get("local_path", row.get("path"))
+        if hashlib.sha256(path.read_bytes()).hexdigest() != row["sha256"]:
+            raise ValueError("Runtime source/notice fingerprint mismatch: " + path.name)
+    if (BP / "web/js").is_dir():
+        for row in manifest["assets"]:
+            path = BP / "web" / row["path"]
+            if hashlib.sha256(path.read_bytes()).hexdigest() != row["sha256"]:
+                raise ValueError("Browser runtime asset fingerprint mismatch: " + row["path"])
+    files = sorted(p.relative_to(destination).as_posix() for p in destination.rglob("*")
+                   if p.is_file() and p.name != "index.html")
+    links = "\n".join('<li><a href="' + html.escape(name, quote=True) + '">' +
+                      html.escape(name) + '</a></li>' for name in files)
+    destination.joinpath("index.html").write_text(
+        '<!doctype html><meta charset="utf-8"><title>Blueprint runtime notices and source</title>'
+        '<style>body{max-width:70rem;margin:2rem auto;padding:0 1rem;font:16px/1.5 sans-serif}</style>'
+        '<h1>Blueprint runtime notices and source</h1>'
+        '<p>The browser components retain their individual licenses. Read '
+        '<a href="README.md">the attribution, license and source explanation</a>. '
+        'The source archives accompany the unchanged Graphviz WebAssembly runtime and its bindings. '
+        'The manifest records exact asset comparisons and the limits of the audit.</p><ul>' +
+        links + '</ul>')
+    marker = 'id="runtime-license-notice"'
+    notice = ('<footer ' + marker + '><p><a href="third_party/NOTICE.html">'
+              'Browser runtime licenses, notices and corresponding source</a></p></footer>')
+    for page in (BP / "web").glob("*.html"):
+        content = page.read_text()
+        if marker not in content:
+            content = content.replace("</body>", notice + "</body>") if "</body>" in content else content + notice
+            page.write_text(content)
 
 
 def generate() -> None:
@@ -104,7 +144,7 @@ in the repository's \texttt{docs} directory.
                 chunks.extend(["\\begin{proof}\n", r"\proves{" + node["id"] + "}\n", "\\leanok\n",
                     "Formal verification record: the mapped terms were compiled and included in the "
                     "transitive body/axiom audit, with the recorded " + kernel["kernel_replay_mode"] +
-                    " kernel replay scope. See \\texttt{certificates/KERNEL\\_CERTIFICATE.json}. "
+                    " kernel replay scope. See \\nolinkurl{certificates/KERNEL_CERTIFICATE.json}. "
                     "This mark does not assert complete manual proof-subclosure review.\n",
                     "\\end{proof}\n\n"])
     (BP / "src/content.tex").write_text("".join(chunks).rstrip() + "\n")
@@ -137,6 +177,7 @@ in the repository's \texttt{docs} directory.
         'if(sources[n])location.replace(sources[n]);else document.getElementById("message").textContent="Unknown declaration: "+n;}'
         'window.addEventListener("hashchange",go);go();</script>')
     (BP / "SOURCE_LINKS.json").write_text(json.dumps({d["name"]: {"path": d["path"], "line": d["line"]} for d in declarations}, indent=2) + "\n")
+    runtime_notices()
     print(f"Generated {len(nodes)} nodes, {len(names)} declaration checks and local source links.")
 
 

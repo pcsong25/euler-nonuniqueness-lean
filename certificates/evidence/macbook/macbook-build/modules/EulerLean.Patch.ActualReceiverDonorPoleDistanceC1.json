@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b7002e1efa8b6357c5327ca4dacd3a9cf82fa3c3f93c9c762a5e9030d40a15e1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ActualReceiverDonorPoleDistanceC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ActualReceiverDonorPoleDistanceC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ActualReceiverDonorPoleDistanceC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualReceiverDonorPoleDistanceC1",
+  "object_sha256": "7e9547d77b504f5ddac22ffec3680732b2523bfd2ad2c383eea5d1fd4be60f6d",
+  "seconds": 2.613314,
+  "source_sha256": "a6eb120cb40b504244f2f09d68a3fdb565b9b2aad16d93f05420b9f41095dd73",
+  "started_utc": "2026-12-02T17:45:07.061367+00:00"
+}

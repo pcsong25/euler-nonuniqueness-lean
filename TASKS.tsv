@@ -1,13 +1,18 @@
 TASK	STATUS	NEXT_ACTION
-Frozen source and closure	VERIFIED_STATIC	Independent reviewer matched all2752 original fingerprints
-Dependencies and license	VERIFIED_STATIC	Complete isolated runtime build
-Laptop source build	RUNNING	.lake/reproductions/macbook/build-driver.log
-Remote source build	RUNNING	SSH spc /tmp/euler-publication-20261202/build-driver.log
-Kernel verification	QUEUED_AFTER_BUILD	Refresh remote finalized verifier before snapshot/replay
-Statement correspondence	REVIEWS_COMPLETE	Integrate final10 receipts, retain all source-scope qualifications
-Blueprint	DOC_BUILD_PASS	All36 marking update; proof green requires actual complete kernel evidence
-Private GitHub	PUSHED_PRIVATE	9e2d899 on release-preparation
-Docs CI	PASS	46933729272 and46933997596 actualsuccessful
-Source CI	IN_PROGRESS	46933997513 cacheddependencysetup after resourcegatePASS
-Semantic CI	HONEST_FAIL_OLD_REVIEW_STATE	Push all36 reviewed approvals after integration
-Tooling review fixes	WIP_TESTED_IN_STEPS	Splitobjectparts and Linuxhome privacy gaps
+Frozen source and closure	VERIFIED_STATIC	Preserve be1e0bd; all 2752 original source-manifest fingerprints matched; no mathematical changes
+Dependencies and attribution	VERIFIED_STATIC	Retain pinned public packages and browser component licenses/notices/source in the documentation checkpoint
+M4 source build	PASS	2744 modules; 4767.596175 seconds; two workers; baseline ea5bcf0; retain legacy main-only receipt qualification
+M4 integrated verification	PASS_NAMED	verification-v4 completed in 185.541998 seconds; actual KERNEL certificate promoted; imported-body replay remains false
+Canonical inventory and owner comparison	PASS_EXACT	82189 canonical declarations match frozen bytes; 19 aggregate owner changes preserve exact type/proof expressions
+Remote source build	RUNNING	Last observed 2564/2744 with eight workers; independent f2720e6 snapshot; await actual completion
+Remote fresh aggregate verification	QUEUED_AFTER_BUILD	Four finalized tools refreshed at 2334; await actual imported-body replay and resource evidence
+Statement correspondence	PASS_QUALIFIED_36_OF_36	Retain prepared-family, InitialGap, measured-phase, stopped-prefix and companion-formulation qualifications
+Blueprint declaration/proof coverage	PASS_NAMED_RECEIPT	36 statement and 34 nondefinition proof marks pass; compiled 50-name check passed; retain replay-scope legend
+Local blueprint artifacts	PASS_BUILT_AND_REVIEWED	14-page PDF/web/graph and rendered review complete; all four local receipt commands PASS; exported evidence certificates/evidence/blueprint-final
+Private GitHub	CORE_PUSHED_DOC_CHECKPOINT_READY	Source/core input 90ff2ec4334788c18f7ee5185a701a06c328d0f4; this documentation checkpoint includes license/guide/evidence/certificate updates; push and observe CI
+Documentation CI	PREVIOUS_PASS_NEW_CHECKPOINT_PENDING	46940530218 passed at 5e95; observe new proof-green docs run after this checkpoint push
+Semantic CI	PASS_QUALIFIED_STATEMENTS	46940529866 passed at 5e95; observe final checkpoint run separately from kernel evidence
+Source and named kernel CI	RUNNING	46946168843 at 90ff2ec last observed Fresh project source build; 46943435110 cancelled; await actual result
+Tooling regressions	PASS_66_TESTS	All 66 tests passed with actual promoted certificate; preserve strict canonical and trust negative controls
+M4 evidence export	PASS_SANITIZED	5531 original/export hash pairs independently verified; 33 raw artifact hashes and certificate fields exact; privacy PASS; fixtures .lean.txt; transcript matches receipt
+Private RC readiness	NOT_READY	Await remote build/fresh verification, final source/docs CI and final independent candidate gates

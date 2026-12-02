@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bcd339ea755596d4be96a6cdbabde8acca85b74d1c77c31d7e125a4c60470cbc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/JointRepresentativeFiniteLp.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/JointRepresentativeFiniteLp.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.JointRepresentativeFiniteLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.JointRepresentativeFiniteLp",
+  "object_sha256": "e54cd9d0d4dcd9733a32587cca6c6a83df7a86b5b9ce8e8881767f551201be5e",
+  "seconds": 2.076763,
+  "source_sha256": "d2805be5ab50acfc188a3737938d0c577e4e364e1a3e5105659c136fec647b4e",
+  "started_utc": "2026-12-02T17:20:45.306326+00:00"
+}

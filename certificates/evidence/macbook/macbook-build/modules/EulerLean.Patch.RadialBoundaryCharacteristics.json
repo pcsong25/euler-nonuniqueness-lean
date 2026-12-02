@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5d4e0bf69d3bb98b05b3ce67c98ba6fd337e1b02a8c8b92234fe133196bda883",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RadialBoundaryCharacteristics.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RadialBoundaryCharacteristics.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RadialBoundaryCharacteristics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialBoundaryCharacteristics",
+  "object_sha256": "2e2dfc0bc5996ec53be0a7aa8f82decd77c62fb8552595c4e2671bdd10795bc6",
+  "seconds": 2.224671,
+  "source_sha256": "f50e9fabd27eca1fb1eb7c3fc052ec00424454ed38d831505c9d5a6c186d72b2",
+  "started_utc": "2026-12-02T17:23:15.852154+00:00"
+}

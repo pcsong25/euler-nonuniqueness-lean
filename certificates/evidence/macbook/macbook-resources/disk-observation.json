@@ -1,0 +1,11 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "363ea28606e8735c4443b496be185ad8723b801e0671948e2f86496ee87bf15f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "observed_utc": "2026-12-02T18:44:58Z",
+  "project_build_allocated_kib": 1689156,
+  "scope": "du -sk project .lake/build after the completed build; excludes dependency caches and toolchain; not peak disk use"
+}

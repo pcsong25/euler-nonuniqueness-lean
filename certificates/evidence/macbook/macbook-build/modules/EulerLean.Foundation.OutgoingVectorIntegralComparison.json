@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "18d203cf9ddd8c782486b6c9ac9fd274ed8afd5c62e5467e66acb3a1fad6fcac",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/OutgoingVectorIntegralComparison.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/OutgoingVectorIntegralComparison.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.OutgoingVectorIntegralComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.OutgoingVectorIntegralComparison",
+  "object_sha256": "ede9a1759c8c86e1befdaeed8c29d95a3e19cec1e75d6affb57fcdc57711f25a",
+  "seconds": 2.454815,
+  "source_sha256": "2a9f53bba6c42cec8c4bb692fade39705f233bf0b24b68333c1818eb8d3389e5",
+  "started_utc": "2026-12-02T17:19:39.997744+00:00"
+}

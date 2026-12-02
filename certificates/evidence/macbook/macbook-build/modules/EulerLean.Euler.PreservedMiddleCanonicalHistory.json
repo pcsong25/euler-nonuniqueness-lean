@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a307586528fa1fcbbe8a8c6fb400b3d8a6c759b696d7d46169b1c3ba5a4e47d0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/PreservedMiddleCanonicalHistory.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/PreservedMiddleCanonicalHistory.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.PreservedMiddleCanonicalHistory.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PreservedMiddleCanonicalHistory",
+  "object_sha256": "a092e497776951971ecfa4c3701e7cbf5dc1467e45d72bc3e585addb99faf078",
+  "seconds": 2.66753,
+  "source_sha256": "84fb8f608755673bef35f610f1d109539fa296a38611b16c3acc9c297e1b351e",
+  "started_utc": "2026-12-02T17:29:41.122767+00:00"
+}

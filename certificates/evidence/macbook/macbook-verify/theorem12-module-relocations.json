@@ -1,0 +1,132 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "94dcb4f573d3d38786ee919b069dc44b0dbdc502ff7980905dc43b50437c48b2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "aggregate_sha256": "22f5b219df51c8f45fbc40e04fefbfabb77e3f0e01a4a1c8fef9e664ff7b2457",
+  "canonical_sha256": "c572bf7cd9e6b4574c103cd7b259045aeee1e82138c6c9fb8fdfe5404e838076",
+  "declarations": 82189,
+  "names_and_kinds_identical": true,
+  "owner_change_count": 19,
+  "owner_changes": [
+    {
+      "aggregate_module": "EulerLean.Euler.CanonicalSpatialFlowScaling",
+      "canonical_module": "EulerLean.Patch.SpatialDensityMoments",
+      "declaration": "EulerLean.Euler.CanonicalSpatialRescaling.density.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Euler.QuadraticConvectionConvergence",
+      "canonical_module": "EulerLean.Euler.LocalDriftL1Convergence",
+      "declaration": "EulerLean.Euler.LocalSpacetimeVelocityConvergence.localMeasure.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.PairVariance",
+      "canonical_module": "EulerLean.Patch.ClusterSourceEnergyRate",
+      "declaration": "EulerLean.Patch.CorrectedEnergyStatic.center.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.SourceExteriorNormRegularity",
+      "canonical_module": "EulerLean.Patch.SourceNormalizationFrame",
+      "declaration": "EulerLean.Patch.PrescribedExteriorTransport.sourcePointVelocity.congr_simp",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.DiskExteriorMean",
+      "canonical_module": "EulerLean.Patch.RadialMomentDifference",
+      "declaration": "EulerLean.Patch.RadialMonomialMean.momentCoefficient.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.RegularLogRemainderIntegral",
+      "canonical_module": "EulerLean.Patch.RegularLogRemainderDifference",
+      "declaration": "EulerLean.Patch.RegularLogRemainderVelocity.tangent.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.RegularLogRemainderIntegral",
+      "canonical_module": "EulerLean.Patch.RegularLogRemainderDifference",
+      "declaration": "EulerLean.Patch.RegularLogRemainderVelocity.velocityCoefficients.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.NeutralPairSourceNorms",
+      "canonical_module": "EulerLean.Patch.PhysicalHierarchySourceMaterialNormC1",
+      "declaration": "EulerLean.Patch.SourceExteriorNormIdentification.materialNorm.congr_simp",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.SourceCoefficientMeasurability",
+      "canonical_module": "EulerLean.Patch.SourceNormalizationFrame",
+      "declaration": "EulerLean.Patch.SourceMeanCenter.mean.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.SourceNormalizationExteriorC1",
+      "canonical_module": "EulerLean.Patch.SourceNormalizationFrame",
+      "declaration": "EulerLean.Patch.SourceNormalizationJetsC1.time.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.FiniteDiskBounds",
+      "canonical_module": "EulerLean.Patch.TransportedDiskSupport",
+      "declaration": "EulerLean.Patch.TranslatedDiskLp.density.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.WienerLogEvaluation",
+      "canonical_module": "EulerLean.Patch.WienerAngularEvaluation",
+      "declaration": "EulerLean.Patch.WienerLogSeries.coefficientPower.eq_2",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.HierarchyPhysicalConcentrationC1",
+      "canonical_module": "EulerLean.Patch.QuietHierarchyInitialNonUPrefixC1",
+      "declaration": "EulerLean.Scales.a.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Scales.HierarchyNeutralTailClock",
+      "canonical_module": "EulerLean.Patch.TriggeredFixedArcEntryImpulseC1",
+      "declaration": "EulerLean.Scales.positionRatio.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Patch.TransportedHierarchyCentroidSpeed",
+      "canonical_module": "EulerLean.Patch.TriggeredFixedArcEntryImpulseC1",
+      "declaration": "EulerLean.Scales.tau.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Euler.Incompressibility",
+      "canonical_module": "EulerLean.Euler.FlowSupport",
+      "declaration": "EulerLean.WeakEquation.spacetimeSlab.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Euler.Incompressibility",
+      "canonical_module": "EulerLean.Euler.FlowSupport",
+      "declaration": "EulerLean.WeakEquation.spacetimeVolume.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "EulerLean.Euler.WeakIntegrability",
+      "canonical_module": "EulerLean.Euler.StreamTestDerivatives",
+      "declaration": "EulerLean.WeakEquation.timeTestDerivative.eq_1",
+      "kind": "theorem"
+    },
+    {
+      "aggregate_module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+      "canonical_module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic",
+      "declaration": "Function.Periodic.lift.congr_simp",
+      "kind": "theorem"
+    }
+  ],
+  "qualification": "Module ownership is recorded for each import context. No proof-expression identity claim follows from this comparison.",
+  "reviewed_decompressed_sha256": "c572bf7cd9e6b4574c103cd7b259045aeee1e82138c6c9fb8fdfe5404e838076",
+  "reviewed_gzip_sha256": "6dc8c5d519188025e41322164cbf7761cc0ecbdaa339d558bb47e0b3f516fbb1"
+}

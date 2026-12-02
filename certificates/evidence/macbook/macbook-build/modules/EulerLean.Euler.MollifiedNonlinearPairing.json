@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "da7991cde02023dc9ef50a6899fa8a65a42e550609845886880b2a4003a9512a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/MollifiedNonlinearPairing.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/MollifiedNonlinearPairing.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.MollifiedNonlinearPairing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MollifiedNonlinearPairing",
+  "object_sha256": "a6897d41726cfeea90e33a035a567fd36e6d4a1ed1b07a9bcb4cb15db360a4bc",
+  "seconds": 2.952733,
+  "source_sha256": "5195c05b6deacc0c6df8e6af8d6c132d9ed13fd513581ef71c30e714273824bc",
+  "started_utc": "2026-12-02T17:21:40.625867+00:00"
+}

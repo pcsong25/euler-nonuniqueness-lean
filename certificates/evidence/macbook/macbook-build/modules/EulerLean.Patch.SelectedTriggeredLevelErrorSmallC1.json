@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "92b175f57553b9b94696cc96c4bc3840ce0962b8425fa52c01602a8373b64fd4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SelectedTriggeredLevelErrorSmallC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SelectedTriggeredLevelErrorSmallC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SelectedTriggeredLevelErrorSmallC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedTriggeredLevelErrorSmallC1",
+  "object_sha256": "b894822201b9f24f28eed8ea0726ae72683a687adf774f21715bff3844cc134c",
+  "seconds": 1.961597,
+  "source_sha256": "18ce005a55c7ee9b80c880815f138dc68099b017bbcbc70cdaf5add7ca6796b1",
+  "started_utc": "2026-12-02T17:25:48.865619+00:00"
+}

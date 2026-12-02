@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "459a16bd89b7f22b3b48c60f6209eb7cfec1cb5e9ab51c97f6fc0591a333bcde",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ShapeStatisticSeparation.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ShapeStatisticSeparation.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ShapeStatisticSeparation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ShapeStatisticSeparation",
+  "object_sha256": "9945a569a3b54fbb639c93e5f3506dec6290d89059fe9ae849ae39b3e90c2b04",
+  "seconds": 2.377361,
+  "source_sha256": "d15592a2aae4939c3a2631601cb81ba7df4b808b115198b9991da2a0b2789164",
+  "started_utc": "2026-12-02T17:45:29.540419+00:00"
+}

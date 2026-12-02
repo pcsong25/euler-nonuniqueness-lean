@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "03f63022e0cf9704c765fafce8fe645159d17f755d20f102e4f2c3f853b0048b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/SelectedFineTriangularWeightedRemainderC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/SelectedFineTriangularWeightedRemainderC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.SelectedFineTriangularWeightedRemainderC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedFineTriangularWeightedRemainderC1",
+  "object_sha256": "79e9fc7aa3d326dc9f79f657ee6c7f851b1ced3ed233b8d95f823a0f33606bb9",
+  "seconds": 3.977646,
+  "source_sha256": "050ce2b6cf7c46065371f84d753a5ce235147910ab84ece543e298aba6ebc10a",
+  "started_utc": "2026-12-02T18:15:23.090723+00:00"
+}

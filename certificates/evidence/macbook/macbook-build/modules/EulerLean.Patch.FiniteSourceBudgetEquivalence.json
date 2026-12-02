@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a1660f42544fb198edade7fd0e0eb1e9430a19d7b469b6bb8f5679736d0d5f90",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/FiniteSourceBudgetEquivalence.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/FiniteSourceBudgetEquivalence.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.FiniteSourceBudgetEquivalence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FiniteSourceBudgetEquivalence",
+  "object_sha256": "afe40ea86ca1483943add056ea4044ea868a0afdf10cfaa8461c8d581fc1f557",
+  "seconds": 2.223324,
+  "source_sha256": "45d20a9d996d76f5a8ee251d44a2aace08f6d29294185e99390f3654ba18524f",
+  "started_utc": "2026-12-02T17:55:53.114937+00:00"
+}

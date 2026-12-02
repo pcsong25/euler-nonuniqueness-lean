@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "69439cc62892461e749e4b5569ff6d697209868c33d03fe9028b39f0da9041c5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Euler/NeutralCanonicalL2Stability.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Euler/NeutralCanonicalL2Stability.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Euler.NeutralCanonicalL2Stability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.NeutralCanonicalL2Stability",
+  "object_sha256": "94e22604e65698ed745cd76c14a19b908e695208d09da9db4f828119eeed80f2",
+  "seconds": 2.633367,
+  "source_sha256": "ff051708cd93de44b50a394747bb89ce0a1817677e97f6ba27fc8d26a6603667",
+  "started_utc": "2026-12-02T17:18:37.230073+00:00"
+}

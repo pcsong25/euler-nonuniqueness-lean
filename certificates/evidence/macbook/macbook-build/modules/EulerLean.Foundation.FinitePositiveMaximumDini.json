@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8ecb17df238d2b99f9568b3803442b0e41eaa972c06d73a7aca0eab43bf0ccc7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Foundation/FinitePositiveMaximumDini.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Foundation/FinitePositiveMaximumDini.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Foundation.FinitePositiveMaximumDini.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.FinitePositiveMaximumDini",
+  "object_sha256": "3b0b901bd8f1b22354ea8ab6b247103ff15c83ee0550a0b4513b7d3780d677da",
+  "seconds": 1.604672,
+  "source_sha256": "45b23f2fb500d1f4c17a82d70e59f09811b14d711687dd119957857d890c8b07",
+  "started_utc": "2026-12-02T17:15:56.980361+00:00"
+}

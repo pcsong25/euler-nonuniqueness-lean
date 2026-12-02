@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2f3fece3f1e2a04374aacdf74aa450c3125b5f50e4699b21fd0b4aa389ea1b55",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/PreservedMiddleAnchorPartition.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/PreservedMiddleAnchorPartition.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.PreservedMiddleAnchorPartition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PreservedMiddleAnchorPartition",
+  "object_sha256": "076dab093629bdda3bb6897d2611fb7cc7873d4d4b2d8b6bd7653e0ac01cb0d4",
+  "seconds": 2.314374,
+  "source_sha256": "761516ee47c56a18e15c40d3d3c04c5226da1fa85bb3499963f6b2f2e03fa7fe",
+  "started_utc": "2026-12-02T17:32:19.675950+00:00"
+}

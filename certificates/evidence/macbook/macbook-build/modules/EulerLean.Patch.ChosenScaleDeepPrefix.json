@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e73243794d367b7450ea9c5e6b64ac00b87ac4d887b1fe3674fb64824e8813be",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/ChosenScaleDeepPrefix.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/ChosenScaleDeepPrefix.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.ChosenScaleDeepPrefix.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ChosenScaleDeepPrefix",
+  "object_sha256": "b3593f58f9691ed8396e411a4b35888e37b69f1defa884101dfeb6147e335ef9",
+  "seconds": 2.601389,
+  "source_sha256": "a4c60c0d3060313843e1e071b121bda4ce48285ccb1ad7c40f92de695cdd1253",
+  "started_utc": "2026-12-02T18:08:33.699364+00:00"
+}

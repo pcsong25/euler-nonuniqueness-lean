@@ -1,8 +1,8 @@
-r"""Local plasTeX extension: graph colors mean semantic scope, never proof replay.
+r"""Local plasTeX extension: statement borders and recorded kernel-coverage fills.
 
 Upstream LeanBlueprint still parses \lean and \uses and builds the graph. This
-small adapter replaces its default formalization legend with the stricter
-statement-correspondence policy of SEMANTIC_STATUS.json.
+small adapter applies the statement policy of SEMANTIC_STATUS.json and the
+separate verified kernel receipt. It does not itself execute kernel replay.
 """
 import json
 from pathlib import Path

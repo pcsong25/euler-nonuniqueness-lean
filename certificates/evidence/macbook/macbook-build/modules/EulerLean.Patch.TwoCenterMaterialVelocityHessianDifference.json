@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bf92f04b0d1256989f6c9e5a75241e1bd4270a28ab6c342b4b60a9fd76ed4f30",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/TwoCenterMaterialVelocityHessianDifference.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/TwoCenterMaterialVelocityHessianDifference.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.TwoCenterMaterialVelocityHessianDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TwoCenterMaterialVelocityHessianDifference",
+  "object_sha256": "7f04d728767e003485395f468945a139cb8508c04689b4fe03aed9c0945cc0b6",
+  "seconds": 6.162907,
+  "source_sha256": "a88de666762881585b21223c66afa4c0dc821f2645c0ad18836c6ab9e43d8c4f",
+  "started_utc": "2026-12-02T17:47:33.836865+00:00"
+}

@@ -1,12 +1,27 @@
 # Reproduce the project build
 
-The release uses Lean `leanprover/lean4:v4.33.0` and the nine exact public Git revisions in `lake-manifest.json`. Mathlib is pinned to `db584cd6d46c92f209a44c0f1c829460d327499d`. The original proof source is `be1e0bd72a02c235be7976cf669f308792eea52a`; the public export has its own Git revision. A new build certificate records the export revision and every production Lean/configuration file hash.
+The release uses Lean `leanprover/lean4:v4.33.0` and the nine exact public Git revisions in `lake-manifest.json`. Mathlib is pinned to `db584cd6d46c92f209a44c0f1c829460d327499d`. The original proof source is `be1e0bd72a02c235be7976cf669f308792eea52a`; the curated export has its own Git revision. A new build certificate records the export revision and every production Lean/configuration file hash.
 
 Use Python 3.11 or later for the complete release tooling (the standalone build/verifier also support Python 3.9), Git, Elan and the pinned Lean toolchain. Prepare the public dependency caches before starting the project verification. The verification does not need the author's private library: its required adaptations are ordinary source files in this release, with their provenance and license notices.
 
+## Create matching clean checkouts
+
+From an empty working directory, with GitHub read access to the private reviewer repository, create one checkout for public dependency caches and another for fresh project compilation. Both are detached at the same exact commit, even if the preparation branch advances between clones:
+
+```sh
+review_repo=https://github.com/pcsong25/euler-nonuniqueness-lean.git
+git clone --branch release-preparation --single-branch "$review_repo" cache-checkout
+review_revision=$(git -C cache-checkout rev-parse HEAD)
+git clone --branch release-preparation --single-branch "$review_repo" project-checkout
+git -C cache-checkout checkout --detach "$review_revision"
+git -C project-checkout checkout --detach "$review_revision"
+```
+
+The first clone selects the revision to reproduce; use its recorded full commit when comparing results with a published certificate. The commands below use these sibling directories.
+
 ## Prepare public dependencies
 
-Use two checkouts of the same public release: one for dependency cache preparation and a fresh one for the project build. In the cache checkout, install the toolchain and fetch the locked caches:
+Install the pinned toolchain and obtain matching public caches in the cache checkout:
 
 ```sh
 cd cache-checkout
@@ -20,9 +35,11 @@ The fresh project checkout must have its release files committed, no modified tr
 
 ## Compile the project
 
-From the fresh checkout:
+Switch to the fresh checkout and run:
 
 ```sh
+cd ../project-checkout
+test "$(git rev-parse HEAD)" = "$(git -C ../cache-checkout rev-parse HEAD)"
 python3 -m unittest discover -s tests -v
 python3 scripts/release_build.py \
   --packages ../cache-checkout/.lake/packages \
@@ -49,10 +66,11 @@ A successful `build-certificate.json` has `status: "PASS"`. A failed or interrup
 ```sh
 python3 scripts/release_verify.py \
   --build-evidence certificates/runs/local-build \
-  --output certificates/runs/local-verify
+  --output certificates/runs/local-verify \
+  --kernel-mode named
 ```
 
-The verifier checks all successful build stamps and object/source/log hashes, source screening, all public axiom requests, the exact theorem type, all 36 named results, four transitive release closures, their union, named defining-module kernel replays and isolated negative controls. Its output includes `verification-certificate.json`, `ELABORATED_TYPES.txt`, generated audit sources, inventories and original logs. See [KERNEL_CERTIFICATE.md](KERNEL_CERTIFICATE.md) for the distinction between inspecting stored dependency bodies and rechecking imported proofs.
+This named-mode command checks the complete fresh source build, all successful build stamps and object/source/log hashes, source screening, all public axiom requests, the exact theorem type, all 36 named results, four transitive release closures, their union, named defining-module kernel replays and isolated negative controls. It records full kernel-input snapshots before and after checking. Its output includes `verification-certificate.json`, `ELABORATED_TYPES.txt`, generated audit sources, inventories and original logs. Named replay checks the defining modules against their imported environment; it does not independently replay every imported proof. See [KERNEL_CERTIFICATE.md](KERNEL_CERTIFICATE.md).
 
 For the stronger replay of the aggregate together with all its imports:
 
@@ -63,7 +81,7 @@ python3 scripts/release_verify.py \
   --kernel-mode fresh
 ```
 
-This is kernel replay of cached objects; it does not rebuild public dependency sources. It can take substantially longer than named replay. It uses Lean's kernel, rather than an independent implementation of that kernel.
+Fresh mode additionally replays the aggregate and all its imported constants. This is kernel replay of cached objects; it does not rebuild public dependency sources. It can require substantially more memory and time than named replay, so use the [observed measurements](BUILD_BENCHMARKS.md) when selecting a machine. Both modes use Lean's own kernel. A command requesting fresh mode is not evidence that it completed.
 
 To run an updated audit script against an earlier unchanged proof checkout, specify `--project /path/to/checked-project` and `--build-evidence /path/to/evidence`. The production source/configuration hashes must still match. The certificate records the build and verification Git revisions separately. The verifier itself need not be copied into the checked checkout.
 
@@ -71,7 +89,7 @@ To run an updated audit script against an earlier unchanged proof checkout, spec
 
 Wall time is measured with a monotonic clock. Platform, Python version, logical CPU count and available physical-memory information are recorded. `largest_child_maxrss_bytes` is the largest child's high-water RSS from `getrusage(RUSAGE_CHILDREN)`; it is **not** simultaneous aggregate memory usage. Parallel module elapsed times overlap and must not be interpreted as CPU time.
 
-The historical full-manuscript invocation recorded 5,643.115 seconds for 2,744 project modules including the aggregate, using reused dependency caches. Its original stamps do not contain peak aggregate memory, CPU utilization or authenticated machine metadata. New certificates report their own measured values; the historical duration is not a prediction for another machine.
+Actual fresh and historical build measurements, with their limits, are recorded separately in [BUILD_BENCHMARKS.md](BUILD_BENCHMARKS.md). Their durations are not predictions for another machine.
 
 Keep original local evidence unchanged. Verification JSON explicitly encodes absolute checkout/evidence prefixes as `$PROJECT`/`$EVIDENCE`; hashes cover the unchanged artifact bytes. Historical build JSON can contain absolute local paths. For public distribution, publish a documented sanitized receipt together with the original evidence hashes, and retain the original evidence privately. Do not rewrite a log and continue to label its old hash as the hash of the rewritten bytes.
 

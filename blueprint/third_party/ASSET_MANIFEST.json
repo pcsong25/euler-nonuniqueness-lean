@@ -1,0 +1,554 @@
+{
+  "schema": 1,
+  "audit_date": "2026-12-02",
+  "asset_path_base": "generated web root",
+  "comparison_method": "Bytes extracted from official registry tarballs and compared directly with the generated web assets; npm integrity and archive hashes independently computed.",
+  "assets": [
+    {
+      "path": "js/d3-graphviz.js",
+      "bytes": 80111,
+      "sha256": "e268e178923f808d8af3d3bb1c523a1ba6361e5bae5f80998382ee8bca2f755f",
+      "exact_package_matches": [
+        {
+          "archive": "plastexdepgraph-0.0.5-py3-none-any.whl",
+          "archive_sha256": "19dd428444c06d68c52e251a512c1a81ce3f1b6825cb9b4200869c1286bdb13d",
+          "member": "plastexdepgraph/static/d3-graphviz.js"
+        }
+      ],
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "license_files": [
+        "licenses/d3-graphviz-BSD-3-Clause.txt"
+      ],
+      "comparison": "exact-byte-match",
+      "version_qualification": "Bundled non-transpiled output is not byte-identical to the npm published build. All36 sourcemap source contents equal3.0.4-alpha.1,3.0.4 and3.0.5. Do not assert uniquely identified npm bundle version.",
+      "source_comparison": "SOURCE_COMPARISONS.json"
+    },
+    {
+      "path": "js/d3.min.js",
+      "bytes": 247829,
+      "sha256": "9b442622c05770e322113466a53dea836210fe2d2a6b3240da68821f33a64b56",
+      "exact_package_matches": [
+        {
+          "archive": "plastexdepgraph-0.0.5-py3-none-any.whl",
+          "archive_sha256": "19dd428444c06d68c52e251a512c1a81ce3f1b6825cb9b4200869c1286bdb13d",
+          "member": "plastexdepgraph/static/d3.min.js"
+        },
+        {
+          "archive": "d3-5.15.0.tgz",
+          "archive_sha256": "2c1c3a8392ed90bdd1805d2e02e4d38d2598c38f1a5479f6737cbd91a2723555",
+          "member": "package/dist/d3.min.js"
+        }
+      ],
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "license_files": [
+        "licenses/D3-5.15.0-BSD-3-Clause.txt"
+      ],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "js/expatlib.wasm",
+      "bytes": 100896,
+      "sha256": "3a97493daaa71c38c02f7b67b2d79a93845b0f8824403ae0c15dadb27cef1893",
+      "upstream_distribution": "npm:@hpcc-js/wasm@0.3.13",
+      "upstream_member": "package/dist/expatlib.wasm",
+      "comparison": "exact-byte-match",
+      "licenses": [
+        "MIT",
+        "NCSA",
+        "Apache-2.0 WITH LLVM-exception"
+      ],
+      "license_scope": "Component licenses; runtime notice inclusion is conservative, not a per-function linkage inventory.",
+      "supplier_distribution": "PyPI:plastexdepgraph==0.0.5",
+      "supplier_member": "plastexdepgraph/static/expatlib.wasm"
+    },
+    {
+      "path": "js/graphvizlib.wasm",
+      "bytes": 1099314,
+      "sha256": "d0b94b72100d77383de7e2f2afc344c3f613d1cd453e9cbf264759d7d2c62d86",
+      "upstream_distribution": "npm:@hpcc-js/wasm@0.3.13",
+      "upstream_member": "package/dist/graphvizlib.wasm",
+      "comparison": "exact-byte-match",
+      "licenses": [
+        "EPL-1.0",
+        "CPL-1.0",
+        "BSD-3-Clause",
+        "MIT",
+        "LicenseRef-Graphviz-rbtree",
+        "NCSA",
+        "Apache-2.0 WITH LLVM-exception"
+      ],
+      "license_scope": "Component licenses; runtime notice inclusion is conservative, not a per-function linkage inventory.",
+      "supplier_distribution": "PyPI:plastexdepgraph==0.0.5",
+      "supplier_member": "plastexdepgraph/static/graphvizlib.wasm"
+    },
+    {
+      "path": "js/hpcc.min.js",
+      "bytes": 117436,
+      "sha256": "5b89eaba7e26acaf24e50279dde60ef33a1833e037ea18dd3b465ba49456c369",
+      "upstream_distribution": "npm:@hpcc-js/wasm@0.3.13",
+      "upstream_member": "package/dist/index.min.js",
+      "comparison": "exact-byte-match",
+      "licenses": [
+        "Apache-2.0",
+        "MIT",
+        "NCSA",
+        "Apache-2.0 WITH LLVM-exception"
+      ],
+      "license_scope": "Component licenses; runtime notice inclusion is conservative, not a per-function linkage inventory.",
+      "supplier_distribution": "PyPI:plastexdepgraph==0.0.5",
+      "supplier_member": "plastexdepgraph/static/hpcc.min.js"
+    },
+    {
+      "path": "js/jquery.min.js",
+      "bytes": 95821,
+      "sha256": "4b940065e2a67c37e3bd02b23c651f4744a3c219aba2d4fb99a631113494d376",
+      "exact_package_matches": [
+        {
+          "archive": "plasTeX-3.1-py3-none-any.whl",
+          "archive_sha256": "b2494c43923fb58d30de0f2576e7b5d2c2f92e15538a4f5e5e1f36972a0b4871",
+          "member": "plasTeX/Renderers/HTML5/Themes/default/js/jquery.min.js"
+        },
+        {
+          "archive": "jquery-1.11.1.tgz",
+          "archive_sha256": "9ff7446d61cdb7f9aba6b78c0bf3b80e761ef17d017fe4b42cf06d2cccc6b4ad",
+          "member": "package/dist/jquery.min.js"
+        }
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "license_files": [
+        "licenses/jQuery-1.11.1-MIT.txt"
+      ],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "js/plastex.js",
+      "bytes": 2179,
+      "sha256": "50906c5f6f4f2a5a908a8d4d239d0c7ba63efc672227c02a1c7295ae3d112a3e",
+      "exact_package_matches": [
+        {
+          "archive": "plasTeX-3.1-py3-none-any.whl",
+          "archive_sha256": "b2494c43923fb58d30de0f2576e7b5d2c2f92e15538a4f5e5e1f36972a0b4871",
+          "member": "plasTeX/Renderers/HTML5/Themes/default/js/plastex.js"
+        }
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "license_files": [
+        "licenses/plasTeX-3.1-MIT.txt"
+      ],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "js/svgxuse.js",
+      "bytes": 9062,
+      "sha256": "0babbf27b9a172566e74d8e3e282760dbeb4974240510a501cc7cf29ed720e80",
+      "exact_package_matches": [
+        {
+          "archive": "plasTeX-3.1-py3-none-any.whl",
+          "archive_sha256": "b2494c43923fb58d30de0f2576e7b5d2c2f92e15538a4f5e5e1f36972a0b4871",
+          "member": "plasTeX/Renderers/HTML5/Themes/default/js/svgxuse.js"
+        },
+        {
+          "archive": "svgxuse-1.1.20.tgz",
+          "archive_sha256": "a8675bf1fc5f408384f2f147704fa46609cecc9d8d5c71953955ed29146afc6f",
+          "member": "package/svgxuse.js"
+        }
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "license_files": [
+        "licenses/svgxuse-1.1.20-MIT.txt"
+      ],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "styles/amsthm.css",
+      "bytes": 1318,
+      "sha256": "0f673aad2c52db8c76a321b550dbdd24adf6badb1d4822a04a9b6a0257cf6ba1",
+      "exact_package_matches": [],
+      "generated_by": "plasTeX3.1 plasTeX/Packages/amsthm.py:41 make_amsthm_css, exact official wheel module match checked",
+      "generator_module_sha256": "5e4f8d859fded7313c19dc5accf761bf44aecb5c013007cacf8044a0a0785d48",
+      "generator_module_exact_official_wheel_match": true,
+      "licenses": [
+        "MIT"
+      ],
+      "license_files": [
+        "licenses/plasTeX-3.1-MIT.txt"
+      ],
+      "comparison": "generated-by-identified-source-module"
+    },
+    {
+      "path": "styles/blueprint.css",
+      "bytes": 103,
+      "sha256": "515a7d9e0f37cb3a7ee974f9a003efd172b64144dc1b0c074f68bdd34a79a580",
+      "exact_package_matches": [],
+      "installed_pinned_tool_match": {
+        "path": "leanblueprint/static/blueprint.css",
+        "commit": "56e066d30fb7b608a63f4241fee80982d7eae3ef",
+        "exact": true
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "license_files": [
+        "licenses/LeanBlueprint-Apache-2.0.txt",
+        "licenses/LeanBlueprint-NOTICE.txt"
+      ],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "styles/dep_graph.css",
+      "bytes": 2950,
+      "sha256": "80625482aec24cfa4d93e59aa278e3e6f39ba7dbf5efdeefac9b866a8b5763d0",
+      "exact_package_matches": [
+        {
+          "archive": "plastexdepgraph-0.0.5-py3-none-any.whl",
+          "archive_sha256": "19dd428444c06d68c52e251a512c1a81ce3f1b6825cb9b4200869c1286bdb13d",
+          "member": "plastexdepgraph/static/dep_graph.css"
+        }
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "license_files": [
+        "licenses/plastexdepgraph-0.0.5-Apache-2.0.txt",
+        "licenses/plastexdepgraph-0.0.5-NOTICE.txt"
+      ],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "styles/extra_styles.css",
+      "bytes": 712,
+      "sha256": "7367ae5b93d82b0a9cf8888d6ff6b0e3978224bbf0bd034850aec4e17fe3e308",
+      "exact_package_matches": [],
+      "project_source_match": {
+        "path": "blueprint/src/extra_styles.css",
+        "exact": true
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "license_files": [],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "styles/theme-blue.css",
+      "bytes": 11088,
+      "sha256": "0971a0d82a77340b3224577d7a1a436a9823a2ffb55388d15c38df7b17a5ae54",
+      "exact_package_matches": [
+        {
+          "archive": "plasTeX-3.1-py3-none-any.whl",
+          "archive_sha256": "b2494c43923fb58d30de0f2576e7b5d2c2f92e15538a4f5e5e1f36972a0b4871",
+          "member": "plasTeX/Renderers/HTML5/Themes/default/styles/theme-blue.css"
+        }
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "license_files": [
+        "licenses/plasTeX-3.1-MIT.txt"
+      ],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "styles/theme-green.css",
+      "bytes": 11052,
+      "sha256": "8ee1e7f7058175497cab53acf2d3eaf949f8f7627fdd69655c01c8d531368886",
+      "exact_package_matches": [
+        {
+          "archive": "plasTeX-3.1-py3-none-any.whl",
+          "archive_sha256": "b2494c43923fb58d30de0f2576e7b5d2c2f92e15538a4f5e5e1f36972a0b4871",
+          "member": "plasTeX/Renderers/HTML5/Themes/default/styles/theme-green.css"
+        }
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "license_files": [
+        "licenses/plasTeX-3.1-MIT.txt"
+      ],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "styles/theme-white.css",
+      "bytes": 10940,
+      "sha256": "c6296062b86c41fd8ece73838d319bedba0bacf5c59e0036b90d34c9d8e6592e",
+      "exact_package_matches": [
+        {
+          "archive": "plasTeX-3.1-py3-none-any.whl",
+          "archive_sha256": "b2494c43923fb58d30de0f2576e7b5d2c2f92e15538a4f5e5e1f36972a0b4871",
+          "member": "plasTeX/Renderers/HTML5/Themes/default/styles/theme-white.css"
+        }
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "license_files": [
+        "licenses/plasTeX-3.1-MIT.txt"
+      ],
+      "comparison": "exact-byte-match"
+    },
+    {
+      "path": "symbol-defs.svg",
+      "bytes": 11977,
+      "sha256": "4c67d8eee1e29b8faaec6b44685dc89d06a682a5b0107e7aadde087f2c7ebb3a",
+      "exact_package_matches": [
+        {
+          "archive": "plasTeX-3.1-py3-none-any.whl",
+          "archive_sha256": "b2494c43923fb58d30de0f2576e7b5d2c2f92e15538a4f5e5e1f36972a0b4871",
+          "member": "plasTeX/Renderers/HTML5/Themes/default/symbol-defs.svg"
+        }
+      ],
+      "licenses": [
+        "CC-BY-4.0",
+        "MIT"
+      ],
+      "license_files": [
+        "licenses/IcoMoon-Free-license-choice.txt",
+        "licenses/CC-BY-4.0.txt",
+        "licenses/plasTeX-3.1-MIT.txt"
+      ],
+      "comparison": "exact-byte-match",
+      "attribution": "IcoMoon-Free by Keyamoon / IcoMoon, CC-BY-4.0 for17geometrically matched symbols; separate mindmap theme contribution supplied under plasTeXMIT; original mindmap artist not independently identified.",
+      "changes": "Selected, coordinates rescaled and combined into a sprite by plasTeX; copied unchanged by this release.",
+      "source_comparison": "SOURCE_COMPARISONS.json"
+    }
+  ],
+  "distributions": [
+    {
+      "name": "@hpcc-js/wasm",
+      "version": "0.3.13",
+      "license": "Apache-2.0 for bindings; embedded components retain their licenses",
+      "registry_metadata_url": "https://registry.npmjs.org/@hpcc-js%2fwasm/0.3.13",
+      "tarball_url": "https://registry.npmjs.org/@hpcc-js/wasm/-/wasm-0.3.13.tgz",
+      "bytes": 821150,
+      "sha256": "86599d37638066c6409ee5806f7b2438e6348c0c27aca4df16f1180201337c80",
+      "npm_sha1": "5a5666db41e47ef5495006ad09f91e35f1fde29a",
+      "npm_integrity": "sha512-cnhBOjxa2RCb/0phDmjy9u1+GEMyDKFtf1uXbtYFlm9XcyLZEDKFOzYjeb9iXM4mF0dDhS0P3iRmy4U9orIasA==",
+      "integrity_verified": true,
+      "published_git_head": "421e9a16f6f375ad88aadb18a10a8b2a9862e17c",
+      "source_url": "https://github.com/hpcc-systems/hpcc-js-wasm/tree/421e9a16f6f375ad88aadb18a10a8b2a9862e17c",
+      "license_files": [
+        "licenses/hpcc-js-wasm-0.3.13-Apache-2.0.txt"
+      ],
+      "upstream_notice_file_present": false
+    },
+    {
+      "name": "d3",
+      "version": "5.15.0",
+      "tarball_or_wheel_url": "https://registry.npmjs.org/d3/-/d3-5.15.0.tgz",
+      "bytes": 242827,
+      "sha256": "2c1c3a8392ed90bdd1805d2e02e4d38d2598c38f1a5479f6737cbd91a2723555",
+      "license": "BSD-3-Clause",
+      "license_files": [
+        "licenses/D3-5.15.0-BSD-3-Clause.txt"
+      ]
+    },
+    {
+      "name": "jquery",
+      "version": "1.11.1",
+      "tarball_or_wheel_url": "https://registry.npmjs.org/jquery/-/jquery-1.11.1.tgz",
+      "bytes": 918137,
+      "sha256": "9ff7446d61cdb7f9aba6b78c0bf3b80e761ef17d017fe4b42cf06d2cccc6b4ad",
+      "license": "MIT",
+      "license_files": [
+        "licenses/jQuery-1.11.1-MIT.txt"
+      ]
+    },
+    {
+      "name": "svgxuse",
+      "version": "1.1.20",
+      "tarball_or_wheel_url": "https://registry.npmjs.org/svgxuse/-/svgxuse-1.1.20.tgz",
+      "bytes": 5001,
+      "sha256": "a8675bf1fc5f408384f2f147704fa46609cecc9d8d5c71953955ed29146afc6f",
+      "license": "MIT",
+      "license_files": [
+        "licenses/svgxuse-1.1.20-MIT.txt"
+      ]
+    },
+    {
+      "name": "d3-graphviz-source-candidate",
+      "version": "3.0.4",
+      "tarball_or_wheel_url": "https://registry.npmjs.org/d3-graphviz/-/d3-graphviz-3.0.4.tgz",
+      "bytes": 125547,
+      "sha256": "72848595a1abb974af206d666435c03e21b6afb9ecbfb049c8aac0c2160b352d",
+      "license": "BSD-3-Clause",
+      "license_files": [
+        "licenses/d3-graphviz-BSD-3-Clause.txt"
+      ]
+    },
+    {
+      "name": "plasTeX",
+      "version": "3.1",
+      "tarball_or_wheel_url": "https://files.pythonhosted.org/packages/0d/a2/9de5ce466144b6c7ca7c7c67b936cbf3517f120e4acc78e4c099ca8ade70/plasTeX-3.1-py3-none-any.whl",
+      "bytes": 721993,
+      "sha256": "b2494c43923fb58d30de0f2576e7b5d2c2f92e15538a4f5e5e1f36972a0b4871",
+      "license": "MIT, with separately licensed included software",
+      "license_files": [
+        "licenses/plasTeX-3.1-MIT.txt"
+      ]
+    },
+    {
+      "name": "plastexdepgraph",
+      "version": "0.0.5",
+      "tarball_or_wheel_url": "https://files.pythonhosted.org/packages/34/2c/427c392e1100f8435e7aef07d2be19013f6bdd48444232486fbe911f7a8c/plastexdepgraph-0.0.5-py3-none-any.whl",
+      "bytes": 656746,
+      "sha256": "19dd428444c06d68c52e251a512c1a81ce3f1b6825cb9b4200869c1286bdb13d",
+      "license": "Apache-2.0; bundled components retain their licenses",
+      "license_files": [
+        "licenses/plastexdepgraph-0.0.5-Apache-2.0.txt",
+        "licenses/plastexdepgraph-0.0.5-NOTICE.txt"
+      ]
+    },
+    {
+      "name": "LeanBlueprint",
+      "source_commit": "56e066d30fb7b608a63f4241fee80982d7eae3ef",
+      "source_url": "https://github.com/PatrickMassot/leanblueprint/tree/56e066d30fb7b608a63f4241fee80982d7eae3ef",
+      "license": "Apache-2.0",
+      "license_files": [
+        "licenses/LeanBlueprint-Apache-2.0.txt",
+        "licenses/LeanBlueprint-NOTICE.txt"
+      ]
+    },
+    {
+      "name": "IcoMoon-Free",
+      "source_commit": "d006795ede82361e1bac1ee76f215cf1dc51e4ca",
+      "source_url": "https://raw.githubusercontent.com/Keyamoon/IcoMoon-Free/d006795ede82361e1bac1ee76f215cf1dc51e4ca/IcoMoon-Free.json",
+      "source_sha256": "45524e5581582cae10ee84b3a8d0c9eec1d15afa0d36f4d0000c5e1c4762b7dd",
+      "license": "CC-BY-4.0 selected from CC-BY-4.0 OR GPL",
+      "license_files": [
+        "licenses/IcoMoon-Free-license-choice.txt",
+        "licenses/CC-BY-4.0.txt"
+      ],
+      "attribution": "IcoMoon-Free by Keyamoon / IcoMoon",
+      "matched_symbol_count": 17,
+      "separate_mindmap_provenance": "SOURCE_COMPARISONS.json"
+    }
+  ],
+  "source_artifacts": [
+    {
+      "name": "Graphviz2.44.0",
+      "source_commit": "6b0de802c895f86c75360cc67898a07b24f5b5ae",
+      "url": "https://gitlab.com/graphviz/graphviz/-/archive/6b0de802c895f86c75360cc67898a07b24f5b5ae/graphviz-6b0de802c895f86c75360cc67898a07b24f5b5ae.tar.gz",
+      "local_path": "source/graphviz-2.44.0-6b0de802-source.tar.gz",
+      "bytes": 34708772,
+      "sha256": "e9263387b4d589bf6081cbcf187d5e22aa4c0de2cd24eef4701dab4ea80f8eab",
+      "license_files": [
+        "licenses/Graphviz-2.44.0-EPL-1.0.txt",
+        "licenses/CPL-1.0.txt"
+      ]
+    },
+    {
+      "name": "HPCCbindings/buildsource0.3.13",
+      "source_commit": "421e9a16f6f375ad88aadb18a10a8b2a9862e17c",
+      "url": "https://codeload.github.com/hpcc-systems/hpcc-js-wasm/tar.gz/421e9a16f6f375ad88aadb18a10a8b2a9862e17c",
+      "local_path": "source/hpcc-js-wasm-0.3.13-421e9a16-source.tar.gz",
+      "bytes": 89646,
+      "sha256": "43872c7f52ef2f4985f1400b985cbbaf02e7773f258b9bdf7e89defbd483e105",
+      "license_files": [
+        "licenses/hpcc-js-wasm-0.3.13-Apache-2.0.txt"
+      ]
+    }
+  ],
+  "upstream_build_dependencies": [
+    {
+      "name": "Graphviz",
+      "version": "2.44.0",
+      "source_commit": "6b0de802c895f86c75360cc67898a07b24f5b5ae",
+      "upstream_recipe": "scripts/cpp-install-graphviz.sh",
+      "recipe_sha256": "caf0e3b3a38f802fc3b44b415403bd299c7dffbb8b9a91297e334dbf0ba65369",
+      "upstream_tag": "stable_release_2.44.0",
+      "tag_api_url": "https://gitlab.com/api/v4/projects/4207231/repository/tags/stable_release_2.44.0",
+      "license_url": "https://gitlab.com/graphviz/graphviz/-/raw/6b0de802c895f86c75360cc67898a07b24f5b5ae/LICENSE",
+      "licenses": [
+        "EPL-1.0",
+        "CPL-1.0",
+        "LicenseRef-Graphviz-rbtree",
+        "BSD-3-Clause",
+        "MIT"
+      ],
+      "source_available_in_distribution": true
+    },
+    {
+      "name": "Expat",
+      "version": "2.2.9",
+      "source_commit": "a7bc26b69768f7fb24f0c7976fae24b157b85b13",
+      "upstream_recipe": "scripts/cpp-install-expat.sh",
+      "recipe_sha256": "ec412e12a7393187bf7a5c073aa54006dcce6afcc94544a5a5c443679c6198e4",
+      "upstream_tag": "R_2_2_9",
+      "source_archive_url": "https://codeload.github.com/libexpat/libexpat/tar.gz/refs/tags/R_2_2_9",
+      "bytes": 8273174,
+      "sha256": "c341ac8c79e021cc3392a6d76e138e62d1dd287592cb455148540331756a2208",
+      "source_url": "https://github.com/libexpat/libexpat/tree/a7bc26b69768f7fb24f0c7976fae24b157b85b13",
+      "license_url": "https://raw.githubusercontent.com/libexpat/libexpat/a7bc26b69768f7fb24f0c7976fae24b157b85b13/expat/COPYING",
+      "license_files": [
+        "licenses/Expat-2.2.9-MIT.txt"
+      ],
+      "licenses": [
+        "MIT"
+      ]
+    },
+    {
+      "name": "Emscripten",
+      "version": "1.39.8",
+      "source_commit": "3903f7babd29a5aa2f7fd60df0f8f2f2a950cab8",
+      "upstream_recipe": "scripts/cpp-install-emsdk.sh",
+      "recipe_sha256": "0ee882735278e291ecd7db792480aff459a8f75bbf222f3ce015ed74cf8c66a7",
+      "upstream_tag": "1.39.8",
+      "source_archive_url": "https://codeload.github.com/emscripten-core/emscripten/tar.gz/refs/tags/1.39.8",
+      "bytes": 33366896,
+      "sha256": "bd370e3a34a597340d6bd38b6c036491e0a580b3bdc4be7e68078ec45092325f",
+      "source_url": "https://github.com/emscripten-core/emscripten/tree/3903f7babd29a5aa2f7fd60df0f8f2f2a950cab8",
+      "license_url": "https://raw.githubusercontent.com/emscripten-core/emscripten/3903f7babd29a5aa2f7fd60df0f8f2f2a950cab8/LICENSE",
+      "license_files": [
+        "licenses/Emscripten-1.39.8-LICENSE.txt",
+        "licenses/Emscripten-1.39.8-AUTHORS.txt",
+        "licenses/musl-COPYRIGHT.txt",
+        "licenses/libcxx-LICENSE.txt",
+        "licenses/libcxx-CREDITS.txt",
+        "licenses/libcxxabi-LICENSE.txt",
+        "licenses/libcxxabi-CREDITS.txt",
+        "licenses/compiler-rt-LICENSE.txt"
+      ],
+      "licenses": [
+        "MIT",
+        "NCSA",
+        "BSD-2-Clause",
+        "BSD-3-Clause",
+        "Apache-2.0 WITH LLVM-exception"
+      ]
+    }
+  ],
+  "limitations": [
+    "The npm package assets are identified by exact-byte comparison. Their native dependencies are identified by the published source recipes and the Graphviz version string, not an independent reproducible binary build.",
+    "The library notices are conservatively retained; the manifest is not a per-function linkage or vulnerability SBOM.",
+    "No upstream package signature verification is claimed; downloaded npm SHA1 and SHA512 integrity plus independently computed SHA256 were checked.",
+    "Bundled non-transpiled output is not byte-identical to the npm published build. All36 sourcemap source contents equal3.0.4-alpha.1,3.0.4 and3.0.5. Do not assert uniquely identified npm bundle version.",
+    "The mindmap original artist was not independently identified; exact supplied plasTeXMITtheme provenance is retained separately."
+  ],
+  "redistribution_integration": {
+    "required_tree": "third_party/",
+    "required_source_archives": true,
+    "retain_notice_link_in_generated_html": true,
+    "runtime_binary_modifications": false
+  },
+  "external_runtime_requests": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js",
+      "version_selector": "3",
+      "vendored": false,
+      "byte_identity_verified": false,
+      "qualification": "ExternalCDNresponsebytes/fonts are not included in this distributed asset tree."
+    }
+  ],
+  "asset_count": 16,
+  "manifest_scope": "All16files in generated js/,styles/ and symbol-defs.svg; generatedHTML and separate third_party documentation are not included in these16asset fingerprints."
+}

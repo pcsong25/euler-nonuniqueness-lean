@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ddb87a37b85c769aa5bc8518df2ce61be2039075f5a6c5acce8fa792ec2c0b0c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/MatchingAdaptedPointTimeBoundsC1.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/MatchingAdaptedPointTimeBoundsC1.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.MatchingAdaptedPointTimeBoundsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchingAdaptedPointTimeBoundsC1",
+  "object_sha256": "2e6e121282569a9a56ef0731c5bb6d3e0ea6a7981fb2a6bafd7e13a40bfac007",
+  "seconds": 2.263687,
+  "source_sha256": "dc3e7381d2212f0ff1f6343c9de8d01f8138fb8af2956d6eff656ebbf39ca97e",
+  "started_utc": "2026-12-02T17:35:08.126534+00:00"
+}

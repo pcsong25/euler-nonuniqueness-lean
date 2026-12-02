@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c465a8b83f1f160953f7095dbf370fcc4407ce815654a57ad2200a5769a0328d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/RestartedVariableCoreExteriorAllOrders.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/RestartedVariableCoreExteriorAllOrders.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.RestartedVariableCoreExteriorAllOrders.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RestartedVariableCoreExteriorAllOrders",
+  "object_sha256": "f72de0909dc6541e29fad0456c6afb760804619caa5e65327e5729d5cb364b7b",
+  "seconds": 2.486321,
+  "source_sha256": "2f0ef0bd6bda444bc9e8e399b460b6f93856ab4e0eb4f00e3c87fe6c4f300f4a",
+  "started_utc": "2026-12-02T17:38:34.764260+00:00"
+}

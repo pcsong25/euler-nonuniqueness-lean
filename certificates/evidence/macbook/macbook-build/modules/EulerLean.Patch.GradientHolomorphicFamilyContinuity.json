@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1bb3c604733116dda71596d4534afe37d8532b4e18887a038919ac6e94d8f389",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+    "-o",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/.lake/build/lib/lean/EulerLean/Patch/GradientHolomorphicFamilyContinuity.olean",
+    "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project/EulerLean/Patch/GradientHolomorphicFamilyContinuity.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$SOURCE_macbook-build/modules/EulerLean.Patch.GradientHolomorphicFamilyContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.GradientHolomorphicFamilyContinuity",
+  "object_sha256": "3acfac0121761b0ce14a7c33b1a509fd3f48257d946a472da31a6ca59d6d9e72",
+  "seconds": 2.71208,
+  "source_sha256": "1019948e629e7902228c6aec872305e17ab767af1fde6dab0377cf359911c8b5",
+  "started_utc": "2026-12-02T17:31:19.513629+00:00"
+}
