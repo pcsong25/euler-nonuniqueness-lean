@@ -1,3 +1,5 @@
+> Historical initial review. The Proposition 4.6 source-interpretation question below was subsequently resolved by the author: it inherits the prepared Section 6.2 and admitted-phase restrictions. See [the clarification](AUTHOR_SCOPE_CLARIFICATION.md) and the updated [semantic correspondence](../docs/SEMANTIC_CORRESPONDENCE.md). This does not turn the initial read-only review into a full proof-subclosure audit.
+
 # Adversarial semantic review of frozen Euler release
 
 Reviewed source: `be1e0bd72a02c235be7976cf669f308792eea52a`.

@@ -28,7 +28,7 @@ LOCK_HASHES = {
     'lakefile.toml': '5c32c3e4568775b35d7ba538e1a90107efd948c68da36652cdce29702345d267',
     'lake-manifest.json': '23f2da0f937dbca608a9c5dd1cc960bbc37b4cdac2a969d57a7f655132d8cf79',
 }
-PERSONAL_PATH = re.compile(r'/(?:Users|Volumes)/[A-Za-z0-9_.-]+/')
+PERSONAL_PATH = re.compile(r"/(?:Users|Volumes|home)/[^/\s\"'<>()[\]{},;:]+(?:/[^\s\"'<>()[\]{},;:]*)?")
 IMPORT = re.compile(r'^\s*(?:(?:public|private|meta)\s+)*import\s+(?:all\s+)?([^\n]+)', re.M)
 
 
@@ -154,11 +154,30 @@ def check_markdown_links(project, documents):
     return checked
 
 
+def hosted_artifact_prefixes(environment):
+    """Allow only the default hosted Linux workspace and public Lean/cache roots."""
+    if (environment.get('GITHUB_ACTIONS') != 'true' or
+            environment.get('RUNNER_ENVIRONMENT') != 'github-hosted' or
+            environment.get('RUNNER_OS') != 'Linux'):
+        return ()
+    repository = environment.get('GITHUB_REPOSITORY', '').split('/')
+    if (len(repository) != 2 or
+            any(not re.fullmatch(r'[A-Za-z0-9_.-]+', part) or part in ('.', '..') for part in repository)):
+        return ()
+    workspace = PurePosixPath('/home/runner/work') / repository[1] / repository[1]
+    if environment.get('GITHUB_WORKSPACE') != str(workspace):
+        return ()
+    toolchain = TOOLCHAIN.replace('/', '--').replace(':', '---')
+    return (workspace, PurePosixPath('/home/runner/.elan/toolchains') / toolchain,
+            PurePosixPath('/home/runner/.cache/mathlib'))
+
+
 def check_artifacts(directory):
     """Reject personal checkout paths before uploading evidence; never edit logs."""
     directory = Path(directory)
     if not directory.is_dir():
         raise ValueError('Missing artifact directory')
+    allowed = hosted_artifact_prefixes(os.environ)
     count = 0
     for path in directory.rglob('*'):
         if path.is_symlink():
@@ -166,8 +185,10 @@ def check_artifacts(directory):
         if path.is_file():
             if '.git' in path.relative_to(directory).parts:
                 raise ValueError('Git metadata cannot be uploaded as evidence')
-            if PERSONAL_PATH.search(path.read_bytes().decode('utf-8', errors='ignore')):
-                raise ValueError('Personal absolute path in artifact: ' + str(path.relative_to(directory)))
+            for match in PERSONAL_PATH.finditer(path.read_bytes().decode('utf-8', errors='ignore')):
+                candidate = PurePosixPath(match.group())
+                if '..' in candidate.parts or not any(candidate.is_relative_to(prefix) for prefix in allowed):
+                    raise ValueError('Personal absolute path in artifact: ' + str(path.relative_to(directory)))
             count += 1
     return count
 

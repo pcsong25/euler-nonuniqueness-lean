@@ -1,5 +1,6 @@
 """Fail-closed checks for observed release evidence, not historical status prose."""
 import importlib.util
+import inspect
 import json
 from pathlib import Path
 import tempfile
@@ -101,6 +102,87 @@ class ReleaseVerifyTests(unittest.TestCase):
             changed[index] = '/private/tmp/other-source-or-output'
             with self.subTest(argument=index), self.assertRaisesRegex(ValueError, 'command'):
                 v.validate_module_command(project, 'EulerLean.A', changed)
+
+    def test_kernel_snapshot_covers_project_public_package_and_toolchain_parts(self):
+        v = verifier()
+        self.assertTrue(hasattr(v, 'snapshot_kernel_inputs'), 'All kernel object input parts are not snapshotted')
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            owners = {'project': root / 'project', 'package:mathlib': root / 'mathlib', 'toolchain': root / 'toolchain'}
+            for path in owners.values():
+                path.mkdir()
+                (path / 'A.olean').write_text('main')
+                (path / 'A.olean.server').write_text('server')
+                (path / 'A.olean.private').write_text('private')
+                (path / 'A.olean.hash').write_text('not a kernel input')
+            snapshot = v.snapshot_kernel_inputs(owners)
+            self.assertEqual(set(snapshot['files']), {
+                'project::A.olean', 'project::A.olean.server', 'project::A.olean.private',
+                'package:mathlib::A.olean', 'package:mathlib::A.olean.server', 'package:mathlib::A.olean.private',
+                'toolchain::A.olean', 'toolchain::A.olean.server', 'toolchain::A.olean.private'})
+
+    def test_mutation_or_deletion_of_split_inputs_is_rejected_after_snapshot(self):
+        v = verifier()
+        self.assertTrue(hasattr(v, 'snapshot_kernel_inputs'), 'Kernel split-part stability checking is not implemented')
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'A.olean').write_text('main')
+            (root / 'A.olean.server').write_text('server')
+            private = root / 'A.olean.private'
+            private.write_text('private')
+            owners = {'toolchain': root}
+            before = v.snapshot_kernel_inputs(owners)
+            for role in ['server', 'private']:
+                part = root / ('A.olean.' + role)
+                for action in ['mutate', 'delete']:
+                    with self.subTest(part=role, action=action):
+                        if action == 'mutate':
+                            part.write_text('altered proof body')
+                        else:
+                            part.unlink()
+                        with self.assertRaisesRegex(ValueError, 'kernel|object|part'):
+                            v.require_unchanged_kernel_inputs(before, v.snapshot_kernel_inputs(owners))
+                        part.write_text(role)
+
+    def test_compile_part_receipts_reject_tampering_and_qualify_legacy_receipts(self):
+        v = verifier()
+        self.assertTrue(hasattr(v, 'validate_record_parts'), 'Compile-time split-part receipts are not validated')
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            target = root / 'A.olean'
+            target.write_text('main')
+            server = root / 'A.olean.server'
+            server.write_text('server')
+            private = root / 'A.olean.private'
+            private.write_text('private')
+            hashes = {'main': v.build_tools.digest(target), 'server': v.build_tools.digest(server), 'private': v.build_tools.digest(private)}
+            legacy = {'object_sha256': hashes['main']}
+            self.assertEqual(v.validate_record_parts(target, legacy), 'legacy-main-only')
+            bound = {'object_sha256': hashes['main'], 'object_parts_sha256': hashes}
+            self.assertEqual(v.validate_record_parts(target, bound), 'all-emitted-parts')
+            private.write_text('different private proof data')
+            with self.assertRaisesRegex(ValueError, 'object|part'):
+                v.validate_record_parts(target, bound)
+            private.write_text('private')
+            server.unlink()
+            with self.assertRaisesRegex(ValueError, 'object|part'):
+                v.validate_record_parts(target, bound)
+
+    def test_legacy_module_source_requires_both_split_companions(self):
+        v = verifier()
+        self.assertIn('source', inspect.signature(v.validate_record_parts).parameters,
+                      'Legacy receipt structure is not checked against the actual Lean source header')
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / 'A.lean'
+            source.write_text('module\n')
+            target = root / 'A.olean'
+            target.write_text('main')
+            legacy = {'object_sha256': v.build_tools.digest(target)}
+            with self.assertRaisesRegex(ValueError, 'split|part'):
+                v.validate_record_parts(target, legacy, source=source)
+            source.write_text('/- module\n-/\n-- legacy source\n')
+            self.assertEqual(v.validate_record_parts(target, legacy, source=source), 'legacy-main-only')
 
     def test_partial_build_produces_partial_verification(self):
         v = verifier()

@@ -29,3 +29,6 @@ Ordinary compilation checks new project declarations while importing dependency 
 The kernel establishes formal derivability. It does not establish that a custom predicate expresses the manuscript's PDE, that the source manuscript has been faithfully transcribed, that the operating system/compiler hardware is flawless, or that the documentation's English claims follow from the types. Those obligations belong to semantic review and reproducibility review.
 
 The independent publication audit has identified a scope qualification for Proposition 4.6. The author has [confirmed its inherited prepared-family and measured-phase scope](../reports/AUTHOR_SCOPE_CLARIFICATION.md). That clarification does not by itself complete the other statement reviews or kernel checks. See [semantic correspondence](SEMANTIC_CORRESPONDENCE.md) and [release readiness](../RELEASE_READINESS_REPORT.md).
+
+
+The publication tooling also binds split `.olean.server` and `.olean.private` inputs. New compile receipts hash every emitted part; legacy main-only receipts are identified explicitly. Verification snapshots all project, public-cache and toolchain object parts before checking and requires the exact same set and bytes afterward. A successful fresh replay therefore refers to stable recorded kernel inputs. It does not retroactively create compile-time hashes absent from an earlier run.

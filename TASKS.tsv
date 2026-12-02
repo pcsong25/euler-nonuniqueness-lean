@@ -1,9 +1,13 @@
 TASK	STATUS	NEXT_ACTION
-Source export	VERIFIED_STATIC	Compare final manifests before push
-Dependencies and license	VERIFIED_STATIC	Complete runtime isolated build
-Laptop source build	RUNNING	Inspect .lake/reproductions/macbook/build-driver.log
-Remote source build	RUNNING	Inspect authorized SSH reproduction directory
-Kernel verification	PENDING_BUILD	Run scripts/release_verify.py with actual evidence
-Semantic correspondence	UNRESOLVED	Await author scope interpretation; review remaining nodes
-Blueprint	IN_PROGRESS	Compile web/PDF and actual name check
-Private GitHub and CI	CREATED_PRIVATE	Push sanitized candidate and inspect workflow runs
+Frozen source and closure	VERIFIED_STATIC	Independent reviewer matched all2752 original fingerprints
+Dependencies and license	VERIFIED_STATIC	Complete isolated runtime build
+Laptop source build	RUNNING	.lake/reproductions/macbook/build-driver.log
+Remote source build	RUNNING	SSH spc /tmp/euler-publication-20261202/build-driver.log
+Kernel verification	QUEUED_AFTER_BUILD	Refresh remote finalized verifier before snapshot/replay
+Statement correspondence	REVIEWS_COMPLETE	Integrate final10 receipts, retain all source-scope qualifications
+Blueprint	DOC_BUILD_PASS	All36 marking update; proof green requires actual complete kernel evidence
+Private GitHub	PUSHED_PRIVATE	9e2d899 on release-preparation
+Docs CI	PASS	46933729272 and46933997596 actualsuccessful
+Source CI	IN_PROGRESS	46933997513 cacheddependencysetup after resourcegatePASS
+Semantic CI	HONEST_FAIL_OLD_REVIEW_STATE	Push all36 reviewed approvals after integration
+Tooling review fixes	WIP_TESTED_IN_STEPS	Splitobjectparts and Linuxhome privacy gaps

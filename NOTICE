@@ -83,3 +83,14 @@ Nonuniqueness of the 2D Euler Evolutions with L1 intersection Lp Vorticity,
 arXiv:2610.40553v1, 29 October 2026, https://arxiv.org/abs/2610.40553v1.
 The manuscript PDF and extracted text are not bundled. The software license
 does not assert redistribution rights in the manuscript.
+
+LeanBlueprint template adaptations
+---------------------------------
+TeX compatibility macros and blueprint scaffolding adapt the LeanBlueprint
+project at revision 56e066d30fb7b608a63f4241fee80982d7eae3ef:
+https://github.com/PatrickMassot/leanblueprint
+The actual upstream LICENSE at that revision is Apache License 2.0.
+The upstream NOTICE is retained in LICENSES/LeanBlueprint-NOTICE.txt.
+The license is retained in LICENSES/LeanBlueprint-Apache-2.0.txt (SHA-256 b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1).
+This attribution supersedes the initial mistaken MIT description; the
+upstream license was verified directly during publication preparation.

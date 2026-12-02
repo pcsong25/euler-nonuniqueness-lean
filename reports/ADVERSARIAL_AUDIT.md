@@ -21,7 +21,7 @@ The independently expanded main target has only `p : ℝ` and `1 < p` as univers
 
 The inspected finite cascade uses one original shooting function on nested parameter intervals and chooses the hierarchy scale before all cutoffs. Its assembly constructs finite data and selected crossings from earlier theorems. The final theorem does not depend on the later named Proposition 4.6 wrapper. The author's clarification resolves the intended source scope. The scope finding therefore does not itself show the main theorem is false or that its cascade is assumed.
 
-This is a focused independent review, not a claim that every one of the 82,189 reachable proof declarations or all 36 broad source statements was newly read by a human. The unreviewed correspondence obligations remain explicit. See [detailed findings](ADVERSARIAL_SEMANTIC_REVIEW.md), [focused correspondence](../docs/SEMANTIC_CORRESPONDENCE.md) and [all-result mapping](RESULT_MAP.json).
+This is a focused independent review, not a claim that every one of the 82,189 reachable proof declarations or all 36 broad source statements was newly read by a human. The subsequent section reviews complete the 36 statement decisions with explicit scopes; this still does not constitute a manual rereading of every proof dependency. See [detailed findings](ADVERSARIAL_SEMANTIC_REVIEW.md), [focused correspondence](../docs/SEMANTIC_CORRESPONDENCE.md) and [all-result mapping](RESULT_MAP.json).
 
 ## Integrity and code quality
 
@@ -32,3 +32,13 @@ No proof optimization or import refactor was attempted. The export retains the o
 ## Release judgment
 
 The repository cannot yet be described as fully publication-ready. In particular, passing Lean compilation cannot resolve S1/S2 or make unreviewed source correspondences green. See [the readiness report](../RELEASE_READINESS_REPORT.md) for the latest independently evidenced gate results and remaining author actions.
+
+
+## Subsequent tooling review
+
+An independent reviewer matched all 2,752 original-file fingerprints against the frozen Git blobs and found no undocumented source change. Two tooling findings were addressed:
+
+- Split object receipts: future compilation binds every emitted main/server/private part. Existing fresh builds retain explicit legacy receipt classification; new verification snapshots every project/public/toolchain object part before and after the actual replay and rejects mutations/deletions, including removal of both companions of a module-format source. No old receipt is relabelled as contemporaneously complete.
+- Artifact privacy: the upload gate now covers Linux as well as Mac home paths. GitHub service exceptions are restricted to a verified hosted Linux context and the repository-derived workspace plus the pinned toolchain/public cache subtrees. Other home paths and traversal/lookalike paths remain rejected.
+
+These are audit/input-binding improvements; neither required a mathematical source change. Their negative controls and complete test results are recorded with the release tooling checks. New full source and kernel execution remains pending, so the machine certificate stays PARTIAL.

@@ -123,6 +123,68 @@ def validate_module_command(project, name, command):
     require(command == expected, f'Unexpected module build command source/output/options for {name}')
 
 
+def validate_record_parts(target, record, source=None):
+    actual = build_tools.hash_object_parts(target)
+    require(actual.get('main') == record.get('object_sha256'), f'Changed/missing main kernel object part: {target.name}')
+    require(set(actual) in ({'main'}, {'main', 'server', 'private'}), f'Incomplete kernel object parts: {target.name}')
+    source_is_module = source is not None and bool(re.search(r'^\s*module\s*$', build_tools.lean_code(Path(source).read_text()), re.M))
+    if source_is_module:
+        require(len(actual) == 3, f'Missing required split kernel object parts for module source: {target.name}')
+    if 'object_parts_sha256' not in record:
+        return 'legacy-main-only'
+    require(record['object_parts_sha256'] == actual, f'Changed/missing compiled kernel object part: {target.name}')
+    if record.get('object_format_expected') == 'module-split':
+        require(len(actual) == 3, f'Missing required split kernel object parts: {target.name}')
+    return 'all-emitted-parts'
+
+
+def kernel_input_roots(project, packages, toolchain_prefix):
+    roots = {'project': project / '.lake/build/lib/lean', 'toolchain': toolchain_prefix / 'lib/lean'}
+    roots.update({'package:' + name: project / '.lake/packages' / name / '.lake/build/lib/lean' for name in packages})
+    return roots
+
+
+def snapshot_kernel_inputs(roots):
+    """Hash the complete object trees, a superset of imported proof-body inputs."""
+    files, sizes, owners = {}, {}, {}
+    for owner, value in sorted(roots.items()):
+        root = Path(value).resolve()
+        owners[owner] = 0
+        if not root.is_dir():
+            if owner in ('project', 'toolchain'):
+                raise ValueError('Missing kernel object root for ' + owner)
+            continue
+        for directory, children, names in os.walk(root, followlinks=False):
+            base = Path(directory)
+            for name in children:
+                require(not (base / name).is_symlink(), 'Kernel object subdirectory symlink is forbidden for ' + owner)
+            for name in sorted(names):
+                if not (name.endswith('.olean') or name.endswith('.olean.server') or name.endswith('.olean.private')):
+                    continue
+                path = base / name
+                require(not path.is_symlink(), 'Kernel object part symlink is forbidden for ' + owner)
+                relative = path.relative_to(root).as_posix()
+                key = owner + '::' + relative
+                files[key] = build_tools.digest(path)
+                sizes[key] = path.stat().st_size
+                owners[owner] += 1
+    # Split format always has all three parts in the pinned compiler. A lone
+    # legacy .olean is valid; orphan/missing companion parts are never accepted.
+    for key in files:
+        if key.endswith('.olean.server') or key.endswith('.olean.private'):
+            main = key.rsplit('.', 1)[0]
+            require(main in files and main + '.server' in files and main + '.private' in files,
+                    'Incomplete split kernel object parts for ' + main)
+    return {'schema_version': 1,
+            'scope': 'All .olean/.olean.server/.olean.private files under project, all nine pinned public package caches and pinned toolchain lib/lean; a superset of imported kernel proof-body inputs',
+            'owners': owners, 'files': files, 'bytes': sum(sizes.values()), 'file_count': len(files)}
+
+
+def require_unchanged_kernel_inputs(before, after):
+    require(before['files'] == after['files'] and before['owners'] == after['owners'],
+            'Kernel object part set/content changed between the before/after verification snapshots')
+
+
 def validate_build(project, path):
     data = json.loads(path.read_text())
     require(data.get('status') == 'PASS', 'A successful fresh project-source build is required')
@@ -131,6 +193,7 @@ def validate_build(project, path):
     require(data.get('compiled_modules') == len(graph) == data.get('modules'), 'Incomplete build module count')
     stamps = data.get('module_records_sha256', {})
     require(set(stamps) == set(graph), 'Build stamps do not cover the whole aggregate graph')
+    receipt_kinds = Counter()
     for name, expected in stamps.items():
         stamp = path.parent / 'modules' / (name + '.json')
         require(stamp.is_file() and build_tools.digest(stamp) == expected, f'Changed/missing build stamp for {name}')
@@ -139,10 +202,14 @@ def validate_build(project, path):
         object_path = project / '.lake/build/lib/lean' / (name.replace('.', '/') + '.olean')
         source = project / (name.replace('.', '/') + '.lean')
         require(record['exit'] == 0 and record['log_sha256'] == build_tools.digest(log), f'Failed or changed build log for {name}')
-        require(object_path.is_file() and record['object_sha256'] == build_tools.digest(object_path), f'Changed/missing object for {name}')
+        receipt_kinds[validate_record_parts(object_path, record, source=source)] += 1
         require(record['source_sha256'] == build_tools.digest(source), f'Changed source for {name}')
         validate_module_command(project, name, record['command'])
     require(data['packages'] == build_tools.verify_packages(project, project / '.lake/packages'), 'Pinned public package sources differ')
+    data['validated_project_compile_receipt_coverage'] = {
+        'all_emitted_parts_modules': receipt_kinds['all-emitted-parts'],
+        'legacy_main_only_modules': receipt_kinds['legacy-main-only'],
+        'qualification': 'New receipts bind every emitted project kernel object part immediately after compilation. Legacy receipts bind only main .olean bytes; split-part hashes first captured at verification are not retrospective compilation receipts.'}
     return data
 
 
@@ -262,6 +329,7 @@ def verify(project, build_path, output, result_map=None, kernel_mode='named'):
                    'imported_bodies_independently_replayed': False,
                    'record_path_encoding': '$PROJECT and $EVIDENCE replace absolute directory prefixes; log hashes cover original unchanged bytes'}
     started = time.monotonic()
+    before_snapshot = input_roots = None
 
     def run(label, command, expected_success=True):
         log = output / (label + '.log')
@@ -279,6 +347,26 @@ def verify(project, build_path, output, result_map=None, kernel_mode='named'):
                             'verification_source_commit': build_tools.git(project, 'rev-parse', 'HEAD'),
                             'verifier_sha256': build_tools.digest(__file__), 'packages': build['packages'],
                             'lean_toolchain': build['lean_toolchain'], 'compiled_modules': build['compiled_modules']})
+        certificate['project_compile_receipt_coverage'] = build['validated_project_compile_receipt_coverage']
+        certificate['audit_tool_sha256'] = {
+            'release_verify.py': build_tools.digest(__file__),
+            'release_build.py': build_tools.digest(build_tools.__file__),
+            'declaration_inventory.py': build_tools.digest(Path(__file__).parent / 'declaration_inventory.py'),
+            'trust_scan.py': build_tools.digest(project / 'scripts/trust_scan.py')}
+        _, prefix_output = run('pinned-toolchain-prefix', ['lake', 'env', 'lean', '--print-prefix'])
+        prefix = Path(prefix_output.strip())
+        require(prefix.is_absolute() and (prefix / 'lib/lean').is_dir(), 'Invalid pinned toolchain object path')
+        input_roots = kernel_input_roots(project, build['packages'], prefix)
+        before_snapshot = snapshot_kernel_inputs(input_roots)
+        build_tools.write_json(output / 'kernel-inputs-before.json', before_snapshot)
+        certificate['kernel_input_objects'] = {
+            'scope': before_snapshot['scope'], 'owners': before_snapshot['owners'],
+            'file_count': before_snapshot['file_count'], 'bytes': before_snapshot['bytes'],
+            'before_snapshot_sha256': build_tools.digest(output / 'kernel-inputs-before.json'),
+            'snapshot_timing': 'before all Lean source/type/body/kernel checks and after checks/replay',
+            'unchanged': False,
+            'public_cache_provenance': 'Pinned clean public sources; matching preloaded object caches. Object bytes first bound here at verification, not rebuilt.',
+            'toolchain_provenance': 'Pinned installed Lean toolchain; object bytes bound before and after verification.'}
         map_path = Path(result_map).resolve() if result_map else project / 'reports/RESULT_MAP.json'
         mapping = json.loads(map_path.read_text())
         names = result_declarations(mapping)
@@ -382,6 +470,16 @@ def verify(project, build_path, output, result_map=None, kernel_mode='named'):
         certificate['status'] = 'PASS'
     except (Exception, KeyboardInterrupt) as error:
         certificate['errors'].append(f'{type(error).__name__}: {error}')
+    if before_snapshot is not None:
+        try:
+            after_snapshot = snapshot_kernel_inputs(input_roots)
+            build_tools.write_json(output / 'kernel-inputs-after.json', after_snapshot)
+            certificate['kernel_input_objects']['after_snapshot_sha256'] = build_tools.digest(output / 'kernel-inputs-after.json')
+            require_unchanged_kernel_inputs(before_snapshot, after_snapshot)
+            certificate['kernel_input_objects']['unchanged'] = True
+        except (Exception, KeyboardInterrupt) as error:
+            certificate['status'] = 'PARTIAL'
+            certificate['errors'].append(f'{type(error).__name__}: {error}')
     certificate['seconds'] = round(time.monotonic() - started, 6)
     usage = resource.getrusage(resource.RUSAGE_CHILDREN)
     certificate['largest_child_maxrss_bytes'] = int(usage.ru_maxrss * (1 if sys.platform == 'darwin' else 1024))

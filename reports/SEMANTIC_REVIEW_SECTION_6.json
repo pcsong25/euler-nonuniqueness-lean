@@ -1,0 +1,133 @@
+{
+  "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+  "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+  "receipts": [
+    {
+      "label": "Proposition 6.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.Proposition61.target"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.Lemma62.exists_global"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.SourceVelocityCompactness.exists_limit"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.lemma_6_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.5",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.lemma_6_5"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Corollary 6.6",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.FiniteDiskEulerContinuity.canonical_tags",
+        "EulerLean.Euler.FiniteDiskParameterContinuity.continuous_paths",
+        "EulerLean.Euler.FiniteDiskCrossingNeighborhood.local_crossings"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 6.7",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.OriginalProposition67Global.exists_family",
+        "EulerLean.Patch.OriginalProposition67ScaleChoice.exists_global_family"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 6.8",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.OriginalCommonEulerLimit.exists_family",
+        "EulerLean.Patch.OriginalProposition68.exists_instability"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.9",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.ShapeStatistic.statistic_formula",
+        "EulerLean.Patch.ShapeStatistic.statistic_eq_max",
+        "EulerLean.Patch.ShapeStatistic.permutation_invariant",
+        "EulerLean.Patch.ShapeStatisticBounds.exists_matching_bound"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 6.10",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.OriginalFixedEulerObservable.exists_family"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    }
+  ]
+}

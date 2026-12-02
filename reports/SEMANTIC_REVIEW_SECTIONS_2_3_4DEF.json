@@ -1,0 +1,117 @@
+{
+  "review_scope": "Expanded statement correspondence, not proof-subclosure replay",
+  "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+  "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+  "receipts": [
+    {
+      "label": "Proposition 2.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Vortex.proposition_2_1"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 2.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Vortex.proposition_2_2"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 2.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Vortex.lemma_2_3"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 2.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Vortex.proposition_2_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 3.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Scales.lemma_3_1"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 3.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_3_2"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 3.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_3_3",
+        "EulerLean.Patch.lemma_3_3_of_finite_budget"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 3.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_3_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Definition 4.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.Definition41.Regime",
+        "EulerLean.Patch.BootstrapFinitePair.original"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    }
+  ]
+}

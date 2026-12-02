@@ -1,0 +1,128 @@
+{
+  "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+  "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+  "receipts": [
+    {
+      "label": "Lemma 4.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.Lemma42Definition41.eventually_all_cutoffs"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 4.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_4_3"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 4.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_4_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 4.5",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.Proposition45.eventually_all_cutoffs"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 5.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_5_1"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 5.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_5_2_measured"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Lemma 5.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_3",
+        "EulerLean.Patch.SourceOutgoingPairComparison.exists_constants"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Lemma 5.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 5.5",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_5_5",
+        "EulerLean.Patch.Proposition55.on_paths"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 5.6",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_5_6"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    }
+  ]
+}

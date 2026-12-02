@@ -87,6 +87,31 @@ out.write_text('compiled '+source.name)
             self.assertEqual(record['exit'], 9)
             self.assertFalse((logdir / 'certificate.json').exists())
 
+    def test_split_module_records_every_emitted_kernel_object_part(self):
+        b = builder()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'EulerLean.lean').write_text('module\n')
+            tool = root / 'compiler.py'
+            tool.write_text("import pathlib,sys\na=sys.argv[1:]\np=pathlib.Path(a[a.index('-o')+1])\np.write_text('main')\npathlib.Path(str(p)+'.server').write_text('server')\npathlib.Path(str(p)+'.private').write_text('private')\n")
+            records = b.run_modules(root, {'EulerLean': set()}, root / 'logs', 1, [sys.executable, str(tool)])
+            record = records['EulerLean']
+            self.assertIn('object_parts_sha256', record, 'Split object parts are not bound to compile receipts')
+            self.assertEqual(set(record['object_parts_sha256']), {'main', 'server', 'private'})
+            self.assertEqual(record['object_sha256'], record['object_parts_sha256']['main'])
+
+    def test_split_module_missing_server_or_private_is_not_success(self):
+        b = builder()
+        for missing in ['server', 'private']:
+            with self.subTest(missing=missing), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                (root / 'EulerLean.lean').write_text('module\n')
+                tool = root / 'compiler.py'
+                present = 'private' if missing == 'server' else 'server'
+                tool.write_text("import pathlib,sys\na=sys.argv[1:]\np=pathlib.Path(a[a.index('-o')+1])\np.write_text('main')\npathlib.Path(str(p)+'." + present + "').write_text('one split part')\n")
+                with self.assertRaisesRegex(RuntimeError, 'object part|split'):
+                    b.run_modules(root, {'EulerLean': set()}, root / 'logs', 1, [sys.executable, str(tool)])
+
     def test_zero_exit_without_object_is_failure(self):
         b = builder()
         with tempfile.TemporaryDirectory() as temp:

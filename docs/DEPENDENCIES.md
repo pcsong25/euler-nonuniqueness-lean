@@ -48,3 +48,8 @@ The authoritative manuscript is [arXiv:2610.40553v1](https://arxiv.org/abs/2610.
 ## Verification boundary
 
 This inventory was computed without accessing the private library or running a Lean build. It establishes complete public/local source resolution, not successful release compilation or mathematical equivalence. The separately executed clean-build and private-path-denial results must be read from the release certificates. Cached public dependency artifacts remain separate inputs to the clean project build; their use is not described as rebuilding public dependencies from source.
+
+
+## Curating the aggregate
+
+The 36 result source union is smaller than the original registered aggregate. The release retains the remaining registered modules to reproduce the original 12,377-public-declaration audit and its exact aggregate coverage. They are audit-relevant, not hidden private prerequisites. Dropping them would change that public inventory; no unmeasured proof/import refactor was attempted. Twenty-seven other original production-tree files outside the aggregate were excluded; the two separate audit modules were retained.

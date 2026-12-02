@@ -2,7 +2,29 @@ name: Source and kernel
 
 on:
   push:
+    paths:
+      - "**/*.lean"
+      - "lean-toolchain"
+      - "lakefile.*"
+      - "lake-manifest.json"
+      - "scripts/**"
+      - "tests/**"
+      - "reports/RESULT_MAP.json"
+      - "reports/THEOREM12_DEPENDENCIES.tsv.gz"
+      - "certificates/SOURCE_MANIFEST.json"
+      - ".github/workflows/source-proof.yml"
   pull_request:
+    paths:
+      - "**/*.lean"
+      - "lean-toolchain"
+      - "lakefile.*"
+      - "lake-manifest.json"
+      - "scripts/**"
+      - "tests/**"
+      - "reports/RESULT_MAP.json"
+      - "reports/THEOREM12_DEPENDENCIES.tsv.gz"
+      - "certificates/SOURCE_MANIFEST.json"
+      - ".github/workflows/source-proof.yml"
   workflow_dispatch:
 
 permissions:

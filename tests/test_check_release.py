@@ -2,9 +2,11 @@
 import hashlib
 import importlib.util
 import json
+import os
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -145,6 +147,64 @@ class ReleaseIntegrityTests(unittest.TestCase):
             (root / 'compiler.log').write_text('/' + 'Users/alice/Documents/private/Source.lean\n')
             with self.assertRaisesRegex(ValueError, 'path|private|personal'):
                 checker().check_artifacts(root)
+
+    def test_linux_personal_home_in_upload_evidence_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ, {}, clear=True):
+            root = Path(temp)
+            (root / 'compiler.log').write_text('/' + 'home/alice/private/Source.lean\n')
+            with self.assertRaisesRegex(ValueError, 'path|private|personal'):
+                checker().check_artifacts(root)
+
+    def test_runner_paths_require_guarded_hosted_linux_context(self):
+        workspace = '/' + 'home/runner/work/euler/euler'
+        context = {'GITHUB_ACTIONS': 'true', 'RUNNER_ENVIRONMENT': 'github-hosted',
+                   'RUNNER_OS': 'Linux', 'GITHUB_REPOSITORY': 'example/euler',
+                   'GITHUB_WORKSPACE': workspace}
+        invalid_contexts = [{}, {**context, 'GITHUB_ACTIONS': 'false'},
+                            {**context, 'RUNNER_ENVIRONMENT': 'self-hosted'},
+                            {**context, 'RUNNER_OS': 'macOS'},
+                            {**context, 'GITHUB_REPOSITORY': 'example/other'},
+                            {**context, 'GITHUB_WORKSPACE': '/' + 'home/alice/private'}]
+        for environment in invalid_contexts:
+            with self.subTest(environment=environment), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                (root / 'compiler.log').write_text(workspace + '/EulerLean.lean\n')
+                with patch.dict(os.environ, environment, clear=True):
+                    with self.assertRaisesRegex(ValueError, 'path|private|personal'):
+                        checker().check_artifacts(root)
+
+    def test_guarded_hosted_workspace_and_public_caches_are_accepted(self):
+        workspace = '/' + 'home/runner/work/euler/euler'
+        context = {'GITHUB_ACTIONS': 'true', 'RUNNER_ENVIRONMENT': 'github-hosted',
+                   'RUNNER_OS': 'Linux', 'GITHUB_REPOSITORY': 'example/euler',
+                   'GITHUB_WORKSPACE': workspace}
+        with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ, context, clear=True):
+            root = Path(temp)
+            (root / 'compiler.log').write_text('\n'.join([
+                workspace + '/EulerLean.lean',
+                '/' + 'home/runner/.elan/toolchains/leanprover--lean4---v4.33.0/lib/lean/Init.olean',
+                '/' + 'home/runner/.cache/mathlib/cache-file.ltar',
+            ]) + '\n')
+            self.assertEqual(checker().check_artifacts(root), 1)
+
+    def test_hosted_exception_rejects_other_homes_and_prefix_escapes(self):
+        workspace = '/' + 'home/runner/work/euler/euler'
+        context = {'GITHUB_ACTIONS': 'true', 'RUNNER_ENVIRONMENT': 'github-hosted',
+                   'RUNNER_OS': 'Linux', 'GITHUB_REPOSITORY': 'example/euler',
+                   'GITHUB_WORKSPACE': workspace}
+        paths = ['/' + 'home/alice/private/Source.lean',
+                 '/' + 'home/runner/private/Source.lean',
+                 workspace + '-private/Source.lean',
+                 workspace + '/../../private/Source.lean',
+                 '/' + 'home/runner/.elan/toolchains/other-version/Init.olean',
+                 '/' + 'home/runner/.cache/mathlib-private/Source.lean']
+        for value in paths:
+            with self.subTest(path=value), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                (root / 'compiler.log').write_text(value + '\n')
+                with patch.dict(os.environ, context, clear=True):
+                    with self.assertRaisesRegex(ValueError, 'path|private|personal'):
+                        checker().check_artifacts(root)
 
 
 if __name__ == '__main__':

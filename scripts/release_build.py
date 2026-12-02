@@ -19,15 +19,19 @@ LOCKS = ('lean-toolchain', 'lakefile.toml', 'lake-manifest.json')
 
 
 def digest(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    value = hashlib.sha256()
+    with Path(path).open('rb') as source:
+        for chunk in iter(lambda: source.read(1024 * 1024), b''):
+            value.update(chunk)
+    return value.hexdigest()
 
 
 def write_json(path, value):
     Path(path).write_text(json.dumps(value, indent=2, sort_keys=True) + '\n')
 
 
-def imports(text):
-    """Read import commands after removing nested comments and string literals."""
+def lean_code(text):
+    """Remove nested comments and string literals while preserving command lines."""
     output = []
     i = depth = 0
     while i < len(text):
@@ -66,8 +70,12 @@ def imports(text):
             i += 1
     if depth:
         raise ValueError('Unclosed Lean block comment')
+    return ''.join(output)
+
+
+def imports(text):
     result = []
-    for match in re.finditer(r'^\s*(?:(?:public|private|meta)\s+)*import\s+([^\n]+)', ''.join(output), re.M):
+    for match in re.finditer(r'^\s*(?:(?:public|private|meta)\s+)*import\s+([^\n]+)', lean_code(text), re.M):
         for name in match[1].split():
             if not re.fullmatch(r"[\w']+(?:\.[\w']+)*", name):
                 raise ValueError(f'Unsupported import syntax: {name}')
@@ -139,6 +147,23 @@ def verify_packages(project, packages):
     return revisions
 
 
+def object_part_paths(target):
+    """Pinned Lean 4.33 exported/server/private filenames; legacy has main only."""
+    target = Path(target)
+    return {'main': target, 'server': Path(str(target) + '.server'),
+            'private': Path(str(target) + '.private')}
+
+
+def hash_object_parts(target):
+    result = {}
+    for role, path in object_part_paths(target).items():
+        if path.is_symlink():
+            raise ValueError(f'Kernel object part symlink is forbidden: {path.name}')
+        if path.is_file():
+            result[role] = digest(path)
+    return result
+
+
 def source_hashes(project):
     project = Path(project)
     files = [project / p for p in (*LOCKS, 'EulerLean.lean')]
@@ -172,12 +197,17 @@ def run_modules(project, graph, logs, workers, compiler=('lake', 'env', 'lean'))
                    '-R', str(project), '-o', str(target), str(source)]
         record = command_record(command, project, logs / (name + '.log'), module=name,
                                 source_sha256=digest(source))
-        record['object_sha256'] = digest(target) if target.is_file() else None
+        record['object_parts_sha256'] = hash_object_parts(target)
+        record['object_sha256'] = record['object_parts_sha256'].get('main')
+        record['object_format_expected'] = 'module-split' if re.search(r'^\s*module\s*$', lean_code(source.read_text()), re.M) else 'legacy-single'
         write_json(logs / (name + '.json'), record)
         if record['exit']:
             raise RuntimeError(f'Lean failed for {name} (exit {record["exit"]}); see {record["log"]}')
         if not record['object_sha256']:
             raise RuntimeError(f'Lean produced no object for {name}; see {record["log"]}')
+        roles = set(record['object_parts_sha256'])
+        if roles not in ({'main'}, {'main', 'server', 'private'}) or (record['object_format_expected'] == 'module-split' and len(roles) != 3):
+            raise RuntimeError(f'Lean produced incomplete required split object parts for {name}; see {record["log"]}')
         return name, record
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
@@ -214,6 +244,7 @@ def build(project, output, workers=2, packages=None):
         raise ValueError('Evidence output must be new or empty; existing evidence is never overwritten')
     output.mkdir(parents=True, exist_ok=True)
     certificate = {'status': 'PARTIAL', 'scope': 'fresh project-source build; cached public imports',
+                   'object_receipt_format': 'all-emitted-kernel-parts-v1',
                    'started_utc': datetime.now(timezone.utc).isoformat(), 'workers': workers,
                    'machine': machine_info(), 'commands': [], 'errors': []}
     start = time.monotonic()

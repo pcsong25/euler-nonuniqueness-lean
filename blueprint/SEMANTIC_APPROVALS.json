@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+  "scope": "Receipts authorize statement-correspondence marks only, never proof correctness or fresh kernel replay. The parent reviews evidence before integrating new receipts.",
+  "receipts": [
+    {
+      "label": "Definition 1.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.definition11_iff_distribution_momentum"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit statement inspection; parent-reviewed receipt",
+      "evidence": "docs/SEMANTIC_CORRESPONDENCE.md",
+      "scope_description": "Expanded public statement and selected assembly; complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Theorem 1.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.theorem12"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit statement inspection; parent-reviewed receipt",
+      "evidence": "docs/SEMANTIC_CORRESPONDENCE.md",
+      "scope_description": "Expanded public statement and selected assembly; complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 2.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Vortex.proposition_2_1"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 2.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Vortex.proposition_2_2"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 2.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Vortex.lemma_2_3"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 2.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Vortex.proposition_2_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 3.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Scales.lemma_3_1"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 3.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_3_2"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 3.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_3_3",
+        "EulerLean.Patch.lemma_3_3_of_finite_budget"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 3.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_3_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Definition 4.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.Definition41.Regime",
+        "EulerLean.Patch.BootstrapFinitePair.original"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit direct frozen-source and pinned-PDF comparison; parent-authorized integration",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_2_3_4DEF.md",
+      "scope_description": "Exact expanded local statement, critical predicates, hypotheses and constant order reviewed as documented; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 4.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.Lemma42Definition41.eventually_all_cutoffs"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 4.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_4_3"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 4.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_4_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 4.5",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.Proposition45.eventually_all_cutoffs"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 4.6",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_4_6",
+        "EulerLean.Patch.Proposition46.realize"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent semantic_audit statement inspection; parent-reviewed receipt",
+      "evidence": "docs/SEMANTIC_CORRESPONDENCE.md",
+      "scope_description": "Expanded statement and actual prepared/admitted predicates inspected; author confirms those restrictions are inherited in source Proposition 4.6. Complete proof subclosure not independently reread.",
+      "scope_code": "prepared_section62_and_admitted_phase",
+      "author_scope_evidence": "reports/AUTHOR_SCOPE_CLARIFICATION.md"
+    },
+    {
+      "label": "Proposition 5.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_5_1"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 5.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_5_2_measured"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Lemma 5.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_3",
+        "EulerLean.Patch.SourceOutgoingPairComparison.exists_constants"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Lemma 5.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 5.5",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_5_5",
+        "EulerLean.Patch.Proposition55.on_paths"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Proposition 5.6",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.proposition_5_6"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent dependency_audit mathematical statement review; primary reviewer inspected all ten decisions and qualifications",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTIONS_4_5.md",
+      "scope_description": "Prescribed-construction/common-stopped-interval scope, with explicit Prepared, InitialGap, phase, interval-interior and companion-formulation qualifications detailed in the review; no broader arbitrary-history assertion or proof-subclosure reread."
+    },
+    {
+      "label": "Lemma 5.7",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_7"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Primary reviewer: direct frozen-source and rendered-PDF statement comparison",
+      "evidence": "reports/SEMANTIC_REVIEW_LATE_SECTION_5.md",
+      "scope_description": "Exact source quantifiers and critical predicate meanings reviewed; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 5.8",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_8"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Primary reviewer: direct frozen-source and rendered-PDF statement comparison",
+      "evidence": "reports/SEMANTIC_REVIEW_LATE_SECTION_5.md",
+      "scope_description": "Source local stopped-prefix result; available section neighborhood and same-pair joint continuation are explicit."
+    },
+    {
+      "label": "Lemma 5.9",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_9"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Primary reviewer: direct frozen-source and rendered-PDF statement comparison",
+      "evidence": "reports/SEMANTIC_REVIEW_LATE_SECTION_5.md",
+      "scope_description": "Exact source quantifiers and critical predicate meanings reviewed; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 5.10",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_10",
+        "EulerLean.Patch.lemma_5_10_at_phase",
+        "EulerLean.Patch.BootstrapContinuousScattering.original_family"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Primary reviewer: direct frozen-source and rendered-PDF statement comparison",
+      "evidence": "reports/SEMANTIC_REVIEW_LATE_SECTION_5.md",
+      "scope_description": "Exact source quantifiers and critical predicate meanings reviewed; proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 6.1",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.Proposition61.target"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.2",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.Lemma62.exists_global"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.3",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.SourceVelocityCompactness.exists_limit"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.4",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.lemma_6_4"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.5",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.lemma_6_5"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Corollary 6.6",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Euler.FiniteDiskEulerContinuity.canonical_tags",
+        "EulerLean.Euler.FiniteDiskParameterContinuity.continuous_paths",
+        "EulerLean.Euler.FiniteDiskCrossingNeighborhood.local_crossings"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 6.7",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.OriginalProposition67Global.exists_family",
+        "EulerLean.Patch.OriginalProposition67ScaleChoice.exists_global_family"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 6.8",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.OriginalCommonEulerLimit.exists_family",
+        "EulerLean.Patch.OriginalProposition68.exists_instability"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 6.9",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.ShapeStatistic.statistic_formula",
+        "EulerLean.Patch.ShapeStatistic.statistic_eq_max",
+        "EulerLean.Patch.ShapeStatistic.permutation_invariant",
+        "EulerLean.Patch.ShapeStatisticBounds.exists_matching_bound"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    },
+    {
+      "label": "Proposition 6.10",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.OriginalFixedEulerObservable.exists_family"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Independent certificate_audit reviewer; primary reviewer inspected report and declaration combinations",
+      "evidence": "reports/SEMANTIC_REVIEW_SECTION_6.md",
+      "scope_description": "Expanded source statement and critical predicates compared to rendered pinned PDF; representation conventions and companion declarations recorded. Complete proof subclosure not independently reread."
+    }
+  ]
+}

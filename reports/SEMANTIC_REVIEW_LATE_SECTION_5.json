@@ -1,0 +1,57 @@
+{
+  "review_scope": "Expanded statement correspondence, not proof-subclosure replay",
+  "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+  "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+  "receipts": [
+    {
+      "label": "Lemma 5.7",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_7"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Primary reviewer: direct frozen-source and rendered-PDF statement comparison",
+      "evidence": "reports/SEMANTIC_REVIEW_LATE_SECTION_5.md",
+      "scope_description": "Exact source quantifiers and critical predicate meanings reviewed; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 5.8",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_8"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Primary reviewer: direct frozen-source and rendered-PDF statement comparison",
+      "evidence": "reports/SEMANTIC_REVIEW_LATE_SECTION_5.md",
+      "scope_description": "Source local stopped-prefix result; available section neighborhood and same-pair joint continuation are explicit."
+    },
+    {
+      "label": "Lemma 5.9",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_9"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Primary reviewer: direct frozen-source and rendered-PDF statement comparison",
+      "evidence": "reports/SEMANTIC_REVIEW_LATE_SECTION_5.md",
+      "scope_description": "Exact source quantifiers and critical predicate meanings reviewed; proof subclosure not independently reread."
+    },
+    {
+      "label": "Lemma 5.10",
+      "source_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+      "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+      "declarations": [
+        "EulerLean.Patch.lemma_5_10",
+        "EulerLean.Patch.lemma_5_10_at_phase",
+        "EulerLean.Patch.BootstrapContinuousScattering.original_family"
+      ],
+      "review_kind": "expanded_statement_correspondence",
+      "reviewer": "Primary reviewer: direct frozen-source and rendered-PDF statement comparison",
+      "evidence": "reports/SEMANTIC_REVIEW_LATE_SECTION_5.md",
+      "scope_description": "Exact source quantifiers and critical predicate meanings reviewed; proof subclosure not independently reread."
+    }
+  ]
+}
