@@ -26,3 +26,5 @@ Continue only in this dedicated private export. Preserve proof revision `be1e0bd
 4. Prepare the private RC tag only when remote, CI and final candidate gates pass. Public visibility, Pages and public release remain outside the current scope.
 
 The generated browser distribution must retain its component licenses, notices and corresponding source. Run `blueprint/generate.py` after rendering to install those files. Earlier failed harness attempts remain preserved; their corrected issues did not change the mathematics.
+
+Live monitor: tool session `88053` runs ignored `.lake/watch-release.py`, polling source CI `46946168843` and the remote verification every 45 seconds. It does not alter jobs. Whole-import fresh replay is optional and must not delay primary completion after source CI and final review pass. The last observed fresh checker was actively using one CPU with about 3.1 GiB current RSS; that sample is not a peak measurement. Final remote resource timing will be recorded only after actual completion.

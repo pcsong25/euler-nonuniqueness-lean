@@ -8,3 +8,5 @@
 - No green semantic node based solely on declaration existence.
 - Transfer only the sanitized current-file archive for remote reproduction; exclude original development history.
 - GitHub remains private; no Pages, public release or paid compute.
+
+- Whole-import fresh-environment replay is an optional stronger check. Its background execution must not delay the private candidate after the required full-source CI, named-root audits and final review pass; its actual status and scope remain explicit. Any genuine trust failure it uncovers must still be investigated.
