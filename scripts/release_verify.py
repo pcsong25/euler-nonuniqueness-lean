@@ -403,7 +403,7 @@ def verify(project, build_path, output, result_map=None, kernel_mode='named'):
                                '\n'.join('#check @' + n + '\n#print axioms ' + n for n in names) + '\n')
         _, types = run('all-result-types-and-axioms', lean_command(project, type_source))
         predicate_source = output / 'ExpandedPredicates.lean'
-        predicate_source.write_text('import EulerLean\nset_option pp.all true\nset_option pp.maxDepth 100000\nset_option pp.maxSteps 10000000\n' + '\n'.join('#print ' + name for name in SEMANTIC_PREDICATES) + '\n')
+        predicate_source.write_text('import EulerLean\nset_option pp.all true\nset_option pp.deepTerms true\nset_option pp.maxSteps 10000000\n' + '\n'.join('#print ' + name for name in SEMANTIC_PREDICATES) + '\n')
         _, predicates = run('expanded-custom-predicates', lean_command(project, predicate_source))
         certificate['printed_semantic_predicates'] = list(SEMANTIC_PREDICATES)
         elaborated = output / 'ELABORATED_TYPES.txt'
