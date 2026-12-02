@@ -73,6 +73,38 @@ def lean_code(text):
     return ''.join(output)
 
 
+def uses_module_header(text):
+    """Lean 4.33 Module.header permits `module` only before prelude/imports.
+
+    Inspect the first noncomment token; a later Mathlib `module` tactic is not
+    a module-system header. Preserve strings as tokens rather than skipping them.
+    """
+    i = 1 if text.startswith('\ufeff') else 0
+    while i < len(text):
+        if text[i].isspace():
+            i += 1
+        elif text.startswith('--', i):
+            end = text.find('\n', i)
+            i = len(text) if end < 0 else end + 1
+        elif text.startswith('/-', i):
+            depth = 1
+            i += 2
+            while depth and i < len(text):
+                if text.startswith('/-', i):
+                    depth += 1
+                    i += 2
+                elif text.startswith('-/', i):
+                    depth -= 1
+                    i += 2
+                else:
+                    i += 1
+            if depth:
+                raise ValueError('Unclosed Lean block comment')
+        else:
+            break
+    return re.match(r'module(?=\s|$|/-|--)', text[i:]) is not None
+
+
 def imports(text):
     result = []
     for match in re.finditer(r'^\s*(?:(?:public|private|meta)\s+)*import\s+([^\n]+)', lean_code(text), re.M):
@@ -199,7 +231,7 @@ def run_modules(project, graph, logs, workers, compiler=('lake', 'env', 'lean'))
                                 source_sha256=digest(source))
         record['object_parts_sha256'] = hash_object_parts(target)
         record['object_sha256'] = record['object_parts_sha256'].get('main')
-        record['object_format_expected'] = 'module-split' if re.search(r'^\s*module\s*$', lean_code(source.read_text()), re.M) else 'legacy-single'
+        record['object_format_expected'] = 'module-split' if uses_module_header(source.read_text()) else 'legacy-single'
         write_json(logs / (name + '.json'), record)
         if record['exit']:
             raise RuntimeError(f'Lean failed for {name} (exit {record["exit"]}); see {record["log"]}')

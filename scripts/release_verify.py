@@ -127,7 +127,7 @@ def validate_record_parts(target, record, source=None):
     actual = build_tools.hash_object_parts(target)
     require(actual.get('main') == record.get('object_sha256'), f'Changed/missing main kernel object part: {target.name}')
     require(set(actual) in ({'main'}, {'main', 'server', 'private'}), f'Incomplete kernel object parts: {target.name}')
-    source_is_module = source is not None and bool(re.search(r'^\s*module\s*$', build_tools.lean_code(Path(source).read_text()), re.M))
+    source_is_module = source is not None and build_tools.uses_module_header(Path(source).read_text())
     if source_is_module:
         require(len(actual) == 3, f'Missing required split kernel object parts for module source: {target.name}')
     if 'object_parts_sha256' not in record:

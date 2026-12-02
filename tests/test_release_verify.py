@@ -184,6 +184,16 @@ class ReleaseVerifyTests(unittest.TestCase):
             source.write_text('/- module\n-/\n-- legacy source\n')
             self.assertEqual(v.validate_record_parts(target, legacy, source=source), 'legacy-main-only')
 
+    def test_frozen_module_tactics_do_not_require_split_legacy_objects(self):
+        v = verifier()
+        for name in ['PrescribedExteriorCurl', 'PrescribedPatchWeakTransport']:
+            with self.subTest(source=name), tempfile.TemporaryDirectory() as temp:
+                source = ROOT / 'EulerLean/Euler' / (name + '.lean')
+                target = Path(temp) / (name + '.olean')
+                target.write_text('main')
+                legacy = {'object_sha256': v.build_tools.digest(target)}
+                self.assertEqual(v.validate_record_parts(target, legacy, source=source), 'legacy-main-only')
+
     def test_partial_build_produces_partial_verification(self):
         v = verifier()
         with tempfile.TemporaryDirectory() as temp:

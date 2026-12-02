@@ -20,6 +20,23 @@ def builder():
 
 
 class ReleaseBuildTests(unittest.TestCase):
+    def test_module_header_is_the_first_noncomment_token(self):
+        b = builder()
+        self.assertTrue(hasattr(b, 'uses_module_header'), 'Shared first-token module header classifier is missing')
+        cases = [
+            ('module\nimport Mathlib\n', True),
+            ('\ufeff /- outer /- nested -/ comment -/\n-- line\nmodule\nimport Mathlib\n', True),
+            ('module/- trailing comment -/\nimport Mathlib\n', True),
+            ('import Mathlib\nexample : True := by\n  module\n', False),
+            ('prelude\nexample : True := by\n  module\n', False),
+            ('/- module\n-/\nimport Mathlib\n', False),
+            ('"first token is a string"\nmodule\n', False),
+            ('moduleName\n', False),
+        ]
+        for source, expected in cases:
+            with self.subTest(source=source):
+                self.assertEqual(b.uses_module_header(source), expected)
+
     def test_comments_do_not_create_dependencies(self):
         b = builder()
         text = '/- import EulerLean.Missing /- nested -/ -/\nimport EulerLean.A Mathlib.Data.Real.Basic -- import EulerLean.No\n'
@@ -99,6 +116,18 @@ out.write_text('compiled '+source.name)
             self.assertIn('object_parts_sha256', record, 'Split object parts are not bound to compile receipts')
             self.assertEqual(set(record['object_parts_sha256']), {'main', 'server', 'private'})
             self.assertEqual(record['object_sha256'], record['object_parts_sha256']['main'])
+
+    def test_frozen_module_tactics_accept_legacy_single_objects(self):
+        b = builder()
+        for name in ['PrescribedExteriorCurl', 'PrescribedPatchWeakTransport']:
+            with self.subTest(source=name), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                source = ROOT / 'EulerLean/Euler' / (name + '.lean')
+                (root / 'EulerLean.lean').write_text(source.read_text())
+                tool = root / 'compiler.py'
+                tool.write_text("import pathlib,sys\na=sys.argv[1:]\npathlib.Path(a[a.index('-o')+1]).write_text('main')\n")
+                records = b.run_modules(root, {'EulerLean': set()}, root / 'logs', 1, [sys.executable, str(tool)])
+                self.assertEqual(records['EulerLean']['object_format_expected'], 'legacy-single')
 
     def test_split_module_missing_server_or_private_is_not_success(self):
         b = builder()
