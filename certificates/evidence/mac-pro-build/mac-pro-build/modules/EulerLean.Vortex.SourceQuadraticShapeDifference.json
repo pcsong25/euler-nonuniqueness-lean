@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c562b2f2707229c82dd2d48ce8582c5c94a6c70892996b99996858d18f185a27",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SourceQuadraticShapeDifference.olean",
+    "$PATH_1/project/EulerLean/Vortex/SourceQuadraticShapeDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SourceQuadraticShapeDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceQuadraticShapeDifference",
+  "object_sha256": "0f73a6722c66347ed090e4f4423b3bcfc248d98a120fd408db49135bba8bbfc4",
+  "seconds": 12.080022,
+  "source_sha256": "db6a9b3cbc46ae13777d3fe5e133885fe4adfe5d6cce71e57e8a27561f57aa4c",
+  "started_utc": "2026-12-02T18:05:31.180607+00:00"
+}

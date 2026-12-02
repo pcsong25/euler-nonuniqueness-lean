@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e4c600d66182eea9ba82761c04fa0cc5e9f2086c1c9b772d9fd443505bd60d66",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialCurrentConcentration.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialCurrentConcentration.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialCurrentConcentration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialCurrentConcentration",
+  "object_sha256": "08d60c4640dcb6daf5258e7145b511fe2383d52db1d243f0fa668ee4190b9bba",
+  "seconds": 17.397285,
+  "source_sha256": "00b75c1af6d30766047db6c096fd57658ca8c0deaca4d68a8b51573a2505ec28",
+  "started_utc": "2026-12-02T18:54:57.831445+00:00"
+}

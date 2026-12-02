@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "52267085caec072557806219d8c041b47749a315346c6eabbeff865e671e13b7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/VariableCoreCentroidSpeed.olean",
+    "$PATH_1/project/EulerLean/Patch/VariableCoreCentroidSpeed.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.VariableCoreCentroidSpeed.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.VariableCoreCentroidSpeed",
+  "object_sha256": "26e602f855288f4c97e46420a6ca152d47aa57ce23023cb88e2eb5f1f76e8999",
+  "seconds": 11.798165,
+  "source_sha256": "38aae78706f32ba868a2f3737be3a4209c6e6012b26202d86652dfa0e891f60d",
+  "started_utc": "2026-12-02T17:48:33.232099+00:00"
+}

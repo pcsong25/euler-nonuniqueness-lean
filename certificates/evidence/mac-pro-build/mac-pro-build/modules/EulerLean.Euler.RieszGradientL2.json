@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ebfb6e676e3a9314cb672dfb565022db6c3818c6e01a27fb60a838eb84c4d759",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RieszGradientL2.olean",
+    "$PATH_1/project/EulerLean/Euler/RieszGradientL2.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RieszGradientL2.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RieszGradientL2",
+  "object_sha256": "202810223000dc3632404d4e0e3bc21f4558313f047e9f7635682b28f34bfa58",
+  "seconds": 28.612227,
+  "source_sha256": "e70220e4985daf1764dcd38b9488916f7992519406d27fcf3ebafbc1643b8906",
+  "started_utc": "2026-12-02T17:38:35.600663+00:00"
+}

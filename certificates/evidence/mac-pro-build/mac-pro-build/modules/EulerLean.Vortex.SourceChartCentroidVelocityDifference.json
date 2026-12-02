@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "de1338d9c2d2cb8988b1e810361b475db7133a81065bc7ba7eb9af2b151cabb0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SourceChartCentroidVelocityDifference.olean",
+    "$PATH_1/project/EulerLean/Vortex/SourceChartCentroidVelocityDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SourceChartCentroidVelocityDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceChartCentroidVelocityDifference",
+  "object_sha256": "dee610bf16695a59a399ac969d78603ccd0898cf077a958ac1546e32ea8970f2",
+  "seconds": 11.342083,
+  "source_sha256": "9d458c34adc1af4383598c910358db3fa95c431b4f76642f82c93dced26110a2",
+  "started_utc": "2026-12-02T18:04:30.940261+00:00"
+}

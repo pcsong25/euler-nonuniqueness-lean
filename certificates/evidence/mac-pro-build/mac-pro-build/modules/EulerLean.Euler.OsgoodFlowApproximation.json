@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a28a9dce79b1158850412d471aab75a5f2975e8f0782926ef2f025d541bbfc44",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/OsgoodFlowApproximation.olean",
+    "$PATH_1/project/EulerLean/Euler/OsgoodFlowApproximation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.OsgoodFlowApproximation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.OsgoodFlowApproximation",
+  "object_sha256": "afd374458a81374c7ac0eb9e2bc4561123d08fa7efd735b5927912c3d9ae38d1",
+  "seconds": 11.183031,
+  "source_sha256": "210898696c95b050812c860f510f3340a37b5efe02cff6c1b52c30ca4b1e4911",
+  "started_utc": "2026-12-02T17:26:43.807174+00:00"
+}

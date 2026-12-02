@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f990bde139daa4833191e00978ab81698800e9281858a2f2e92ce828dba4fc2d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SelectedInheritedReceiverEstimate.olean",
+    "$PATH_1/project/EulerLean/Patch/SelectedInheritedReceiverEstimate.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SelectedInheritedReceiverEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedInheritedReceiverEstimate",
+  "object_sha256": "87157898f674f05d481a25fc1cc7d2239bdfbee41fc2567e188c762596e0febc",
+  "seconds": 16.397703,
+  "source_sha256": "7f70d7f0bc8b0f16280b4906846f4b2be969c707441d9e9b0df1f917691b32f4",
+  "started_utc": "2026-12-02T18:52:39.623516+00:00"
+}

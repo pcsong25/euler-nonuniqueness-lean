@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "17811ec5708ca0dda04a4536b3ab4071e9c1c9a11f2a9fa064ebeb4c19c1b67a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapPrefixForcingPrice.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapPrefixForcingPrice.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapPrefixForcingPrice.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPrefixForcingPrice",
+  "object_sha256": "2e987d175280d5809b00f243db4a49e39be10854d80960e3c1cc9c51f85df96d",
+  "seconds": 16.050522,
+  "source_sha256": "fc8d4a0e8bd4ff64dc051f4fda8cf3cf93ba618b4f73699d83dc98b27d2c9ed4",
+  "started_utc": "2026-12-02T19:14:01.780383+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "71553794695a2732b288aeebbbf073976fd42837fbc0f76297f60d0da3ba1496",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/FiniteDiskCentroidCrossing.olean",
+    "$PATH_1/project/EulerLean/Euler/FiniteDiskCentroidCrossing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.FiniteDiskCentroidCrossing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FiniteDiskCentroidCrossing",
+  "object_sha256": "266aeb0a1a99b0ca78d2b01d52beb172d4d1043b471e756ac665ef41dfd2024e",
+  "seconds": 14.520675,
+  "source_sha256": "bb495bc1973d45226c4ffed9307b9833c90fc8c9e7c76ea237d069c2fcb6bddc",
+  "started_utc": "2026-12-02T17:49:47.110606+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2b9a1779069cbdd3025c5b0860f1310cb80ea2faebfa7b362c0e94a05df453fd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/SublinearMomentGronwall.olean",
+    "$PATH_1/project/EulerLean/Foundation/SublinearMomentGronwall.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.SublinearMomentGronwall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SublinearMomentGronwall",
+  "object_sha256": "98f547dc96ab699c1c8e8d2e36e0adf0c6cf2a037f00962921152ff25d782e28",
+  "seconds": 12.018367,
+  "source_sha256": "c8a442e1175b45925365bcba3f905c95dee56475412facc919e2525b934b667d",
+  "started_utc": "2026-12-02T17:24:47.664626+00:00"
+}

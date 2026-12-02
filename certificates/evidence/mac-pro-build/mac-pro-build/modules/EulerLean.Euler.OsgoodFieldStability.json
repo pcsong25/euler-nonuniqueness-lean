@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "79c3704f3dc9b35418fe8c3466057187f6fe076ad8ef74d5018e78981d875121",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/OsgoodFieldStability.olean",
+    "$PATH_1/project/EulerLean/Euler/OsgoodFieldStability.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.OsgoodFieldStability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.OsgoodFieldStability",
+  "object_sha256": "b424c41c524df168873e13fdbd5d5c442709abdc2fe69d8558c492bb5ba52ee8",
+  "seconds": 11.790857,
+  "source_sha256": "1a2d2a6a8f367da80ea716a150599eec8cb3a6115f03e3b4c590ab80a2bfbd96",
+  "started_utc": "2026-12-02T17:26:32.012784+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d7b1821562555cc8b77c3197b1172d7efb25cc8393ae2d7e3540699210a0f8cd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BoundedMapCauchy.olean",
+    "$PATH_1/project/EulerLean/Euler/BoundedMapCauchy.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BoundedMapCauchy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedMapCauchy",
+  "object_sha256": "8a277a2538e67f0c8a1c262dc477ec4f61a5659b40b076ebd91b37411be5a114",
+  "seconds": 12.172,
+  "source_sha256": "1414c012d8515b8ab2f571ad29b37e3cca184e57b2e938960bfe63a884ce994f",
+  "started_utc": "2026-12-02T17:24:50.217411+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a666dfacf64254fdf8d8b2380c5f2d1414e820435c51e47ef9e520b7b9d37b59",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchySourceDefectIntegralC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchySourceDefectIntegralC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchySourceDefectIntegralC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySourceDefectIntegralC1",
+  "object_sha256": "719a6dbbe4825ca2122f30b8bf8ae17a4de7cef8430c78879ed8460a337221da",
+  "seconds": 12.281436,
+  "source_sha256": "97cc908e841fdb2784de896a6045aaaad93b0d7c06704ab2af813a5f9afef70e",
+  "started_utc": "2026-12-02T18:06:08.964566+00:00"
+}

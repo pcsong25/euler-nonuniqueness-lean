@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f7d038d970c9a76648382d8a4cc25ea2cb534adbf6c386635093010ec62a4c99",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ActualFourProbabilityPostQuadraticRemainder.olean",
+    "$PATH_1/project/EulerLean/Patch/ActualFourProbabilityPostQuadraticRemainder.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ActualFourProbabilityPostQuadraticRemainder.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualFourProbabilityPostQuadraticRemainder",
+  "object_sha256": "26d63850b2b6a020cd484b284fb88d6ebbf7173423d7f3a7d0b71a22c68797ba",
+  "seconds": 20.266315,
+  "source_sha256": "db73593432d98269ab2a5826b1720df812bfe408be56464ffe65e0d76c77388c",
+  "started_utc": "2026-12-02T18:13:09.826070+00:00"
+}

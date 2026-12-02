@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "42ea3df6567e230a8aa910caebd01240e07cf25b402601db5985e4133a9adb19",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/AreaInverseEvaluation.olean",
+    "$PATH_1/project/EulerLean/Patch/AreaInverseEvaluation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.AreaInverseEvaluation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AreaInverseEvaluation",
+  "object_sha256": "3ee699e23449159454f9d7a73ccbe28bf59f64846ce1f8e742eb9fe1c22cbfee",
+  "seconds": 14.942967,
+  "source_sha256": "d9fcff82620ddcd57c9beb7f40172b0a185b7636c40ffa8393da930c32accc47",
+  "started_utc": "2026-12-02T17:39:44.689216+00:00"
+}

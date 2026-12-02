@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "045e3d5911cf5dbfb94726fc61f209bd3703eec0985c6ee0b80d6932327270f5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PolarizationStability.olean",
+    "$PATH_1/project/EulerLean/Patch/PolarizationStability.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PolarizationStability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PolarizationStability",
+  "object_sha256": "cb58ecb1e47b3ec1a76382cc3761d4ae9b35c3ca6902705d55c62cf2a1985db6",
+  "seconds": 12.486673,
+  "source_sha256": "217995f845944d7a3dff560e6f717f2b664ff4b11becafed0c4c18a7ae650ef4",
+  "started_utc": "2026-12-02T17:30:31.766976+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9eabfd0e4e94f730e0978bbe1a98066112002643e36b0d333ca549d0153b82e4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/ReceiverPositiveMarginEntrance.olean",
+    "$PATH_1/project/EulerLean/Vortex/ReceiverPositiveMarginEntrance.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.ReceiverPositiveMarginEntrance.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ReceiverPositiveMarginEntrance",
+  "object_sha256": "a0b7cdc6edccf012fcabdf5d0cde9943f402d38100f7b919db17cdb2f9c3005c",
+  "seconds": 11.061532,
+  "source_sha256": "0403f0bd955655fb37b6c57488329fb065b0095f2d03bb1bd4e6aee377e7ca14",
+  "started_utc": "2026-12-02T18:03:08.353353+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b05a68e58f1fa921b567ed9c906c42d8b00ea8d5d81b81c870bb3dede95553b9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/IntervalPointEnergyTransport.olean",
+    "$PATH_1/project/EulerLean/Patch/IntervalPointEnergyTransport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.IntervalPointEnergyTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalPointEnergyTransport",
+  "object_sha256": "6385a54fe912b77eb68ed54031900508542530bcb05dcbaf8a9291c7dc7ee36f",
+  "seconds": 12.324035,
+  "source_sha256": "b0f4c271359936165ec6ebad60a6f7c08c97b76ebc0007a19468ee6cb402736d",
+  "started_utc": "2026-12-02T17:40:46.758774+00:00"
+}

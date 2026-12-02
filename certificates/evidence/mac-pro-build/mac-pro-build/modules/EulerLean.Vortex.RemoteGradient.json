@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a7804fbd3c00ad58137db22ed541d46d897af3ff98fb6acf377b3cbe4a18601a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/RemoteGradient.olean",
+    "$PATH_1/project/EulerLean/Vortex/RemoteGradient.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.RemoteGradient.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.RemoteGradient",
+  "object_sha256": "d5092d6e639925e6b9a5e5d8a84e01742dcb38c42a1540b39c0318c37c3d49a8",
+  "seconds": 11.954442,
+  "source_sha256": "a95f0d9a49c434cb3818216d2ab1a179faf9642ed6675d9d0c7ad5d7461f466f",
+  "started_utc": "2026-12-02T17:59:21.400380+00:00"
+}

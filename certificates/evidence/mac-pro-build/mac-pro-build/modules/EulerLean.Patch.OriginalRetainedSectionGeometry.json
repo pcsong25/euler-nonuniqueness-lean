@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f1ad326d8e89a15d43a5fd651705c55cc9654526bc8826760f915986b6cfb35f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalRetainedSectionGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalRetainedSectionGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalRetainedSectionGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalRetainedSectionGeometry",
+  "object_sha256": "c068642a4c99b7f96bf10ae4221ebdbb34c7d0e81d336c09d80dd0c67bca549d",
+  "seconds": 17.058517,
+  "source_sha256": "43e625b5277bfcfcedd1fbfa7da70e6c6262d4c5e0ae86135cfef05da5c4ff56",
+  "started_utc": "2026-12-02T19:00:04.350796+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7c474debb122617ba52d582b0e2fb34474e94f488b0ad95e24097d73a7be2266",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/StoppedWeightedReceiverCrossing.olean",
+    "$PATH_1/project/EulerLean/Patch/StoppedWeightedReceiverCrossing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.StoppedWeightedReceiverCrossing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.StoppedWeightedReceiverCrossing",
+  "object_sha256": "0b5bdeb3dc7ab3864d6eb66d561f6b939d503457bd469ca648679759699416b8",
+  "seconds": 12.977065,
+  "source_sha256": "6cd8867bd1ca9ee70e072247f11a7bb8a1473e3d6e9f8a224f405fc04c9ef47b",
+  "started_utc": "2026-12-02T18:04:08.821329+00:00"
+}

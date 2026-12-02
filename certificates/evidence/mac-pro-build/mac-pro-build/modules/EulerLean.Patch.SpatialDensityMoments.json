@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "613e64ae487c5b5bcfcad27c0fd76b64b04912b3e51f921d48d3f47bc1bbaada",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SpatialDensityMoments.olean",
+    "$PATH_1/project/EulerLean/Patch/SpatialDensityMoments.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SpatialDensityMoments.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SpatialDensityMoments",
+  "object_sha256": "1c10e7fd9bc7ecb7846204d39865c5f1288da38a682b30a3175d2212caa05ee1",
+  "seconds": 11.89367,
+  "source_sha256": "22f4ee1f8a8d2a2eb951186d60fac53b0d398aefa2c9e1f921bccfe522d5dc35",
+  "started_utc": "2026-12-02T17:40:26.517528+00:00"
+}

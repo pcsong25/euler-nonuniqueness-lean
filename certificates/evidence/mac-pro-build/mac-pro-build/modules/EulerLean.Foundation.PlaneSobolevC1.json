@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "227102954303550b062a32dc4f1731537f86e362ca455ed80dcc8f307b604982",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/PlaneSobolevC1.olean",
+    "$PATH_1/project/EulerLean/Foundation/PlaneSobolevC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.PlaneSobolevC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PlaneSobolevC1",
+  "object_sha256": "f255e99706c20fedc8f671a25cede271db0a235c57d9f510bddad2d45d8d8fc0",
+  "seconds": 16.687058,
+  "source_sha256": "293c73616331214be05eb4895cd1bfb63ba1c23b79c9a12104fb4e52564c04de",
+  "started_utc": "2026-12-02T17:24:29.813983+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3243594d6b88bc874c04e3b554299195b53fc69ef811093a96d84059ca42f472",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/IntegratedGronwall.olean",
+    "$PATH_1/project/EulerLean/Foundation/IntegratedGronwall.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.IntegratedGronwall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.IntegratedGronwall",
+  "object_sha256": "35f612ab8513b90a196f17b4dea655bed673433d197be1adf81aa2e760a7143c",
+  "seconds": 11.638368,
+  "source_sha256": "e440f3d27a633af3d757fe2d9a396fe088f9328c0dafc6b5b06537973f6628e7",
+  "started_utc": "2026-12-02T17:22:32.215831+00:00"
+}

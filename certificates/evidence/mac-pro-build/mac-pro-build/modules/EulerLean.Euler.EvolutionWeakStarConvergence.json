@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "28e03cfd000111c761f964ae903dc8c6868ffbc99d2128e551515ea57e02bc28",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/EvolutionWeakStarConvergence.olean",
+    "$PATH_1/project/EulerLean/Euler/EvolutionWeakStarConvergence.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.EvolutionWeakStarConvergence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.EvolutionWeakStarConvergence",
+  "object_sha256": "e57ebfc6269ae0736317777f87cb3b7f24601ce290dfe16bd07678ff1ab78b4b",
+  "seconds": 10.907342,
+  "source_sha256": "861549315888c5e52ab09e60c7ff1e8529cd6953e30bcc0827e9bafc58e8983f",
+  "started_utc": "2026-12-02T17:26:35.344949+00:00"
+}

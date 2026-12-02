@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c476707d62690db558c3e21394f4ca43d6bc52659b0473b4fce5450253afa41e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialExteriorMonomialBounds.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialExteriorMonomialBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialExteriorMonomialBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialExteriorMonomialBounds",
+  "object_sha256": "4f7fe597e71dc7d2459554c682c24f07ecd20ab74da2b735c1cbc7ed8eb8ba58",
+  "seconds": 16.330716,
+  "source_sha256": "16995f3650fcb168fd58733bac17a9868816b805e6e6552767bb6db62cb9a8da",
+  "started_utc": "2026-12-02T17:55:37.900731+00:00"
+}

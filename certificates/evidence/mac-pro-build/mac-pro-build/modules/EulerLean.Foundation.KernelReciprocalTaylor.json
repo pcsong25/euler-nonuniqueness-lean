@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a7fdbdff76b3f87c1263ac15eb08cb1e9b52e61785e712933d76a0fd8a5c01e5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/KernelReciprocalTaylor.olean",
+    "$PATH_1/project/EulerLean/Foundation/KernelReciprocalTaylor.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.KernelReciprocalTaylor.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelReciprocalTaylor",
+  "object_sha256": "7e87e37b4c89e92fe7f39d5547fe12ddcad653a0b7631bc969837a7a015552ea",
+  "seconds": 12.60284,
+  "source_sha256": "159ea3ac4290a8036e1100f047d3beaeda391c6e43947222502c4cedeec201d7",
+  "started_utc": "2026-12-02T17:34:14.426297+00:00"
+}

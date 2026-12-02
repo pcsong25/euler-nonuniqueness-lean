@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "42593fecce7c14cfea0ac53ff1e3a24cd2f898614f4420d6d8781c1d833cb3f9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MatchingRigidEnergyTransportC1.olean",
+    "$PATH_1/project/EulerLean/Patch/MatchingRigidEnergyTransportC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MatchingRigidEnergyTransportC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchingRigidEnergyTransportC1",
+  "object_sha256": "380e0c36b41ed95881da51f0208bcb4fae39a704dcad9561826b427a99f963d9",
+  "seconds": 12.707308,
+  "source_sha256": "0e5e616f68b290c797452f9601118fb0e8d14df1e413201069e7fda4681f9989",
+  "started_utc": "2026-12-02T17:49:51.497862+00:00"
+}

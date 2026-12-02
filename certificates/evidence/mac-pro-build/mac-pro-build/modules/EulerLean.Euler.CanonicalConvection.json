@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "06f980404a30316698114a66ffa6a866e8a06a082343ce8755efde0d0887a436",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalConvection.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalConvection.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalConvection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalConvection",
+  "object_sha256": "c140bd03ccaa0b6bd0830b81cd3f40be6148ee163fba9705cc6c62edf0bb6bd0",
+  "seconds": 12.785974,
+  "source_sha256": "5ce1314bff42b258baba4212c1411226b75cad48950df415a6065630cbadb630",
+  "started_utc": "2026-12-02T17:35:47.858080+00:00"
+}

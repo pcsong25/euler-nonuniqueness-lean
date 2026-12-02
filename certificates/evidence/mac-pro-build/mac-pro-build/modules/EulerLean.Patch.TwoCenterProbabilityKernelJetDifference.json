@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "95b19a6704fbd8084df28afb20876688d7e6775dfeeb03d392588b2cc1a828dc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TwoCenterProbabilityKernelJetDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/TwoCenterProbabilityKernelJetDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TwoCenterProbabilityKernelJetDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TwoCenterProbabilityKernelJetDifference",
+  "object_sha256": "961540ce7711dd256324dd123c3a0554a6ba3e16bdcbe6ae11b0de84ff3982c8",
+  "seconds": 20.530332,
+  "source_sha256": "18409f3189804dc9e1a2feaccef387f615abf1f2b95e7b07a5bb37c127adf201",
+  "started_utc": "2026-12-02T18:12:11.073588+00:00"
+}

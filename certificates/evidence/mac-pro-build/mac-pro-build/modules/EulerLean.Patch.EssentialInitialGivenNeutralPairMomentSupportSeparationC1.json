@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3bfbf2fb2049f170182cfa60dbb7b32f43c3f8ff1a2328fc9a60bffcba617ba3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/EssentialInitialGivenNeutralPairMomentSupportSeparationC1.olean",
+    "$PATH_1/project/EulerLean/Patch/EssentialInitialGivenNeutralPairMomentSupportSeparationC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.EssentialInitialGivenNeutralPairMomentSupportSeparationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.EssentialInitialGivenNeutralPairMomentSupportSeparationC1",
+  "object_sha256": "9a942ec9b89b9018ecd5c522044b6b4df3e51eb2b91fcee37cf08563e277636a",
+  "seconds": 13.659984,
+  "source_sha256": "ed7813ec375f990e7d03d0cee67084e24629377334fa41287fee8d4aee681426",
+  "started_utc": "2026-12-02T18:00:43.172095+00:00"
+}

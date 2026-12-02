@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3d293c8400f572e96b1fd81f40249841bf9125ed2f075e50f201779302a5250a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/TimeReflectionCosts.olean",
+    "$PATH_1/project/EulerLean/Foundation/TimeReflectionCosts.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.TimeReflectionCosts.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.TimeReflectionCosts",
+  "object_sha256": "de43066f6052ee108370c940763070b483941cd410d811f5c8e2562a75056b98",
+  "seconds": 10.349506,
+  "source_sha256": "a97e91de24f6307f10ce4051d20fda5ceedb1b9980757d9c44ee0fa27b44b6e5",
+  "started_utc": "2026-12-02T17:26:38.874973+00:00"
+}

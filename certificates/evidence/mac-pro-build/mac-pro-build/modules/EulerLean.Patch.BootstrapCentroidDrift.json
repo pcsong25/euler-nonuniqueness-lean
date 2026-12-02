@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "055887164ae689076b490e96cdd6b6c88eccb10d3d994720fb9b6f5da0981eed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapCentroidDrift.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapCentroidDrift.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapCentroidDrift.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapCentroidDrift",
+  "object_sha256": "5fe15c492675cfb1d2344ddd0e32b085d37ccb24418513c6f20f89a7b343af52",
+  "seconds": 16.794784,
+  "source_sha256": "935458210b70cd47b80d5119ff092f5709f51f252f4274d980a80474ce6dd42a",
+  "started_utc": "2026-12-02T19:03:45.657656+00:00"
+}

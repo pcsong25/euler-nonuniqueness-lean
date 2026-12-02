@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f2f2b93a1b02b36a9e8cf74a8e2c0b7fc1902ff0781f131508d99f14628a1978",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/MollifiedEulerFTC.olean",
+    "$PATH_1/project/EulerLean/Euler/MollifiedEulerFTC.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.MollifiedEulerFTC.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MollifiedEulerFTC",
+  "object_sha256": "b44eafd842bebcfd39a0486783a6941018e75ceb5324cface99af64656ffd56e",
+  "seconds": 13.366289,
+  "source_sha256": "cc4819872dec613a2b659a84eafa235429bbafa989fc1ed12b7d9f5ea891b944",
+  "started_utc": "2026-12-02T17:41:32.346063+00:00"
+}

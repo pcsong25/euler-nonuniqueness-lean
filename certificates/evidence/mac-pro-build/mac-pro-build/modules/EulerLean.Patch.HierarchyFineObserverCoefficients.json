@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "14c69a487f808283caf0ec86a7018fb547cad662220ca3aa012162dfaa95a35f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyFineObserverCoefficients.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyFineObserverCoefficients.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyFineObserverCoefficients.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyFineObserverCoefficients",
+  "object_sha256": "c6b1fdad27d8d7d1a53849acae9de1a8fb1155f2840b12f2a0ce5af2d72b3783",
+  "seconds": 10.309531,
+  "source_sha256": "94946708ef374708bbff20b1532e2a5cf3018db9a3b6b75c8ad24bdf33bff9e2",
+  "started_utc": "2026-12-02T17:32:54.274663+00:00"
+}

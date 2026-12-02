@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7c30fa95acb4d63cf2774a28d29c3de78921b923f014cafa3cd2a787700648fe",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ReceiverImpulseNumericalPrice.olean",
+    "$PATH_1/project/EulerLean/Patch/ReceiverImpulseNumericalPrice.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ReceiverImpulseNumericalPrice.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReceiverImpulseNumericalPrice",
+  "object_sha256": "d313ed01540383ff0a39b8e75c352af93fb69a673ae58c515fb8d68caa0c6417",
+  "seconds": 20.912813,
+  "source_sha256": "88e2a6200452b265560423d2226454d37efd8e964af9a129b75425f5ce507479",
+  "started_utc": "2026-12-02T18:47:19.156575+00:00"
+}

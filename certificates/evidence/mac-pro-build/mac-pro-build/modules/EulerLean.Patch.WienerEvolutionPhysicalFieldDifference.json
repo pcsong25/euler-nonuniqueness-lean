@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1b815209988eab2f6edfa025b4b55e13c62c69520f05612d2dac0d89a179d867",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerEvolutionPhysicalFieldDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerEvolutionPhysicalFieldDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerEvolutionPhysicalFieldDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerEvolutionPhysicalFieldDifference",
+  "object_sha256": "4a6c57a1ce26cf18119af2cbbd677efbb979fafabc1a9060739e3ee1e136b2db",
+  "seconds": 16.221951,
+  "source_sha256": "65f7f864561c0bedcad515c69c6da4554b879b154022a8026f28d595aa2688e5",
+  "started_utc": "2026-12-02T18:22:39.187990+00:00"
+}

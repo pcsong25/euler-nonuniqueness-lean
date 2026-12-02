@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "733c318a6a1098f60bbaeb36eeb9d784e3a9c0ecb2660d0e13a470db54164885",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyMatchedLowerCoordinateComparisonC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyMatchedLowerCoordinateComparisonC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyMatchedLowerCoordinateComparisonC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMatchedLowerCoordinateComparisonC1",
+  "object_sha256": "d37c67bb98b653624a6629c2916c534d292b21dae63a37e0f4185e543e9db03c",
+  "seconds": 15.07914,
+  "source_sha256": "deea861b763cb69429158b2a942e4b93ace766e61fc39167cf8eea24c11c9547",
+  "started_utc": "2026-12-02T18:31:15.990220+00:00"
+}

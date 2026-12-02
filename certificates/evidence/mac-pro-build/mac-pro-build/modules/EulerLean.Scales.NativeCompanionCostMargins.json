@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e14e4d3188da610d8a277cb1a9c999ad8cf36692079b46730b3561d4fd130720",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Scales/NativeCompanionCostMargins.olean",
+    "$PATH_1/project/EulerLean/Scales/NativeCompanionCostMargins.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Scales.NativeCompanionCostMargins.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.NativeCompanionCostMargins",
+  "object_sha256": "8d6c66cd98ae1b9a6b9a2a8472286d3c423f3211a3a3c36953ed2aff1a59db41",
+  "seconds": 11.813068,
+  "source_sha256": "b7b0291ef3a880591cbc5e261d580b3b72476c7f401f1ebb05381876ff5c0693",
+  "started_utc": "2026-12-02T17:33:59.462844+00:00"
+}

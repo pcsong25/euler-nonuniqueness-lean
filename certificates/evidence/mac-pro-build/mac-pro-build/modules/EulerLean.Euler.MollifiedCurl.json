@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cd8d94ef9563d07f517b4fca03e764a6dbb47696cbeff06deef8d8c5a28be3cd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/MollifiedCurl.olean",
+    "$PATH_1/project/EulerLean/Euler/MollifiedCurl.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.MollifiedCurl.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MollifiedCurl",
+  "object_sha256": "dfc824aa36cc01d86159f267033b8131d09a600f74f685304635ec23dfba2beb",
+  "seconds": 13.220044,
+  "source_sha256": "f0e8ab35ad2985c169ba73df9878024002040eb1ce6f6d0080ef541289274e89",
+  "started_utc": "2026-12-02T17:35:34.634888+00:00"
+}

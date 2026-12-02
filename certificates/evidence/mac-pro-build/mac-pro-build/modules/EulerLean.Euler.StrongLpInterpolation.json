@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2088cb4e15b2a01f5ac84efd6b5b8705bcf979f1b1022736eb3abadfef7e199b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/StrongLpInterpolation.olean",
+    "$PATH_1/project/EulerLean/Euler/StrongLpInterpolation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.StrongLpInterpolation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.StrongLpInterpolation",
+  "object_sha256": "9c65bc58adc199b56166dcf31c6dd48535f989c9572a4f6ee181182c8cd02263",
+  "seconds": 11.476017,
+  "source_sha256": "6da0731d738657a80b7f4d6f2888531200e7ba11d8da94cf3cd8170bf4baecb3",
+  "started_utc": "2026-12-02T17:25:10.745493+00:00"
+}

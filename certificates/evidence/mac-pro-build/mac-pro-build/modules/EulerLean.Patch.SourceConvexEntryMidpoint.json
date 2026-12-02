@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "50bf48dae18c20a7aa938e6ffe2dc0e80de23fe88017a54e1357cdd95a39f87d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceConvexEntryMidpoint.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceConvexEntryMidpoint.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceConvexEntryMidpoint.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceConvexEntryMidpoint",
+  "object_sha256": "994280c5aa6823b96a62fd6923a2e15d3830d66958f30aaee3f28a8e13eb60af",
+  "seconds": 13.958212,
+  "source_sha256": "9317316a32eccd9d68b41054adc65656df116a40c81d395a1f90f2e3c20b6c79",
+  "started_utc": "2026-12-02T17:57:10.268695+00:00"
+}

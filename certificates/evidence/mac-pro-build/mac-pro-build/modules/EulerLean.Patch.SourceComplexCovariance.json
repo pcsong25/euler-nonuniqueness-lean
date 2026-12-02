@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4a2782a604f07e3c0ce8e233c4757aa7d5c9cafd5c9415e04e6a95c384141a32",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceComplexCovariance.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceComplexCovariance.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceComplexCovariance.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceComplexCovariance",
+  "object_sha256": "490f35e7e038c8534d62b9fbad35da8b2b5889db161b71786d1297dbcfb2ce9e",
+  "seconds": 12.626199,
+  "source_sha256": "4b17dcce858eda7f81ccf2930dc7b523170eb81e36baf9e7df83b3ea8a7bf698",
+  "started_utc": "2026-12-02T17:57:01.824089+00:00"
+}

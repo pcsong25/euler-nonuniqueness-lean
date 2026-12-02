@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "42ff259e17b9113995b9c04257db891f890c3bcf5f7b4c944784bf3f73ada9c5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SelectedMaterialPositiveCrossing.olean",
+    "$PATH_1/project/EulerLean/Patch/SelectedMaterialPositiveCrossing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SelectedMaterialPositiveCrossing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedMaterialPositiveCrossing",
+  "object_sha256": "ecd2361facf511e629965eaf18330746d99763744cbf0a0b0aaa0b4b8311da90",
+  "seconds": 16.028733,
+  "source_sha256": "68595fb84bcd595fd402483728ae9fb0e94fbfc44b016c16ec5d65214c0f24e8",
+  "started_utc": "2026-12-02T18:55:31.629192+00:00"
+}

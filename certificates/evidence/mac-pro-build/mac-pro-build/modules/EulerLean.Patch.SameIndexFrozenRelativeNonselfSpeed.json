@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "704495e93701d28d801ff4244d6b2bcdae833dadc85ab2b64661a56ad820e2f9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SameIndexFrozenRelativeNonselfSpeed.olean",
+    "$PATH_1/project/EulerLean/Patch/SameIndexFrozenRelativeNonselfSpeed.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SameIndexFrozenRelativeNonselfSpeed.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SameIndexFrozenRelativeNonselfSpeed",
+  "object_sha256": "2e63466f6872c86dcfe7d5dd89465ac83c54156c8c6623c829e843a9717fb9b4",
+  "seconds": 11.021961,
+  "source_sha256": "e934c350750260f3c0211de6a06fd9bb3211bd02b6acd2e3af9a087047e6216d",
+  "started_utc": "2026-12-02T17:36:55.283909+00:00"
+}

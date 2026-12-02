@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2320b0dd549293250fa1601dbf47170dbf07a5f5912ab12948e9961e44a49567",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Scales/TriggeredOutgoingContinuationParameters.olean",
+    "$PATH_1/project/EulerLean/Scales/TriggeredOutgoingContinuationParameters.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Scales.TriggeredOutgoingContinuationParameters.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.TriggeredOutgoingContinuationParameters",
+  "object_sha256": "fa7846faf85b20068564abc281eba2a894a7122828d60e9ebf84295845df7ce7",
+  "seconds": 10.873561,
+  "source_sha256": "4246791ad988a4d9e50f7f413c2d0c12a10bc7babefd9b7edb8bda62f69713b0",
+  "started_utc": "2026-12-02T17:55:39.242469+00:00"
+}

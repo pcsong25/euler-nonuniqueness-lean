@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6e3508c0fe84b8c91326c341405f3fc3efc3108e43486f9522ff2c808e701c1f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalFourTagCentroidErrorC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalFourTagCentroidErrorC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalFourTagCentroidErrorC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalFourTagCentroidErrorC1",
+  "object_sha256": "8001e3386c7eb84037bffe60d46b635f5eaa45321a97a5b038881b0166476293",
+  "seconds": 12.621612,
+  "source_sha256": "adf6907ed18111a427cb047074d67821702467210e928656d1bbad8e091906fe",
+  "started_utc": "2026-12-02T17:55:54.236598+00:00"
+}

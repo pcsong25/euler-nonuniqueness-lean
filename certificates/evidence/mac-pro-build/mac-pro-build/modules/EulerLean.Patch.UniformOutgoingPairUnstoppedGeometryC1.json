@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4c8bf01f6c7a0d8a6fe3f0aebd392fa0831e313f606d28c9b1b3ddd9f412e5d1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/UniformOutgoingPairUnstoppedGeometryC1.olean",
+    "$PATH_1/project/EulerLean/Patch/UniformOutgoingPairUnstoppedGeometryC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.UniformOutgoingPairUnstoppedGeometryC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.UniformOutgoingPairUnstoppedGeometryC1",
+  "object_sha256": "675842342ade8a0f80a234cfc19b416f435b952fd267d949c9cde4b68e5e0dae",
+  "seconds": 17.240737,
+  "source_sha256": "07aff93807b7e839117fadffdf40389b5f1dab627288c6ead8065e8b6cc15891",
+  "started_utc": "2026-12-02T18:15:40.570541+00:00"
+}

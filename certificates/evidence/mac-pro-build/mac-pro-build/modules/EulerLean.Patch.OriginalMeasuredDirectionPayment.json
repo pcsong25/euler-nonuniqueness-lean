@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "34fb2400c561222e3e5608e7c17ddb25398e7b8af5ca46bd53f113ab18556229",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalMeasuredDirectionPayment.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalMeasuredDirectionPayment.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalMeasuredDirectionPayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalMeasuredDirectionPayment",
+  "object_sha256": "8cb785bcc164c93d54e3e1c6658f3250bd9c58266dfec341c72f2d3bf3ec1581",
+  "seconds": 18.172013,
+  "source_sha256": "036f496098518b358fa5b96f7cbb076f8410dd809635c09d3a35ca920aabf37e",
+  "started_utc": "2026-12-02T18:52:21.446535+00:00"
+}

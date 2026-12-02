@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0b0b246e843a0eeaef1916ec1ffe6dd67040df4ea9650ec382afeada3ca73b46",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CompanionPhysicalGradientC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CompanionPhysicalGradientC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CompanionPhysicalGradientC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CompanionPhysicalGradientC1",
+  "object_sha256": "c6ee490a991b2f0c0594c1be809b372f73b3d156026a0324c3311b160d13dfa7",
+  "seconds": 13.220157,
+  "source_sha256": "fb67e35bf0652392d394fa359495dcd22b1f2f6b142a19593311e16b7f6c84ba",
+  "started_utc": "2026-12-02T17:44:43.258759+00:00"
+}

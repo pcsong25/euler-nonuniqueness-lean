@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e0b5184c325a291bf22c9a48fd531ddbd27170a30dae6f89fd366d2907b5c4d3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ActualCoarseAlignedCenterSharpPayment.olean",
+    "$PATH_1/project/EulerLean/Patch/ActualCoarseAlignedCenterSharpPayment.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ActualCoarseAlignedCenterSharpPayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCoarseAlignedCenterSharpPayment",
+  "object_sha256": "c198bc02f511467141c7b1a6a7d4abf079f1b7df1702d5e8de241e14e50e497c",
+  "seconds": 42.838917,
+  "source_sha256": "23a8e349e168603e9f00337a4e943060926415ab2ebc6f1a1b2973b225cc0a0c",
+  "started_utc": "2026-12-02T18:47:41.894566+00:00"
+}

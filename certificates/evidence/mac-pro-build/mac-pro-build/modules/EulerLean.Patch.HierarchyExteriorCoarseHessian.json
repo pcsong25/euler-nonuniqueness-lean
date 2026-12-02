@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "87888f4a91e23a4c6c76b232746bfbc492f6c0abf363868fd45c638cf3cc4839",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyExteriorCoarseHessian.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyExteriorCoarseHessian.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyExteriorCoarseHessian.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyExteriorCoarseHessian",
+  "object_sha256": "955433aa9b389c8411b830c2e5d18131209c8e1324c81cb95ab61d2003992fe6",
+  "seconds": 13.472498,
+  "source_sha256": "e4164c08b8f556c691b6980cf193c577b4e1a2937d3f4f26c03d9f5b4a0667a0",
+  "started_utc": "2026-12-02T17:35:51.078517+00:00"
+}

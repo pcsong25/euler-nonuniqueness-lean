@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0f6ac863b1d144c622bc1fcd3ee74710dd5e029f54bf804ae664161ec87d1998",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/LocalStreamTimeGluing.olean",
+    "$PATH_1/project/EulerLean/Patch/LocalStreamTimeGluing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.LocalStreamTimeGluing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LocalStreamTimeGluing",
+  "object_sha256": "573233b2c846e9ab58ebb1ff026c5633e712077706d2bb0f4bd43cff525c2873",
+  "seconds": 11.417711,
+  "source_sha256": "42590edaefec3a00887744df4e7734061c69c2395e9d71f6a4737bf2882a04c7",
+  "started_utc": "2026-12-02T17:30:06.653697+00:00"
+}

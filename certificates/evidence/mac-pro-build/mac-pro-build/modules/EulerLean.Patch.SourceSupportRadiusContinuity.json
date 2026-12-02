@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2ce9dd3c08b8fe283be0cfeb628f87b865892295a44d61f7f81721aaf15ce2ce",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceSupportRadiusContinuity.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceSupportRadiusContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceSupportRadiusContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceSupportRadiusContinuity",
+  "object_sha256": "eb395052485fba6942d3ae20c8f4cf164a550160ce5043f0b71c5a18f500ed34",
+  "seconds": 11.920194,
+  "source_sha256": "47cc9e4c552e6d105f0ee7b4c05d4f31d218771bd58e5ae42a7e33da6981e52c",
+  "started_utc": "2026-12-02T17:39:00.386385+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6e99ad102610cad3b31b7e2ec48cdab7d7c60a836a9fd9f30545b4e135db7039",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BoundedRenormalization.olean",
+    "$PATH_1/project/EulerLean/Euler/BoundedRenormalization.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BoundedRenormalization.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedRenormalization",
+  "object_sha256": "332ee92f77f54f892c2a8a1ed01f075239fe67b5bb62783d83c3575fd9c71267",
+  "seconds": 12.073856,
+  "source_sha256": "470827df8d9f45ac0b6ad91f5abeec85d6715296851bb8a5acd503c2072dc5a9",
+  "started_utc": "2026-12-02T17:25:39.475852+00:00"
+}

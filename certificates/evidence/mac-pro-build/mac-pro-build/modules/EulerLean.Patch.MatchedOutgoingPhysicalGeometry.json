@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "56f6512cc07a53486fbe47ff3b01dfb3043e0e3f63382a7533f3d8d1aa0b9198",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MatchedOutgoingPhysicalGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/MatchedOutgoingPhysicalGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MatchedOutgoingPhysicalGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchedOutgoingPhysicalGeometry",
+  "object_sha256": "4e10812d0cea23d46fa2fa8f3f0e2eb7f11330320c46e09095b46a81f0177842",
+  "seconds": 18.241624,
+  "source_sha256": "9238e0b107b842226127c7b3166b7cd44c6e2f9fe77ebb45771e84016157aa52",
+  "started_utc": "2026-12-02T18:18:01.794150+00:00"
+}

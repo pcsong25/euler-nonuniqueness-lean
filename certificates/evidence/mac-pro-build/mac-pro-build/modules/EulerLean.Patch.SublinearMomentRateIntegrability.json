@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a2d7f34a839d33b94c52f3c1e2202f4bbf6b3550bb5ea624077f48c3a7782eba",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SublinearMomentRateIntegrability.olean",
+    "$PATH_1/project/EulerLean/Patch/SublinearMomentRateIntegrability.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SublinearMomentRateIntegrability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SublinearMomentRateIntegrability",
+  "object_sha256": "0a5bcf78c7faecf7e3ab3cd600ae3d3dd406b2a8375feb4ca0e12ca7dec2376d",
+  "seconds": 10.153736,
+  "source_sha256": "3da822358e15894107a92ac8a456991303a155df83a57ac2335d40771c0a734a",
+  "started_utc": "2026-12-02T17:30:33.470370+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7a6cccf35ad773f14a94f655b830fd4a098faf797e682a4610dcfc6eeb8cca0a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalTerminalCentroidBounds.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalTerminalCentroidBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalTerminalCentroidBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalTerminalCentroidBounds",
+  "object_sha256": "882e093f3ad74d4de253d3c2bccd3d3993334f29b9229b18974461834b3e041b",
+  "seconds": 18.962083,
+  "source_sha256": "a9a3959c30f0dc7e25a88c92dd359761facd21b4d443882792a87c48d42fdaa8",
+  "started_utc": "2026-12-02T19:00:21.963060+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bdd77873f9043a6544a253c6e07ee42901cbcd43745263653fa2352e3361f39d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/InversePowerSecondJets.olean",
+    "$PATH_1/project/EulerLean/Patch/InversePowerSecondJets.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.InversePowerSecondJets.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.InversePowerSecondJets",
+  "object_sha256": "fff709acee7ecba06bcb3c10ad93c276fbbc5dd23a14590e2aa1171bf81b1f87",
+  "seconds": 15.477546,
+  "source_sha256": "98c138c83d5a8e846644c4b3ce2cdea50c0b8ed217e78f7a3072dc6128b375b2",
+  "started_utc": "2026-12-02T18:09:40.340291+00:00"
+}

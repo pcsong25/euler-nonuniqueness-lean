@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "610fa12fbfff8319a6864a3cb9da9a84baeaa3a0f1f5401c15fc0407943a0858",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RawCanonicalDriftBounds.olean",
+    "$PATH_1/project/EulerLean/Euler/RawCanonicalDriftBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RawCanonicalDriftBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RawCanonicalDriftBounds",
+  "object_sha256": "9f403cf70a16457661713c1d40c0f02d54275e17d8cce762a0edf4466b9a2716",
+  "seconds": 10.998348,
+  "source_sha256": "904abc13a7650c6a172381164211bc72d26314976ecda8a87fdf75e200673edd",
+  "started_utc": "2026-12-02T17:25:07.206736+00:00"
+}

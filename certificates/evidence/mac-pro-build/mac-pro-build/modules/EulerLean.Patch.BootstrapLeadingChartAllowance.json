@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fbc920aa1287992e7d8192dfcd7f17005731e3daad6f0565b29a3004bc9ae46d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapLeadingChartAllowance.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapLeadingChartAllowance.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapLeadingChartAllowance.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapLeadingChartAllowance",
+  "object_sha256": "a3ea41e25879c8b06cd6d66d76ef64ddac86c4dbcd0fb465e95437b7a8ec6b39",
+  "seconds": 17.784576,
+  "source_sha256": "d8741b186496106cf5f301cc8c3da89b0d9cf603682ab6254487dc4c1fb34d9d",
+  "started_utc": "2026-12-02T19:05:34.648624+00:00"
+}

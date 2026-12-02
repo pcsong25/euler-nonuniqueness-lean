@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2c43e21c9c509bc5f81bc1bcf381e759143d1391377549aa9fd28ac0314f4ad3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SelectedFinePhaseSameCapC1.olean",
+    "$PATH_1/project/EulerLean/Patch/SelectedFinePhaseSameCapC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SelectedFinePhaseSameCapC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SelectedFinePhaseSameCapC1",
+  "object_sha256": "f2529a0c87f78468199ac2478d7fe81d6eca8ca74d87906511b5bf0150825395",
+  "seconds": 17.612598,
+  "source_sha256": "ce0763aba8f8569c21d116066c87a6f993fcc650981a57e3f6e4a956a64b6da9",
+  "started_utc": "2026-12-02T18:48:24.549807+00:00"
+}

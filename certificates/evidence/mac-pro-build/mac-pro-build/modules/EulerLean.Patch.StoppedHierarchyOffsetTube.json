@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3de58a982204b9c90aec15423c5e3788e186629535b35d99200a461aae55ce4d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/StoppedHierarchyOffsetTube.olean",
+    "$PATH_1/project/EulerLean/Patch/StoppedHierarchyOffsetTube.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.StoppedHierarchyOffsetTube.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.StoppedHierarchyOffsetTube",
+  "object_sha256": "975ece7aa16c717bb9b1b0943e63b2d9853b174b1515aff6004daea20d9dbd4a",
+  "seconds": 12.031773,
+  "source_sha256": "ccd33a95d48c438f64004f05e65b063ff5f6ddbc87d71dafb6114c95cbe531e9",
+  "started_utc": "2026-12-02T17:46:01.833845+00:00"
+}

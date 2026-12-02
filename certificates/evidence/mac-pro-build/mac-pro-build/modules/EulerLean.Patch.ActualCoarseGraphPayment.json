@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a2c9f572fca5cd14861ef68ac7318b9825c4af8cf2e73cb06cb68af35a240d4f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ActualCoarseGraphPayment.olean",
+    "$PATH_1/project/EulerLean/Patch/ActualCoarseGraphPayment.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ActualCoarseGraphPayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCoarseGraphPayment",
+  "object_sha256": "34cf6b73ea7db28900b383a1d73570826713edd535b1546276263172d1e6d452",
+  "seconds": 17.272322,
+  "source_sha256": "93b200ad29499c14aba988a9cd048a249a407dd5bdad691014411cba96e6b87c",
+  "started_utc": "2026-12-02T18:47:41.894458+00:00"
+}

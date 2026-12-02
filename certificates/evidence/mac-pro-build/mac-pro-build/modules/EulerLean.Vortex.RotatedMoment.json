@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "24a330a209c1bda1625a9fd4de48467100fc0692b5cd6909363571e755838eda",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/RotatedMoment.olean",
+    "$PATH_1/project/EulerLean/Vortex/RotatedMoment.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.RotatedMoment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.RotatedMoment",
+  "object_sha256": "91092927cb3dba998cc10e35474781af2ab8a10de405ec3dbcfa86abb162b38e",
+  "seconds": 11.677218,
+  "source_sha256": "51cc87a0a8600fe7cf038a29a5d60388a0e0e327c7893b786549dcc8d4987387",
+  "started_utc": "2026-12-02T17:59:22.166316+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4b12cae3a1aaa2d401ab6c99031fd000e8043bb410e2d85a80c5de4a0a30ed78",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MatchingAdaptedPointTimeBoundsC1.olean",
+    "$PATH_1/project/EulerLean/Patch/MatchingAdaptedPointTimeBoundsC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MatchingAdaptedPointTimeBoundsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchingAdaptedPointTimeBoundsC1",
+  "object_sha256": "2e6e121282569a9a56ef0731c5bb6d3e0ea6a7981fb2a6bafd7e13a40bfac007",
+  "seconds": 12.105649,
+  "source_sha256": "dc3e7381d2212f0ff1f6343c9de8d01f8138fb8af2956d6eff656ebbf39ca97e",
+  "started_utc": "2026-12-02T17:40:57.615354+00:00"
+}

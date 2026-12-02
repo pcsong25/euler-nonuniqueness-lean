@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ad1e3d49130352bb12b9776ae993d824014a3257ad6a9faffe59de0abf49ec9d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyQuietSelectedLowerGraphSlopeC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyQuietSelectedLowerGraphSlopeC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyQuietSelectedLowerGraphSlopeC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyQuietSelectedLowerGraphSlopeC1",
+  "object_sha256": "3776ddd860add9509ed102e1ed88a9d90a66301ae8bce582ccbfc490629424f5",
+  "seconds": 98.124322,
+  "source_sha256": "7717b3dcb396a9ce5384945987818989de4ec6c8e77951fc8aa36539e76aad1f",
+  "started_utc": "2026-12-02T18:33:52.655806+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "19a36a8064723beafcb09952ae610e1672337a588bbd1f9d6d62293870120e4b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/ActualExteriorMeanDisplacement.olean",
+    "$PATH_1/project/EulerLean/Vortex/ActualExteriorMeanDisplacement.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.ActualExteriorMeanDisplacement.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ActualExteriorMeanDisplacement",
+  "object_sha256": "8a27cb9fa6f7b0758e0b38252f55512ca9eaef92493cb7f2be1c23ec87ae2471",
+  "seconds": 10.511062,
+  "source_sha256": "ae4ff1ec4df9d7b07b1cdda8505ca08e21190119cbdf2e0bc3d45682f25d357b",
+  "started_utc": "2026-12-02T18:04:54.838883+00:00"
+}

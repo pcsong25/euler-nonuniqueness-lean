@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0122c09911c2e08f8a05a4c1fe4b39f2b0bad6aa8dba9aae315b29ea6da4618c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyNormalizedSourceSpatialBounds.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyNormalizedSourceSpatialBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyNormalizedSourceSpatialBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyNormalizedSourceSpatialBounds",
+  "object_sha256": "fbd6c81210bcf8e90316865d0d0232bfef0e22ae649b7d829642efe13c35242d",
+  "seconds": 13.392912,
+  "source_sha256": "252f1aed3b3e48dfbf514c4835858cba4fa15301c3db05f37c19da6985a7f25e",
+  "started_utc": "2026-12-02T17:52:02.997638+00:00"
+}

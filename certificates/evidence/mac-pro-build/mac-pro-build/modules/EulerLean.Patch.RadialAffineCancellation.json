@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c165fd42450ff7e5c6e57337524dde5d1af6c095bfe721092a1ba74153dc3e55",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialAffineCancellation.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialAffineCancellation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialAffineCancellation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialAffineCancellation",
+  "object_sha256": "9238fae9e93e14c440e410245531dc84a18902d1418b45e81f083debf0197df6",
+  "seconds": 13.990143,
+  "source_sha256": "9899c445c3578c5f782f3acadc23bf2d2377afa76cc4129edaa08ca6cab04dc2",
+  "started_utc": "2026-12-02T18:09:11.720713+00:00"
+}

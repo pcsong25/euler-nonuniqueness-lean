@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ccf0d221f8c5aca651a3d4793e88eb2e57421499e01a1187ed1300907a0509a3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CalderonZygmundStopping.olean",
+    "$PATH_1/project/EulerLean/Euler/CalderonZygmundStopping.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CalderonZygmundStopping.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CalderonZygmundStopping",
+  "object_sha256": "1a92dee422d1a41b97c528876b37fc0dea89aaf9c4ff907840e1fd869aa093d7",
+  "seconds": 12.531592,
+  "source_sha256": "64ed7537d16912c000bef9f37e8d2816e675ac9960a18bd67729d7ebc2b15f9a",
+  "started_utc": "2026-12-02T17:23:48.786804+00:00"
+}

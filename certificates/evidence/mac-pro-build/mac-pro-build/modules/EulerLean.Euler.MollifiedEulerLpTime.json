@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6211aa691667745658ba5d6059fd352ea9928892f340fc97a8762c5c5e182581",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/MollifiedEulerLpTime.olean",
+    "$PATH_1/project/EulerLean/Euler/MollifiedEulerLpTime.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.MollifiedEulerLpTime.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MollifiedEulerLpTime",
+  "object_sha256": "b27dac31096ac4df4478b192d7821a0671b4a33701f2fa2c1c59044ce0a4dcf5",
+  "seconds": 21.921129,
+  "source_sha256": "08b742ae314cd0a3934d9e7e31cda414bd5d3db015a9ddf17d73aae8bdf643b0",
+  "started_utc": "2026-12-02T17:41:45.715827+00:00"
+}

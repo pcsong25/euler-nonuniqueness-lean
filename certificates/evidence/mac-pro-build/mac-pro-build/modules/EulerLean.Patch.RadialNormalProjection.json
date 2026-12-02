@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "19763b53fdcd6895cd231b810f6149893de2e25f0ca6babbc4cf3df5cdf8ea6d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialNormalProjection.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialNormalProjection.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialNormalProjection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialNormalProjection",
+  "object_sha256": "43d390ec83ac88dbb9f5402e923774f9fa8461d2863e78f53096b54f3975dc2c",
+  "seconds": 11.720894,
+  "source_sha256": "84ce0ecc2e491d1fca9898489a99765a3554e601b73635b354b3b0562863180c",
+  "started_utc": "2026-12-02T17:30:52.666926+00:00"
+}

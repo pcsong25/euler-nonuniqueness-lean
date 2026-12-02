@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c5979df1699017cec19e760047dbb408f9de7fa1b6a0da0b857be703059c396d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalOrdinaryArcPastCoverage.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalOrdinaryArcPastCoverage.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalOrdinaryArcPastCoverage.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalOrdinaryArcPastCoverage",
+  "object_sha256": "f28ac2ddd50620c386c0ab3c1eb26fae264ad62f3fb9e0fa620179f8ee63eaab",
+  "seconds": 17.399773,
+  "source_sha256": "3b4420dd8d724dbc3d3e4b14e8f417f56b2387e9b5b52c6c414c26e394c678de",
+  "started_utc": "2026-12-02T18:52:01.753831+00:00"
+}

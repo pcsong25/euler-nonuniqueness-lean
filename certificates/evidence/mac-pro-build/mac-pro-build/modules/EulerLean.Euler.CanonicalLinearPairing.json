@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fd028213741c319b1b31abad949ca25a6d89777d27767ee8cc050e4d04b40ca4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalLinearPairing.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalLinearPairing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalLinearPairing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalLinearPairing",
+  "object_sha256": "1dad8235b7d14b245bf0920ebbde20c41290d8881ad9f72ed8b2f1f773640e0f",
+  "seconds": 10.86859,
+  "source_sha256": "78e76371db1a81317ef71245999f3396553b4dbc7bbc1dd0a5dda1c0930841ca",
+  "started_utc": "2026-12-02T17:24:56.334866+00:00"
+}

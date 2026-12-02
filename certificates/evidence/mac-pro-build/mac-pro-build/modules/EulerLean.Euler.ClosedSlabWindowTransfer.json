@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9b2110dff4f6fc4b6a61286f329b059023704e0520840fec7968c0d0f5e34a61",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/ClosedSlabWindowTransfer.olean",
+    "$PATH_1/project/EulerLean/Euler/ClosedSlabWindowTransfer.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.ClosedSlabWindowTransfer.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.ClosedSlabWindowTransfer",
+  "object_sha256": "620450b914f771bc90a96ad5722d0710e60860ee6e85ebb303c9a11f835debe6",
+  "seconds": 10.793047,
+  "source_sha256": "16cbafb37077d172c4a3f57ed404bf75ce0cd8b12596b5d4de95df92878ac266",
+  "started_utc": "2026-12-02T17:27:45.118982+00:00"
+}

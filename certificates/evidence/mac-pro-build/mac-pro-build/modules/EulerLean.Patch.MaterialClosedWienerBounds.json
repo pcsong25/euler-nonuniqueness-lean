@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7bd47e9476da5f299972d96e2cf5e125ad5b3ce76087f5e56dfe3c99155ef8ee",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialClosedWienerBounds.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialClosedWienerBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialClosedWienerBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialClosedWienerBounds",
+  "object_sha256": "9bf86dbeebbe030ab8de251587e0e3cd70c5e9f750bee1f047f711912d9e233d",
+  "seconds": 16.370614,
+  "source_sha256": "62440d187fec876435e0c5ba82b89bb3d173517746055d7f1ecb47aef41bdb58",
+  "started_utc": "2026-12-02T18:18:13.779424+00:00"
+}

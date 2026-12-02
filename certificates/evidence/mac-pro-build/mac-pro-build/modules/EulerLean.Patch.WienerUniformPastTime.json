@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cad4b1db63a62acee1f26cb0d0167d1ea96c2f601b950dd8dbce49bde66e42b1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerUniformPastTime.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerUniformPastTime.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerUniformPastTime.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerUniformPastTime",
+  "object_sha256": "97807d7e351acdd3a7709a2b672fc7807e69f87b1273c3927fde60840148a63b",
+  "seconds": 13.505738,
+  "source_sha256": "c07604d35d8eba24f5e04c3108359b94db30ec6ff597d77a9e092c5d7272478a",
+  "started_utc": "2026-12-02T18:14:43.766652+00:00"
+}

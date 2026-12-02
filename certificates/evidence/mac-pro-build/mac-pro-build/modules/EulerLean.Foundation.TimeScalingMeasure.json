@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "20d216b54c2e48afa4bae2c4da76dfef0332793c274f56ff3b7d9a379d2d0ae2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/TimeScalingMeasure.olean",
+    "$PATH_1/project/EulerLean/Foundation/TimeScalingMeasure.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.TimeScalingMeasure.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.TimeScalingMeasure",
+  "object_sha256": "093076cdd06b44062e3c64f356927947ad6973e9391488517333396664956786",
+  "seconds": 10.362146,
+  "source_sha256": "f052f27e60da76e89186290549b3d399a903a985789860770f1ff7726757c06f",
+  "started_utc": "2026-12-02T17:26:46.255364+00:00"
+}

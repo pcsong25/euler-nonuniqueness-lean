@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2ad28ced875ae9995a3da8bf85b9a136b1197aa5c02f263324332c0268b58e34",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerGalerkinLimitGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerGalerkinLimitGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerGalerkinLimitGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGalerkinLimitGeometry",
+  "object_sha256": "ba032bc37c8229736fc03082b18a662692d2e972c0412f809928e34e71e025ba",
+  "seconds": 14.099448,
+  "source_sha256": "ead897914d9017912d27a8d95ebc4742f4cd1acd794d2849ba0099172839df72",
+  "started_utc": "2026-12-02T18:01:37.420557+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "878e3fa9a9d1aba95f00e23150a8576294c54712bb69c3abf87f11cc185bee4e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerLowChartStability.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerLowChartStability.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerLowChartStability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerLowChartStability",
+  "object_sha256": "63ed3f6fe8eee4d8e400e9341c0af756f1330ac0131cda76f16a14d57f7fc484",
+  "seconds": 12.549454,
+  "source_sha256": "d76ae541e90a368efe95675aa97cba829bd270122a748de8cff02bb759624629",
+  "started_utc": "2026-12-02T17:32:57.413256+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9e4f1abc5d73e25dd3b9e42580517c1cef64609240d492ce3ca249f553fdd3ee",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalActiveLocalization.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalActiveLocalization.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalActiveLocalization.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalActiveLocalization",
+  "object_sha256": "f4ed28bb84faa9b36f55ba070c05c7fe02e7b180dac4922260323736d0a0c77e",
+  "seconds": 11.058332,
+  "source_sha256": "b9e5f8b3ad44fd30ba5d8b0f14c91bb4ee4e8defc4da6362708c2eb79153b4e2",
+  "started_utc": "2026-12-02T17:32:17.878517+00:00"
+}

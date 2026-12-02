@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "406a68f93b6fafeafe0de097bebb5b218c8613f9fff9a12537bfb1102b05a94d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/ActualSaddle.olean",
+    "$PATH_1/project/EulerLean/Vortex/ActualSaddle.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.ActualSaddle.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ActualSaddle",
+  "object_sha256": "df722871e1b9ada5fd8e517c5d6487c4dfcbe825806e893d4eba062fb997228c",
+  "seconds": 11.672504,
+  "source_sha256": "431a572e0ce83c6d64175e6c8bb7505cd952dea3c183ee2dc7a1a53f673dbf97",
+  "started_utc": "2026-12-02T17:54:02.356110+00:00"
+}

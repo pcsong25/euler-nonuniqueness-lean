@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3de0bd83d017c52123a796db48e757fdc220b42c2ca750fceccae27f34011a76",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/Incompressibility.olean",
+    "$PATH_1/project/EulerLean/Euler/Incompressibility.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.Incompressibility.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.Incompressibility",
+  "object_sha256": "d81905a1da34d54a19de8c507c250c782130220c91e89b076e0b40156e312887",
+  "seconds": 11.099356,
+  "source_sha256": "0ac353db72dafcd31f9793565e6da062b4c0122901bc320df817c29763d2c101",
+  "started_utc": "2026-12-02T17:24:45.232358+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "db8e8f23dea228b6e72885d2f9061e7e658a953101c0142061b289ffbece53d1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/ReceiverPositiveBand.olean",
+    "$PATH_1/project/EulerLean/Vortex/ReceiverPositiveBand.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.ReceiverPositiveBand.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ReceiverPositiveBand",
+  "object_sha256": "8cf55087cfd94ee508c8255d765837851704041d75800c27852409d18e5251aa",
+  "seconds": 11.607448,
+  "source_sha256": "3a5c583dad5cb5a197cba0f4eb40b866cb14a8d927b6f8f213343139daa04897",
+  "started_utc": "2026-12-02T18:02:34.703000+00:00"
+}

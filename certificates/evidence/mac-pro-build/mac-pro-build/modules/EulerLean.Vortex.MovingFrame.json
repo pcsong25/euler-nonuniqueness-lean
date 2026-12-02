@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "95ff77e8d74f812026601f6fb54cabeddf83c311937ab72655009851e4a7cfb5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/MovingFrame.olean",
+    "$PATH_1/project/EulerLean/Vortex/MovingFrame.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.MovingFrame.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.MovingFrame",
+  "object_sha256": "675ec12f956998986d4bbee79e622405b57a59e17881fe7e9671927ab5c6006d",
+  "seconds": 11.315338,
+  "source_sha256": "dc9a67fb7f82e42e783b73f7e1db51d0cd12f65b067d13be605bed89bdb5a048",
+  "started_utc": "2026-12-02T18:02:00.044083+00:00"
+}

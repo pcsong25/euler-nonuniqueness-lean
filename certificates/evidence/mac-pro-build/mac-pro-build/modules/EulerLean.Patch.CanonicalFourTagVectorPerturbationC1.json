@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c48596722aa77339696fec4fb5d2ec6835d25d4e50b86f6ef7922866c12bfa0e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalFourTagVectorPerturbationC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalFourTagVectorPerturbationC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalFourTagVectorPerturbationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalFourTagVectorPerturbationC1",
+  "object_sha256": "8d6944b9d4a1c8ab3fcd130e4ed6551828622f7f74c20dd7be9394371edb03a3",
+  "seconds": 13.649622,
+  "source_sha256": "e16374cae69fecdd9cd29d92f6d5149a86441a5c5c138edb52e76cb55a15806a",
+  "started_utc": "2026-12-02T18:13:15.566497+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "df7c618823b425ee4d75b4b7094d7e6a13840f07e6ed8b3011d5cfb19c423fd8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/IntegratedNonlinearAbsorption.olean",
+    "$PATH_1/project/EulerLean/Foundation/IntegratedNonlinearAbsorption.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.IntegratedNonlinearAbsorption.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.IntegratedNonlinearAbsorption",
+  "object_sha256": "11a383f7588515a72d0ddfc9c1648a53cebdcba84ffde5c2897ca14fc44fd8c2",
+  "seconds": 11.790038,
+  "source_sha256": "cf490aaba7a7850f8181a10671109ec242ca4246e3a5eedc7c8a51a025bde14a",
+  "started_utc": "2026-12-02T17:22:33.325548+00:00"
+}

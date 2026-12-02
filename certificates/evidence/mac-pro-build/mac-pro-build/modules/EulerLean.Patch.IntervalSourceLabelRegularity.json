@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "93d61e765671b8b10dcad899b98c59a7238cd0bf0e7a4cd750906eb261621891",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/IntervalSourceLabelRegularity.olean",
+    "$PATH_1/project/EulerLean/Patch/IntervalSourceLabelRegularity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.IntervalSourceLabelRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalSourceLabelRegularity",
+  "object_sha256": "d8b32b7eede7e80cd83fc1ee00add0f59036faa695450dce5a556a2fde5721cb",
+  "seconds": 13.473472,
+  "source_sha256": "121c8f3eabfee75fab6d679a8d9136866a8fff2783cf5187463d7965bbe8423f",
+  "started_utc": "2026-12-02T17:59:00.557223+00:00"
+}

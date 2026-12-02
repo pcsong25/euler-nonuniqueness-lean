@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "691c9a7dfa15b0e7b17c85ce7ce27de803e05ee102384c2ee12a4cbfc979906c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/ShapeDynamics.olean",
+    "$PATH_1/project/EulerLean/Vortex/ShapeDynamics.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.ShapeDynamics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ShapeDynamics",
+  "object_sha256": "f5bff7f2e2f53922fb2ed51e8cb587e9789aa8cc529b9a47f4eade9681bd4cdf",
+  "seconds": 11.036909,
+  "source_sha256": "af6c090cb84a7df76f97eb949e08c13069713a9ee703c3c7aa3aa1a057f0fea4",
+  "started_utc": "2026-12-02T17:53:51.314744+00:00"
+}

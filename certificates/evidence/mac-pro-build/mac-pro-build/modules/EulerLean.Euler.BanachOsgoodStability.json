@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0f35554b71d89d13e04d204b84de50eebdc38d6ece55a3ee27291cc9564df318",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BanachOsgoodStability.olean",
+    "$PATH_1/project/EulerLean/Euler/BanachOsgoodStability.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BanachOsgoodStability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BanachOsgoodStability",
+  "object_sha256": "2417bdf2c45abe8c8ac7849aceaf2e30d26aabab9cf65c02b7fc8552d342a09c",
+  "seconds": 10.932269,
+  "source_sha256": "9e3e61a49b3c25073d150c955a390e480d91b2ebef2f8b6e3402a05f9afceba7",
+  "started_utc": "2026-12-02T17:26:29.739816+00:00"
+}

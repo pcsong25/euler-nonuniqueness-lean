@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5f1ec12e215d1792a23d1c503a9e373e9ea5a7ecf0a6b5d0ac212d56242ec51a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapPhysicalRotationGuard.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapPhysicalRotationGuard.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapPhysicalRotationGuard.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPhysicalRotationGuard",
+  "object_sha256": "292e6c98f90f57e89c73a40eaa5e7043e1e7dabc5139f4d945061a8ac35ef361",
+  "seconds": 16.892973,
+  "source_sha256": "21a41260e081f77abb4398c75df8d57b91b4ca7f3518346c73ed7f68cc9608a7",
+  "started_utc": "2026-12-02T19:05:46.001388+00:00"
+}

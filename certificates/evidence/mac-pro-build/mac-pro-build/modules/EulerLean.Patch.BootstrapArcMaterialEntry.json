@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8f30bde6a6e8db010a2942a7d472e5b9fed75f73bb2951df6d4c28c8c3d07586",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapArcMaterialEntry.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapArcMaterialEntry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapArcMaterialEntry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapArcMaterialEntry",
+  "object_sha256": "412b837442c0114ea741c017afa53d474d9b744a115e4fefbd2a941eec4708a3",
+  "seconds": 16.71924,
+  "source_sha256": "02f680d2c974c6ecbd6b5d0935d850d6d435b31e9b707f3cbc841efc1fb518d8",
+  "started_utc": "2026-12-02T19:04:36.849317+00:00"
+}

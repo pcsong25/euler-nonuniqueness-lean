@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2ce41f9bb23d96ea56aa61ad0c331a50b333378207018183160ab978fb00cf6a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/PowerOsgoodEnvelope.olean",
+    "$PATH_1/project/EulerLean/Euler/PowerOsgoodEnvelope.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.PowerOsgoodEnvelope.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PowerOsgoodEnvelope",
+  "object_sha256": "6c5d03f3a3df9f9ce89294bcea009fa50c4a3173003920d499155273088d9892",
+  "seconds": 12.267709,
+  "source_sha256": "473c34ec880b45dc73cc48f5e9d53d54e8c0a34fc092ab4740d30809fdfe3e55",
+  "started_utc": "2026-12-02T17:43:04.083213+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3426d74ca3565d9b31691bbcb639d91941570ee28e68de6aa471fe4494ceb4d0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyMaterialSpatialNorm.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyMaterialSpatialNorm.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyMaterialSpatialNorm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMaterialSpatialNorm",
+  "object_sha256": "efc63573c75004bb16d4137d405f5dded75e379a6b6d4c301ee78de9ad858fe9",
+  "seconds": 29.188291,
+  "source_sha256": "1426201a53dd4ad585cc0f07ed48894ad9cdf8b08ada68d506a4225cd414a5b9",
+  "started_utc": "2026-12-02T17:37:54.565331+00:00"
+}

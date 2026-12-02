@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5c110f9f6b890c0831ce828b755367ffe90e31cb04269f8f1ed6099791b83365",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialIntrinsicRestartEnergy.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialIntrinsicRestartEnergy.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialIntrinsicRestartEnergy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialIntrinsicRestartEnergy",
+  "object_sha256": "651b1ea98bc1dd2af715d4013df112116679354846c6d151cf2331261776d0d2",
+  "seconds": 17.466705,
+  "source_sha256": "1db26e148396f08e085f0eda80345c18153660b8296703dfda66da8570030075",
+  "started_utc": "2026-12-02T18:19:30.062387+00:00"
+}

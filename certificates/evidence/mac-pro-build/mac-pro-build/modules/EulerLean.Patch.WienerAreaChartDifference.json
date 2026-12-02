@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "64305147c520e4eb722b0f1727103bd186521b78cc5ffa8f11e6f96dff0ca648",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerAreaChartDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerAreaChartDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerAreaChartDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAreaChartDifference",
+  "object_sha256": "2f0971b894e745cdf9d7cf77626b5ac9f78a26c528ae38278cc2ac192282096a",
+  "seconds": 15.446547,
+  "source_sha256": "3e4f575590105efd00da2caa3358e3838853dbeb67f93ecc7fa0c9a67b5218a4",
+  "started_utc": "2026-12-02T17:52:59.862555+00:00"
+}

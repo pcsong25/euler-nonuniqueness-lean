@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fa4d5cd43e2d2250ec004bfebee88d72ea63447dc588b10ac7f14b38eff24461",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RegularizedVelocityFlow.olean",
+    "$PATH_1/project/EulerLean/Euler/RegularizedVelocityFlow.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RegularizedVelocityFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RegularizedVelocityFlow",
+  "object_sha256": "929213eb7bc69f7a8da50eea7d8de2fc416f195d78ac7fb879cd5561ac36d432",
+  "seconds": 13.404884,
+  "source_sha256": "e3e7b3f74437e71b03b488af31a8c5ffadc2c49e7664c41fefa81c9d69d57916",
+  "started_utc": "2026-12-02T17:29:23.208965+00:00"
+}

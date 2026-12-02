@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ea83d784bd9c1d278caf292e3d83b311033f66400b5ea53c868bdc15d6f90c54",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ExteriorQuadraticCoefficientTail.olean",
+    "$PATH_1/project/EulerLean/Patch/ExteriorQuadraticCoefficientTail.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ExteriorQuadraticCoefficientTail.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ExteriorQuadraticCoefficientTail",
+  "object_sha256": "0ff2f173f5efacaceb8ddaa13e62d73642d27aeee6b5383a52743ebec0932243",
+  "seconds": 13.907978,
+  "source_sha256": "58d181aa16a38e5707ad3d3d37bec44b73141464e505a2a2958b93778366ebc7",
+  "started_utc": "2026-12-02T18:00:17.821248+00:00"
+}

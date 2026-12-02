@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4f75047cfcde14e9f681b111770d7bc282b4cad26c2b8d4a76f045f91aae3efb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceTransportPhaseCoefficientsC1.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceTransportPhaseCoefficientsC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceTransportPhaseCoefficientsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceTransportPhaseCoefficientsC1",
+  "object_sha256": "8992dbbfedfb5e5b701285e557bbd0819bed0e6c526ce06bdcf2cd1cbbb173b6",
+  "seconds": 11.844779,
+  "source_sha256": "aea31f6eddfba4eedf1011b1b41951fb6e81826110cca77b7e88f877f1e895fc",
+  "started_utc": "2026-12-02T18:07:22.118217+00:00"
+}

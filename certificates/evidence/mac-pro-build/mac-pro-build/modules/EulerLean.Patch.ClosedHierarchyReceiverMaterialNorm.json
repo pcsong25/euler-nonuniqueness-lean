@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8643cc00787c4fab1c20db3258ed0698f98e939e51ed4ffd79b9d444688991ca",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ClosedHierarchyReceiverMaterialNorm.olean",
+    "$PATH_1/project/EulerLean/Patch/ClosedHierarchyReceiverMaterialNorm.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ClosedHierarchyReceiverMaterialNorm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClosedHierarchyReceiverMaterialNorm",
+  "object_sha256": "2fb93f34b9d532ae4c04b900df5ec5915d0d4e066f78c1d4bbf76a2edbac1fe5",
+  "seconds": 14.963321,
+  "source_sha256": "6c82b76d9b82eb453924be79fa599c7ca74d5102a184cc9d0967793a15e63044",
+  "started_utc": "2026-12-02T17:51:35.466389+00:00"
+}

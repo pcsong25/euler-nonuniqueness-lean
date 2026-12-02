@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "37f6d889a54fc47dfbdc56ed4990830f9bdc39b6dcceaf789f05fbb38a24989b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CofinalOriginalDiskLimit.olean",
+    "$PATH_1/project/EulerLean/Patch/CofinalOriginalDiskLimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CofinalOriginalDiskLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalOriginalDiskLimit",
+  "object_sha256": "d926dc00410a7dfaea2bd5305e1ee0c33dc3453d2d2c47f2be85d5c0b40f770f",
+  "seconds": 15.637408,
+  "source_sha256": "b1de1c24e6e700043fa64bb856a522046ddaad89382da4db3c1116d91a38fc6f",
+  "started_utc": "2026-12-02T18:20:56.044709+00:00"
+}

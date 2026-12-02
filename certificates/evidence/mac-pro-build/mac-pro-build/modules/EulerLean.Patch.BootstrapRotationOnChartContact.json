@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c549434f75d1679335c2bf97c7f88880ce6372dd71b1e02eeaa327c9cffca7ed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapRotationOnChartContact.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapRotationOnChartContact.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapRotationOnChartContact.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapRotationOnChartContact",
+  "object_sha256": "3d59cbc6c2df5aa6407332189c95b6737d56438debcefc7d244d3e6a6be22e6f",
+  "seconds": 17.34965,
+  "source_sha256": "0090176f6602f8f463bc1b5308ba953b486a74a0bda892642398a1b487b71d87",
+  "started_utc": "2026-12-02T19:06:27.925072+00:00"
+}

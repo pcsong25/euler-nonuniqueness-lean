@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b6b327dd003db977f4c2b5f058872593ae395b3ef1823a77702830ceb64da732",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ShortTimeTransportCarrier.olean",
+    "$PATH_1/project/EulerLean/Patch/ShortTimeTransportCarrier.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ShortTimeTransportCarrier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ShortTimeTransportCarrier",
+  "object_sha256": "af419d3ce8f9940e66f745039eb41aaa758bd6fe7849d9e350944f95f0b09121",
+  "seconds": 11.92177,
+  "source_sha256": "48fdf6745af02e953ef9e1309c2ad72d00822dc568ab66360c9c12b9607edd40",
+  "started_utc": "2026-12-02T17:37:11.780345+00:00"
+}

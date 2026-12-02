@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3a8003b0740ec71ee68b95921980ebe3329cc7937bcbc807289423d13098e625",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TriggeredHierarchyTopTensorModelC1.olean",
+    "$PATH_1/project/EulerLean/Patch/TriggeredHierarchyTopTensorModelC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TriggeredHierarchyTopTensorModelC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TriggeredHierarchyTopTensorModelC1",
+  "object_sha256": "66e989e117d888917bbbd9a1ded47780eb3d83d17d3ea744b6a0173d74bd5c1e",
+  "seconds": 19.717963,
+  "source_sha256": "db4610e4ddcd3be6498fe5e48ed3f5f92e63ca1c0ee65decd0e28b2ec8adcf0e",
+  "started_utc": "2026-12-02T18:17:42.320474+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ee0d1333ae94693e88e7b7085cde90919683f4827790fa7b05bb83af71bbff55",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/QuadraticConvectionConvergence.olean",
+    "$PATH_1/project/EulerLean/Euler/QuadraticConvectionConvergence.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.QuadraticConvectionConvergence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.QuadraticConvectionConvergence",
+  "object_sha256": "c4da32e6e1572a1db61f9713c907f394523866a1afd5bec5870caa05269f3851",
+  "seconds": 14.808364,
+  "source_sha256": "e98579e44dfa9cc97e0ac714ba26fa64c6129e273a82456b546caa90128d4faf",
+  "started_utc": "2026-12-02T17:44:38.744229+00:00"
+}

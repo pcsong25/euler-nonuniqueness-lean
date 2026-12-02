@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ee65c2d87f04b89179de9c184833f7fa8bb2e307b3a156a66976ca5a2fe78c13",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalWeightedFineRows.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalWeightedFineRows.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalWeightedFineRows.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalWeightedFineRows",
+  "object_sha256": "18136ac342ddbb13c2c6dfa23b88a13f84868df3e19cded59acafc07076509e9",
+  "seconds": 17.17154,
+  "source_sha256": "6d5314db18a2779cd5158a513badc6f3741ca9e8a013a3dd712ee723581f5876",
+  "started_utc": "2026-12-02T18:52:36.515827+00:00"
+}

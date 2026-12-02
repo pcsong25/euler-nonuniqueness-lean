@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d90a2a66f7e536cb334aa23c8c2d9a0e5164cbe68ca6ca0d31a72e8256ea35f8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/NonzeroImpulsePairExpansion.olean",
+    "$PATH_1/project/EulerLean/Vortex/NonzeroImpulsePairExpansion.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.NonzeroImpulsePairExpansion.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.NonzeroImpulsePairExpansion",
+  "object_sha256": "40bd1a547ae2bfb4c648475663dc25a4af568ed5468d3bcfb7978dea9091215f",
+  "seconds": 11.413056,
+  "source_sha256": "fd72354e7f73e5c823004cabf3c0378cc3c7adda6a9fd69d89b1681a10f332a7",
+  "started_utc": "2026-12-02T18:02:16.736109+00:00"
+}

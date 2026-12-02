@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "71aeae1f6ef5dcab3b59da46ac828224dcfa3b022fd95130c8aa2f09eca2e782",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerAdmissibleSelfField.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerAdmissibleSelfField.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerAdmissibleSelfField.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAdmissibleSelfField",
+  "object_sha256": "853f783296ea5872f7b7bbf17fe2d690cf97311bb06a0272058c81bcf8b62943",
+  "seconds": 14.429518,
+  "source_sha256": "bda8481a1bcfdd08ef0d49d23c5fcb91b8ff8eedde595028d92e22a5adee65b2",
+  "started_utc": "2026-12-02T18:20:19.978096+00:00"
+}

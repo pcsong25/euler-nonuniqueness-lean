@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e33e5981cd3f2cdc1c4585b16720a6723e4e7d06c2da039520e9321d74011dac",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerOriginalDifferenceEnergy.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerOriginalDifferenceEnergy.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerOriginalDifferenceEnergy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerOriginalDifferenceEnergy",
+  "object_sha256": "f96355fbd911a363a8dfa05cb0b01e77c8c1d6312607693a8108870d87782795",
+  "seconds": 17.531693,
+  "source_sha256": "8f80c9c94e5fc7895ccf595fac9eddfff26b7b78361bfb4de8f93b62f05a3b65",
+  "started_utc": "2026-12-02T18:19:45.428163+00:00"
+}

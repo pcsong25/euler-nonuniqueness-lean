@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "259d3760f69416d27ca2a111f3793b8384ccc9e169c9d48a87a53eb0383bcda0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ClusterVarianceDynamics.olean",
+    "$PATH_1/project/EulerLean/Patch/ClusterVarianceDynamics.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ClusterVarianceDynamics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClusterVarianceDynamics",
+  "object_sha256": "8e09476a0325aa46ebbe18109767808e568983eddf1035804c66e64c85201018",
+  "seconds": 14.207707,
+  "source_sha256": "e41b3866e985b48502ef437ca76c1acedb86692368ebedc6177d66edeaaa6eda",
+  "started_utc": "2026-12-02T17:39:21.410614+00:00"
+}

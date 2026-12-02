@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5365dc0e1293d7281283bde7e1cdfd6b808a710b61b320d348a4341e7b3f5685",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalArcGeometryCoupling.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalArcGeometryCoupling.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalArcGeometryCoupling.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalArcGeometryCoupling",
+  "object_sha256": "925530977c676eaa453ff9aab0466fed376081d2520ff941633a823ccd549570",
+  "seconds": 15.836806,
+  "source_sha256": "5b8f5d92b3280da1dc3f40dc050a6cb264fbd5fb21f173796232f2175e5b417d",
+  "started_utc": "2026-12-02T18:56:33.808312+00:00"
+}

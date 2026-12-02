@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4a24bb0e6937a34c130cc3f9184262d458ba8e22ee66bd79ff360bc58d34e366",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/OutgoingMidpointBound.olean",
+    "$PATH_1/project/EulerLean/Foundation/OutgoingMidpointBound.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.OutgoingMidpointBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.OutgoingMidpointBound",
+  "object_sha256": "33d35913ff45e857fc29b0722fd136198524e5bfea901c7051f039e60de523fd",
+  "seconds": 11.081162,
+  "source_sha256": "4977f97ce9e5308ab51466ed2753ec5d59d5e84a28c60824456d6abfdc712745",
+  "started_utc": "2026-12-02T17:26:37.918873+00:00"
+}

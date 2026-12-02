@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "69346dea387d66ec0e9c18333f11e5f37774382b1388547ced828b30c41fae31",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/AreaNormalRemainderDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/AreaNormalRemainderDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.AreaNormalRemainderDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AreaNormalRemainderDifference",
+  "object_sha256": "736d15f4b03815ffaba4eca1ac9b7739c82c788ea84c9d800a6e5e15e2c4548a",
+  "seconds": 15.438047,
+  "source_sha256": "f854bb1894265b6274d82b0a665f6d65321b7596cbaecd9067ca737982951ba7",
+  "started_utc": "2026-12-02T17:40:45.701841+00:00"
+}

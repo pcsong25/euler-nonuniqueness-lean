@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f3a88a164759a2a7f4a54431bb6c6a1b77c71d49f620cbc0b8351819a08e3a14",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/NeighborComparison.olean",
+    "$PATH_1/project/EulerLean/Vortex/NeighborComparison.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.NeighborComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.NeighborComparison",
+  "object_sha256": "918f243643edc50571cc7d178236d898a6d355d04cbedeb6732397bedf895c39",
+  "seconds": 19.059554,
+  "source_sha256": "cfa79ec27fb4a9ca00f6c372f78fae33a89f135f678d06c4dd096f27d21a32aa",
+  "started_utc": "2026-12-02T17:59:43.213806+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "09e6ce9cca4e9e8d560ba90679e06a7d3cf011cf8f9b105b8ff31af53dfb6f24",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalDivAdjoint.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalDivAdjoint.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalDivAdjoint.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalDivAdjoint",
+  "object_sha256": "236812ad49ede90d00d79cc86d7e235b6f4ec541f75dc7a09508b4c4e91a9efd",
+  "seconds": 17.63766,
+  "source_sha256": "c22800ddff175d4b3c4173dfe56e7f77915b4e7b90fbba08c224e679e2fa7336",
+  "started_utc": "2026-12-02T17:40:51.946148+00:00"
+}

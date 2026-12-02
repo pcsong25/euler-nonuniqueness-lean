@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f2bd73742d9f03fbff547c3e9fb1c413808957784d386ed0fae05da8633343ff",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CircularLogFourier.olean",
+    "$PATH_1/project/EulerLean/Patch/CircularLogFourier.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CircularLogFourier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CircularLogFourier",
+  "object_sha256": "35a76abe0896be69f34e94eadedb58e17eb7ddb0358647c451160590cfc5fc7d",
+  "seconds": 12.151219,
+  "source_sha256": "d1afedcb224d2522dbef866e63b7bc27fd2e530c8361175b4dfa25c16adc7494",
+  "started_utc": "2026-12-02T17:28:21.113357+00:00"
+}

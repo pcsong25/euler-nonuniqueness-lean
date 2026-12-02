@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6143453b4332b42ffa6ebb71f1ed372b9f5be38647db01eb6c2c817141bf486e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairCompanionSpatialBoundsC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalPairCompanionSpatialBoundsC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalPairCompanionSpatialBoundsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairCompanionSpatialBoundsC1",
+  "object_sha256": "659d6e017fdc946c44b6d1f6fb493f8441fc8d9fcf4d576ea02f1c2ce3b07718",
+  "seconds": 14.389435,
+  "source_sha256": "0edca8578651ad9d9ecc9edfb437f3ec843e703f0265b8fcadfdbc309be91eab",
+  "started_utc": "2026-12-02T17:45:34.921842+00:00"
+}

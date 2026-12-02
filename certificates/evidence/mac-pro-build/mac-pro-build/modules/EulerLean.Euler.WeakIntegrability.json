@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "65db67da8ef0281cb9c67ef335268fe693d4f6b677a3b0fc8d1ca95cf58daf9d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/WeakIntegrability.olean",
+    "$PATH_1/project/EulerLean/Euler/WeakIntegrability.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.WeakIntegrability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.WeakIntegrability",
+  "object_sha256": "21f99227a55c72034211d589b8d9af95cf777a8e2199cb9095d457b41d039126",
+  "seconds": 11.291464,
+  "source_sha256": "1c34a79289b34296631658e33d24b27960e1975cf30df5ef26c1df33058d2283",
+  "started_utc": "2026-12-02T17:22:07.066290+00:00"
+}

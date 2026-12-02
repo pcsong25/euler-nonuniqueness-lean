@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a62f1f5d1c44635d52fd15f094c7fe0f865aaaa57838b78f37e33b7882be7503",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/ActiveLabelVelocityCongruence.olean",
+    "$PATH_1/project/EulerLean/Euler/ActiveLabelVelocityCongruence.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.ActiveLabelVelocityCongruence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.ActiveLabelVelocityCongruence",
+  "object_sha256": "3c1a2cca4bb23c70e908f4ed78ac56cc62a97f5f15bddfe164a843f0b74be4f5",
+  "seconds": 10.764104,
+  "source_sha256": "006fefcc48f055f027276463ded792911d2fe8a70859add63d9be516a1295928",
+  "started_utc": "2026-12-02T17:22:16.690665+00:00"
+}

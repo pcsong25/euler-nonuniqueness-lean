@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6efb1a8c6af289a77fa7caea1c10c3572a0dec48e83047ff79f92fbe4c1af57e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceReceiverAsymptoticTime.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceReceiverAsymptoticTime.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceReceiverAsymptoticTime.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceReceiverAsymptoticTime",
+  "object_sha256": "5352a3fb5d0895eb880f94a60f66a87b637cf17454bb91eb9b3043d18bdaf656",
+  "seconds": 22.914464,
+  "source_sha256": "55d7df0f417ab5a04cb85ad9d3a857f827fba608f735b0a5ea379fba9e183123",
+  "started_utc": "2026-12-02T18:59:31.405186+00:00"
+}

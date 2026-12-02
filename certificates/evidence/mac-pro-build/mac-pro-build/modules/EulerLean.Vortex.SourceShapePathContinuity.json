@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1ee930b3fd713544b9143977da69257ec85bd01fc2416918c55d8a23050dcaf9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SourceShapePathContinuity.olean",
+    "$PATH_1/project/EulerLean/Vortex/SourceShapePathContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SourceShapePathContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceShapePathContinuity",
+  "object_sha256": "937acbd34ae3e3094e8febb9de5e2fa7666ec27cef8382b9697a6c6de8622d65",
+  "seconds": 10.91041,
+  "source_sha256": "76db4e80f5fa4a771e86286fc9ac1c35b55062fb8f0331a372101160d72a9af5",
+  "started_utc": "2026-12-02T18:05:44.849582+00:00"
+}

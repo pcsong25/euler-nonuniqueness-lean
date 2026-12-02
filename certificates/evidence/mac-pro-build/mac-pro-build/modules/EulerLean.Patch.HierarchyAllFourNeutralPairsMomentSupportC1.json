@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "da9721407c04a37c62da234ad211c738e0dd3f2f4a9211e0aa7dc60ade918d35",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyAllFourNeutralPairsMomentSupportC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyAllFourNeutralPairsMomentSupportC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyAllFourNeutralPairsMomentSupportC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyAllFourNeutralPairsMomentSupportC1",
+  "object_sha256": "2619916995a99c55a4e9a8c6ef5c01befb9db82cc40b70f035a5ee1e3b9af6f1",
+  "seconds": 13.908297,
+  "source_sha256": "7f056f442bac271d72200a22b8425be77933321ae6f46fddb7390b0f67961ab8",
+  "started_utc": "2026-12-02T18:04:27.318961+00:00"
+}

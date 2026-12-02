@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b3598be7b855eebe9aebe28c8294e6eaed62e0b78c56c2290ddd9cc5c38a9f09",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/IntervalCentroidTransport.olean",
+    "$PATH_1/project/EulerLean/Patch/IntervalCentroidTransport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.IntervalCentroidTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalCentroidTransport",
+  "object_sha256": "b579777c71d41d6437a421d736eb6163b9400dde0bd972dc30e84dac49134754",
+  "seconds": 13.630807,
+  "source_sha256": "c016523037226a64806fd012d614cca217e892e2398a6fc463e8d5a0cb6aac8b",
+  "started_utc": "2026-12-02T17:39:33.311875+00:00"
+}

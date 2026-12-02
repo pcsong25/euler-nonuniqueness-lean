@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f064595f0a990c003765022bfd53bc06abc61bc151cc3aea439c33626919cd48",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalHolderModulus.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalHolderModulus.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalHolderModulus.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalHolderModulus",
+  "object_sha256": "0b44b81e372490055a8c873b5dedbdd0f5675ab1a8ef41905131c337e07d852b",
+  "seconds": 12.571855,
+  "source_sha256": "f8a04028b9017209395e3db2a9a357f007fe4e255cd31baa9ffc47ebb4e70420",
+  "started_utc": "2026-12-02T17:25:30.478338+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "de9f6076067dbca5a46f7a09dfafd2e0c0b826271b0a64b8b21060db6552bca2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/SpatialFamilyRegularity.olean",
+    "$PATH_1/project/EulerLean/Foundation/SpatialFamilyRegularity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.SpatialFamilyRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SpatialFamilyRegularity",
+  "object_sha256": "4eaea4da84a01eb7b3b93de3969951735587cfce1da4a88e7184ad755a414a98",
+  "seconds": 10.692048,
+  "source_sha256": "c161cde331e05e58dc55eab13a99d9781d9d120d618d7f012a75ee5ea689677b",
+  "started_utc": "2026-12-02T17:24:15.796217+00:00"
+}

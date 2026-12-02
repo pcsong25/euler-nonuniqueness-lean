@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1e029dfd9546376040a8fde69c391298d903e92bec549756ea484f3823c11833",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/ClassicalDeterminantAction.olean",
+    "$PATH_1/project/EulerLean/Foundation/ClassicalDeterminantAction.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.ClassicalDeterminantAction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ClassicalDeterminantAction",
+  "object_sha256": "76062c9c9176a7ce3bce6ca0d9a0466640876c3d5a7b453dde0ebef207510ad8",
+  "seconds": 12.124525,
+  "source_sha256": "78650b1a1e4a7953803422f0cf59d02595c03251797e85178f072174c916da79",
+  "started_utc": "2026-12-02T17:27:07.970479+00:00"
+}

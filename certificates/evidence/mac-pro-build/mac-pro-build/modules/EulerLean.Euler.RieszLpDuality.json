@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "27d80e9fd35e96cff03b5bbc543870942cf34f4dcec5f1787d27abd713b3c2e4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RieszLpDuality.olean",
+    "$PATH_1/project/EulerLean/Euler/RieszLpDuality.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RieszLpDuality.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RieszLpDuality",
+  "object_sha256": "3df5432f66ce63d62d161bc82d5b81093d397750297f1053584d9beeccacd7e3",
+  "seconds": 14.429923,
+  "source_sha256": "a1054998629ba79b8f89f441a8312c01f3e9b8f39ab97beda6aa06dfeac7d447",
+  "started_utc": "2026-12-02T17:39:18.877751+00:00"
+}

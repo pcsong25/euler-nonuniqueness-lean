@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6aca62aa4d86844fb2aea4f2d5d44a163df6062ed8105011db1ae6293995c3c5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/ResidualTensorPairing.olean",
+    "$PATH_1/project/EulerLean/Euler/ResidualTensorPairing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.ResidualTensorPairing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.ResidualTensorPairing",
+  "object_sha256": "749d8c0f594a91548275828390f6a9a44b4186b7b08c9b19dd4a4166f52f781f",
+  "seconds": 13.633925,
+  "source_sha256": "d36fe7d7735e961b625181e5d8d64d1371c3d8d8a34357e748dc3debaa326864",
+  "started_utc": "2026-12-02T17:37:03.136076+00:00"
+}

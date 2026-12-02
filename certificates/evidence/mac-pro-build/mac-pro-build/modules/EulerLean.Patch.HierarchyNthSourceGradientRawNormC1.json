@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c7e03af7447c0c28bca85185001e848c9465afb7627a0844d09242cc2b63d85d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyNthSourceGradientRawNormC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyNthSourceGradientRawNormC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyNthSourceGradientRawNormC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyNthSourceGradientRawNormC1",
+  "object_sha256": "cd444cd18f6fc94ea96e8d36488054451aa5b045cc5ebe65de477e9681815fc8",
+  "seconds": 14.279875,
+  "source_sha256": "ae933fe220e2acdf0668c5adcc35a54ac1b24873662bf9aab277ffc58803b9dc",
+  "started_utc": "2026-12-02T18:13:19.194941+00:00"
+}

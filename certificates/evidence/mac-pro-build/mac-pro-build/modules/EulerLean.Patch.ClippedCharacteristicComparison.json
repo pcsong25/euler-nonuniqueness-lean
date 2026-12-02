@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "245b3050f10a62c50855168f6cf0d552e55d4a19490bf6aa15f9b9e82394f9ed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ClippedCharacteristicComparison.olean",
+    "$PATH_1/project/EulerLean/Patch/ClippedCharacteristicComparison.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ClippedCharacteristicComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClippedCharacteristicComparison",
+  "object_sha256": "376c1723cb4690f5eca1c3caf63bd7aae31357997678c57c77a9a70bef48f456",
+  "seconds": 11.387453,
+  "source_sha256": "cec3760b7e2f1fd4682132522e1ad30c991565d3651c0b9ae10df136986d5580",
+  "started_utc": "2026-12-02T17:58:17.864933+00:00"
+}

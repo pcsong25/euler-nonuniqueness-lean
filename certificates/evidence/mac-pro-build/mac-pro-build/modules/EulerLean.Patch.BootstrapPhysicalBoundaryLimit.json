@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bc4b1e3fd681168937f10d7008cfc788dc39bed6b03944a97cab40e02a19a36e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapPhysicalBoundaryLimit.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapPhysicalBoundaryLimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapPhysicalBoundaryLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPhysicalBoundaryLimit",
+  "object_sha256": "f6c8cca2e1b4bf4884c71ce03ec9363784b803119dec3f024f849dc9517b5a06",
+  "seconds": 15.778214,
+  "source_sha256": "60af9b5365d0f1d203beeda1f9780c116e9dbfe6bcf17c7268a19085f9cb6c8a",
+  "started_utc": "2026-12-02T19:00:58.330935+00:00"
+}

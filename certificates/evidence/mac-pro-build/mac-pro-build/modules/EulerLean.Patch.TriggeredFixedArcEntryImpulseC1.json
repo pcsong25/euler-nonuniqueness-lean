@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2f3e7faed911f492382c5132866bce97106ad51db5a55d7dedfe3d72c527801c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TriggeredFixedArcEntryImpulseC1.olean",
+    "$PATH_1/project/EulerLean/Patch/TriggeredFixedArcEntryImpulseC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TriggeredFixedArcEntryImpulseC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TriggeredFixedArcEntryImpulseC1",
+  "object_sha256": "0fac5faa44f5794a86e31381006909b0b452cdfc25d749f98f986be3b7fc99f4",
+  "seconds": 29.276179,
+  "source_sha256": "c1cc2703161a449255297eeedb88d47ff1dff6440a86b3c88928084bde436e8f",
+  "started_utc": "2026-12-02T18:10:31.886172+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "06c1af590635c42897d694a827ed0dedad3f2210396f4001d0952c7b53d5bd1f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MatchedQuietTriggeredPhysicalFamily.olean",
+    "$PATH_1/project/EulerLean/Patch/MatchedQuietTriggeredPhysicalFamily.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MatchedQuietTriggeredPhysicalFamily.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchedQuietTriggeredPhysicalFamily",
+  "object_sha256": "7c714a0f2a982c255f741d78909859fe80c2cac915704190f4e0d3c149266eb0",
+  "seconds": 17.242609,
+  "source_sha256": "a6ab33b5cb16be3a89804d824a2c63f35f07c08e0dfa78aadf44a4bf329eae13",
+  "started_utc": "2026-12-02T18:25:32.360341+00:00"
+}

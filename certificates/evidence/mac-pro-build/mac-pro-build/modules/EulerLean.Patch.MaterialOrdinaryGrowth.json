@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "214deb4534bcfac47c0a905be4bcd0f9b76d026505fc6781d09776337ff64496",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialOrdinaryGrowth.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialOrdinaryGrowth.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialOrdinaryGrowth.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialOrdinaryGrowth",
+  "object_sha256": "86710ba1d87e45ad0fd98d1b1dfef1f2839cc6c7cd47de64d00edf7d0da56a83",
+  "seconds": 14.86187,
+  "source_sha256": "629dc38fbb97b4897baf78a4ad19eb56ce3917667515ebe0fef73a89bee7740e",
+  "started_utc": "2026-12-02T18:55:29.940549+00:00"
+}

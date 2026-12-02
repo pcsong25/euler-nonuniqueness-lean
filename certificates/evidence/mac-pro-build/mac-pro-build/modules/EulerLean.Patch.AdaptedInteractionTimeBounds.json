@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "06e9db9f748e1c88ba9c9a5e1d9bf1cf695ebddd616e22ec7feb049636f3217d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/AdaptedInteractionTimeBounds.olean",
+    "$PATH_1/project/EulerLean/Patch/AdaptedInteractionTimeBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.AdaptedInteractionTimeBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedInteractionTimeBounds",
+  "object_sha256": "e9a7c601b58db33a91bf8fb1dabfab5d9cfe946314d4ca16cfaf2d984ba29758",
+  "seconds": 12.837519,
+  "source_sha256": "b9ba8d3620660451ade00d3cf185c9aa85557b4d0a556c5239214f3be01b6513",
+  "started_utc": "2026-12-02T17:34:46.394826+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "790431f588a8446dd9b709bde1672aa46c4837d7ec218a6f20ded316b2f00a54",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SourceQuietChartInterior.olean",
+    "$PATH_1/project/EulerLean/Vortex/SourceQuietChartInterior.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SourceQuietChartInterior.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceQuietChartInterior",
+  "object_sha256": "b99e5a414dedd0e102f9101ff94509110df92e6662c52502f5ac9fa080ae3a2b",
+  "seconds": 11.297717,
+  "source_sha256": "477c63fe80107689be93d91411f73d189703dee83d08432af829cc449000f88f",
+  "started_utc": "2026-12-02T18:08:41.684814+00:00"
+}

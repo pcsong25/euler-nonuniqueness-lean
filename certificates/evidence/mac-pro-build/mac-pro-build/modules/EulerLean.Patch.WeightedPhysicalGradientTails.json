@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a799e5e70abd2f6d24be3cb7f93298abffd38ac5d239ac9c3d5b783181f4fd57",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WeightedPhysicalGradientTails.olean",
+    "$PATH_1/project/EulerLean/Patch/WeightedPhysicalGradientTails.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WeightedPhysicalGradientTails.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WeightedPhysicalGradientTails",
+  "object_sha256": "713534cb9b9f56fd8356612f4c7e363a18188facd9b5cc700e84cb2e67a2ccb2",
+  "seconds": 16.312192,
+  "source_sha256": "ed1d1af697dcf7aec361918cfe1a705e0cac5aff65206b2a9a56f6aa59208ad6",
+  "started_utc": "2026-12-02T18:25:17.971816+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3f567a084c68eaead9dc0eadbf43b35ce7d522a4a293ad5f288f62ca994f74c4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceProbabilityCentroidBall.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceProbabilityCentroidBall.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceProbabilityCentroidBall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceProbabilityCentroidBall",
+  "object_sha256": "9d0860d7d2896dc7a0bfa50ec833926f88702760786f8ca034491da43ade4420",
+  "seconds": 11.056412,
+  "source_sha256": "545d624d8ef6e0b76aff606d60a0e015b0d76a686a834dbfced98f9493d9de15",
+  "started_utc": "2026-12-02T17:38:56.736467+00:00"
+}

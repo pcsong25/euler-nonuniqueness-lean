@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9982213e37bc3e541bee91e39954eb0806b4a22cfa5a2459771748058870b8ae",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Scales/ReceiverComparisonMargins.olean",
+    "$PATH_1/project/EulerLean/Scales/ReceiverComparisonMargins.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Scales.ReceiverComparisonMargins.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.ReceiverComparisonMargins",
+  "object_sha256": "7f9ae3beb80ae01caaabce30abdd6da955c7a4b071bbbfdaac561a3310826504",
+  "seconds": 10.430883,
+  "source_sha256": "c778f68c828adba7d4d53002514159bfb6d68881191811aae52317fd29aff676",
+  "started_utc": "2026-12-02T17:47:51.351986+00:00"
+}

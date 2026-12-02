@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7fd77f55238dfed59607e146581fba3335f0133c5aaaa783a59d9286d5dbf630",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/IntegralMinkowski.olean",
+    "$PATH_1/project/EulerLean/Imported/LeanPDE/IntegralMinkowski.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Imported.LeanPDE.IntegralMinkowski.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.IntegralMinkowski",
+  "object_sha256": "0129ac5c9f86f68d4db8040577c82504a0f2bd789709a0ee2f56b8ba36342877",
+  "seconds": 11.039041,
+  "source_sha256": "8a2c3606bd324cc45dc61c533380ebf5f3535ef7cf4adeac06de45a26b8d676c",
+  "started_utc": "2026-12-02T17:27:11.427166+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "01ca8a0d45d33c7231509909facac841d3907f3b2e3b9a0e1f1a3df3c5d4f3c0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalComplexSecondMomentSplitC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalComplexSecondMomentSplitC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalComplexSecondMomentSplitC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalComplexSecondMomentSplitC1",
+  "object_sha256": "13a6e37460da31d576fa38c9b35c8bdc2f81c38a24319e6fd78aa6af492ca2cb",
+  "seconds": 12.475501,
+  "source_sha256": "727cd4340567f78c560ee45eb3c1ae5d768f4940481caea247f6860349d66531",
+  "started_utc": "2026-12-02T17:55:17.172557+00:00"
+}

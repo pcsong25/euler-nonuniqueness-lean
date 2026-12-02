@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "238a8c2a2c0e0f8a55a43148ff7089b6134175533ea7de2ea923c5d5d6c96b90",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ClusterSupportTube.olean",
+    "$PATH_1/project/EulerLean/Patch/ClusterSupportTube.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ClusterSupportTube.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClusterSupportTube",
+  "object_sha256": "65a6526d5052eef4d97fb22ea53c2ef1a8320ca7afca1e08b1e281b918c6af36",
+  "seconds": 11.555698,
+  "source_sha256": "f9cd09585522db78b417b1c6740a125acaef7266f534967477bb027f01913cd3",
+  "started_utc": "2026-12-02T17:39:46.947499+00:00"
+}

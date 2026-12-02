@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "aa9a7a75aeb75bc9277b94c98ef3d97dbd6982f9c9568677499dd5c5262098b2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalJointTimeCompactness.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalJointTimeCompactness.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalJointTimeCompactness.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalJointTimeCompactness",
+  "object_sha256": "32b93c35dec2df24b60575406205c123a5151f909df360395cc7276b6b8a8f01",
+  "seconds": 13.302623,
+  "source_sha256": "d1d65bcbe9981578345c7c3220973da1e30086adaf37eb96ab0f78a0dbeb96fc",
+  "started_utc": "2026-12-02T17:43:25.913893+00:00"
+}

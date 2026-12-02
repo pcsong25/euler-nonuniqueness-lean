@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e681300456215309f87c6d7466dc4b489c7439d080127eb3ed9e4e38f7e087be",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ActualReceiverDonorPoleDistanceC1.olean",
+    "$PATH_1/project/EulerLean/Patch/ActualReceiverDonorPoleDistanceC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ActualReceiverDonorPoleDistanceC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualReceiverDonorPoleDistanceC1",
+  "object_sha256": "7e9547d77b504f5ddac22ffec3680732b2523bfd2ad2c383eea5d1fd4be60f6d",
+  "seconds": 12.490831,
+  "source_sha256": "a6eb120cb40b504244f2f09d68a3fdb565b9b2aad16d93f05420b9f41095dd73",
+  "started_utc": "2026-12-02T17:56:21.696042+00:00"
+}

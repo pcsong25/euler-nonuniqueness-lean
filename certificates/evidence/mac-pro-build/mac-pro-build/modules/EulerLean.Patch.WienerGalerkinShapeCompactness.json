@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c041cbe057a78d58a5087637960d65981eee10acf92c29232f43709bc83eb967",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerGalerkinShapeCompactness.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerGalerkinShapeCompactness.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerGalerkinShapeCompactness.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGalerkinShapeCompactness",
+  "object_sha256": "b572e78289119473388e8de08483d3e8fd8d29f2845207cab44439b1f8a75408",
+  "seconds": 15.765284,
+  "source_sha256": "9666cf46f1b5a95a523a9476b814296e8d274c2b763be11b750ee5fec9c26f7d",
+  "started_utc": "2026-12-02T18:00:38.820745+00:00"
+}

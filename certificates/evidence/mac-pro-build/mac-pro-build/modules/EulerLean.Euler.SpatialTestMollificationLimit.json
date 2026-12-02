@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "51ecbfe82b1dffca5b9cbb58d60986479aea9fc1073b875623e9dd50f8e0bf64",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/SpatialTestMollificationLimit.olean",
+    "$PATH_1/project/EulerLean/Euler/SpatialTestMollificationLimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.SpatialTestMollificationLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SpatialTestMollificationLimit",
+  "object_sha256": "5554d7a1bae68afa997336258508d17877c63fe461860cdadcfcca784df53f25",
+  "seconds": 13.253491,
+  "source_sha256": "e9240d8dab85be62ba5685eec461fafd26eeea210d2a30bd168378087e2110ee",
+  "started_utc": "2026-12-02T17:30:00.979443+00:00"
+}

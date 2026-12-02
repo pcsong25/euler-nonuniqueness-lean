@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b1493bc0612adaed6a2c440807f1dff7065890273e959fdb0e879969cf4facb2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ClippedScalarRadius.olean",
+    "$PATH_1/project/EulerLean/Patch/ClippedScalarRadius.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ClippedScalarRadius.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClippedScalarRadius",
+  "object_sha256": "18842627f8523c2534efc50947a5a9a25ff818bedf57197fefaf0e84b61d9a35",
+  "seconds": 11.802812,
+  "source_sha256": "b11ca97f977d1715a090718314aa0b8f4e60805a8a7636d44cbec66af0ef03d3",
+  "started_utc": "2026-12-02T17:58:04.198816+00:00"
+}

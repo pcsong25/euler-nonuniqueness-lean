@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "64b05b277a1f175036435c7079826f63011fe1ce4c8e832c65b685239cc1daf5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/PlanarACGluing.olean",
+    "$PATH_1/project/EulerLean/Foundation/PlanarACGluing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.PlanarACGluing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PlanarACGluing",
+  "object_sha256": "77ad001da51a336f60d1e439515ed86b3417dda856e5fe1751db76b5fbd8e29c",
+  "seconds": 11.041288,
+  "source_sha256": "b0c635783735037b84ebd15f9b449599f3c450dafca7cfcd3f27b2d4aa003b24",
+  "started_utc": "2026-12-02T17:26:27.830142+00:00"
+}

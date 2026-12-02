@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "95381ae734fa578a55752c7580d0bcc7c204d0249bae5fc8d58c35239a7d6a68",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/NeighborScattering.olean",
+    "$PATH_1/project/EulerLean/Vortex/NeighborScattering.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.NeighborScattering.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.NeighborScattering",
+  "object_sha256": "9c8692e323fa66cc52b0c92fa81ac35bd4f7e9403ed48ea1e3016ca13926c547",
+  "seconds": 11.801384,
+  "source_sha256": "d71e76467da80c2abe9dfa1327fd6c6507b484a00d9fefbcb83ce9f2891c4529",
+  "started_utc": "2026-12-02T17:59:31.408145+00:00"
+}

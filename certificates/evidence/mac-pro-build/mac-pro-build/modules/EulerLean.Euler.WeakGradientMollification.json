@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ae33d446976aef9bbe97e0d8e25928ad589f6f59bfa600367bf5cd62cb4bffe8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/WeakGradientMollification.olean",
+    "$PATH_1/project/EulerLean/Euler/WeakGradientMollification.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.WeakGradientMollification.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.WeakGradientMollification",
+  "object_sha256": "d4b74e732214d146d1a2f987fc6e9b3a15be425fb032e9de40779cb46b4ddb66",
+  "seconds": 12.917911,
+  "source_sha256": "7f577fcea72576a9297e192ab3ca45a411a1476765278b0a7fc18a911f905af7",
+  "started_utc": "2026-12-02T17:42:36.657486+00:00"
+}

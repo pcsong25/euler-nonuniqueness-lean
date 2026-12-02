@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e95d000691df27d36451b114c042bf6c6202e283e9621485eeb05d4e397d2d9d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceRotationBudget.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceRotationBudget.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceRotationBudget.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceRotationBudget",
+  "object_sha256": "f8133e5adda8f09991d26c851625b78b6172e75b0562c9a080f33c722609b929",
+  "seconds": 11.288886,
+  "source_sha256": "8ca34c6e943dc5f766178e5505ee1f60a398b1a6c5b71feeb28b0d6c84e39f51",
+  "started_utc": "2026-12-02T18:00:32.655163+00:00"
+}

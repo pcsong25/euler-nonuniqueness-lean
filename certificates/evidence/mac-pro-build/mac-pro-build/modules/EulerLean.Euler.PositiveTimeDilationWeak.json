@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ae8708348b8de8738a3aa14f2e503d3f069fc04c70e0738bdc3d67a30d0dc0f1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/PositiveTimeDilationWeak.olean",
+    "$PATH_1/project/EulerLean/Euler/PositiveTimeDilationWeak.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.PositiveTimeDilationWeak.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PositiveTimeDilationWeak",
+  "object_sha256": "7a5e54f95e92092202c4f32c991ca5cdab96f438215e041e7220bf42a1defc62",
+  "seconds": 10.451454,
+  "source_sha256": "9e01b4611ad02b49411f6564a25f9c8884d914ffa37192ccba895b6fdc88129f",
+  "started_utc": "2026-12-02T17:23:41.780682+00:00"
+}

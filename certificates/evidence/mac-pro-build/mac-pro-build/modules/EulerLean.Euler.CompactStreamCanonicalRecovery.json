@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1c46f2102c314024ec55e794f45ce984325569c21a631f5551f6588678e5d664",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CompactStreamCanonicalRecovery.olean",
+    "$PATH_1/project/EulerLean/Euler/CompactStreamCanonicalRecovery.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CompactStreamCanonicalRecovery.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CompactStreamCanonicalRecovery",
+  "object_sha256": "93ac737218b427353249f22154bfbeeee422f2fac0e63cfaa576701d17226e91",
+  "seconds": 13.006482,
+  "source_sha256": "96d5569b552dc9906bb8cc280cf7c41843df0ca64014b67b5585e1d7df6d464f",
+  "started_utc": "2026-12-02T17:24:59.081508+00:00"
+}

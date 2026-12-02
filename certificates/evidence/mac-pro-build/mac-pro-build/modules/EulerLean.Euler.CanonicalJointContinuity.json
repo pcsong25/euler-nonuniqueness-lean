@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2bd1ffe344eb6c9d0da91ef65f35560adc82f7442daf9a0d5ff19b216257286f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalJointContinuity.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalJointContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalJointContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalJointContinuity",
+  "object_sha256": "c1b965943b5ab0fb473f58854351cb9d9a5f48bd666b49a4ebc1d8930ea536fe",
+  "seconds": 11.422067,
+  "source_sha256": "87e48e643e6830759a762c7e1de4ede7c087f300d0668364ddb2ed1e8a4a6343",
+  "started_utc": "2026-12-02T17:25:37.491427+00:00"
+}

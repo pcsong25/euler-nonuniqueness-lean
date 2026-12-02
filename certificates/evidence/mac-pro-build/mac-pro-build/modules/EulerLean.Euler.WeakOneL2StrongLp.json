@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3574983175d12ffcccb05543b51154963f33b00603dc55232b80b0d7a88ceaf1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/WeakOneL2StrongLp.olean",
+    "$PATH_1/project/EulerLean/Euler/WeakOneL2StrongLp.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.WeakOneL2StrongLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.WeakOneL2StrongLp",
+  "object_sha256": "f816c611a57b665c408e7b86a01d3fff92e599fd9cae96aff2fd585e9077fc4b",
+  "seconds": 20.210833,
+  "source_sha256": "78f05c3852ccca9f6bed119c4511f74e009b26aa09de923eb3d54f7c5e1bcd61",
+  "started_utc": "2026-12-02T17:40:24.167517+00:00"
+}

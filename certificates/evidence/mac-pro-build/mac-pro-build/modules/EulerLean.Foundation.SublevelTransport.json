@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e6bc5a67a263699c7601548ea837262ae2ad897f20117d1b2047e17d6c4093f4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/SublevelTransport.olean",
+    "$PATH_1/project/EulerLean/Foundation/SublevelTransport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.SublevelTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SublevelTransport",
+  "object_sha256": "2599107fb4eb894559181e612c035a8e048da65ff5a88b30f0a54e63cd578ee4",
+  "seconds": 7.807008,
+  "source_sha256": "a3aef34ab70a842fcdbe2ba98aec451c536793f5668e2fe00854244af6bf866e",
+  "started_utc": "2026-12-02T17:24:15.834146+00:00"
+}

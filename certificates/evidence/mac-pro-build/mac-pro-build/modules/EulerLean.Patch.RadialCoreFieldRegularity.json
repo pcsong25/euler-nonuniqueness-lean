@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "43d4d77d74633bab8956a55fb055b33fc4341d3030867fff4300e67b1314cca5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialCoreFieldRegularity.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialCoreFieldRegularity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialCoreFieldRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialCoreFieldRegularity",
+  "object_sha256": "687cf9a69606b7de23119c79c75f78072fd14e20836dfe858607fad1ca82a2ec",
+  "seconds": 15.086686,
+  "source_sha256": "74af705309be1e343a629c512e3b3c61988f52a8f14814fd5f0e7f34d6de9d32",
+  "started_utc": "2026-12-02T18:10:58.178845+00:00"
+}

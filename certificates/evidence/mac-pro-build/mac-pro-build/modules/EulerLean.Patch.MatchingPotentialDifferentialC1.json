@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1b7ce93624d83dafbe3fa205ebdafebe0f17c1d4291d001132ce2906795bf05b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MatchingPotentialDifferentialC1.olean",
+    "$PATH_1/project/EulerLean/Patch/MatchingPotentialDifferentialC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MatchingPotentialDifferentialC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MatchingPotentialDifferentialC1",
+  "object_sha256": "9f2ecdadcaa7e62f2eca57e5ee6788ad768cafb719cf14f1a2116b6bfba5d61c",
+  "seconds": 11.989465,
+  "source_sha256": "8edfa28348df59789509b6133fd05ca3ab39ea81c609f3067162a40c2bfe2704",
+  "started_utc": "2026-12-02T17:41:11.526078+00:00"
+}

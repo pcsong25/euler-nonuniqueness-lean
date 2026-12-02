@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "93b7c4f146fb2256f00a50a71163c4263a6864047dc6e9d09183bc3fce3505a8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/LogarithmicTaylor.olean",
+    "$PATH_1/project/EulerLean/Patch/LogarithmicTaylor.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.LogarithmicTaylor.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LogarithmicTaylor",
+  "object_sha256": "6d8a3b318dce01355f4f6832f72e86ed41d97ec6c53762004b197a7784347146",
+  "seconds": 12.620039,
+  "source_sha256": "d0b5b49fbb6c053e5ed4a94613a84ab3ebf6ff942114b3f3a0981f5432aaed17",
+  "started_utc": "2026-12-02T17:37:06.309092+00:00"
+}

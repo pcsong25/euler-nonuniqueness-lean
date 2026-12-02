@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b5fb08bb9b8a303381a779dc8b573e55f526a7c447ac5c16d5f81ac28537d581",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/JacobianArea.olean",
+    "$PATH_1/project/EulerLean/Euler/JacobianArea.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.JacobianArea.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.JacobianArea",
+  "object_sha256": "582d5264c94603fe87461e4ef307dbff2be0954d27364e760a34dacf5188aea6",
+  "seconds": 11.22597,
+  "source_sha256": "47e4c7ec9a06a459b7e19e5d37614d952233d2053214363f04a7fe10443762a3",
+  "started_utc": "2026-12-02T17:23:16.424912+00:00"
+}

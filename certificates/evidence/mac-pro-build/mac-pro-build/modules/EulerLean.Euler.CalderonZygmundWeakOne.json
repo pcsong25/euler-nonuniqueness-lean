@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8ca78434c4881c8bf63dcca5625ff22dacb00c1f5a7c6932c388823d3f01b6c2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CalderonZygmundWeakOne.olean",
+    "$PATH_1/project/EulerLean/Euler/CalderonZygmundWeakOne.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CalderonZygmundWeakOne.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CalderonZygmundWeakOne",
+  "object_sha256": "33fa779e4583fd78abbf7e1003494a4bca0dc1bbdcdb5b49bb0b1eed8043c61b",
+  "seconds": 15.131143,
+  "source_sha256": "c44e1ec885db949019963859dac9c3397bfda01da2e6980dd4790204735bb7d8",
+  "started_utc": "2026-12-02T17:39:43.154098+00:00"
+}

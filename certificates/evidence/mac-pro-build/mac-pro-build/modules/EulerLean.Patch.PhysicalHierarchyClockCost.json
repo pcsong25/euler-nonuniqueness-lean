@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4294b52f0f8d9474f0703def909045bb46732f51093d31ea65c4f883327e69af",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalHierarchyClockCost.olean",
+    "$PATH_1/project/EulerLean/Patch/PhysicalHierarchyClockCost.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PhysicalHierarchyClockCost.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalHierarchyClockCost",
+  "object_sha256": "0e80618368b55e2c7abf3b517c75ed010d258624bbd2d1f057a22b7cf938da0f",
+  "seconds": 12.102038,
+  "source_sha256": "5592d883221763f151069683651383c954210c7c1808ae23846e27872c5b3d2d",
+  "started_utc": "2026-12-02T17:47:26.410677+00:00"
+}

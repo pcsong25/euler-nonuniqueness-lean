@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1dd3f64e2a41ad3290ff56a097272b27b8a8c3d85ff9344dc6bcb4e9c2e492c5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BoundedEulerPressureBounds.olean",
+    "$PATH_1/project/EulerLean/Euler/BoundedEulerPressureBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BoundedEulerPressureBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedEulerPressureBounds",
+  "object_sha256": "7d8721de1ef6f48c828fcc1aabfa2ff536fb5f437e58dc3751a36629751c15eb",
+  "seconds": 11.934226,
+  "source_sha256": "8c51d89f4966f729497348f8eb89f8d5a8e175a2225b148888bc03072b64c048",
+  "started_utc": "2026-12-02T17:41:14.025892+00:00"
+}

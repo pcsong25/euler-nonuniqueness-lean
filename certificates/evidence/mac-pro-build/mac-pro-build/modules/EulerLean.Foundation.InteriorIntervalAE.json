@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b5fcd7c9249fbcbbd60031effdbb26fcb4043ff8083890bc61e066c71726e1e2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/InteriorIntervalAE.olean",
+    "$PATH_1/project/EulerLean/Foundation/InteriorIntervalAE.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.InteriorIntervalAE.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.InteriorIntervalAE",
+  "object_sha256": "6d518925f1803e98c2b724c16ba6ed19fbfd99434d204ecf61832562c4b9b4a7",
+  "seconds": 8.037961,
+  "source_sha256": "7e077ec86e1fdaf96dbb2b40f178eb36e1af965f3be931093fe1e57e04e90e34",
+  "started_utc": "2026-12-02T17:22:38.542659+00:00"
+}

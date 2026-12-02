@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ca59c522c20b9eb8f13631037d5f75c92405100bfb50252e8e7f873f93a790f2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerJointAngularEvaluation.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerJointAngularEvaluation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerJointAngularEvaluation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerJointAngularEvaluation",
+  "object_sha256": "d5e0736935e8fc18e1f621bda0106ff17f89f05e28734c3367b7663521535259",
+  "seconds": 15.043489,
+  "source_sha256": "907031570889d4dd4388a808610ac527cbbe94e8787ca477b0797d6260d85672",
+  "started_utc": "2026-12-02T17:33:32.520820+00:00"
+}

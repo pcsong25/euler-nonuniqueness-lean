@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ade96110cbbaa521a6655918176db9e1a345ca582815416c962519d2a3c685d9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BallConvolutionOrder.olean",
+    "$PATH_1/project/EulerLean/Patch/BallConvolutionOrder.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BallConvolutionOrder.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BallConvolutionOrder",
+  "object_sha256": "124282df95992d03741c01d59d25ee270c063c8029d644f9220fbcde2d13362a",
+  "seconds": 11.777398,
+  "source_sha256": "4e3a3d77e6a77e126f0f78c6910ccd0ba4d3cc822afda27bdca65a9f3c1fe35d",
+  "started_utc": "2026-12-02T17:30:43.454905+00:00"
+}

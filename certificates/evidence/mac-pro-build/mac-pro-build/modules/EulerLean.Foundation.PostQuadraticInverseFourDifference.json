@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d7215f8c5ac7f828141cec9785323f878c38331caca5802b728ce80f76fe475d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/PostQuadraticInverseFourDifference.olean",
+    "$PATH_1/project/EulerLean/Foundation/PostQuadraticInverseFourDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.PostQuadraticInverseFourDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PostQuadraticInverseFourDifference",
+  "object_sha256": "8f9a1e4237ce596bd574237e5d5f3e24f14ed74505b76d82cca91dbfb27cdfd4",
+  "seconds": 11.328262,
+  "source_sha256": "43fec8b0afe2885a9ba80bd85a6138ac156331ad4aafcb023812b599295b6ce7",
+  "started_utc": "2026-12-02T17:34:38.387293+00:00"
+}

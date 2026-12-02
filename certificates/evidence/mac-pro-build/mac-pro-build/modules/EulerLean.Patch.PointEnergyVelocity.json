@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a7dba56e7bff82035b9af87add3b7e60029b6bd0fa5a4736b5eecdc7fd1877f1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PointEnergyVelocity.olean",
+    "$PATH_1/project/EulerLean/Patch/PointEnergyVelocity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PointEnergyVelocity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PointEnergyVelocity",
+  "object_sha256": "8d518463d37c45fbe4c774a811a3d44e1e37bd2b113ee160b1edff4b30737f7f",
+  "seconds": 12.585622,
+  "source_sha256": "9055d4b9326f4a4ea7d69a9cb691c548b013de6e6c9453a833f85faa7045cfaa",
+  "started_utc": "2026-12-02T17:38:32.025780+00:00"
+}

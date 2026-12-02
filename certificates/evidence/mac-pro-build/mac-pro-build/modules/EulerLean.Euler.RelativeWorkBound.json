@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f7e773abf257d9ffe85bd2295d4dfca55962b1e1b571078a60c165dfcea864ca",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RelativeWorkBound.olean",
+    "$PATH_1/project/EulerLean/Euler/RelativeWorkBound.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RelativeWorkBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RelativeWorkBound",
+  "object_sha256": "1fd44f3abee4f39800f83133707396b5af4c7333d3d06cb19613f4a2c0d0f27c",
+  "seconds": 14.500963,
+  "source_sha256": "e7540ecb1fc71f88b6d41668ac08197d4ff23040154246c3451392c336ef3cb0",
+  "started_utc": "2026-12-02T17:42:49.578592+00:00"
+}

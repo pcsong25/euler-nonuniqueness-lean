@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4d6fcdff16192ae6dffe787b121a934440a913bba89e34650821a9f968c1134a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/LogEnergyLayerCake.olean",
+    "$PATH_1/project/EulerLean/Patch/LogEnergyLayerCake.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.LogEnergyLayerCake.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LogEnergyLayerCake",
+  "object_sha256": "a08173ae581fe1f18517cacbbf30ddd88eaa1a64d9f6664822e157c38499d1a0",
+  "seconds": 12.548336,
+  "source_sha256": "27230b74a35d08d2b7162265650d3eddb6a569fdb4cb0755dac638f87288f26b",
+  "started_utc": "2026-12-02T17:30:02.685039+00:00"
+}

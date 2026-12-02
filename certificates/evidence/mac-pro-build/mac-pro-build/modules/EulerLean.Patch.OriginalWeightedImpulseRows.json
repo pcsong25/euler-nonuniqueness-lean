@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6f79577fce0af5e46ad5dece6380d7836a9b87373e216b94f99ee1bffdc010a5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalWeightedImpulseRows.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalWeightedImpulseRows.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalWeightedImpulseRows.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalWeightedImpulseRows",
+  "object_sha256": "e27cfa5819d38ea0b4e9395b9f70282a2c17933c43461ab7e7566dc3d0c00824",
+  "seconds": 19.015345,
+  "source_sha256": "614836a66aa918f23fe0e7ce8ef007147c2dc003a1d24b3fdda3cc12edddb01b",
+  "started_utc": "2026-12-02T18:52:37.469390+00:00"
+}

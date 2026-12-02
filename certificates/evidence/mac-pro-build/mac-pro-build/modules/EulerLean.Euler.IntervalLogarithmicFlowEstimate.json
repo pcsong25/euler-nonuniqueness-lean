@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "12df5608249e36c9d02f9d0fe92b3ea5b9d1f9a90983268fff8381c6c00c14ec",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/IntervalLogarithmicFlowEstimate.olean",
+    "$PATH_1/project/EulerLean/Euler/IntervalLogarithmicFlowEstimate.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.IntervalLogarithmicFlowEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.IntervalLogarithmicFlowEstimate",
+  "object_sha256": "2f9589ccc2a2573337d88e0a9ebf72e62f3ba0aeca4e8e12055ffe9fcd6fea41",
+  "seconds": 13.945131,
+  "source_sha256": "48f1aafd714e27355bb815b5c67b451cc421e098a65ef62e6d47629cad8d98da",
+  "started_utc": "2026-12-02T17:44:00.695684+00:00"
+}

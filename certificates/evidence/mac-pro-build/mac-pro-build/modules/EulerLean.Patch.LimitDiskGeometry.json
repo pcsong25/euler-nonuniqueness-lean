@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e739b5aec3a482c86546c458e3b96d92b67a2037b36d7ea97112f87a25692827",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/LimitDiskGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/LimitDiskGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.LimitDiskGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LimitDiskGeometry",
+  "object_sha256": "a04534b2afd29b17c81eeaceb7563b197ce8adbbdd6b368cd8a36e073f19c18e",
+  "seconds": 14.67272,
+  "source_sha256": "4f699c86e55efaf00e0d14d45a72cb664b8623e4fdd85685d83af873fd17c30f",
+  "started_utc": "2026-12-02T17:55:37.499458+00:00"
+}

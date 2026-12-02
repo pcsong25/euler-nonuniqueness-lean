@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f5a590ad9b2bf5c0845aca3e3629cda0ae2f8ae8f4c50d57120a3ff434c9de82",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapMeasuredGradientBall.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapMeasuredGradientBall.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapMeasuredGradientBall.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapMeasuredGradientBall",
+  "object_sha256": "9ac959607f56087d127eb0cf859dc46d8d56c0f80b06b24de27999ea79e22cf6",
+  "seconds": 16.831061,
+  "source_sha256": "c830051435c468c872c6018a6854d156624105b6f6bcbc403e713152ccb5f761",
+  "started_utc": "2026-12-02T19:11:03.441580+00:00"
+}

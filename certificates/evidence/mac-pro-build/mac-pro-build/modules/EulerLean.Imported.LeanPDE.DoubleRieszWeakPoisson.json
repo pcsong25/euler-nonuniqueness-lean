@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3a7bed58317c5c298642f803f19fb5d8347eeada91e5317dcbb637b2d6ef8039",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/DoubleRieszWeakPoisson.olean",
+    "$PATH_1/project/EulerLean/Imported/LeanPDE/DoubleRieszWeakPoisson.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Imported.LeanPDE.DoubleRieszWeakPoisson.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.DoubleRieszWeakPoisson",
+  "object_sha256": "54a1c3a95f8e1dfea424fa9ee28001cf021b5b2f585341e9429145d2ecfcd639",
+  "seconds": 28.244133,
+  "source_sha256": "6088c2a44e1bfb4c6f78f768d9cbbe9168f325b1c09e707a65d9f7b56b2ef80b",
+  "started_utc": "2026-12-02T17:28:10.022558+00:00"
+}

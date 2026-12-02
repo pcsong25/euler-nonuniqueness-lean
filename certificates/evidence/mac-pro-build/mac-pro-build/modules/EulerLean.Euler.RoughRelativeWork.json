@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a9751bdca1b45bde4dae3ae0d33375eb1b5fef72e5b0b31bbd35248e807dfdc5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RoughRelativeWork.olean",
+    "$PATH_1/project/EulerLean/Euler/RoughRelativeWork.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RoughRelativeWork.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RoughRelativeWork",
+  "object_sha256": "9e768d7f1b43dc19604dd70ab11223aba5d5b2243b7bcaee986da854a3cc5382",
+  "seconds": 13.593931,
+  "source_sha256": "54559bd36d0f0f51ce5b03de06eebdbe5e49b896b0db6edeeef4613de2caf0cd",
+  "started_utc": "2026-12-02T17:42:51.890467+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "46d608ff1d51304ffd5b76742053ddc11757c8c0ee10c8b6f072209a23014a13",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SourceArcSetGeometry.olean",
+    "$PATH_1/project/EulerLean/Vortex/SourceArcSetGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SourceArcSetGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceArcSetGeometry",
+  "object_sha256": "ae80d39e47fde320037dc6eb0db999e265484147a2f5e993261f5961745fbd3a",
+  "seconds": 10.475781,
+  "source_sha256": "4bc564f45aadc01755f989c5375e8a09ac9a3c3212387f2dada4d94c2aa36226",
+  "started_utc": "2026-12-02T18:02:23.291023+00:00"
+}

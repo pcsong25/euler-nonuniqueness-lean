@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7cc9775a753f1c8da7a69912a47fa38055a4cc03cb2ee2187db79423ac64da92",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ReceiverFineFeedbackPayment.olean",
+    "$PATH_1/project/EulerLean/Patch/ReceiverFineFeedbackPayment.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ReceiverFineFeedbackPayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReceiverFineFeedbackPayment",
+  "object_sha256": "100be4cd7578852e02070237f6401a4af319d9c84018a8c5c3b5181b5b5b930a",
+  "seconds": 19.238341,
+  "source_sha256": "61cc4c6a75ea45f940bc68d149793812e03e1edef4cbad53873e2a45aba5a91e",
+  "started_utc": "2026-12-02T18:52:53.691249+00:00"
+}

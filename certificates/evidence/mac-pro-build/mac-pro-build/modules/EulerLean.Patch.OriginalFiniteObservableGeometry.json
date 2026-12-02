@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0db70f6bb73635d03ef6fc9fc41f05875b2562656a69a082dcf8aa8280889892",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalFiniteObservableGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalFiniteObservableGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalFiniteObservableGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFiniteObservableGeometry",
+  "object_sha256": "a824ac6fd2136996fcde76fa49e3cd9fb864296e1701e66b8ba9859bcf27ba38",
+  "seconds": 17.970319,
+  "source_sha256": "69f662019e3afdd801652e453bf2f113b917d932ec54570f4a8df4a1d716f56b",
+  "started_utc": "2026-12-02T19:03:27.928135+00:00"
+}

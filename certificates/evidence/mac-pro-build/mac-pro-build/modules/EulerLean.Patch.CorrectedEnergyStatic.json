@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "da06c852d3b7721cc2a49f3a194336c9cebb8f4435bf16e197618c00e43a7bb8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CorrectedEnergyStatic.olean",
+    "$PATH_1/project/EulerLean/Patch/CorrectedEnergyStatic.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CorrectedEnergyStatic.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CorrectedEnergyStatic",
+  "object_sha256": "922975f365ddf63718e57f797a7251eb3d77c672a76056aaa67897d01bcc5678",
+  "seconds": 12.569261,
+  "source_sha256": "75a6d75bb8f212da23973edde72dc4e3a9afa6e766c179c7caf99082a22a6616",
+  "started_utc": "2026-12-02T17:37:27.753882+00:00"
+}

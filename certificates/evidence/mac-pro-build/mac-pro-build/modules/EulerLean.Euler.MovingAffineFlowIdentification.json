@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "37fd08b453d34e38b426fd19ea258a31f3dcaac34b0262bb70d34a2a5d2fb9c3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/MovingAffineFlowIdentification.olean",
+    "$PATH_1/project/EulerLean/Euler/MovingAffineFlowIdentification.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.MovingAffineFlowIdentification.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MovingAffineFlowIdentification",
+  "object_sha256": "5b94eea830ff07e5160d79ad73ccb8bfd4e576690331d2e6516a0b3934439618",
+  "seconds": 11.078537,
+  "source_sha256": "fca36fd9408d4e54cefd54779022cfc6d87008e5793776802ab8410aab3b018b",
+  "started_utc": "2026-12-02T17:32:06.026029+00:00"
+}

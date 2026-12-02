@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "86b52b6f7c2cd0933110e427a83f9dca214089cf21769cba4e7bb70a21e2a505",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialSignedFirstContact.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialSignedFirstContact.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialSignedFirstContact.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialSignedFirstContact",
+  "object_sha256": "19c80fa1340c44dffe5069fbf8fdebb73f351f101466973e6f07a476f8e01a27",
+  "seconds": 16.31363,
+  "source_sha256": "44213bbf72b2e21ab532f09220cd664c66c21cab83908b400ac3cdae56db7eae",
+  "started_utc": "2026-12-02T18:54:57.867213+00:00"
+}

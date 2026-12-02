@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5fca88348811fcabeaab0536ffbaeb201ae12938dbc8b448d80cab0c63548d7e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/EnergyBoundary.olean",
+    "$PATH_1/project/EulerLean/Patch/EnergyBoundary.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.EnergyBoundary.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.EnergyBoundary",
+  "object_sha256": "4850ede54289375e3c18d1ed42acd731aca1799f53012069c6c5e2e27bf766ae",
+  "seconds": 12.760333,
+  "source_sha256": "8a2ead00d546c44e66637a4510924ef229841495ef3f5261755a5ff23fc9b0fd",
+  "started_utc": "2026-12-02T17:36:33.413670+00:00"
+}

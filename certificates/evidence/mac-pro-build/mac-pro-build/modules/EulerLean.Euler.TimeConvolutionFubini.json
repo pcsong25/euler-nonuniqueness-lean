@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9b3236c91b4b3ab2e73e21c1d515f8797e23a3e94044cd2490f8f813c084608f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/TimeConvolutionFubini.olean",
+    "$PATH_1/project/EulerLean/Euler/TimeConvolutionFubini.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.TimeConvolutionFubini.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.TimeConvolutionFubini",
+  "object_sha256": "3a3c3a999357c049478e929069fe88e577ae122d835668d0d37325a9b3d4cd83",
+  "seconds": 11.226565,
+  "source_sha256": "c55ceb4adfff1e8fcc7e48d2e07261b406f5ad0a48986d00cafd1a95d925f8bd",
+  "started_utc": "2026-12-02T17:27:41.932267+00:00"
+}

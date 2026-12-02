@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c3401d5923721e2f3eca19409d2bf6a7851352cfaaea8c99b5589cb066b061c1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/ForwardChart.olean",
+    "$PATH_1/project/EulerLean/Vortex/ForwardChart.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.ForwardChart.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ForwardChart",
+  "object_sha256": "15c144408a595cf39cb43f8e769b02c1c70277a164be8ca8912f6d438423990a",
+  "seconds": 18.181514,
+  "source_sha256": "a0eb11a69fa8f4990f73a3f9ab8c1db60bba977b99964184a92a7e8a657ef7ed",
+  "started_utc": "2026-12-02T17:55:04.777119+00:00"
+}

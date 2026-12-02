@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1cd3b2da9600a21750ee6df7f221960727647c756e3c9d07ba1e838c642e3a81",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CenteredPotentialEnergy.olean",
+    "$PATH_1/project/EulerLean/Patch/CenteredPotentialEnergy.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CenteredPotentialEnergy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CenteredPotentialEnergy",
+  "object_sha256": "872b9f6163de4a49af8a4a6623326d456db6078db15e1c19d21bbf7b6bcaf368",
+  "seconds": 11.109901,
+  "source_sha256": "050d192f472e2bf2ba8d873f1a25152f767e6aad03738d9c2db4999023f0b6db",
+  "started_utc": "2026-12-02T17:37:40.327018+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "43d004e3cd625022bc9c1aa95d66b0574850c91614a4d2b7b0fc457cfb36df36",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/Theorem12Actual.olean",
+    "$PATH_1/project/EulerLean/Euler/Theorem12Actual.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.Theorem12Actual.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.Theorem12Actual",
+  "object_sha256": "464a70c1f9771fe7a8b0eb0e1643b20b7004671d9e07afffe7c24f477d7ac99a",
+  "seconds": 16.191394,
+  "source_sha256": "bcc4d1e515bd6be8f884cbbd9d5446fd33049847eab47ea9d13d914c7a3dc6ec",
+  "started_utc": "2026-12-02T19:08:30.180013+00:00"
+}

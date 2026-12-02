@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "aed27a934911bbfb158085ed68bb68fe8d02e6fb2b27b58aa02b7d4d2c01fcfe",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/AngularKernelAverage.olean",
+    "$PATH_1/project/EulerLean/Patch/AngularKernelAverage.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.AngularKernelAverage.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AngularKernelAverage",
+  "object_sha256": "37e4a93317c42f89b1fde5e92057dec5249ab4c5842c3df2313cf4e9ecaaaeb1",
+  "seconds": 11.26461,
+  "source_sha256": "6e6010dab562ae1b7b1bcae6d5b0c4110b1d07e3a25da3152fc78304041a0337",
+  "started_utc": "2026-12-02T17:28:17.783716+00:00"
+}

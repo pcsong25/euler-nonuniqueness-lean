@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d2082555d836cb135bc6990dc317e2eecdc97636ba9bc91a9473f8395c780b52",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerCenterTimeRegularity.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerCenterTimeRegularity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerCenterTimeRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerCenterTimeRegularity",
+  "object_sha256": "e4274263a60bbf5e89399d73746a2248ff8309f8e45081a8d065d8ec36fe077a",
+  "seconds": 13.807582,
+  "source_sha256": "5c1d68461480b7898aca6c909993078cc1f60c56dad304ad4105d569948be327",
+  "started_utc": "2026-12-02T18:12:17.218101+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "55a1b3de899190e125e7ea2d222957c2395ae742949067ff62eb82f4394ad224",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapMaterialRadius.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapMaterialRadius.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapMaterialRadius.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapMaterialRadius",
+  "object_sha256": "3f6f2211d438f7ca66d0b66e04db9907441f2538b83829c53d1c5a35e5f1b247",
+  "seconds": 16.840775,
+  "source_sha256": "0f1a57b628ec9260675bc68f4f9188f13c706308032a5529af3cf01babe24900",
+  "started_utc": "2026-12-02T19:00:38.896694+00:00"
+}

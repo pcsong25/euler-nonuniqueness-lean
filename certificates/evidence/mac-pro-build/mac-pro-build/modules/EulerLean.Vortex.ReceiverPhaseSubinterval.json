@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "20e66c1293e32219a4e22934c96413a4d12490f39c8bb97a8fa04d5d74c5edf2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/ReceiverPhaseSubinterval.olean",
+    "$PATH_1/project/EulerLean/Vortex/ReceiverPhaseSubinterval.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.ReceiverPhaseSubinterval.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ReceiverPhaseSubinterval",
+  "object_sha256": "c6c32f9bec895b9a82e750191a043cdcde5436ef69a404489103b41055e38fa4",
+  "seconds": 11.268343,
+  "source_sha256": "888a3375ba2b4bfb851500f02dae1c13cb79aea91e492c68ef17a13d19bf49e5",
+  "started_utc": "2026-12-02T18:04:26.214349+00:00"
+}

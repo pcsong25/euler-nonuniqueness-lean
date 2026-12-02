@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ae47106381992e33229bfe682b73630a46ee026ff73fbbe3f268c71514e3fedb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalHierarchyClosedSpatialContinuity.olean",
+    "$PATH_1/project/EulerLean/Patch/PhysicalHierarchyClosedSpatialContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PhysicalHierarchyClosedSpatialContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalHierarchyClosedSpatialContinuity",
+  "object_sha256": "ee08da42f96c2f5f32bbb084b4aeb671f8f11249faf46ccb8e810ba2b49cba7a",
+  "seconds": 12.487224,
+  "source_sha256": "0b5f69a0cce19c0c752b142d3141b352e6b9ebcbc8a3b791de9efa0a27c8b410",
+  "started_utc": "2026-12-02T17:47:18.599622+00:00"
+}

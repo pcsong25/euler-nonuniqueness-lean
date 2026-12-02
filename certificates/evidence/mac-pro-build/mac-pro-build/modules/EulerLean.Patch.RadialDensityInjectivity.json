@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "924bad16690d8f8b99a36c93f2c81fc9b5c8c69e358eeb29a35526e273e7b1c5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialDensityInjectivity.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialDensityInjectivity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialDensityInjectivity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialDensityInjectivity",
+  "object_sha256": "f5faf5926dc5c88e790839ff16bfbcb73fbf4a0338d13413b86e07fcf3764b4d",
+  "seconds": 11.086398,
+  "source_sha256": "59520987046e423e5beb28928d1ad81b2fe73dd19b64e6af0ba611abcae2ec45",
+  "started_utc": "2026-12-02T17:31:02.241919+00:00"
+}

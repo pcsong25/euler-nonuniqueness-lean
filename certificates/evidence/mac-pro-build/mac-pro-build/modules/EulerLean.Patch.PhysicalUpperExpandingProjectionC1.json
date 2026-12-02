@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "59596a5cd23dce53c147e7f76b53b39ad5436c045c7d0ebc6493b1d9a2794551",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalUpperExpandingProjectionC1.olean",
+    "$PATH_1/project/EulerLean/Patch/PhysicalUpperExpandingProjectionC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PhysicalUpperExpandingProjectionC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalUpperExpandingProjectionC1",
+  "object_sha256": "dc995a6617cf0cae5c517a2135cdcc160d13b206139e479da68c0014610bf8a9",
+  "seconds": 22.110312,
+  "source_sha256": "c575f1fb5d68c49112875c7d35408c3d103e7a965ff3f5c79838950cc75fd6c7",
+  "started_utc": "2026-12-02T18:25:33.682443+00:00"
+}

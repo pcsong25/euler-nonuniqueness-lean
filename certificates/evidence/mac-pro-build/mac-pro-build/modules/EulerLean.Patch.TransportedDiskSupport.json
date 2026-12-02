@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "86b52f07c6bb81cc1fc139027e70d685e630095410e44f2c4f85598a14be5d57",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TransportedDiskSupport.olean",
+    "$PATH_1/project/EulerLean/Patch/TransportedDiskSupport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TransportedDiskSupport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TransportedDiskSupport",
+  "object_sha256": "924528456faab8bc8684fefbb504619350749eeb2794042b4e4c68faba979e9a",
+  "seconds": 14.151545,
+  "source_sha256": "7df1df27af86a963493d08aa230f97fa2920fe9987aee17d151d8c8c7d28b802",
+  "started_utc": "2026-12-02T17:48:32.962349+00:00"
+}

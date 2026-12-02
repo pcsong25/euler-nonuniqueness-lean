@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "87c5d646d3c7833686f814c6fd4bb33d80c0a0d96dd047e36c9e619fb8ba3502",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerAboveBaseDifferenceBounds.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerAboveBaseDifferenceBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerAboveBaseDifferenceBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAboveBaseDifferenceBounds",
+  "object_sha256": "626eb5f9587370dd023f92f1a0983deb87d4bbc1d1f7a5fc24542f6529b8f187",
+  "seconds": 14.148963,
+  "source_sha256": "b8b95c69428c3a381a01415d5cb54474bd388aa683cd0473094d1a2d3405624d",
+  "started_utc": "2026-12-02T18:17:46.813503+00:00"
+}

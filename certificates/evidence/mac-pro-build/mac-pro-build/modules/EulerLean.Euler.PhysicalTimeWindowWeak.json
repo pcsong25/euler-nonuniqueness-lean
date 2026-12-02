@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1d27c26f79d7460d4218504b968ed773d365962372956d72e4d0ba22b7260788",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/PhysicalTimeWindowWeak.olean",
+    "$PATH_1/project/EulerLean/Euler/PhysicalTimeWindowWeak.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.PhysicalTimeWindowWeak.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PhysicalTimeWindowWeak",
+  "object_sha256": "171bf2ab0b68f5a7e734672246b5405c84d39ab14b5f444e3890b187339066e3",
+  "seconds": 12.216073,
+  "source_sha256": "f6b58fe3cfc3c7c65f2ea39366eb1120f0a91517c601634ca3365ca3ee5a6496",
+  "started_utc": "2026-12-02T17:23:52.235690+00:00"
+}

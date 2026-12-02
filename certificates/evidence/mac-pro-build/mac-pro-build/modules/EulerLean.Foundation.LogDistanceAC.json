@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "21bcd34fccd3ce8a1bbe625f9ef93a855a88cc2d5d1129a03552aa26c3d7c713",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/LogDistanceAC.olean",
+    "$PATH_1/project/EulerLean/Foundation/LogDistanceAC.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.LogDistanceAC.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.LogDistanceAC",
+  "object_sha256": "0dcc3008e6bce5fb46fd462e74bcd037b7589bbc99c900b1ba9e1c769f38a7bf",
+  "seconds": 12.094756,
+  "source_sha256": "6d47218f7975fe204de92cc1a4efe9e5182161a997f894a474491b820cd4b64b",
+  "started_utc": "2026-12-02T17:23:22.602120+00:00"
+}

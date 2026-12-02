@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "94118444fccb3ae462cdfbca2eecaac3569a9677d62410d7797b17b9544ad40b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/LogarithmicFlowEstimate.olean",
+    "$PATH_1/project/EulerLean/Euler/LogarithmicFlowEstimate.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.LogarithmicFlowEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.LogarithmicFlowEstimate",
+  "object_sha256": "b0912f580cfcd40e15a027866027ed16b5c554ecdb98ba35996b3eb82fa2d777",
+  "seconds": 14.706079,
+  "source_sha256": "00cff2c6bae16e93e0f00ac532e154e1ee908e7a3f99afd6e27b388612133211",
+  "started_utc": "2026-12-02T17:43:45.986243+00:00"
+}

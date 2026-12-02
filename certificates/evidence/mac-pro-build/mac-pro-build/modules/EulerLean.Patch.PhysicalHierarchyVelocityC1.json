@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d57e6cc6b0f082945a505555ec59a69f5f978d5116ab43f3eaea54ff795cf136",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalHierarchyVelocityC1.olean",
+    "$PATH_1/project/EulerLean/Patch/PhysicalHierarchyVelocityC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PhysicalHierarchyVelocityC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalHierarchyVelocityC1",
+  "object_sha256": "ec221863f6a134410e969d5b5f5f2c89011188a99e7c17823d08389fe48713e6",
+  "seconds": 12.670442,
+  "source_sha256": "4c67fc3128329ab37987211226c6f9fa777c9a9dc87cde6c18a896890b096f3e",
+  "started_utc": "2026-12-02T17:47:05.917650+00:00"
+}

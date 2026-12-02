@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8eda7388c8a91b3a91cfdfb9bc0d3209e2cd42b3c29cae7065573e404bf63405",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialClosedEnergy.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialClosedEnergy.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialClosedEnergy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialClosedEnergy",
+  "object_sha256": "f7f0f01aef670e297f960e71d6b29895fa2ca268d57f64d6d76a6aee09eb26ba",
+  "seconds": 16.591644,
+  "source_sha256": "da0ec0e33d8f7bc5494987684b1de53e29e697a40eb4a11da8ab4d652669cd9f",
+  "started_utc": "2026-12-02T18:18:46.931099+00:00"
+}

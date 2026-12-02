@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c7ed3f947c7fa13114a99747b6c09ef344c7b06f7d41bec3ca5ad88e58d83fab",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CompositionEstimate.olean",
+    "$PATH_1/project/EulerLean/Euler/CompositionEstimate.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CompositionEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CompositionEstimate",
+  "object_sha256": "84eb2359762bdbae6e15776ab5ea2191958fbc7d1ede89c34d57cf9b6a4b1890",
+  "seconds": 10.904825,
+  "source_sha256": "e25d890c2e907556ccef97d83f84ddc05e445a819c2ff583ba3945df7e966b88",
+  "started_utc": "2026-12-02T17:24:37.420607+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "159e0e990bab18809706654670ad4bec4eacc3e5c7a621255368493c0c427ade",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/LocalL2Representative.olean",
+    "$PATH_1/project/EulerLean/Euler/LocalL2Representative.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.LocalL2Representative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.LocalL2Representative",
+  "object_sha256": "2792c31f1b9aa9e5162f3cbb7c2621ffb3c481a9384ef318836adc49ce1ae537",
+  "seconds": 12.014435,
+  "source_sha256": "b1bf583c40409ddc5eb50ca74f58706d82085e4faca54174bfe4e7432aa6511a",
+  "started_utc": "2026-12-02T17:44:17.489371+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "629f178c1cfca5428c7755e7702131e127c0958082aa2e0e1d3772e056dc3d81",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialMovingStateRegularityC0.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialMovingStateRegularityC0.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialMovingStateRegularityC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialMovingStateRegularityC0",
+  "object_sha256": "dda45384ee03a86dc95ea9a538ca355216a735ae1e53d255ac7821d8f09ac2f7",
+  "seconds": 16.938143,
+  "source_sha256": "cd1e7e00fa6cd40d093b052554b5d3ea2dcd4868c05966677b37aef9f70be0b8",
+  "started_utc": "2026-12-02T18:16:33.223435+00:00"
+}

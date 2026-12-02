@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "558e9e2bdb803ff4ab6a7a2037172b74f632e3ba6b91206e5f5e23cff774c41e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/PhaseCovariance.olean",
+    "$PATH_1/project/EulerLean/Vortex/PhaseCovariance.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.PhaseCovariance.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.PhaseCovariance",
+  "object_sha256": "3c62ef76d7c32dcc7c845df89fcf5b5ebcae75776347e7a972498715c658ac3c",
+  "seconds": 13.591452,
+  "source_sha256": "85b3cdfa3f518904c579e16a0bb188dcaf7905f53b5fd4a84225e910381b7a0d",
+  "started_utc": "2026-12-02T18:02:34.079920+00:00"
+}

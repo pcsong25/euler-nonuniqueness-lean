@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "777b33de25aa22b7b45f3cd4c8af40f417b0aa9ccf1f84176baa4c2d45885647",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/FiniteSmoothTimePartition.olean",
+    "$PATH_1/project/EulerLean/Foundation/FiniteSmoothTimePartition.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.FiniteSmoothTimePartition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.FiniteSmoothTimePartition",
+  "object_sha256": "84b72e72cf12e5356a812c722ea32b9c592a6d818ce2b160ce5229c2a5012f3a",
+  "seconds": 10.727881,
+  "source_sha256": "d4135bf0e5baceea610f67c701a2e7778436e8d1f7730a8ae1be000935646d56",
+  "started_utc": "2026-12-02T17:22:28.433036+00:00"
+}

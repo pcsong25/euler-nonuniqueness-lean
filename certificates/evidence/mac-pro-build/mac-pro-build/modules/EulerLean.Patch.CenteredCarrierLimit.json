@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9e19186af7d743d383bc6cebbefd26ee1c174f92a5000df468bef90055b50e92",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CenteredCarrierLimit.olean",
+    "$PATH_1/project/EulerLean/Patch/CenteredCarrierLimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CenteredCarrierLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CenteredCarrierLimit",
+  "object_sha256": "ad67f7c507827d14d36be7cde574c17d8854f3e1b90c6d86c766c4991776a31a",
+  "seconds": 12.596491,
+  "source_sha256": "3bb8c0ef949f29b62f96a0e49169b1b76c91125d47527c4bbc565a078e985dc3",
+  "started_utc": "2026-12-02T17:42:46.361487+00:00"
+}

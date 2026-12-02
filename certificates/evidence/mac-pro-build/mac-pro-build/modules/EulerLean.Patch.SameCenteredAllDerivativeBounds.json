@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4f4c01ab05836b7d6211ad6681dabddef5d79ae9b95ec7c9a2a4650ba1619543",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SameCenteredAllDerivativeBounds.olean",
+    "$PATH_1/project/EulerLean/Patch/SameCenteredAllDerivativeBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SameCenteredAllDerivativeBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SameCenteredAllDerivativeBounds",
+  "object_sha256": "32272da5c73ba5e7edc7a2a9d32208fdbafcbea346872a9256957565c46a3c00",
+  "seconds": 15.73693,
+  "source_sha256": "5acfdcebd7b1fc217da48cf3c2175694bb163bcaa2756f04343d1875f3a230bc",
+  "started_utc": "2026-12-02T18:10:59.138405+00:00"
+}

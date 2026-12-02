@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d5503aa00b5b6142c780c8cc06dabd20d4851028a0392cc9e70b5659081c29fd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialDeformationBounds.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialDeformationBounds.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialDeformationBounds.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialDeformationBounds",
+  "object_sha256": "983b0573433e9768e29406eccd376ba42b873ba127c5a5e9ed9ee05b9dd8e6c4",
+  "seconds": 17.114157,
+  "source_sha256": "90861a60a7321bdda22e802a00cc96120927cec8a8b570d922855f87e292edd5",
+  "started_utc": "2026-12-02T18:19:21.016751+00:00"
+}

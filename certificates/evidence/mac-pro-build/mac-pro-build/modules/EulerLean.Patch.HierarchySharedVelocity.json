@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4a3143dc312eb1200169a4ce9d773202d19494b82dbcafcd730c10e81af5b8c1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchySharedVelocity.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchySharedVelocity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchySharedVelocity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySharedVelocity",
+  "object_sha256": "d39ccf77c5cbcb52d0d02f6376379f9dc48a28266cf60c4513fe6419b70dd3c3",
+  "seconds": 11.266478,
+  "source_sha256": "b27b2bebc65f0403740aff89f1f7a492bd15c349a83c73aa79f3a31db99ba3ea",
+  "started_utc": "2026-12-02T17:35:23.365208+00:00"
+}

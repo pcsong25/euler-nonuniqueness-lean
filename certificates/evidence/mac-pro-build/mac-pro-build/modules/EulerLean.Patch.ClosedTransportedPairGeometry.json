@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "be467798c88f54229a1c6c80ebeec27bb49b845f8e26d0210a7762b49ff17530",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ClosedTransportedPairGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/ClosedTransportedPairGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ClosedTransportedPairGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClosedTransportedPairGeometry",
+  "object_sha256": "3d3916cb9a7deae2adf4a76be04addaab66b4731e0d0a32dad2b7d908cab6a4b",
+  "seconds": 11.775217,
+  "source_sha256": "2b9c99e7e345e66ccdbddcddea0ee48008c753b535e0b4f8452d0fa72d4c2008",
+  "started_utc": "2026-12-02T17:46:16.052353+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "81d44af6d9af2de760ae6fdce7a4e1106e48c7c3396c4dfceca24b29165609db",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/KernelSecondDifference.olean",
+    "$PATH_1/project/EulerLean/Foundation/KernelSecondDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.KernelSecondDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelSecondDifference",
+  "object_sha256": "c6ae5060eac0deea4d66835f366329929519514f0563c764f268e1b3e7f6bf1d",
+  "seconds": 11.896143,
+  "source_sha256": "98039e134bd7ba6044102f92b8b273cf965a11bdc4e2759e4b6fb6d35cd79d05",
+  "started_utc": "2026-12-02T17:34:39.638175+00:00"
+}

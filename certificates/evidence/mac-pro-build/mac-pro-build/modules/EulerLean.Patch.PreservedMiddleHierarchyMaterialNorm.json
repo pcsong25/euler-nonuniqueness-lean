@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "12c8a740d2fe9dc81e61445d05735f386a35935fa9fff744c67ba769c590cf42",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PreservedMiddleHierarchyMaterialNorm.olean",
+    "$PATH_1/project/EulerLean/Patch/PreservedMiddleHierarchyMaterialNorm.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PreservedMiddleHierarchyMaterialNorm.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PreservedMiddleHierarchyMaterialNorm",
+  "object_sha256": "4e8f250c1eab80d2cff0e67a42d3f1d7f04294e7a584c61df4211246837f00bf",
+  "seconds": 14.368135,
+  "source_sha256": "ca7e1fd9c5bebc52baea2a557aafd43577a1ce3fda0e1c6c885496ce81f9ebbc",
+  "started_utc": "2026-12-02T17:51:50.432829+00:00"
+}

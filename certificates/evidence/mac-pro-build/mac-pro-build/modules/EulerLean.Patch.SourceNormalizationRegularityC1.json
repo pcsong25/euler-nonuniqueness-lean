@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "37b6976de118241e7d7a7fafd40237ec6e30f866d82b7a75446d398c2e21b42a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceNormalizationRegularityC1.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceNormalizationRegularityC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceNormalizationRegularityC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceNormalizationRegularityC1",
+  "object_sha256": "fd89f7ad7f412744522e51c4e07059fe56d9f3677e75b53a232d3487746c2ea3",
+  "seconds": 12.466326,
+  "source_sha256": "9386d0df686141f21090750a61ad89db12da747db507c81c928ed908d2f588cf",
+  "started_utc": "2026-12-02T17:50:00.350618+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bbc4f25cd38e70ee710821430fe9f54d97ef716722f5efde653cdc4fc432985a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "filesystem_free_bytes": 494703161344,
+  "measurement_scope": "Allocated blocks reported by du, not peak working disk or unique physical storage; public package sources/Git/caches are included in the package figure.",
+  "observed_utc": "2026-12-02T19:23:04.430634+00:00",
+  "project_build_allocated_kib": 1689156,
+  "public_packages_allocated_kib": 7845316,
+  "stage": "After source build completed; stronger verification active"
+}

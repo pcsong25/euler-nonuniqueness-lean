@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d2cd2ad9af45b5ae71fab827b1fa7fea06ac59434de5bcb9c6e191e75f3fd01e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/DistributionPressureReconstruction.olean",
+    "$PATH_1/project/EulerLean/Euler/DistributionPressureReconstruction.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.DistributionPressureReconstruction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.DistributionPressureReconstruction",
+  "object_sha256": "b1f40556d806517c8ad841966803d45026589d3061f7f20f52a13cc9e8b27d4e",
+  "seconds": 18.020762,
+  "source_sha256": "37b4608e6b83fea307a997dc0bf282fce2a633bcc572710b512d5942982926ff",
+  "started_utc": "2026-12-02T17:42:03.791922+00:00"
+}

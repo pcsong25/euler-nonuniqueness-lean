@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3dd03793324dda0a8f51b99afdb4840ca50556420bb9c8f6090a5aac4a2c32bd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalNormalizedPairDynamicsC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalNormalizedPairDynamicsC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalNormalizedPairDynamicsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalNormalizedPairDynamicsC1",
+  "object_sha256": "f12d3d44caab8952e6004a08c5f914a61935aa082bafbae0214b3f564320a3c5",
+  "seconds": 13.913243,
+  "source_sha256": "0c0d31f5f58c074474d19de8dacfb433e751f5d87c52c98496c45cee39d3744a",
+  "started_utc": "2026-12-02T17:56:06.862118+00:00"
+}

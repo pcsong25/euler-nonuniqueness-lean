@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4f9b69bce1d59a98f22b8f0a1978cf6568b9afbf888e45f56f52ca07db260824",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/PartialRegularity.olean",
+    "$PATH_1/project/EulerLean/Imported/LeanPDE/PartialRegularity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Imported.LeanPDE.PartialRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.PartialRegularity",
+  "object_sha256": "24a74a466801c07571ff6273ea2e8ee898ead1224064eb39fa0e1ad345d7a780",
+  "seconds": 10.607984,
+  "source_sha256": "e94d9a991a399f3258cff9729a72f55bb7d34b64c9a4b3c83a544a9771886b81",
+  "started_utc": "2026-12-02T17:28:04.544581+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "90bc54ded6f629330950bbcab6b0a6213c9941073158b6051990f791b6b1b64d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/LogarithmicMarkov.olean",
+    "$PATH_1/project/EulerLean/Foundation/LogarithmicMarkov.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.LogarithmicMarkov.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.LogarithmicMarkov",
+  "object_sha256": "ffcd749ce495051a6eb76ecdcf9949764b9239e125f2149cef42a4b0ad8cdc2b",
+  "seconds": 9.203156,
+  "source_sha256": "648326261d53b32808a3bf33b399987e59acc3d33b8b3ba830de7939fffdb01e",
+  "started_utc": "2026-12-02T17:22:49.086847+00:00"
+}

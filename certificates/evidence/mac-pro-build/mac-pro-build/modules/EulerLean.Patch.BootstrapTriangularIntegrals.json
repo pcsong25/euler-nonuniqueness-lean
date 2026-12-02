@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1f4ce6abff7576725551fd16950112662168e7d64b7b89e8aebe7bda681b0802",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapTriangularIntegrals.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapTriangularIntegrals.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapTriangularIntegrals.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapTriangularIntegrals",
+  "object_sha256": "0415f6bed70fd1f1939f602dfabfa81bc60418d593b3d04b3a7d5f59493fd678",
+  "seconds": 18.295572,
+  "source_sha256": "4fff2ae0f456fe2078dba69433ddd7bd9ecd399633c68c7afac63dde9ed4106e",
+  "started_utc": "2026-12-02T19:06:45.874878+00:00"
+}

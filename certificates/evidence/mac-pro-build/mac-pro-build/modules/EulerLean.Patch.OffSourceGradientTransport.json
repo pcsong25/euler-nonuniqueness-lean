@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3a4e678cddac8da9d0f53753f0f61751cf7a04c8af0adb1a4ea38f4e27d1363f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OffSourceGradientTransport.olean",
+    "$PATH_1/project/EulerLean/Patch/OffSourceGradientTransport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OffSourceGradientTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OffSourceGradientTransport",
+  "object_sha256": "c05cb4b31962074e652486d347b1752ac283054d338c8ffec5b08c449a805173",
+  "seconds": 13.358986,
+  "source_sha256": "7a87b59ed920e73642fe3d54aa39b6e31aedc36188c2df67a13667da9d0dd407",
+  "started_utc": "2026-12-02T17:41:47.153963+00:00"
+}

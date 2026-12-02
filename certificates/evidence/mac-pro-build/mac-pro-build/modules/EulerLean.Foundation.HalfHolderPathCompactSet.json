@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6ebf58adee137afd2048871ec073381b87e8d50b167ae2d3c48d09b0c2e0d892",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/HalfHolderPathCompactSet.olean",
+    "$PATH_1/project/EulerLean/Foundation/HalfHolderPathCompactSet.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.HalfHolderPathCompactSet.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.HalfHolderPathCompactSet",
+  "object_sha256": "a60b1997c81aeded2f221e2367ca48c90f4a1e52933f34d2ab00cdeafa4db25e",
+  "seconds": 8.750584,
+  "source_sha256": "cc661510abad697097a5fd5ac2ebf4458161419597c9830a2a488aa718093757",
+  "started_utc": "2026-12-02T17:22:37.380291+00:00"
+}

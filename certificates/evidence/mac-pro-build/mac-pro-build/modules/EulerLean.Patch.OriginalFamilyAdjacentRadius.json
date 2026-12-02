@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "067428c7087f22e4b8d8ddfdb25c946a13c6073b437c77905d7c14941b062eed",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalFamilyAdjacentRadius.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalFamilyAdjacentRadius.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalFamilyAdjacentRadius.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFamilyAdjacentRadius",
+  "object_sha256": "fde15c708b8752fe0d308fdb7f0eb2fdc402df22ad8d9db805457e50c9ce212d",
+  "seconds": 16.575515,
+  "source_sha256": "cb719be6c8248fd7ce5e41e37a019607cdd5c0296ca04240dbe87f9b46020bf2",
+  "started_utc": "2026-12-02T18:51:09.211965+00:00"
+}

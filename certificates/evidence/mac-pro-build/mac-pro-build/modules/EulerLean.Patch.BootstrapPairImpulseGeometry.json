@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0e6bffe3680356a5db13587271e9b6425d844b8ca4245b770e23e1ec29f08b0b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapPairImpulseGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapPairImpulseGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapPairImpulseGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPairImpulseGeometry",
+  "object_sha256": "75bbd24029daf5deff893632df6c45dcf9ba23e6d8bb0e9bec550fcf81ea3381",
+  "seconds": 16.934086,
+  "source_sha256": "52a7cd5f4ce91a9c21eb4a6368b11b346818fe12b0b0004674b225484a090109",
+  "started_utc": "2026-12-02T19:03:45.657787+00:00"
+}

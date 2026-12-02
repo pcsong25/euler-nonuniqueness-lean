@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "16958451fec35b8949675452880a4eed10e359965129cb76db84bfef30dfa1c6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/UniformOutgoingGrowthFromConcentrationBudgetC1.olean",
+    "$PATH_1/project/EulerLean/Patch/UniformOutgoingGrowthFromConcentrationBudgetC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.UniformOutgoingGrowthFromConcentrationBudgetC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.UniformOutgoingGrowthFromConcentrationBudgetC1",
+  "object_sha256": "2f0ff47fc044592bdbc345b5b2accf1275461461881f5ff78a71e2dd3df95440",
+  "seconds": 16.598806,
+  "source_sha256": "6d4c87e0b6dfe478e1d508a6fcdf1d5fe5070546c359a88ae1823e533047ed38",
+  "started_utc": "2026-12-02T18:14:44.401623+00:00"
+}

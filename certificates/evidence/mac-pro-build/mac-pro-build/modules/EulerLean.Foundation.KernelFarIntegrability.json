@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "936d453b79007ce8d3d349250398a828f50f83fce0615338ebf643f149ec4c13",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/KernelFarIntegrability.olean",
+    "$PATH_1/project/EulerLean/Foundation/KernelFarIntegrability.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.KernelFarIntegrability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelFarIntegrability",
+  "object_sha256": "aae30b56cb716d4b1128ad5559ae4b3124a623f1a85c0c25badd6d6c21c4505f",
+  "seconds": 10.787495,
+  "source_sha256": "c0bad5350b728763490b4159ebce029cb2ba60e7b30fede852c19232dd2b56dc",
+  "started_utc": "2026-12-02T17:24:15.507918+00:00"
+}

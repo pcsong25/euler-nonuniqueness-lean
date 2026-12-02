@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "54083a1419678a5292ca5fe6870445d9eaf36f1f8988538cc39e483991448d37",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceFourProbabilityFarfield.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceFourProbabilityFarfield.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceFourProbabilityFarfield.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceFourProbabilityFarfield",
+  "object_sha256": "36f182890c0f3c01eb4f894de869704ff8ac46f1b0e76111f8218fbae4bd5430",
+  "seconds": 13.14932,
+  "source_sha256": "e4f59459519b0c3bd9e0d45045accfda5f7158ae9047dd595a9f7176d0433c36",
+  "started_utc": "2026-12-02T17:56:29.973292+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "87b23a3912fc055a902d57deaf517fcfb96d2bdcd3ee9797b4b3e8262ee37d00",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialOsgoodBoundaryTransport.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialOsgoodBoundaryTransport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialOsgoodBoundaryTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialOsgoodBoundaryTransport",
+  "object_sha256": "735511c07336a21cdc6f9a858f0631c3b1dbbc7469c8c2a693dc424578652700",
+  "seconds": 11.810422,
+  "source_sha256": "6b69ad074e8c9a92794f4ce3d665c9e2d3becf960776f9489d22144e43c2367c",
+  "started_utc": "2026-12-02T17:31:31.507851+00:00"
+}

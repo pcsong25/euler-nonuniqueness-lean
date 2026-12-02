@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2d5de33c5592ab43d0f99e8a43daf33ee5427bd5ca3174b1b13a6b4f7215a30b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/GlobalTransportCancellation.olean",
+    "$PATH_1/project/EulerLean/Euler/GlobalTransportCancellation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.GlobalTransportCancellation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.GlobalTransportCancellation",
+  "object_sha256": "dd12e056d89b4c0abcc88b001422bbcd7ec88b3cb6fbbe46084275adb25bdf3d",
+  "seconds": 16.700407,
+  "source_sha256": "a1818b6d102ca04c6e3891e894084c904b994f43ff0bd1949b53c302dc8fcdbd",
+  "started_utc": "2026-12-02T17:29:12.359157+00:00"
+}

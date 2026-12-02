@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "518901dad0e946fc13f530b3435bd2319734ce40371fdf267d8125cb0f13d103",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Scales/ConcentricMarginParameters.olean",
+    "$PATH_1/project/EulerLean/Scales/ConcentricMarginParameters.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Scales.ConcentricMarginParameters.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.ConcentricMarginParameters",
+  "object_sha256": "804f89e0409c1d37679d293251d850b4ad464153fa5b665bee44a0cca391cbfb",
+  "seconds": 8.743119,
+  "source_sha256": "e24e4677f3fb5e261540b01233eea3fc8c1fe90751452ee2663a0fd33ed6b7da",
+  "started_utc": "2026-12-02T17:34:22.115687+00:00"
+}

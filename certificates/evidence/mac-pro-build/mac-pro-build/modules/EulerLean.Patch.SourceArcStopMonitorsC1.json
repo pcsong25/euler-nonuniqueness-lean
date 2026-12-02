@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "11910d5943bf7d451c66d0153494db01b1f571c3be3d57d3d84d980475d23a7a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceArcStopMonitorsC1.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceArcStopMonitorsC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceArcStopMonitorsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceArcStopMonitorsC1",
+  "object_sha256": "4a343cbaee3526820e4082f5c64e39c9afda6970051cfbe8a7731ea8a6dced10",
+  "seconds": 11.731902,
+  "source_sha256": "2da7ac27e5a92129e7106b023d4c505746f796b374473ef9d8a681e6a01b92a1",
+  "started_utc": "2026-12-02T18:03:57.086105+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "68307537928ed23d90854a066373466c511d088c5ef87cd4259d9e72cab7d53e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalFirstReceiverCrossing.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalFirstReceiverCrossing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalFirstReceiverCrossing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFirstReceiverCrossing",
+  "object_sha256": "fe6b176ae7b460ec523417a175aed6393c7bf8ee3864375382fcc0eda85707c3",
+  "seconds": 15.921374,
+  "source_sha256": "b285175527fa0c5e9e2e08ae5a1e85e51b84095194815476ab9b111d70c48cdc",
+  "started_utc": "2026-12-02T18:57:20.941322+00:00"
+}

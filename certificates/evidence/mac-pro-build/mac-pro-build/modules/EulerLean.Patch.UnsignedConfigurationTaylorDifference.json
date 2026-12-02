@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f89efdbe4b97e6c4e479aa63017f91be8e558406c5ea01d6c74308f8488888d9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/UnsignedConfigurationTaylorDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/UnsignedConfigurationTaylorDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.UnsignedConfigurationTaylorDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.UnsignedConfigurationTaylorDifference",
+  "object_sha256": "912f6595bbd84869f5fe8a790038967bd10847e50dba65598bb82058bd574c44",
+  "seconds": 13.609119,
+  "source_sha256": "b8bdfc9b26ab8e5debec7c5c1dbec5f152986fcad7c7568f72820313d5360aef",
+  "started_utc": "2026-12-02T18:04:43.230425+00:00"
+}

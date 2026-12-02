@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "038f3a34e9578cabb2a35bf02624168a92b81075a6436b715e75f0038511d2d2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/SpacetimeConvolutionOperator.olean",
+    "$PATH_1/project/EulerLean/Foundation/SpacetimeConvolutionOperator.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.SpacetimeConvolutionOperator.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SpacetimeConvolutionOperator",
+  "object_sha256": "56a15c8a5d210452d6dede33a16666f9327f0cd9633df32fb308b52a60f73d94",
+  "seconds": 12.66722,
+  "source_sha256": "3190f6c0cfce99aebe6c2d2bac07b452207b987b83381611a2c7fcc005f44690",
+  "started_utc": "2026-12-02T17:28:06.975465+00:00"
+}

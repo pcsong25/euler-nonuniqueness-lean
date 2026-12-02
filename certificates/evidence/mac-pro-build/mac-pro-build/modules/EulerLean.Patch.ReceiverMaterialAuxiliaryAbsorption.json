@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "51ae16fa0d8520dac8d7b1976a62e9fca1637ba9e78c93ffdb0def0f30d6c474",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ReceiverMaterialAuxiliaryAbsorption.olean",
+    "$PATH_1/project/EulerLean/Patch/ReceiverMaterialAuxiliaryAbsorption.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ReceiverMaterialAuxiliaryAbsorption.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ReceiverMaterialAuxiliaryAbsorption",
+  "object_sha256": "fa431d1a3f5fad7677438176598a890da8b84c766fea966b65b3113f6f676208",
+  "seconds": 18.702067,
+  "source_sha256": "6aeb74d42c99c69354dfcc3c05b4120642e90c8588a4459b9358fb4d0dec2c09",
+  "started_utc": "2026-12-02T18:53:30.997302+00:00"
+}

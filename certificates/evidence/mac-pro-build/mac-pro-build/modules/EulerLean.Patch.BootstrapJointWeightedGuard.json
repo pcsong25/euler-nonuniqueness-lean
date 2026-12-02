@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8f41149a4e64554cd122cddb76ccb25ad15fc9813b1962c6b0415c94dc39ae29",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapJointWeightedGuard.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapJointWeightedGuard.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapJointWeightedGuard.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapJointWeightedGuard",
+  "object_sha256": "8a8de93d747d47857594e0620bca2173c0b6466be09a4231b0e832c788251c58",
+  "seconds": 16.054828,
+  "source_sha256": "cff707e9206e2a2e6b2628d64644eb07e35381ded35905c4c2fc0282f0dc1119",
+  "started_utc": "2026-12-02T19:15:46.173516+00:00"
+}

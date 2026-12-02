@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e55496086b4cb45b6791f2f75a3764ec40c475d2efa2cf93e2581568ca321abf",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyExteriorSpatialRegularity.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyExteriorSpatialRegularity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyExteriorSpatialRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyExteriorSpatialRegularity",
+  "object_sha256": "9c2815b046db51caffb6192447cb90e76d35477543247599d1bdb681ec7da0eb",
+  "seconds": 13.679259,
+  "source_sha256": "3b6800d2139ad49ca9437be9336f61b668f1e3d9ac1f39f7d45edb973f911702",
+  "started_utc": "2026-12-02T17:35:37.130618+00:00"
+}

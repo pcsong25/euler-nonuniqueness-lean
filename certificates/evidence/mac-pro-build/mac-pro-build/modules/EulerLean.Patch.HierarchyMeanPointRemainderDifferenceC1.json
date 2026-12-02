@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f07aee67408b7586ce8a59854793aff1bc45bce889fba4971e5c8aaed7b9bfd8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyMeanPointRemainderDifferenceC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyMeanPointRemainderDifferenceC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyMeanPointRemainderDifferenceC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMeanPointRemainderDifferenceC1",
+  "object_sha256": "c31d3f040cc41d4e4fdb8087f060ad38962a1f9e2e086108906f3c1f97140412",
+  "seconds": 14.089858,
+  "source_sha256": "60577bf81c3ad3c833b8d2acfed5752d116cd4b0b34c1180f2f3eb7d455518d3",
+  "started_utc": "2026-12-02T18:13:19.210009+00:00"
+}

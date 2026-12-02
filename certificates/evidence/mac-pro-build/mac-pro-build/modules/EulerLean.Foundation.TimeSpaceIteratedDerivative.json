@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "23df281b28838f0be751a705848c1057b3af704bf89cd7b82d03da04a673e1c3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/TimeSpaceIteratedDerivative.olean",
+    "$PATH_1/project/EulerLean/Foundation/TimeSpaceIteratedDerivative.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.TimeSpaceIteratedDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.TimeSpaceIteratedDerivative",
+  "object_sha256": "ab911d1f14dc459e42e1b751ab526d03c87e011b5f4c1b83316e38ad180449b0",
+  "seconds": 11.810727,
+  "source_sha256": "b22135447eae3189963f588175f7ee39cc7547672f32eadf160de23e7a5b1a6c",
+  "started_utc": "2026-12-02T17:27:21.421043+00:00"
+}

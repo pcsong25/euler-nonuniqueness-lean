@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3e6acc55ac8cb152a0b1d04f6d5fc0ec11e5a199d56f66561bf6ddea3b4bd493",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/InteriorRightSlopeIntegral.olean",
+    "$PATH_1/project/EulerLean/Foundation/InteriorRightSlopeIntegral.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.InteriorRightSlopeIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.InteriorRightSlopeIntegral",
+  "object_sha256": "926a16d0486b8f3f23521e562a885dcfdff10fae51d4a124b1021329c8551a2d",
+  "seconds": 10.733069,
+  "source_sha256": "2759fbeb912afb641b53866ee9f799407033413d9c138a28c10d35de998c9445",
+  "started_utc": "2026-12-02T17:22:40.238884+00:00"
+}

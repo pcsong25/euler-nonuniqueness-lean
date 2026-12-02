@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "02483554ffab5ee1240b7d88ba447f47fc4fecc0d547239f11b040d7a6b4d776",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourcePhysicalSectionRadius.olean",
+    "$PATH_1/project/EulerLean/Patch/SourcePhysicalSectionRadius.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourcePhysicalSectionRadius.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourcePhysicalSectionRadius",
+  "object_sha256": "9171e261f4674f4911107833a81c6ba00a00c91d3998d70dac624893496b62a6",
+  "seconds": 11.540439,
+  "source_sha256": "617cc39a28ac2489184e571175c7730cd5609c8f18700a2ecb1a39cfc07c0bb4",
+  "started_utc": "2026-12-02T18:05:55.275249+00:00"
+}

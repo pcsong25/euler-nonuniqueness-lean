@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f9ebf900cd965abb089fe79854f697cc2bc9f5a8b02590e819fa1d101d0fb49b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/LogPotentialGradient.olean",
+    "$PATH_1/project/EulerLean/Patch/LogPotentialGradient.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.LogPotentialGradient.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LogPotentialGradient",
+  "object_sha256": "e4becef0675861838c8c0e820871f0c725e5e977b53157ed86eda8683a8ed7c9",
+  "seconds": 15.83866,
+  "source_sha256": "5711411bb77e3e9600d06d113a4081a0aa137b8ff588479bac2a78c9b75a2f91",
+  "started_utc": "2026-12-02T17:34:55.523518+00:00"
+}

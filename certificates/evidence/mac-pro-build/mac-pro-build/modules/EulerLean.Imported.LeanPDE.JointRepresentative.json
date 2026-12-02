@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "26f7c65eb7cd4ac7250b70aa28dd8a2241d5f6a75d244f1eb679b157e63a62fb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/JointRepresentative.olean",
+    "$PATH_1/project/EulerLean/Imported/LeanPDE/JointRepresentative.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Imported.LeanPDE.JointRepresentative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.JointRepresentative",
+  "object_sha256": "03c30da3066ff3eff4e36cfbc2b4073e68369e5fee8968fe89f17f4f34c9e7bc",
+  "seconds": 11.125851,
+  "source_sha256": "ffae4bd304e14bab7d166094ab4ef2bfbac2f68c4b6ab9cae0f9eb524a337200",
+  "started_utc": "2026-12-02T17:27:11.884883+00:00"
+}

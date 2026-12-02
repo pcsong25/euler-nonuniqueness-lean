@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fd409c165a370d41b8c25b4677f914bac09d4e9e409ea1a78f79dc121a9ed0c2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerOrderTwoProduct.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerOrderTwoProduct.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerOrderTwoProduct.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerOrderTwoProduct",
+  "object_sha256": "cd67c56dbe68925a216a7293169271412ee3a7d753afb3b2b674196e66b449a1",
+  "seconds": 13.674012,
+  "source_sha256": "7c3ec205944306d9b7f36811f6339825f369ee3691d4d752181c7975e4e68d22",
+  "started_utc": "2026-12-02T17:33:08.182150+00:00"
+}

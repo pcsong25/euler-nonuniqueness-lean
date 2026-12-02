@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "95834699a3969caaf749736edfbc17ba95dc3ec7732f82b9fe200a35314e8ed2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/FiniteEulerWeakJacobian.olean",
+    "$PATH_1/project/EulerLean/Euler/FiniteEulerWeakJacobian.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.FiniteEulerWeakJacobian.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FiniteEulerWeakJacobian",
+  "object_sha256": "0f483870313dd4c2295434691f60858503d4147f3b276bf157d0b2435acf9c52",
+  "seconds": 14.6134,
+  "source_sha256": "600cb78a4dd6bf9c3ddff6def7cf523bfeeb8b2539e5818f1e4b267b8bb580bd",
+  "started_utc": "2026-12-02T17:41:18.151286+00:00"
+}

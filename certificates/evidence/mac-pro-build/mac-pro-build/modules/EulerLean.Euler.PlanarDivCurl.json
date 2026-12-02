@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1655220a8fbbc60be193f205c19642e272aa5f691d958ff795319aad945e1452",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/PlanarDivCurl.olean",
+    "$PATH_1/project/EulerLean/Euler/PlanarDivCurl.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.PlanarDivCurl.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PlanarDivCurl",
+  "object_sha256": "6c409ee532c267b297c8119bdf1d40e7dff63d7e85309a92596b031fa8747878",
+  "seconds": 12.07142,
+  "source_sha256": "e784e11a8878b6b2e78d6bcd29b814952ab20dcbb24f8c81ca0f30ac6eeb77f0",
+  "started_utc": "2026-12-02T17:23:59.939410+00:00"
+}

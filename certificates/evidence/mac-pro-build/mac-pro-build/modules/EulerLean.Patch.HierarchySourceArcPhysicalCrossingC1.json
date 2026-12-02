@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b26deba83a50b2714959e74ad484e015b9cdef2a4bae47c0098e4d921691f142",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchySourceArcPhysicalCrossingC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchySourceArcPhysicalCrossingC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchySourceArcPhysicalCrossingC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySourceArcPhysicalCrossingC1",
+  "object_sha256": "94fee3a215affa5de3db44e2a859ff24dc93488c6bcc011a8de6267480c24bbb",
+  "seconds": 15.147817,
+  "source_sha256": "9cf9ab1eb145884384ad8b4af31c941ed84619eeadc89f86407259fc644140b5",
+  "started_utc": "2026-12-02T18:09:00.148354+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2fba96fa2d3dbd5e7bff34cd24a675decf5aff8ba8133b15d3438b387a4621b1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TransportedHierarchyMaterial.olean",
+    "$PATH_1/project/EulerLean/Patch/TransportedHierarchyMaterial.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TransportedHierarchyMaterial.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TransportedHierarchyMaterial",
+  "object_sha256": "7c9dadbc2425af061388f308ef11bc126a893f92ef3f187860bbf8b290d6d72a",
+  "seconds": 11.838317,
+  "source_sha256": "7687e0838936c927c2e2624f0c068c436f840c94b4a7b064944e7c6a371f4680",
+  "started_utc": "2026-12-02T17:46:54.076362+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b661359dbdb3a8dca9dab69c2ac6f0c8d60940a218d613660038ead43febe2a5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalMeasuredRelativePhaseFamily.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalMeasuredRelativePhaseFamily.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalMeasuredRelativePhaseFamily.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalMeasuredRelativePhaseFamily",
+  "object_sha256": "ef3af381787ac338b3b62b1c2780022be765d97543c12c110e70ea2b83ad7525",
+  "seconds": 18.329408,
+  "source_sha256": "b0b0c35d4fb6628a8d4ff2be175e72208f98b2b1f9e4b539f8c52353a580ecf0",
+  "started_utc": "2026-12-02T18:59:31.405131+00:00"
+}

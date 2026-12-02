@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0d1f9b5515fa6d27c20d3de6195892e39e1665dd4633b76189e482f250c9c10d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ActualReceiverMeanFixedEpsilonDipoleC1.olean",
+    "$PATH_1/project/EulerLean/Patch/ActualReceiverMeanFixedEpsilonDipoleC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ActualReceiverMeanFixedEpsilonDipoleC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualReceiverMeanFixedEpsilonDipoleC1",
+  "object_sha256": "aa4534b456813c1ecc05988774208bde44c465c6734eba8dccac2f01ea75aa08",
+  "seconds": 16.791614,
+  "source_sha256": "60bc2b5e444008eeeac33ba2e5af46c70d3127e5c901423bca84a8f37603d528",
+  "started_utc": "2026-12-02T18:17:07.082290+00:00"
+}

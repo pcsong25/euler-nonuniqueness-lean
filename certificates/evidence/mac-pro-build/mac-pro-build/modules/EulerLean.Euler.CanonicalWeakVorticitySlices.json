@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "693f2385273859d7b475284609339bb60f4aaca28778888ea10b7dc17ac86c00",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalWeakVorticitySlices.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalWeakVorticitySlices.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalWeakVorticitySlices.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalWeakVorticitySlices",
+  "object_sha256": "b4168a5261bc5ec25f6d6cf0b930618c89d91b87ac30410c74576fadb9265783",
+  "seconds": 12.76456,
+  "source_sha256": "def2299278c1ff25d9f6c12385dcda4b729345b9b20803bb32138a35799f507d",
+  "started_utc": "2026-12-02T17:44:28.476493+00:00"
+}

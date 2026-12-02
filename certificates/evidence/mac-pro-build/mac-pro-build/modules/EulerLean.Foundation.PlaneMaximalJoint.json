@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c8195f31774264bb12222bfe7eccc631eef390a3aceade30367a12515f654b6f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/PlaneMaximalJoint.olean",
+    "$PATH_1/project/EulerLean/Foundation/PlaneMaximalJoint.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.PlaneMaximalJoint.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PlaneMaximalJoint",
+  "object_sha256": "fe933bf4fbb53451974985068183c0f491ab1f8f179c3ca9511e16d296e7a2a2",
+  "seconds": 15.002876,
+  "source_sha256": "8c0a9f901775b764b8bad403a6b78ae50f7981e21eee77ded7f41cbbc62ead85",
+  "started_utc": "2026-12-02T17:24:26.491743+00:00"
+}

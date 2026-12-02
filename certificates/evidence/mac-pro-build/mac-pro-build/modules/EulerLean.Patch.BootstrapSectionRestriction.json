@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "625ddc10d7b45c50eaeeffc711c3c4f5156c2a9cd789cdffcbf69647fe537592",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapSectionRestriction.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapSectionRestriction.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapSectionRestriction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapSectionRestriction",
+  "object_sha256": "600ce038dd670aba4bc845acd7a82940a4d3759e8358dc06e275ca123e2ced33",
+  "seconds": 16.580228,
+  "source_sha256": "6cc4c59d787052f08b086d930b773baf4dd41f8d6424403b6a4866b6398ed2ab",
+  "started_utc": "2026-12-02T19:02:17.359949+00:00"
+}

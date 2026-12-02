@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "94cb4a1b4b0ed5eb7f9104da0f30b59c8f992e6e790c26c40256e713279eb64a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/BallNormalFluxDecay.olean",
+    "$PATH_1/project/EulerLean/Foundation/BallNormalFluxDecay.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.BallNormalFluxDecay.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.BallNormalFluxDecay",
+  "object_sha256": "6303cee395db3b9ce9d92c4f0fd86614c282dbc513e9cbd98caaac125f108a4f",
+  "seconds": 15.61059,
+  "source_sha256": "54e9c768d45143e4b158ab64e9f786420202d19261120e8f17e22d33da723859",
+  "started_utc": "2026-12-02T17:21:51.452516+00:00"
+}

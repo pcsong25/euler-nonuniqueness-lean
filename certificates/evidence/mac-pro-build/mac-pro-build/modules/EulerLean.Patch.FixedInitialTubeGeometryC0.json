@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0e059c2f58d92f54cdc226cac5507e683043ccd100aaf4fb0397465080463439",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/FixedInitialTubeGeometryC0.olean",
+    "$PATH_1/project/EulerLean/Patch/FixedInitialTubeGeometryC0.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.FixedInitialTubeGeometryC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FixedInitialTubeGeometryC0",
+  "object_sha256": "0637db6d03b2c090e90b7a4c5d6f8d7a9d293e79e56b00235a9a67ae6cef9c8b",
+  "seconds": 8.888871,
+  "source_sha256": "0fd8a7cdb8b131ef9afadd2d8fb58ff11fbe19d81856976a68238dfd9a1e0ad4",
+  "started_utc": "2026-12-02T17:29:01.866584+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "91b80cb125636684300844c5087f5c0f3cfb0ed172c2f7569b29d03b0830fbb7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Scales/PresectionTailWeights.olean",
+    "$PATH_1/project/EulerLean/Scales/PresectionTailWeights.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Scales.PresectionTailWeights.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.PresectionTailWeights",
+  "object_sha256": "3bec86fac37fa1348416024f261aa501a82fa5ae598110def35b9c07e239ebfd",
+  "seconds": 11.732499,
+  "source_sha256": "1114b5da7e8636715c97dbf7092245f55bd4b58312b9f37ecdb4ee8e7c0b9c1c",
+  "started_utc": "2026-12-02T17:35:02.057063+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a9d6808ff5e358959a7396e1a5b53c452c1fe362e39770e2f1f6d36807c114c0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerLocalConstraintTimeDerivative.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerLocalConstraintTimeDerivative.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerLocalConstraintTimeDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerLocalConstraintTimeDerivative",
+  "object_sha256": "f9a4d87bd3281e1129bb7edc11c42ee8e5bae2000ce51d64ce5c50a044d145d0",
+  "seconds": 13.64103,
+  "source_sha256": "453a4b1723ea1fdd503bcd560af188368c92086879ee7b3e812b4f8442a1e603",
+  "started_utc": "2026-12-02T18:10:54.631436+00:00"
+}

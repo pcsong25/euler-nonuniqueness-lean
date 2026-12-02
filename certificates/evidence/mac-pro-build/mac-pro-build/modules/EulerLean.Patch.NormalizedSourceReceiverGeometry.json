@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c559e8dfc1fa1f6f33b0ee38087d3c6f7a8794656dced0d18eb3f5542d1861c4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/NormalizedSourceReceiverGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/NormalizedSourceReceiverGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.NormalizedSourceReceiverGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NormalizedSourceReceiverGeometry",
+  "object_sha256": "654dd736866c1ee0042fdc1971f56f16289a65932db37d8b515342d997b50b4e",
+  "seconds": 11.353494,
+  "source_sha256": "6c788fde77263cab9f59c904d2911e7efcacfac703b7cbcae460171a282cc3a2",
+  "started_utc": "2026-12-02T17:38:35.733378+00:00"
+}

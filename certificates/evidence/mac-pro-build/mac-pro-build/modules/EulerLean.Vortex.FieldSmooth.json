@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c4fe0452b8822a60651a5d21b002a8194a46fa1ecd92af1e5f351e0d601a4728",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/FieldSmooth.olean",
+    "$PATH_1/project/EulerLean/Vortex/FieldSmooth.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.FieldSmooth.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.FieldSmooth",
+  "object_sha256": "ef4f77867ce2142b9a6323e1de372766ddfae11859c14f66e0f280f162fa5f36",
+  "seconds": 11.757324,
+  "source_sha256": "948f7b32cb91017ca651cf44b72a7baec83355a97f34ebd9ad9a2a0c3fb9eddf",
+  "started_utc": "2026-12-02T17:33:49.359216+00:00"
+}

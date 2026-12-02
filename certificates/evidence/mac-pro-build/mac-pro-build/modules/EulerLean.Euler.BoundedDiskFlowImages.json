@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c9fb50abb9b80b50e0f430b8a004b311a222ee9ff44fab32ed80fd78555ec3fb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BoundedDiskFlowImages.olean",
+    "$PATH_1/project/EulerLean/Euler/BoundedDiskFlowImages.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BoundedDiskFlowImages.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedDiskFlowImages",
+  "object_sha256": "c01c34a7fd381d796f67ceafc17a3221f7aca828b39bddb2a6f868067d814967",
+  "seconds": 14.387704,
+  "source_sha256": "43c187012950f52e8cbaea205e8a898df83bd43f76c1f685a1ee1ba98b98f373",
+  "started_utc": "2026-12-02T17:48:02.531097+00:00"
+}

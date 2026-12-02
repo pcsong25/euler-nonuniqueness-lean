@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f2b43a6449a3ff57e075b133a396a53b6db787e56b04d47d2c1ef2116e442979",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyRemoteClockCapsC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyRemoteClockCapsC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyRemoteClockCapsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyRemoteClockCapsC1",
+  "object_sha256": "17c7de55f005618c51447d1ab79a73fa5f21834cdbbeeb4b02d175626ad13744",
+  "seconds": 13.580321,
+  "source_sha256": "135ad43b3a57f2339caf517884038636014ef1aca1f0b9ef3c29ff3a82d374a1",
+  "started_utc": "2026-12-02T17:51:53.081021+00:00"
+}

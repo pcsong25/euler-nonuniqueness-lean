@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "186ee365213b79ad52fd82fbeadf2f1f8df04397f156b5314dbe4025d6e2f69f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ClampedExteriorField.olean",
+    "$PATH_1/project/EulerLean/Patch/ClampedExteriorField.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ClampedExteriorField.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClampedExteriorField",
+  "object_sha256": "23c6466b2190ec885e249ffa7a58ecd87e214c260bea366cc26ca38cc202f143",
+  "seconds": 13.149531,
+  "source_sha256": "236a1c978e42e27b84fcf66b8ea4b546bdf9138e3d360cea74b05732aaea259c",
+  "started_utc": "2026-12-02T17:58:46.403175+00:00"
+}

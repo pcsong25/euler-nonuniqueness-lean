@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "33eddb7e48e80f4cc813646d095dd9634d9b2d13603d9645a1ffb2e34b1aaaf6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/VariableCoreActiveGaps.olean",
+    "$PATH_1/project/EulerLean/Patch/VariableCoreActiveGaps.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.VariableCoreActiveGaps.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.VariableCoreActiveGaps",
+  "object_sha256": "2d03dc127b08b1ca9b9268389d7d6011893307d9414e9c47e51f5ef2266a2248",
+  "seconds": 11.17768,
+  "source_sha256": "eb4a3d32a9de18bd6051a000c25ac294065ccfd2574d98515838180b86f50b25",
+  "started_utc": "2026-12-02T17:46:50.949315+00:00"
+}

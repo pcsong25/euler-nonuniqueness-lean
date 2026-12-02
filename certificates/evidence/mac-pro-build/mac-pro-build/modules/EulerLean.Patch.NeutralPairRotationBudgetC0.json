@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "80808d57483d3b788cf4603439bb3222ebcbff9dcdc5d943911771e5c3b058e1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/NeutralPairRotationBudgetC0.olean",
+    "$PATH_1/project/EulerLean/Patch/NeutralPairRotationBudgetC0.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.NeutralPairRotationBudgetC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralPairRotationBudgetC0",
+  "object_sha256": "9da6ce36a83263acd28ed370b81e7d063397c5d4bf09d6c20b51f879ca1beefd",
+  "seconds": 13.413021,
+  "source_sha256": "2d4c6d783a253dbde68e3540c6ffbefe806a43a217933beed2ba3c0f822cec1d",
+  "started_utc": "2026-12-02T17:53:30.840027+00:00"
+}

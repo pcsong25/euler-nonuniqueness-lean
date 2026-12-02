@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e30b7421b3cd57faf0d14a05b49c1146b9679a7b2cc7a6dfa8168a6f778bfbbc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerUniformRestartHorizon.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerUniformRestartHorizon.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerUniformRestartHorizon.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerUniformRestartHorizon",
+  "object_sha256": "668deef984c844fdd7d8122ae5e5eb5abd8cff8f95a88fb0e35aad2b3c6706dc",
+  "seconds": 22.467169,
+  "source_sha256": "ea9a08353985584f8bd5cb5ac211b35c01d47f98ef0599bd9b4076e0eccf739b",
+  "started_utc": "2026-12-02T18:05:32.801661+00:00"
+}

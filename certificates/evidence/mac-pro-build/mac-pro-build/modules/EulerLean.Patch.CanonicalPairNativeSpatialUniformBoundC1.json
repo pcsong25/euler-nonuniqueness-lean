@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8ac7ee7275b262ec6621d4cfc46178cea3920539b70a7178ed8d4c9f1e42be39",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairNativeSpatialUniformBoundC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalPairNativeSpatialUniformBoundC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalPairNativeSpatialUniformBoundC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairNativeSpatialUniformBoundC1",
+  "object_sha256": "8b8f41dc2b36a82bf6ec5f50728a586f8afbe9da31b3d5829c09593a74b6a5a2",
+  "seconds": 11.570454,
+  "source_sha256": "1fb304441340ea36538de371cc3f84ca6be08d45e15c97078dfc2527e65c024f",
+  "started_utc": "2026-12-02T18:04:01.061913+00:00"
+}

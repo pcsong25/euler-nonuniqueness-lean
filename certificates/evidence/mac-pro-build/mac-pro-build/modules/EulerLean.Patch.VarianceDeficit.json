@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "440f6d894bc567828cff2f01ac9830ee505a52bd4971b3933de2bb36c0ab827e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/VarianceDeficit.olean",
+    "$PATH_1/project/EulerLean/Patch/VarianceDeficit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.VarianceDeficit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.VarianceDeficit",
+  "object_sha256": "70eda9b9800d601195308d10e0acd80c48b39d1e441f8288ec49a35696d53d37",
+  "seconds": 12.533501,
+  "source_sha256": "366de2b06d053e80405b6b93165c52e851ec5d99c62f3504ca757ae35448306f",
+  "started_utc": "2026-12-02T17:47:37.129004+00:00"
+}

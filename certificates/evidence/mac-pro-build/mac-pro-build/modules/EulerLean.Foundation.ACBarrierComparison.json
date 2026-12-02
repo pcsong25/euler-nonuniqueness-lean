@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b7f12c2446b8e45f1d095fd54707518ca78af76c4f3383cf330710f538dfd7ea",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/ACBarrierComparison.olean",
+    "$PATH_1/project/EulerLean/Foundation/ACBarrierComparison.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.ACBarrierComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ACBarrierComparison",
+  "object_sha256": "ba1d6fb2ea7ef7884c304df2f18b3e367e2c3b40a71fbef367585e69dd738992",
+  "seconds": 10.709599,
+  "source_sha256": "ae4d0348fa218b98ab34762c0e466e9e92326fe38f973935444d8f919b4ac800",
+  "started_utc": "2026-12-02T17:25:28.726853+00:00"
+}

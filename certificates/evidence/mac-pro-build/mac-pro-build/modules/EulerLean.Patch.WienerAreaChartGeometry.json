@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3db2afde5608a4984102c7f8ffecffc15203ea399105c0d0931322430c43175e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerAreaChartGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerAreaChartGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerAreaChartGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAreaChartGeometry",
+  "object_sha256": "bee2744b3b2964b3e0ce2887f7fdd7705bda7cf386afee104d9dea42192cf125",
+  "seconds": 14.396011,
+  "source_sha256": "cb6f6399d7a367c12dd892a046c7347a9d4dfb396d67881be334a690bc1334c6",
+  "started_utc": "2026-12-02T17:49:23.577969+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6e94f27724800b20dc0d72f8c5acb14d1d1251741e4403e88cdbbd66cb084799",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyNonselfGradientNormScalingC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyNonselfGradientNormScalingC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyNonselfGradientNormScalingC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyNonselfGradientNormScalingC1",
+  "object_sha256": "76aa7b7a49b02cdec738a133905ec3b1cfc84c8712344cc5a697750f528dd05d",
+  "seconds": 13.577218,
+  "source_sha256": "35c23b4ec013a97400fb938077966b68b0c03947b031c90b924906c801738c22",
+  "started_utc": "2026-12-02T18:03:41.555272+00:00"
+}

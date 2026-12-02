@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "36d82ad0c57042a008e6c3ac663d935350649f0110e90692721b4856caeb88f6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CompositionConvergence.olean",
+    "$PATH_1/project/EulerLean/Euler/CompositionConvergence.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CompositionConvergence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CompositionConvergence",
+  "object_sha256": "43b29779288296d7ccf908d7a268d1667b48782ae9f66967d107a51106ef10b6",
+  "seconds": 24.497871,
+  "source_sha256": "6f98160eba486cfdeba51a7c88d2b9f75d8a9d759820e209f1932640c9f87699",
+  "started_utc": "2026-12-02T17:25:22.225210+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a3a064e1c4ea816a89617c72f2701b982289adf700a9306139ed5810451f73a3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/BranchInvariant.olean",
+    "$PATH_1/project/EulerLean/Vortex/BranchInvariant.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.BranchInvariant.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.BranchInvariant",
+  "object_sha256": "2dfd14c8a51b46c63330fce1d5ad8009b0e1a2e720e60984d118527864c529d8",
+  "seconds": 11.303445,
+  "source_sha256": "807cfeb959379dbf5914d09ba0c7700dc04ece673ab31cc52895fffe28d75284",
+  "started_utc": "2026-12-02T17:54:38.815788+00:00"
+}

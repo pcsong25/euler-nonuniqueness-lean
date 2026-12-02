@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4fdca3dd1f0a3e5de5bfc37ede62e0a4a185a5b9d5198e88589cb47c4826e5b9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ZeroTimeSourceEstimates.olean",
+    "$PATH_1/project/EulerLean/Patch/ZeroTimeSourceEstimates.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ZeroTimeSourceEstimates.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ZeroTimeSourceEstimates",
+  "object_sha256": "3de35fbea96a22633e3b143702b2539f01c993fc46d627526ef2013934503dc1",
+  "seconds": 12.380463,
+  "source_sha256": "b4f3cd2f0fc60820311bfb8871133466b5934dabfd3df10fe8bf5e6c132a3051",
+  "started_utc": "2026-12-02T17:52:47.478760+00:00"
+}

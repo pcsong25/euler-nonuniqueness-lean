@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "598f63e56d3ebd04d42a5002d0f61f7c673f116b6bfd7c2dafa0debd43bcd809",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/RotationNormalization.olean",
+    "$PATH_1/project/EulerLean/Vortex/RotationNormalization.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.RotationNormalization.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.RotationNormalization",
+  "object_sha256": "abca690540c497719bfb926fd8e9cf35d84b62f18e052a5e827a97c9940c2f78",
+  "seconds": 12.804233,
+  "source_sha256": "d899b5265a079a97efbd3832f6357a5f1e1499efc5c0cf6ec4b5bf04389a787c",
+  "started_utc": "2026-12-02T17:56:35.734572+00:00"
+}

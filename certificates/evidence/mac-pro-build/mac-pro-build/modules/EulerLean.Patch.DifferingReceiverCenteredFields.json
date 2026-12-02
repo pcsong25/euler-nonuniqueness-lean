@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1e177a4790ab1938d6fc15bed8c79d53b0f6fee1af8c2dff4fc41e0a7283925f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/DifferingReceiverCenteredFields.olean",
+    "$PATH_1/project/EulerLean/Patch/DifferingReceiverCenteredFields.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.DifferingReceiverCenteredFields.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DifferingReceiverCenteredFields",
+  "object_sha256": "4dec936f8bc81aa6def8a5929113431b16bf03c822de7aba71c9a0ceec0837b9",
+  "seconds": 17.819478,
+  "source_sha256": "b4d9163e253a6a2b0a68b07f43917c042fa334c3fc8b8a9341a92de50f38dd62",
+  "started_utc": "2026-12-02T18:26:37.826601+00:00"
+}

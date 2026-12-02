@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "06f219990a1be01248d4252a2696c6305d859e34be3f4848a3e5e6d05f856e94",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BoundedEulerLabelDynamics.olean",
+    "$PATH_1/project/EulerLean/Euler/BoundedEulerLabelDynamics.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BoundedEulerLabelDynamics.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedEulerLabelDynamics",
+  "object_sha256": "4a2c590fd6e1f545549d18804dd804cd0151f822308fbebe8c6341c0c872b478",
+  "seconds": 11.941971,
+  "source_sha256": "f35a2c80d93a0df231f13e54548ae5342a8b20847501db9901bac3c823f85e6f",
+  "started_utc": "2026-12-02T17:35:30.647632+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "47df5e15303fd5e24b4b0e34cbc4430796b38dc567680bc16d42902417cf2f02",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/ContinuousUnstableObservable.olean",
+    "$PATH_1/project/EulerLean/Vortex/ContinuousUnstableObservable.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.ContinuousUnstableObservable.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ContinuousUnstableObservable",
+  "object_sha256": "4a47a4f8be5f21c69904c855f6f33e89b65dd0eeb90631bd65f15f960eed1425",
+  "seconds": 10.78742,
+  "source_sha256": "68aa33750defeea26336f31fae4532f6078dd5d6b077dc1d689cd8a557094883",
+  "started_utc": "2026-12-02T17:54:25.681692+00:00"
+}

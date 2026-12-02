@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6de5de62aa00e9565cd0a72e8ee6515f75ba8ec0629ba008f8ba0b15bdbe0905",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerGlobalPhysicalComparison.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerGlobalPhysicalComparison.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerGlobalPhysicalComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGlobalPhysicalComparison",
+  "object_sha256": "9e1cbc4edce45a3e6f632ecfe36de4570adad93b1fbed89fa21c1f3467416a38",
+  "seconds": 15.984586,
+  "source_sha256": "37a58ba43ccdf452d90705bd0aaefad1d58663204226a3651388acae968a2934",
+  "started_utc": "2026-12-02T18:21:09.389117+00:00"
+}

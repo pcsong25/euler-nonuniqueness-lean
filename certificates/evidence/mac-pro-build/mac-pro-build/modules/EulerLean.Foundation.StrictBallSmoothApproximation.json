@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "497f48702556fc0fb02a0038cdaf19ae682ba230eea95d7f79edb76a2455a374",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/StrictBallSmoothApproximation.olean",
+    "$PATH_1/project/EulerLean/Foundation/StrictBallSmoothApproximation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.StrictBallSmoothApproximation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.StrictBallSmoothApproximation",
+  "object_sha256": "954f52aecd510b923ac64f9997b54578d2ec35948c468fee6516afd7d8049fcf",
+  "seconds": 11.598132,
+  "source_sha256": "ac54b9b8f71d74d8055b019829da594e0387ec7047b3ae94a0905fe46059817d",
+  "started_utc": "2026-12-02T17:23:42.478054+00:00"
+}

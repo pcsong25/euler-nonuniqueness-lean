@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a1c66f1089baf1d063cd4f041cb9edb29232fffc12db02e7eab1c7c8c1f80f86",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapArcCoordinates.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapArcCoordinates.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapArcCoordinates.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapArcCoordinates",
+  "object_sha256": "89dee1dfb37af1c1c46ae7ba8e633a7338c8cc828896d01d392db0aae08f6f75",
+  "seconds": 15.831756,
+  "source_sha256": "05dad67e0161e30bf3190ca286622e5476bd5221f8eca35246b0927ec27129af",
+  "started_utc": "2026-12-02T19:03:32.000810+00:00"
+}

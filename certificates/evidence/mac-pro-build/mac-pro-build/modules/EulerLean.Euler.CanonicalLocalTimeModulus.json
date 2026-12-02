@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "61a8b75ccb1f11f7836097e26928a5fbdbb22646fbedf5723611713f1498b8d3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalLocalTimeModulus.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalLocalTimeModulus.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalLocalTimeModulus.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalLocalTimeModulus",
+  "object_sha256": "3fc8715a52105ae3f33571143d75c781a5f59b2bd6a68b7cca882d3268569f16",
+  "seconds": 13.21856,
+  "source_sha256": "b4995ddfc175eca99afbcd132b3fc634024b592c1b48e1a106ee2c29e3d3f311",
+  "started_utc": "2026-12-02T17:42:59.529262+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7d2f75cb709d7d372d82080affb379b4650c63831f4d878dd0c6c35540f2c76a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/OutgoingVectorIntegralComparison.olean",
+    "$PATH_1/project/EulerLean/Foundation/OutgoingVectorIntegralComparison.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.OutgoingVectorIntegralComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.OutgoingVectorIntegralComparison",
+  "object_sha256": "ede9a1759c8c86e1befdaeed8c29d95a3e19cec1e75d6affb57fcdc57711f25a",
+  "seconds": 10.909526,
+  "source_sha256": "2a9f53bba6c42cec8c4bb692fade39705f233bf0b24b68333c1818eb8d3389e5",
+  "started_utc": "2026-12-02T17:26:27.178817+00:00"
+}

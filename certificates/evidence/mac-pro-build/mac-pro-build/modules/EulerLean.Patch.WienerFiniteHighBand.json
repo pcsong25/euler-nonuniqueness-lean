@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "de79a85377a32992c19fdbd4cf51f0bfce9559bc1c8d279d85905ba52ca24309",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerFiniteHighBand.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerFiniteHighBand.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerFiniteHighBand.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerFiniteHighBand",
+  "object_sha256": "a3367608c4125984fbce577d24e7d59fe665895f3109b4f6a65603a1ae2ccfa0",
+  "seconds": 13.679198,
+  "source_sha256": "ea6fd9fc14c5bdc861e6a0fed6a9cb14018745f8d82b714eb7dd1e638669231e",
+  "started_utc": "2026-12-02T17:33:27.698089+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7475bdd839e53ed46e1c951a3071eddd893df783ec98ec2c42bdc629fb708b29",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BoundedEulerGlobalL4Continuity.olean",
+    "$PATH_1/project/EulerLean/Euler/BoundedEulerGlobalL4Continuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BoundedEulerGlobalL4Continuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedEulerGlobalL4Continuity",
+  "object_sha256": "fc8528a2d7393d22fc7b1d6c69de5d310c74d9d477693a2dd7a0a465d80845be",
+  "seconds": 14.063957,
+  "source_sha256": "fdf202934a7355dd28f24623d0d3909f98f24706d8e42152222eabb42d84ff79",
+  "started_utc": "2026-12-02T17:35:43.716649+00:00"
+}

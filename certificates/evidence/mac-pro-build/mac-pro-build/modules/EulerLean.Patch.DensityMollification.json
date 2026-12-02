@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "da681b1eaf636f61b85ebfa25998fadaab03df03141f303f2121725e3b1b74dc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/DensityMollification.olean",
+    "$PATH_1/project/EulerLean/Patch/DensityMollification.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.DensityMollification.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DensityMollification",
+  "object_sha256": "4b5c8ac89704f6a04672904d67c50863936b18154b38463faeae65e6b61a5cbf",
+  "seconds": 12.640965,
+  "source_sha256": "850e81df0ca238644d159e8f4f88506a1e052c0b6f5a0617de41df5cafc417bf",
+  "started_utc": "2026-12-02T17:29:50.040642+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "986d2a5c237361059dbb2f51d771b0d0479f2f96beba3301e94f96e2f0717123",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SourceArcTransverseCrossing.olean",
+    "$PATH_1/project/EulerLean/Vortex/SourceArcTransverseCrossing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SourceArcTransverseCrossing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceArcTransverseCrossing",
+  "object_sha256": "d40f14d4d73518918fbb1c53c89d6aa1f97d59efa7358c72e50f93a71e90a458",
+  "seconds": 11.734457,
+  "source_sha256": "7dd71fd44c77ce912cc93cd176a195ff98ea235afa640521f913e464b4f73241",
+  "started_utc": "2026-12-02T18:08:32.011357+00:00"
+}

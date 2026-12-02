@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b3b19c0819f5062a4c09306db0f0b4f631c3c1a081f4841b8c201dfcb745523e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/SmoothBallRayExit.olean",
+    "$PATH_1/project/EulerLean/Foundation/SmoothBallRayExit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.SmoothBallRayExit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SmoothBallRayExit",
+  "object_sha256": "52c0cfe81f8d8e9ca8f80d7397aa1de6f7f7d664db244e031987614a0652eef1",
+  "seconds": 11.526155,
+  "source_sha256": "a2d6f33ebb3e1bdb6a8233cfca9cc6711118a0bd794855fa5c61e204221f78e9",
+  "started_utc": "2026-12-02T17:23:08.305613+00:00"
+}

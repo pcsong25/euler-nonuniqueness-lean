@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "030c042c17252de38d24f5eb4c5c86b0783a22f935d6770f97c17274b6d75429",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/PrefixIntegralLimit.olean",
+    "$PATH_1/project/EulerLean/Foundation/PrefixIntegralLimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.PrefixIntegralLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.PrefixIntegralLimit",
+  "object_sha256": "515ca2254e098c5a77ab30f9b3a9539ca4e132df4546c876719a0bfd58174ffa",
+  "seconds": 10.249041,
+  "source_sha256": "514d02e8475c7579dd20e3fc9a819b117db4da7ad3f342ed627a9f4a0fc56453",
+  "started_utc": "2026-12-02T17:23:06.172862+00:00"
+}

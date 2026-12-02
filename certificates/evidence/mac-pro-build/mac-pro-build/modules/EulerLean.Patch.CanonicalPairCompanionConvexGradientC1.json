@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d3c1b56a131a9f9db6543d129b44d99cd41157a311db7bbed543824afafae642",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairCompanionConvexGradientC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalPairCompanionConvexGradientC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalPairCompanionConvexGradientC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairCompanionConvexGradientC1",
+  "object_sha256": "254bfc6d2ee4dd75b169a8e2fd7fe5b4ab9e2200eae72c16c5e03d30f111b533",
+  "seconds": 12.457557,
+  "source_sha256": "4fd32804857abec2872c3ac18ba94346774ac975af1b9545922e33dbaa02881a",
+  "started_utc": "2026-12-02T17:51:14.476812+00:00"
+}

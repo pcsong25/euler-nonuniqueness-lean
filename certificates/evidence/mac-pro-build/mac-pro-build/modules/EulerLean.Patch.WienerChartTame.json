@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4cb9c1c09035b92a0db43726f9a50f33a98bb72e57d3182d224450ddf9cd09f8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerChartTame.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerChartTame.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerChartTame.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerChartTame",
+  "object_sha256": "32ed8131d233eb2e13497ac70aa18fa59d399c2fb98b12923966006c51919445",
+  "seconds": 12.045766,
+  "source_sha256": "fb39269f8b7466781dd0d2fd4f84ea5f80d0a390e704cde8cdd8ca6f6ad63ef8",
+  "started_utc": "2026-12-02T17:47:50.612157+00:00"
+}

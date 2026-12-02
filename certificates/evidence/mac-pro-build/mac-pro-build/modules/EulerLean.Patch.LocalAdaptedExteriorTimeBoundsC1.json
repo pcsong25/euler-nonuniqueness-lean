@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cfa9796a6400adb72f6f29423a6c7ad0952f549e389035829c99e19092fd6d98",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/LocalAdaptedExteriorTimeBoundsC1.olean",
+    "$PATH_1/project/EulerLean/Patch/LocalAdaptedExteriorTimeBoundsC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.LocalAdaptedExteriorTimeBoundsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LocalAdaptedExteriorTimeBoundsC1",
+  "object_sha256": "bb8756ba9b2aeb4e93a8fc184501fb6f011b9214f277ea689cb8663bf3a43606",
+  "seconds": 13.156078,
+  "source_sha256": "a66009ddc80e2d029ec2e2e7ead4d197dd01d4abff8d5d40c60276cdc6fba5cf",
+  "started_utc": "2026-12-02T17:35:26.926469+00:00"
+}

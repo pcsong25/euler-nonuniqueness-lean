@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fca7a07e766f11afd45b4b3d69f6f53ca4682e5e61bda096dccdd75faf31aba0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ClusterSourceEnergyRate.olean",
+    "$PATH_1/project/EulerLean/Patch/ClusterSourceEnergyRate.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ClusterSourceEnergyRate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClusterSourceEnergyRate",
+  "object_sha256": "afdffdd6d3d56e3af66cbf933968a086e488e99fe400bf54de0a238f79f178ea",
+  "seconds": 12.679207,
+  "source_sha256": "8413e539e45a1c043f7e4fe71df78e1ebbca5f520213ec293dbf677139e551cc",
+  "started_utc": "2026-12-02T17:40:57.709673+00:00"
+}

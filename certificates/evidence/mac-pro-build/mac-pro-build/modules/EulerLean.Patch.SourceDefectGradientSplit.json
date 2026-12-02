@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d2e9e1b32751b01078f5916e832321ed1a5efeafbe7dae0b1e016724a5e73261",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceDefectGradientSplit.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceDefectGradientSplit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceDefectGradientSplit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceDefectGradientSplit",
+  "object_sha256": "a8600a96c8d05475accb1804c5b2783e4d1b06d1c3fa3a56ad42b6e3b6bc53b0",
+  "seconds": 12.561718,
+  "source_sha256": "d537285ccafc7d3f13b9d06cbc44ea48e85e44f3b8a0eb5d4369c19444475e07",
+  "started_utc": "2026-12-02T17:49:47.785155+00:00"
+}

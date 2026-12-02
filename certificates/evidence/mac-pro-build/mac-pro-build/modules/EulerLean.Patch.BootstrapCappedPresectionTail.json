@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "211bee1179d6bdf522e359326a02c60a32264e82063bdca5a91b6d51de8cca3c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapCappedPresectionTail.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapCappedPresectionTail.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapCappedPresectionTail.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapCappedPresectionTail",
+  "object_sha256": "c7b8e5f72056f818951ed0dfa282abd6720e18452549737851eb8858f75b131a",
+  "seconds": 17.698779,
+  "source_sha256": "f401233a36b2ae43bc46cb101832fb83e822fa382951f604001db5936c706f85",
+  "started_utc": "2026-12-02T19:06:55.615808+00:00"
+}

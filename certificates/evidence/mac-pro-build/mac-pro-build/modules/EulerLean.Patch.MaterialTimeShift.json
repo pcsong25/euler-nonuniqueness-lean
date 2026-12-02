@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3eeb767c1c0d5a3bd580cfbb7e79063dc61d7128a531d145efd47ffd01391553",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialTimeShift.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialTimeShift.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialTimeShift.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialTimeShift",
+  "object_sha256": "9cac569ae2b5098202d23018bdac4a66dcfedb07fbe86fb0a20567370502562b",
+  "seconds": 13.754665,
+  "source_sha256": "a976399bc55d81288ab899b274c09dd441212077881e640569940b2bc510696b",
+  "started_utc": "2026-12-02T18:15:28.831139+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "eef440475679b01088689153a408378787984bcd10c3c06fd69d8e88ada9d291",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/NeutralPairMeanDefectCrossQuotientC0.olean",
+    "$PATH_1/project/EulerLean/Patch/NeutralPairMeanDefectCrossQuotientC0.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.NeutralPairMeanDefectCrossQuotientC0.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NeutralPairMeanDefectCrossQuotientC0",
+  "object_sha256": "e25024a78223cc459f7c1475af9fbbd7132b6241be05c11ded9c74b796871bb8",
+  "seconds": 12.703848,
+  "source_sha256": "935f7b20d794fe165d653efb5d7e85ceef1709ce966a1f8090abdc132314f68d",
+  "started_utc": "2026-12-02T17:50:05.670200+00:00"
+}

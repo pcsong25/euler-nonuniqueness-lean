@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5b4be6a84837ee3c49eb9ef6a391ccc234668ef3c1a69ef63d04ea318a05ce6a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalPositiveCrossingContinuity.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalPositiveCrossingContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalPositiveCrossingContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalPositiveCrossingContinuity",
+  "object_sha256": "30e52e51df48dd8b51aec6bdc85de5f023816757e15b28db24c72a703d73ff5f",
+  "seconds": 20.735669,
+  "source_sha256": "9d48451feebb43ba48d8a0382c7a31aab1513b22c4af8846dc05d3981605b142",
+  "started_utc": "2026-12-02T18:49:44.125590+00:00"
+}

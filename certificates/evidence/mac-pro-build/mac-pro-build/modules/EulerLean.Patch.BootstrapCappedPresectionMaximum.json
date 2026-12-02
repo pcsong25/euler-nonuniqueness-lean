@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2b971ee85794fc18f73dc7d871a78cdba62afe09ba045c75f3dcd899e28ee8a5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapCappedPresectionMaximum.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapCappedPresectionMaximum.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapCappedPresectionMaximum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapCappedPresectionMaximum",
+  "object_sha256": "07b4b91cb929846492685431ac071cbe71f0cbfd0458fbe16959f890c880b260",
+  "seconds": 18.734853,
+  "source_sha256": "f0e58c48763123ce53b219e4a27b26224ad36362bd6ee522372058718b4c4188",
+  "started_utc": "2026-12-02T19:08:49.045737+00:00"
+}

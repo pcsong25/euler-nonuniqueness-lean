@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ab5f1553a5db0ac7159a93cdc014c2bab9616a2698df36716cc74c15a910f478",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TransportedRemotePairAverageC1.olean",
+    "$PATH_1/project/EulerLean/Patch/TransportedRemotePairAverageC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TransportedRemotePairAverageC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TransportedRemotePairAverageC1",
+  "object_sha256": "6265c6201d2f112eb795c3fff707c95ae8535455171ae5c16654ab4dd5b38262",
+  "seconds": 12.313456,
+  "source_sha256": "0eb3bae325c3cbf16bbaf8f457561ec49096f11405cef89e530994b146f554b9",
+  "started_utc": "2026-12-02T17:56:32.181224+00:00"
+}

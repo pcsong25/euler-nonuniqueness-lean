@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "342e79717fe650ec0bdf242378f2d0888a132af678bc9560dfee63076228335f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyOutgoingPairGeometryFromConcentrationC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyOutgoingPairGeometryFromConcentrationC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyOutgoingPairGeometryFromConcentrationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyOutgoingPairGeometryFromConcentrationC1",
+  "object_sha256": "0826d4c89fa78a886e09851d9cdcd3ef99a18eb1c3b09eddf890bc75de897903",
+  "seconds": 16.447906,
+  "source_sha256": "0237a79ffe1a36f0365ee3e04df6c6d079e143631e92d9119ab190f5b38df955",
+  "started_utc": "2026-12-02T18:15:01.004970+00:00"
+}

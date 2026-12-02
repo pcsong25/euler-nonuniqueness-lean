@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "05d03d6eb46b38002c916487d2a28e190bcc608530ac8cb945db4146d2ae0dc6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/MollifiedNonlinearPairing.olean",
+    "$PATH_1/project/EulerLean/Euler/MollifiedNonlinearPairing.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.MollifiedNonlinearPairing.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MollifiedNonlinearPairing",
+  "object_sha256": "a6897d41726cfeea90e33a035a567fd36e6d4a1ed1b07a9bcb4cb15db360a4bc",
+  "seconds": 13.214614,
+  "source_sha256": "5195c05b6deacc0c6df8e6af8d6c132d9ed13fd513581ef71c30e714273824bc",
+  "started_utc": "2026-12-02T17:29:36.822303+00:00"
+}

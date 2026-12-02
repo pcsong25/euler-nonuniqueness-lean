@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "eeef8d18efcce20c0a464eb084c9e568645fcc55b913fb5b5cef70c554c6b1fc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Scales/HierarchyNeutralTailEnvelope.olean",
+    "$PATH_1/project/EulerLean/Scales/HierarchyNeutralTailEnvelope.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Scales.HierarchyNeutralTailEnvelope.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.HierarchyNeutralTailEnvelope",
+  "object_sha256": "ebbf93efc662d3fc412f378c1837a02f75bfe73ae4b3335d97ac60f5a3b70ab3",
+  "seconds": 10.924841,
+  "source_sha256": "d9e0779ebe9a2e537df9d85b94c715e8e5975110b54de63af24e55d58ec3cb15",
+  "started_utc": "2026-12-02T17:34:06.856801+00:00"
+}

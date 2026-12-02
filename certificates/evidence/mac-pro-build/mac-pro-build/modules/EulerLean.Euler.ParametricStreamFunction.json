@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d572f9218eab4d7330efc58360c5f22a496dce327f60240e5958019da870616a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/ParametricStreamFunction.olean",
+    "$PATH_1/project/EulerLean/Euler/ParametricStreamFunction.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.ParametricStreamFunction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.ParametricStreamFunction",
+  "object_sha256": "d8fed754efae5d9df3ee3ecef627b4b827f2a5240c296c4f7aee3184d05e4a42",
+  "seconds": 12.17551,
+  "source_sha256": "2ad4bc26c2158928e2006cbfdb2596c35a29e4c035882091b6254ed85169cd42",
+  "started_utc": "2026-12-02T17:27:33.313933+00:00"
+}

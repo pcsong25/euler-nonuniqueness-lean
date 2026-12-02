@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "be4261aec84ea6253265423abf79232a92a01142bd5cc8dc7d1f794a692ae29d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Scales/ReceiverCutoffPrice.olean",
+    "$PATH_1/project/EulerLean/Scales/ReceiverCutoffPrice.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Scales.ReceiverCutoffPrice.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.ReceiverCutoffPrice",
+  "object_sha256": "f5ff8b654bd55d91badee19a4bce2278ead1aadd06e0e8e37f2d09b334e6076e",
+  "seconds": 10.730271,
+  "source_sha256": "d4a09dfb6d12bb9f5de4ba189298a21abd53533f2b6fbfc00f712bccbd2afa23",
+  "started_utc": "2026-12-02T17:53:05.318607+00:00"
+}

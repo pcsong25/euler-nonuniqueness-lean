@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8c0d8ac1c0869fbb4ef0563d17b119ad6f06b0937e57f48b43e8acf7c3c9b3f3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerRadialTimeChain.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerRadialTimeChain.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerRadialTimeChain.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerRadialTimeChain",
+  "object_sha256": "7b864dce5de5b7aaa2b9cfe521ed09aa35c2768afab1ba024151881cc672fee7",
+  "seconds": 13.285428,
+  "source_sha256": "786447b4679956f608c593611c62374852546fb4abd9ee68d6ca7f27acf7dbc8",
+  "started_utc": "2026-12-02T18:08:29.298051+00:00"
+}

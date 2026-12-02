@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3c70324ea983ff96d3aaa7e1ab3db7c47c01bca9cf0745b90086c5f8e6d4afea",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/ClassicalCofactorFlux.olean",
+    "$PATH_1/project/EulerLean/Foundation/ClassicalCofactorFlux.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.ClassicalCofactorFlux.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ClassicalCofactorFlux",
+  "object_sha256": "a62e47958381aaa99ae45fbef12ae5a6fd262951cd30e2f44ca5d85fbc6b9998",
+  "seconds": 11.642735,
+  "source_sha256": "d128148c0006a135e4538aeb00b87223cb6b1d50fc7c58e68cee22505bb8a469",
+  "started_utc": "2026-12-02T17:23:19.835701+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d39e318ac8c8fbaba666e38d4dba086bdac639fd05b582c07e27f7ea8b6d135d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalShortClockGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalShortClockGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalShortClockGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalShortClockGeometry",
+  "object_sha256": "f0bb243dd5ae1a89acbf40a8b42d2f12e77c5b7489fc63a6d482aeb2c627a4b5",
+  "seconds": 19.886187,
+  "source_sha256": "90a2205043ab05b67119d14f399f2b18b55d9db9de9bb8eab266e0f04946cb0d",
+  "started_utc": "2026-12-02T18:09:23.802881+00:00"
+}

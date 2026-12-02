@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "24e84b8fde8944452305b3861482385c82981c53447847662b5b8ab221a47add",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalPhysicalPhaseRestriction.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalPhysicalPhaseRestriction.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalPhysicalPhaseRestriction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalPhysicalPhaseRestriction",
+  "object_sha256": "1a6c0944a125697f1e16e28c93802b5bca924c1a819cb08dc62c96f9c67c1f44",
+  "seconds": 15.711586,
+  "source_sha256": "90a3a58fa437be942948af239629d27c298dd220381c554e9830d0d0ab06c791",
+  "started_utc": "2026-12-02T18:48:56.027449+00:00"
+}

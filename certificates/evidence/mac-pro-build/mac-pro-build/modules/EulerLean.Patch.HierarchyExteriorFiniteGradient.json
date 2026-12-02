@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "96bf7bc5d9aac41a2ae885ebc5bc96e0866aad764558b6f37c3ca7cdaf89cfb8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyExteriorFiniteGradient.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyExteriorFiniteGradient.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyExteriorFiniteGradient.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyExteriorFiniteGradient",
+  "object_sha256": "3f1397a9f92f23fed8973dc96f925a39c72a9620ea5dd9604b6c9677c1105080",
+  "seconds": 11.837769,
+  "source_sha256": "d2cfb4993f8b95a384cde153251a7e42cdee2b2b79b381e8f999aa8f36ffb38c",
+  "started_utc": "2026-12-02T17:35:06.619539+00:00"
+}

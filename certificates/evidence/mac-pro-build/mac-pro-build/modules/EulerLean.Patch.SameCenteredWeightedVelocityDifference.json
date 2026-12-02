@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "df22fd4884a0365f55431e349ebc1be948f20f3335379ba74376362aa264e10f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SameCenteredWeightedVelocityDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/SameCenteredWeightedVelocityDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SameCenteredWeightedVelocityDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SameCenteredWeightedVelocityDifference",
+  "object_sha256": "e0930c18ae129480bf199b8f0d7104dea6716e99a01b4b1ec7cc9c14c5d15fef",
+  "seconds": 14.098574,
+  "source_sha256": "6a768fa468c2864071a9c4c03690306df11f1526f90bf2aafb8fbaee40779666",
+  "started_utc": "2026-12-02T18:11:14.879886+00:00"
+}

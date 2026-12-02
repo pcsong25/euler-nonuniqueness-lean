@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ee7ebe6a59cec5b9de3089b98b86603db097c43f3797fb5e1cc8c0d4260bc968",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalQuietSourcePhaseC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalQuietSourcePhaseC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalQuietSourcePhaseC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalQuietSourcePhaseC1",
+  "object_sha256": "a8f22270b6111ca8003f205afd51998d709edafeb6b41c6ddb865c2a1a1c45c4",
+  "seconds": 12.641302,
+  "source_sha256": "7da6f0e73f8d59ab48dad84ea3efb07bd4999848e85f78414df5bd9639de5166",
+  "started_utc": "2026-12-02T18:06:56.308406+00:00"
+}

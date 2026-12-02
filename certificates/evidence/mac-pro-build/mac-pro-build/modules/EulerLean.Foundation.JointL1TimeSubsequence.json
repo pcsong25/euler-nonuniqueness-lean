@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "653e958943571cd61bb85388b709c6c40b3964f59d08b85932123e0819d5968a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/JointL1TimeSubsequence.olean",
+    "$PATH_1/project/EulerLean/Foundation/JointL1TimeSubsequence.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.JointL1TimeSubsequence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.JointL1TimeSubsequence",
+  "object_sha256": "74973e385f5f229d4c33d68ac05c9f3b79eb1459f38fc0f4ad53bc32fe81df2b",
+  "seconds": 10.243842,
+  "source_sha256": "b2b4cba0860cc50938ab0d32563a55bbfa1832499104f9631f45257d876d0446",
+  "started_utc": "2026-12-02T17:23:54.561992+00:00"
+}

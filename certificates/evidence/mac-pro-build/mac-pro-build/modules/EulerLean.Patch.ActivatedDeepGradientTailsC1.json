@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "478bbe398f1db33666be270ac4eb7f57df84f59af7124291a62330e94196e865",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ActivatedDeepGradientTailsC1.olean",
+    "$PATH_1/project/EulerLean/Patch/ActivatedDeepGradientTailsC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ActivatedDeepGradientTailsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActivatedDeepGradientTailsC1",
+  "object_sha256": "8ed53c86de381087b232e82ee65b62056d0a71b4e704dfb80e745952988425f1",
+  "seconds": 15.35405,
+  "source_sha256": "d05ada2d4cc750f544e062b239463094ca6a30020d0155da25a871ccede48dc6",
+  "started_utc": "2026-12-02T18:25:18.010881+00:00"
+}

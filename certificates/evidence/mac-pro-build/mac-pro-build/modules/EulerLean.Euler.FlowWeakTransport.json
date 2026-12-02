@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cc5cc12f4bbf895bc23679e3ebf3841ecc6851c938e7462bf7eea5e1c6e615c0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/FlowWeakTransport.olean",
+    "$PATH_1/project/EulerLean/Euler/FlowWeakTransport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.FlowWeakTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FlowWeakTransport",
+  "object_sha256": "6543197ad4d3a1e8c72f3a32fa47a2ee228015c1d1c642aec0f207a019cc3d95",
+  "seconds": 13.702836,
+  "source_sha256": "d75f5fa12845fd9281f82e05e02095c60c7523d8ff3991ddea576cf3c2419c9a",
+  "started_utc": "2026-12-02T17:24:59.687806+00:00"
+}

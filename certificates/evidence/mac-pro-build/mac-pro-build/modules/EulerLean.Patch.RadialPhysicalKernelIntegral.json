@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "30af6ea8db75ecdd915a73536b055da17831dc2885e4f47882a2acb5811b3a9f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialPhysicalKernelIntegral.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialPhysicalKernelIntegral.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialPhysicalKernelIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialPhysicalKernelIntegral",
+  "object_sha256": "571c6efe2d3c688b08a76af4c793348c193c55656aa812961c7e79f71f0f3fe7",
+  "seconds": 13.659486,
+  "source_sha256": "59c6859ed4adea753a0639f3e362971b93ee1239928500fc1a1ea04f81b8fb33",
+  "started_utc": "2026-12-02T18:10:28.326508+00:00"
+}

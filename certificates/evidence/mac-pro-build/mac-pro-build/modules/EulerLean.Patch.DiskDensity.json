@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0cbd67c8351251ced0059dbc173260e6dc0f8bb1a5dc6854f4417b6c1d9b6dea",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/DiskDensity.olean",
+    "$PATH_1/project/EulerLean/Patch/DiskDensity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.DiskDensity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.DiskDensity",
+  "object_sha256": "d135b4500d916ed37fc5496063602d877ef69a6d98b3649fb492b63ef905f36c",
+  "seconds": 12.512268,
+  "source_sha256": "9e7069e8f38222ae400740452f0e1900613c83ceeafab50a2e294cafe214192a",
+  "started_utc": "2026-12-02T17:28:56.796762+00:00"
+}

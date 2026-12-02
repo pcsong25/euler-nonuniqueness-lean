@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8d2ec5525f9560ce364ec3df86477384051aa1fec12af3825e42f102debfd400",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TranslatedGradientDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/TranslatedGradientDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TranslatedGradientDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TranslatedGradientDifference",
+  "object_sha256": "894c33e2cee1b6e42ee0067a7c224c4d196b360157092da939eb6ad0cc975f8e",
+  "seconds": 12.164163,
+  "source_sha256": "bc94981facc5721d4b7afa9b80b3bae61de26a8e8fa9eb0b34bb501c517d619a",
+  "started_utc": "2026-12-02T17:52:22.250258+00:00"
+}

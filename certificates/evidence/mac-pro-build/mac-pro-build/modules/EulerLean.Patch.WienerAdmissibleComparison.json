@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5bf52cf60d27547c59eedfb58402e49560c4b654b3b385906fa300db054504e5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerAdmissibleComparison.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerAdmissibleComparison.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerAdmissibleComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerAdmissibleComparison",
+  "object_sha256": "5d08b87d23c48baa9f06d4315bd2e85ea3a5f6b8e77a2bfb99267d92ec439b8f",
+  "seconds": 15.785566,
+  "source_sha256": "205f66a0c002432aca339310c425b6c47a2a0a4d18710c010ce69e9217862984",
+  "started_utc": "2026-12-02T18:21:28.167514+00:00"
+}

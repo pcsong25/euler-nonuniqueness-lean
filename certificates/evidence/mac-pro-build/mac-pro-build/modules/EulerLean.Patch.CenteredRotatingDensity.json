@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "782449f9d7844df17297643f3c2e9e6e165541509acea5ce0962c499ad7942cf",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CenteredRotatingDensity.olean",
+    "$PATH_1/project/EulerLean/Patch/CenteredRotatingDensity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CenteredRotatingDensity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CenteredRotatingDensity",
+  "object_sha256": "707332a88f1fc64cff2947d3fd6d12c66f24198cfc634b052594a82973aced69",
+  "seconds": 13.309412,
+  "source_sha256": "2f8ee676a073ba494228911cd31d3ad1ecef6ac5957af744d1c8dd2bcc5d99f2",
+  "started_utc": "2026-12-02T17:37:41.252353+00:00"
+}

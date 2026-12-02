@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0f427a24e483e6da13d90130578fe5397a6f94910fa36f4e1a439a2db185a0c9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TransportedClusterCarrierGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/TransportedClusterCarrierGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TransportedClusterCarrierGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TransportedClusterCarrierGeometry",
+  "object_sha256": "198093f8be1f2e23ec182673852161ef95b3d88fdfaba5ecfa4f5ceaff32db68",
+  "seconds": 12.42853,
+  "source_sha256": "3343b7b904f5e87e8723aa76d67b35078e31d8702980cec1fa8a82e6a30c9363",
+  "started_utc": "2026-12-02T17:46:38.181997+00:00"
+}

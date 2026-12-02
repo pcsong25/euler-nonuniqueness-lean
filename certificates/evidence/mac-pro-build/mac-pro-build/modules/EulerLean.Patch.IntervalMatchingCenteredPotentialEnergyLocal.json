@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bf41023e8979920b9f2d4da1c94f700516329f7b6d2391292911d2b189f55cb5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/IntervalMatchingCenteredPotentialEnergyLocal.olean",
+    "$PATH_1/project/EulerLean/Patch/IntervalMatchingCenteredPotentialEnergyLocal.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.IntervalMatchingCenteredPotentialEnergyLocal.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalMatchingCenteredPotentialEnergyLocal",
+  "object_sha256": "ee15ed3d5cb6a687b10667c821d77192dd2d9b9489153fd4eadd60f2af999796",
+  "seconds": 12.307799,
+  "source_sha256": "b07633144b9fba2abc094fc1f4d5017ec5bd8269feeba519da1ccf4922f2f797",
+  "started_utc": "2026-12-02T17:42:43.169968+00:00"
+}

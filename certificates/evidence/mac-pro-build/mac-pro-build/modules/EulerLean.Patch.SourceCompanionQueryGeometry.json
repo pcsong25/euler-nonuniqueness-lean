@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "97f156c3a868cb324061d8f95939620202d0415e921e9be83318a96e98cd8226",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceCompanionQueryGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceCompanionQueryGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceCompanionQueryGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceCompanionQueryGeometry",
+  "object_sha256": "4164054f8aceb73488ae4271cd68abe61c88796d0c09a8bfbdbc73d9499ce032",
+  "seconds": 17.734429,
+  "source_sha256": "9bacfedfe170d79d175ac1e2111827806e77447ec56b8cb02c7573aa09fd56b9",
+  "started_utc": "2026-12-02T19:04:05.074095+00:00"
+}

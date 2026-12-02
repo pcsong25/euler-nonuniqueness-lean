@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8e4f3b66c34a91992188cfab6173ac77b471bc1accb7b98535849f657892c8e3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerTimeFourierLimit.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerTimeFourierLimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerTimeFourierLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerTimeFourierLimit",
+  "object_sha256": "1949d848457cc87c8058febbd420f6d444aa2a3c9391bac89f23eeb0868dfd16",
+  "seconds": 13.916095,
+  "source_sha256": "7cc41b9aa668c294eaeeb7e3105560fc4f9c3f9fb71321e1e8e16ec717c8664f",
+  "started_utc": "2026-12-02T17:33:52.025119+00:00"
+}

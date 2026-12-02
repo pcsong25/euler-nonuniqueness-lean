@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e9fce841626e69e70e367861579aa24f904d02c28d0491c84ecdcb4869610dfc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerSmallThresholdCommonCompactness.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerSmallThresholdCommonCompactness.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerSmallThresholdCommonCompactness.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerSmallThresholdCommonCompactness",
+  "object_sha256": "86b4fc76ceb92ccbd8631cd83066d018b12a917f78117aff8d4d31e8a19254f7",
+  "seconds": 14.611044,
+  "source_sha256": "ecd66a0342ee1464e7c9920b98361f5d5ffbe8669a1b1dbaecaedf57c87007ed",
+  "started_utc": "2026-12-02T18:08:18.907105+00:00"
+}

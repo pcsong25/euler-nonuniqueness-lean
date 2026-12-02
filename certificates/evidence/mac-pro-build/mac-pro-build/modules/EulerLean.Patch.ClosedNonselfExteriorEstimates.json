@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6d44ac3f1660d3d0b1fdf2137c059106ac723b8e36e0e01361e305ec0de866a0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ClosedNonselfExteriorEstimates.olean",
+    "$PATH_1/project/EulerLean/Patch/ClosedNonselfExteriorEstimates.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ClosedNonselfExteriorEstimates.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ClosedNonselfExteriorEstimates",
+  "object_sha256": "6656ffa5017693020a16a35268d989ae3a6ad5850a7a70e62e9afb9c3b0ac8b8",
+  "seconds": 20.504476,
+  "source_sha256": "70f1bf99d9d0391a93296a42b41a30aa00dbff1d2606578b3b82581c1eb458cb",
+  "started_utc": "2026-12-02T17:52:34.562141+00:00"
+}

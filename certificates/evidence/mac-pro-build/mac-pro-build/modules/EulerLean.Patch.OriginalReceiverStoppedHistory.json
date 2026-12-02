@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8fda6c8249318fb40547a577dac0af772f4a41162bd5621c310c347ff6aaec7c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalReceiverStoppedHistory.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalReceiverStoppedHistory.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalReceiverStoppedHistory.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalReceiverStoppedHistory",
+  "object_sha256": "840d337cd172a6ecf1cf1e7b7f7be4697cf8446b86110f465029299f53789673",
+  "seconds": 17.081886,
+  "source_sha256": "ae56cd4768a0665f90c29e6dd721d77e85528d19aa40f285236f610bea958c0d",
+  "started_utc": "2026-12-02T18:50:52.126166+00:00"
+}

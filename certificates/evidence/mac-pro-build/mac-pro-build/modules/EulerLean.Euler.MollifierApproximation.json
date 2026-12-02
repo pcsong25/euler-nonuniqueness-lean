@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fdfdf6a6c8cdac86b8e52f3f8efbce2b23f3b9f58e2b53efcf2ead8ceb4e73dd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/MollifierApproximation.olean",
+    "$PATH_1/project/EulerLean/Euler/MollifierApproximation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.MollifierApproximation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.MollifierApproximation",
+  "object_sha256": "e2cd528ed788480014b6c3918d82ae75e37a54d83e1477fec00aede8c330b91a",
+  "seconds": 12.004727,
+  "source_sha256": "4513842587c22ece456f5c7651ee8bf5aed2bffc4b3bb245d5b8fbb9e558d452",
+  "started_utc": "2026-12-02T17:29:22.884694+00:00"
+}

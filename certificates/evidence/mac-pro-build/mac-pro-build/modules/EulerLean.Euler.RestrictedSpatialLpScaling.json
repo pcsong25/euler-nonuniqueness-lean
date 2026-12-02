@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f41ffc43d69ca1d2adcfac5618727e8dcb13a9237bb42300de39b606b0c072eb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RestrictedSpatialLpScaling.olean",
+    "$PATH_1/project/EulerLean/Euler/RestrictedSpatialLpScaling.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RestrictedSpatialLpScaling.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RestrictedSpatialLpScaling",
+  "object_sha256": "efc37114a9f686049bebf6b445432665fe4530c591193d2ee571ad62b277fbcc",
+  "seconds": 11.55518,
+  "source_sha256": "ca4f3520b2d99cc4f69542fe7f1b90769dfb3de28433e139ef367d6407fb4348",
+  "started_utc": "2026-12-02T17:32:08.972395+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "91386249ca8d8bf4b45d55d7e125b0db1171e10f3f7e0ec9a37d4b289bebed58",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/ConvectionIntegration.olean",
+    "$PATH_1/project/EulerLean/Euler/ConvectionIntegration.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.ConvectionIntegration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.ConvectionIntegration",
+  "object_sha256": "9123aa551379cc644315f8eddff62b479c42fefd94c82940d45934b7bd47170f",
+  "seconds": 15.729737,
+  "source_sha256": "32cdc5c443be8f92185c957cd126238d5fecbe0d7029be6f3d736e546b0b4c1a",
+  "started_utc": "2026-12-02T17:23:31.508624+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ac32fd5d93a15bf3bc6ce917de2f7ba6d39241ba12593c99af437f25a7b41ed2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/IntervalVarianceConcentration.olean",
+    "$PATH_1/project/EulerLean/Patch/IntervalVarianceConcentration.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.IntervalVarianceConcentration.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalVarianceConcentration",
+  "object_sha256": "b1b7e06a54c02ea21c89c3a480256701e356b529cc57ed556ba263c9a4745631",
+  "seconds": 17.032344,
+  "source_sha256": "6b40ae055232e5166cd85881aa31b1cc3dbc826de14264848d3b19b98198489b",
+  "started_utc": "2026-12-02T17:49:41.075180+00:00"
+}

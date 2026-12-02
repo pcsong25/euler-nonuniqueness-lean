@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0095c1b4991ea26ac7f218236dec0bed2bba7f0f1b925f217ae06e49b13555e2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialAveragingComparison.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialAveragingComparison.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialAveragingComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialAveragingComparison",
+  "object_sha256": "b68239e44c4b69e8c6f60dce31aa94ba9d894ca14656f8f2b88344d638ac6e56",
+  "seconds": 14.040964,
+  "source_sha256": "2df179843985861d10bd2a886312c321632b8bf962cf713584186293b71bfc2c",
+  "started_utc": "2026-12-02T18:00:47.027390+00:00"
+}

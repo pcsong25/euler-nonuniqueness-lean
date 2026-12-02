@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fa87464c04db2e59b64f31c697e05e4c2ddf96b90ebd93f493e0f2692e951764",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialPointwiseResidualTame.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialPointwiseResidualTame.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialPointwiseResidualTame.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialPointwiseResidualTame",
+  "object_sha256": "af418cc6e5ac1d60f3178eae06c02b4afbe5bcfe32ca224c50e7c5309b2f0a01",
+  "seconds": 16.985747,
+  "source_sha256": "5295b064123e5d927f0ae5b3812893b8006084717715990265a95821e8105df4",
+  "started_utc": "2026-12-02T18:17:20.393075+00:00"
+}

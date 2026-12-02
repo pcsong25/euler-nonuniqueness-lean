@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "86fe6f4f79a6f47d50b6fd58f616ee7ff8dfe0c5ac84bce5bd375d7e498c946f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/FiniteDiskEulerContinuity.olean",
+    "$PATH_1/project/EulerLean/Euler/FiniteDiskEulerContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.FiniteDiskEulerContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FiniteDiskEulerContinuity",
+  "object_sha256": "937060ebfa72d6d806cad7eec97645d98084572a6ab0177c2d64ce731f375932",
+  "seconds": 14.969929,
+  "source_sha256": "7a519280c0ff8cf43499d577d8743b6d6beabae4f20d5c92afdfacd0e5464c43",
+  "started_utc": "2026-12-02T17:50:01.635438+00:00"
+}

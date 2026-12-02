@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "cbd66cfa1019dceb0eaa98023f36253108378d0d564a1af357fa877ad7b29bf6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/Proposition24.olean",
+    "$PATH_1/project/EulerLean/Vortex/Proposition24.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.Proposition24.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.Proposition24",
+  "object_sha256": "f902a737df5f2a73bf0913f7c364e892e19f6341bffeaf11d9343c92c33d1954",
+  "seconds": 17.888214,
+  "source_sha256": "039aae89f8b4830a9d5ec5686df489c298c6a49b481c5074d917cd3b6c97d5be",
+  "started_utc": "2026-12-02T18:02:47.676106+00:00"
+}

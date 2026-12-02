@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0c29caba9ab1e0b245304efb34d735c9b47bf40b0f5f1ec665adfe3267473730",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PlaneOperatorScalarLaws.olean",
+    "$PATH_1/project/EulerLean/Patch/PlaneOperatorScalarLaws.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PlaneOperatorScalarLaws.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PlaneOperatorScalarLaws",
+  "object_sha256": "c4de1e3722511143b9e0a922a05856f8c59f8529a5db3c3d22f4ce5297b7a8c7",
+  "seconds": 12.961939,
+  "source_sha256": "7c5201ec254334625e6970c40d58b4173d5cd9bff8541dfbfdd487ed3726a715",
+  "started_utc": "2026-12-02T17:42:17.535856+00:00"
+}

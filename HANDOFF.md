@@ -1,10 +1,11 @@
 # Publication handoff
 
-Continue only in this dedicated private export. Preserve proof revision `be1e0bd72a02c235be7976cf669f308792eea52a`; the original parent tracked tree is unchanged. Repository: `pcsong25/euler-nonuniqueness-lean`, branch `release-preparation`, pushed core `90ff2ec4334788c18f7ee5185a701a06c328d0f4`. This documentation checkpoint includes the license, guide, sanitized evidence and promoted certificate updates. The private candidate remains NOT READY.
+Continue only in this dedicated private export. Preserve proof revision `be1e0bd72a02c235be7976cf669f308792eea52a`; the original parent tracked tree is unchanged. Repository: `pcsong25/euler-nonuniqueness-lean`, branch `release-preparation`, documentation/CI checkpoint `3ad084b0fb7f3fc104f5d51c940d50f67424ec68`; final source-CI input `90ff2ec4334788c18f7ee5185a701a06c328d0f4`. The private candidate remains NOT READY.
 
 ## Completed evidence
 
 - Fresh M4 source build: `.lake/reproductions/macbook/evidence/build-certificate.json`, PASS for 2,744 modules in 4,767.596175 seconds with two workers, baseline `ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121`. Do not restart this completed build.
+- Remote source build: downloaded `.lake/reproductions/mac-pro-build-20261202/evidence/build-certificate.json`, PASS for all 2,744 modules in 7,016.92454 seconds with eight workers. Independent snapshot `f2720e6fb4ce34b9e1cd764a24f6dbce90fd632b`; its full source/configuration hashes and nine package pins match M4 exactly. Largest-child RSS 4,447,502,336 bytes; external time 7,017.00 real / 16,841.45 user / 25,634.40 system seconds, zero command swaps.
 - Integrated M4 verifier: `.lake/reproductions/macbook/verification-v4/verification-certificate.json`, PASS in 185.541998 seconds. All 36/50 mapped declarations and 51 predicates were checked; the all-result closure has 85,904 declarations. Three named replays and four negative controls passed. The top-level kernel certificate is promoted from this actual receipt, with named scope and imported-body replay explicitly false.
 - Canonical theorem closure: 82,189 declarations, exact 7,090,707-byte match to the frozen inventory. Separate 19-owner comparison retains exact type/proof expressions. Sanitized context evidence is under `certificates/evidence/object-context/`.
 - M4 evidence export: `certificates/evidence/macbook/EVIDENCE_INDEX.json`, 5,531 files, separate original/export hashes and privacy PASS. Fixtures are `.lean.txt`; raw evidence remains local. Independent review verified all 5,531 original/export hash pairs, all 33 raw artifact hashes and promoted-certificate field identity. `certificates/ELABORATED_TYPES.txt` is the actual 2,474,519-byte transcript matching the verifier hash.
@@ -13,15 +14,15 @@ Continue only in this dedicated private export. Preserve proof revision `be1e0bd
 
 ## Active jobs and current CI
 
-- Remote workroot `/tmp/euler-publication-20261202`, SSH alias `spc`: eight-worker source build last observed at 2,564/2,744 on the 768 GiB machine. Independent source snapshot `f2720e6fb4ce34b9e1cd764a24f6dbce90fd632b`. Four finalized audit tools were refreshed at 2,334. Fresh aggregate replay remains queued after compilation; preserve its eventual actual scope and resource records.
+- Remote workroot `/tmp/euler-publication-20261202`, SSH alias `spc`: stronger full audit RUNNING after the completed source build, last observed through prefix/snapshot/public-axiom checks and supplemental inspection. Fresh imported-body replay is requested, not yet completed. Raw resources, driver log and post-build disk observation are downloaded under `.lake/reproductions/mac-pro-build-20261202/`; sanitized export is pending.
 - Source and named-kernel CI: run `46946168843`, core `90ff2ec`, running at the latest Fresh project source build observation. Run `46943435110` is cancelled and superseded. Do not infer success from dispatch.
-- Earlier docs/blueprint run `46940530218` and statement gate `46940529866` passed at `5e95`. The new full-proof-green documentation CI run remains pending this checkpoint push.
+- Proof-green docs CI `46949190711` and semantic CI `46949197973` at `3ad084b` are SUCCESS. The docs artifact is downloaded under `.lake/ci/46949190711/`. These do not supply the pending source-CI or remote fresh-replay result.
 
 ## Next gates
 
-1. Push this documentation checkpoint, including the license, guide, sanitized evidence, certificate and status updates; mathematical Lean source remains unchanged. Observe the new documentation and semantic CI results.
-2. Observe final source CI and remote source/fresh verification outcomes. Preserve failed or incomplete receipts separately; export only observed evidence with distinct original/export hashes.
-3. Reconcile resource benchmarks and the remaining readiness records, run final static/link/privacy/license checks, and obtain the final independent candidate review.
+1. Export the completed remote build/resources/disk evidence with separate original/export hashes; retain raw files unchanged and the post-build/non-peak disk qualification. Commit the benchmark/status/evidence checkpoint; mathematical Lean source remains unchanged.
+2. Observe final source CI and the running remote stronger verification, including its requested fresh imported-body replay. Preserve failed or incomplete receipts separately; export only observed evidence with distinct original/export hashes.
+3. Retain the different-platform/worker comparison caveat, reconcile final verification resources and readiness records, run final static/link/privacy/license checks, and obtain the final independent candidate review.
 4. Prepare the private RC tag only when remote, CI and final candidate gates pass. Public visibility, Pages and public release remain outside the current scope.
 
 The generated browser distribution must retain its component licenses, notices and corresponding source. Run `blueprint/generate.py` after rendering to install those files. Earlier failed harness attempts remain preserved; their corrected issues did not change the mathematics.

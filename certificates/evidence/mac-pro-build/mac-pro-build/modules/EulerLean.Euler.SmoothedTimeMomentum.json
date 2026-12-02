@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "df6a3e7fd46adc0ed09aaac4dbe048f8f371ac7158663ec77a0712fb932a0a35",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/SmoothedTimeMomentum.olean",
+    "$PATH_1/project/EulerLean/Euler/SmoothedTimeMomentum.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.SmoothedTimeMomentum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothedTimeMomentum",
+  "object_sha256": "b585d744823818a75f8a15faeb4f1f45b693b45c886f564e295cb0b837614450",
+  "seconds": 12.237974,
+  "source_sha256": "d9c53786f5402f1e4c2836bd3aa556621d4d5ccc9c773ac4c8c1e7ef0d511af3",
+  "started_utc": "2026-12-02T17:36:50.894548+00:00"
+}

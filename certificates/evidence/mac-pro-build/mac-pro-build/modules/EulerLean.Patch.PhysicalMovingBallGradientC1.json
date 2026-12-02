@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5a5595ad311aace2c9f0406450824603d313a0bb22fb1565100a485e72c60f86",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PhysicalMovingBallGradientC1.olean",
+    "$PATH_1/project/EulerLean/Patch/PhysicalMovingBallGradientC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PhysicalMovingBallGradientC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PhysicalMovingBallGradientC1",
+  "object_sha256": "2ba6db53e1184ac19512ec284c7b72889ec3f00cf92b4e4516b0195422ca4133",
+  "seconds": 14.462931,
+  "source_sha256": "b4d24ecebd3129b2d5545114bcc644c302f49aee0a958df22ac1f2ec80313caf",
+  "started_utc": "2026-12-02T17:44:24.277520+00:00"
+}

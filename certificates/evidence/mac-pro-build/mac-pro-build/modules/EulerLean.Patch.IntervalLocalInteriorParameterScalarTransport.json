@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3936f48964b68e0b984da24bdb388024a299ce413760a55586767b884f098675",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/IntervalLocalInteriorParameterScalarTransport.olean",
+    "$PATH_1/project/EulerLean/Patch/IntervalLocalInteriorParameterScalarTransport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.IntervalLocalInteriorParameterScalarTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.IntervalLocalInteriorParameterScalarTransport",
+  "object_sha256": "07f2b056099347ffdcd62d5cecc46e008743a3b69561bab7ffe84c3bb4e7fe74",
+  "seconds": 11.409744,
+  "source_sha256": "ff701ac8b6d1ac08e897fb97147ec5b4fe3a4f8763dea8d146cff83b04b2e582",
+  "started_utc": "2026-12-02T17:41:29.656791+00:00"
+}

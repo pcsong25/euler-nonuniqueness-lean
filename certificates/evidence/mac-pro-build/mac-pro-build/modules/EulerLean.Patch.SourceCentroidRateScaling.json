@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e2c34735d481a2816ff43f680ce1b64f3f4e35585b3d309de24f054bf62fa1b9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceCentroidRateScaling.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceCentroidRateScaling.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceCentroidRateScaling.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceCentroidRateScaling",
+  "object_sha256": "ad6ccc74c1a7b5f324d1a4ab349ccfe9c97e5865a7f39983a2371be9675b423a",
+  "seconds": 11.85236,
+  "source_sha256": "710e4653e0856b83f43c8d50c5e940a0f1732283dbacdc5c818e451c2850eaab",
+  "started_utc": "2026-12-02T17:52:13.959333+00:00"
+}

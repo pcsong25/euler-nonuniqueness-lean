@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3be83216558d9a46214b0e55b218ebf06c004b5b79586fc03c8b04b9fd0a00af",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/EvolutionExponentConversion.olean",
+    "$PATH_1/project/EulerLean/Euler/EvolutionExponentConversion.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.EvolutionExponentConversion.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.EvolutionExponentConversion",
+  "object_sha256": "306958b929e39836bb425ca0ae2f9f338aeecf919c005a746797271119c7b22b",
+  "seconds": 10.759098,
+  "source_sha256": "908cb2f4b74bcf6d9c17345825af6c6702d4a0fa1f81c97ed6c4ab28136150db",
+  "started_utc": "2026-12-02T17:26:02.514122+00:00"
+}

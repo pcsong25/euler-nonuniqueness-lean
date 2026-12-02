@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "33132abe21a1b272ab38bce54a66ea7295bbf304c5e65850bf61c512020fab8b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/SmoothCanonicalRieszL2.olean",
+    "$PATH_1/project/EulerLean/Euler/SmoothCanonicalRieszL2.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.SmoothCanonicalRieszL2.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothCanonicalRieszL2",
+  "object_sha256": "80e5c619579330ad7cf5d20cc4373d58049e8264c278501d774265f7aa0f3f33",
+  "seconds": 16.632162,
+  "source_sha256": "75b3ee74ce770c2125b5c90dda5b6e7eb34745ab609b859b72c3251e764cee67",
+  "started_utc": "2026-12-02T17:38:04.941482+00:00"
+}

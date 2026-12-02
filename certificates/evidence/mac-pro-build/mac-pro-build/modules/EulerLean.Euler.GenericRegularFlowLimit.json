@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4ae28c3fa1e96417bbda1a52d501d00a5b7b05631bc2e3b89a61204f4d6a7b30",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/GenericRegularFlowLimit.olean",
+    "$PATH_1/project/EulerLean/Euler/GenericRegularFlowLimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.GenericRegularFlowLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.GenericRegularFlowLimit",
+  "object_sha256": "f92820fc1f98d16a6c27f2ddd985f7d9960888f7979e0c178c74832c8cd3afd8",
+  "seconds": 14.849058,
+  "source_sha256": "a918677bbd431003962e53309133838e70bb449515d733fcf12c9e2725067e0d",
+  "started_utc": "2026-12-02T17:45:51.829599+00:00"
+}

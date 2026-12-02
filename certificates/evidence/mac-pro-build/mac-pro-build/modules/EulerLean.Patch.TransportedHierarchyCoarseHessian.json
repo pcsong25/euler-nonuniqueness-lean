@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bc317a81d02c54f83c24482b09f37b99590737f2a8e1c3b8b22c35b6196bee4f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TransportedHierarchyCoarseHessian.olean",
+    "$PATH_1/project/EulerLean/Patch/TransportedHierarchyCoarseHessian.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TransportedHierarchyCoarseHessian.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TransportedHierarchyCoarseHessian",
+  "object_sha256": "700719efeb5c29cfa598b658fee4c6f66f5cf66b4ffaae244cfa6bdabb9ecf88",
+  "seconds": 12.055689,
+  "source_sha256": "ffbaf6c25e0db7ca1bc64cc2da84f74b0d9f3bf8a547fc765622236cb0a566f4",
+  "started_utc": "2026-12-02T17:46:10.615180+00:00"
+}

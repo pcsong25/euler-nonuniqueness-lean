@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "05d847b16e746605ddbe25bc7acbd98d612edea66baabefb35403e2171b4e917",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/LocalACTrajectoryBarrier.olean",
+    "$PATH_1/project/EulerLean/Foundation/LocalACTrajectoryBarrier.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.LocalACTrajectoryBarrier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.LocalACTrajectoryBarrier",
+  "object_sha256": "8a59838d1037eb0e2dc310ff28d0b8ed48e72bbecc176b2fcbb884a928cf9cd2",
+  "seconds": 10.687431,
+  "source_sha256": "de78a3a24e6a7c4debf78af71350db82001fb81a1c4d0d72d434cfda020213c4",
+  "started_utc": "2026-12-02T17:26:23.797704+00:00"
+}

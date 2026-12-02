@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ac87b5cbcf3e45fc7e8da6dd5c59447a384acb7bb1f89612ca289f2b14f219d0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MovingBallCanonicalGradientC1.olean",
+    "$PATH_1/project/EulerLean/Patch/MovingBallCanonicalGradientC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MovingBallCanonicalGradientC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MovingBallCanonicalGradientC1",
+  "object_sha256": "65e5ff7d7d2255f38c0e45f570827d703a0592f2e285410f888b7f286f220370",
+  "seconds": 12.436945,
+  "source_sha256": "3851e9fd1aa60149d23f23b31e2c7e6ea334807a88edd0541d9666bd32353505",
+  "started_utc": "2026-12-02T17:44:05.393476+00:00"
+}

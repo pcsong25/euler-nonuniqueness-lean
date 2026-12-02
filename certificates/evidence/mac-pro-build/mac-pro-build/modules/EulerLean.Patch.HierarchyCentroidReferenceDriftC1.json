@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4050346f8465934bd756618dd2b9deb5b3a1792bc9f7147d7ff39c2da377ff00",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyCentroidReferenceDriftC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyCentroidReferenceDriftC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyCentroidReferenceDriftC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyCentroidReferenceDriftC1",
+  "object_sha256": "b358853041e76e9805189b6da83a2cf2b084a35cfe016ec86d07ea3913acfd59",
+  "seconds": 12.607948,
+  "source_sha256": "de7cf1d382ca01e4120a44ae573428e85ae7861d0b5782c3f5ce75e52785990c",
+  "started_utc": "2026-12-02T17:50:43.424191+00:00"
+}

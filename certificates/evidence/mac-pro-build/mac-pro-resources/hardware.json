@@ -1,0 +1,54 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f382a8c51f65b58d76a0fbda451f217123563b42035830bfa5c1c3651fea5382",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "commands": {
+    "cpu": [
+      "sysctl",
+      "-n",
+      "machdep.cpu.brand_string"
+    ],
+    "logical_cpus": [
+      "sysctl",
+      "-n",
+      "hw.logicalcpu"
+    ],
+    "model": [
+      "sysctl",
+      "-n",
+      "hw.model"
+    ],
+    "os_build": [
+      "sw_vers",
+      "-buildVersion"
+    ],
+    "os_version": [
+      "sw_vers",
+      "-productVersion"
+    ],
+    "physical_cpus": [
+      "sysctl",
+      "-n",
+      "hw.physicalcpu"
+    ],
+    "physical_memory_bytes": [
+      "sysctl",
+      "-n",
+      "hw.memsize"
+    ]
+  },
+  "measurements": {
+    "cpu": "Intel(R) Xeon(R) W-3275M CPU @ 2.50GHz",
+    "logical_cpus": "56",
+    "model": "MacPro7,1",
+    "os_build": "24A348",
+    "os_version": "15.0.1",
+    "physical_cpus": "28",
+    "physical_memory_bytes": "824633720832"
+  },
+  "observed_utc": "2026-12-02T19:26:08.633366+00:00",
+  "scope": "Selected non-identifying hardware/OS fields only"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "75ae4efe14115d88de7d092897f851032d792952bd07a741a2f39b80e0b8c3c7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/StoppedHierarchyGradientC1.olean",
+    "$PATH_1/project/EulerLean/Patch/StoppedHierarchyGradientC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.StoppedHierarchyGradientC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.StoppedHierarchyGradientC1",
+  "object_sha256": "cb56bb7298cb3c8673431105660a914d89ae84cf6c7909661b8daf87f34bb166",
+  "seconds": 12.645714,
+  "source_sha256": "723a18a2aaa176cb41f30a8b1c4a5accb5d2923dc0561ac9b4149f90b5f25e44",
+  "started_utc": "2026-12-02T17:46:13.856772+00:00"
+}

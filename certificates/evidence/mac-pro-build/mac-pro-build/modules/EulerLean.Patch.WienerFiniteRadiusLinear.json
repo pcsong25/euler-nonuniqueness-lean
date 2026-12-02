@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "95b322d4f9439dc730dbae7342466d237478e8609e084fa68d740c7be369bad9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerFiniteRadiusLinear.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerFiniteRadiusLinear.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerFiniteRadiusLinear.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerFiniteRadiusLinear",
+  "object_sha256": "c8b81fb7f698d1ad889eb3452166f7d05c52fd431ebd37bb4faacfcfe91063fe",
+  "seconds": 16.067405,
+  "source_sha256": "6052113884a5f3d172fd68575d7e5a0b36ee43b0f2f9a5b22375e205dca86522",
+  "started_utc": "2026-12-02T17:59:47.259140+00:00"
+}

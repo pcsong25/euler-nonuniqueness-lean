@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7c409fccce28f6ee4f8ab23caa091ec3afa0e3d45e490f6de5f3502006ef028a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalWeakPressureCompactness.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalWeakPressureCompactness.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalWeakPressureCompactness.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalWeakPressureCompactness",
+  "object_sha256": "99f03481e0c6e7adda949bffded4a4470b02066fb5b41a5a548afca47468238b",
+  "seconds": 11.859129,
+  "source_sha256": "a2acce6d72d25f60e45acf99f06796744158b4be06b5726a92b2ede64a7a3205",
+  "started_utc": "2026-12-02T17:44:26.708485+00:00"
+}

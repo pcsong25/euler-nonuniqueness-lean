@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "33c0ac9b0c83e4831cd733a36b4819a404373038410a1b8fa21478295cd53107",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RigidEnergyRateEstimate.olean",
+    "$PATH_1/project/EulerLean/Patch/RigidEnergyRateEstimate.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RigidEnergyRateEstimate.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RigidEnergyRateEstimate",
+  "object_sha256": "1b0919851a0d15281fa5a2382e292480446fc804b9483c3fe8a0fb410637f3b0",
+  "seconds": 14.86471,
+  "source_sha256": "5dd2a88efe05a87c29660072edb928cbd2ab22b37ceeba71988370c33a40265e",
+  "started_utc": "2026-12-02T17:48:24.347985+00:00"
+}

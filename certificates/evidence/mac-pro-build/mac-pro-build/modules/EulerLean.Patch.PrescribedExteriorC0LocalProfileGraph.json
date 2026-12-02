@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5dc919702ed6af1791ee07ce59c323ebea4c60a4c987f69539e1433f364f95d5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PrescribedExteriorC0LocalProfileGraph.olean",
+    "$PATH_1/project/EulerLean/Patch/PrescribedExteriorC0LocalProfileGraph.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PrescribedExteriorC0LocalProfileGraph.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PrescribedExteriorC0LocalProfileGraph",
+  "object_sha256": "cc291af22833b3efb52feae2e2a8b27a8ca54e39fab55059a0c8c19d33eb0846",
+  "seconds": 15.505183,
+  "source_sha256": "b9adcecd3ce1222eb7ec0edf62c47c3ed76d5ba6910ef9c18d96da3cc2e44b4c",
+  "started_utc": "2026-12-02T18:15:13.846856+00:00"
+}

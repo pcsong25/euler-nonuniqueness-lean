@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "999035cd390aeae4990aa34dee96c2f1a25f884755198c443160d96d363945e0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchySourceArcCrossingUniformC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchySourceArcCrossingUniformC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchySourceArcCrossingUniformC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySourceArcCrossingUniformC1",
+  "object_sha256": "a4c33537b338d68c26af7f82546f8b1250269c03264ea145ae281cec416fc95d",
+  "seconds": 15.989817,
+  "source_sha256": "8d7f1667d2d752282a0455b7031c14ef9d2beeee2649f00005fb3d235b3479a7",
+  "started_utc": "2026-12-02T18:08:59.868178+00:00"
+}

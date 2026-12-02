@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "35485a2a4a80933b8d80f4a99fafc35563dcfdf5e4bd7c09d44eac1fa06b0400",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SupportedExteriorEnergyCancellation.olean",
+    "$PATH_1/project/EulerLean/Patch/SupportedExteriorEnergyCancellation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SupportedExteriorEnergyCancellation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SupportedExteriorEnergyCancellation",
+  "object_sha256": "ec647818d38640c1619f47f2954a380f9a114fd5ac1aed8d3f1493a13fd9e196",
+  "seconds": 13.312821,
+  "source_sha256": "94a26c9c7bed62bcea206d261e5acb6cf816d1e945d02be64a6a39ad79d6004d",
+  "started_utc": "2026-12-02T17:40:31.108349+00:00"
+}

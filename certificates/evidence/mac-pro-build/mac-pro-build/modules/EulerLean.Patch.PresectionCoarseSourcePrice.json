@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "80bd5c22c2b60526d64d42058560b2c74050d46b0b2dd517184f3524a2169dd8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PresectionCoarseSourcePrice.olean",
+    "$PATH_1/project/EulerLean/Patch/PresectionCoarseSourcePrice.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PresectionCoarseSourcePrice.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PresectionCoarseSourcePrice",
+  "object_sha256": "0288532e9c98beb9ee192ca7688d22b332dab791c2d70db7e20579eb3a6bff55",
+  "seconds": 16.741034,
+  "source_sha256": "3ffddb48294bff7746e2e595340f213f1bbdb3f193574b7feb5f11038f623bbf",
+  "started_utc": "2026-12-02T18:47:59.171451+00:00"
+}

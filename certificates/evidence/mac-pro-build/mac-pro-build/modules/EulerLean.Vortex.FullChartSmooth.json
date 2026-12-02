@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b383ce318b4f5d5ea8e3d1e7a591a2eddaa6982e8d740e7421e8912a5a0b053d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/FullChartSmooth.olean",
+    "$PATH_1/project/EulerLean/Vortex/FullChartSmooth.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.FullChartSmooth.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.FullChartSmooth",
+  "object_sha256": "90e7f99b08e254c688aeb916c2801003177cfe9e57b41cb90148bf00a6c4e908",
+  "seconds": 18.133255,
+  "source_sha256": "26c1d15ca406f24b2e9e3737ff0e2eea073623bfbf64a9fdb6f48966c775c197",
+  "started_utc": "2026-12-02T17:54:37.057314+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9c449c77d421e55a919c8ec1bc26878bcab15873515142e359b426295062d616",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialCenteredStreamFlux.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialCenteredStreamFlux.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialCenteredStreamFlux.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialCenteredStreamFlux",
+  "object_sha256": "270e017a641cffe3faec294201ad81e357d8d3f79496a6dde2a06c38a16a5881",
+  "seconds": 14.566422,
+  "source_sha256": "d19214e0844477dde0800af5d0b9ef9886a01f454c44c98a5535850a3432ab8c",
+  "started_utc": "2026-12-02T18:10:56.076497+00:00"
+}

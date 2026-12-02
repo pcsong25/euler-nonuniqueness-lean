@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c70f2c8877a9689abb058cbea0744b4c6b68b605c5ebed1133895899ce090168",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalFiniteDiskNorms.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalFiniteDiskNorms.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalFiniteDiskNorms.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFiniteDiskNorms",
+  "object_sha256": "6ff61dc148ab32dcf06954cab8b6e322a8755792405ec7a41dd0a7c9b59cbd0e",
+  "seconds": 14.532762,
+  "source_sha256": "302ff14c854522af139936afb2cca4ed89b195655ca310f00154227b870784e0",
+  "started_utc": "2026-12-02T17:55:22.963586+00:00"
+}

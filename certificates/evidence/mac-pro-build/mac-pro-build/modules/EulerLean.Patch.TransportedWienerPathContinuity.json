@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8a0f474afa4406feec6fc6023e01fb75f08d0ac0a8de44961d59503fd5782bdd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TransportedWienerPathContinuity.olean",
+    "$PATH_1/project/EulerLean/Patch/TransportedWienerPathContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TransportedWienerPathContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TransportedWienerPathContinuity",
+  "object_sha256": "932f1762d77df71b8e6ec32770c25f4a39d7ad6599848a27adc2bd294c5bba51",
+  "seconds": 13.868848,
+  "source_sha256": "6d2d577d9282e2e7e249711eb834359f869c04863bcb5445df1b23a98dc11693",
+  "started_utc": "2026-12-02T18:15:58.274871+00:00"
+}

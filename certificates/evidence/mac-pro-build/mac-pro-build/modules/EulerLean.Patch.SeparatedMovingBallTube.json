@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2f7b0889b48814fe249b7522a8730a32d8311c81720c6fbab1c0e736d66e1e93",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SeparatedMovingBallTube.olean",
+    "$PATH_1/project/EulerLean/Patch/SeparatedMovingBallTube.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SeparatedMovingBallTube.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SeparatedMovingBallTube",
+  "object_sha256": "633c59f2ad96d6683f2f3a7168473dac32b4ab945a4d0bc47e2ce2acc19f8b46",
+  "seconds": 11.870582,
+  "source_sha256": "c2395732b634627e530ffb0640ab25e619283653aacec09f41318e26ff73d5eb",
+  "started_utc": "2026-12-02T17:42:23.727929+00:00"
+}

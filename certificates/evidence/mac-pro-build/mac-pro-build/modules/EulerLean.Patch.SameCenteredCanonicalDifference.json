@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "50d7269c15df6b5d78c8170952ff4a24c5f75a566dac0acd6bd1e6d4ea73cc75",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SameCenteredCanonicalDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/SameCenteredCanonicalDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SameCenteredCanonicalDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SameCenteredCanonicalDifference",
+  "object_sha256": "948ea048e1fdb644872d8bd0558021890c0b1b901735d6e341e28e79a1cbd414",
+  "seconds": 16.185649,
+  "source_sha256": "8db608d2aa0bf82916425a8bf7c630595a13b82d5bb461397f24a7090393cf53",
+  "started_utc": "2026-12-02T18:10:41.989825+00:00"
+}

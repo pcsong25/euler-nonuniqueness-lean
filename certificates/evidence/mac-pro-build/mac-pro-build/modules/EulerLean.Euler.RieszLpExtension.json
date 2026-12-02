@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2ebf5818f2dce4857c8ba0729444bca0a38b496a9b6606b11222ae9f5f514d52",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RieszLpExtension.olean",
+    "$PATH_1/project/EulerLean/Euler/RieszLpExtension.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RieszLpExtension.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RieszLpExtension",
+  "object_sha256": "8882baa3b51adfa9836e153f1d7c591878c3d2e081bfa5e3bf9b5dd11516fb8e",
+  "seconds": 14.851048,
+  "source_sha256": "a260ba91f330d5067463a10522b92d5337039898f4faaa95553991cce574aa5c",
+  "started_utc": "2026-12-02T17:41:03.296298+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ae57504d2723aa5083f7c7562cc9b062b70171691a5d83c7c67fde3b25990743",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialMeanWeightedGradients.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialMeanWeightedGradients.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialMeanWeightedGradients.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialMeanWeightedGradients",
+  "object_sha256": "7b0a659336e1743fa6788bf8cc9c12fcde43ad74cd87f439b5bd79e390f875c0",
+  "seconds": 14.93815,
+  "source_sha256": "c2365c0f18d3198d6945aafccd9e32a963ef8f549936a04b17fc26305ef4c6ad",
+  "started_utc": "2026-12-02T18:25:34.288184+00:00"
+}

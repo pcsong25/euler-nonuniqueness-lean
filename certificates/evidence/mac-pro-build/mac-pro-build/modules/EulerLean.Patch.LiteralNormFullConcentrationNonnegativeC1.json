@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4b4a236a75f5489d2bd43ab55af2b8f4bdff7b522dd53bfbe41b1ef38840f9ad",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/LiteralNormFullConcentrationNonnegativeC1.olean",
+    "$PATH_1/project/EulerLean/Patch/LiteralNormFullConcentrationNonnegativeC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.LiteralNormFullConcentrationNonnegativeC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LiteralNormFullConcentrationNonnegativeC1",
+  "object_sha256": "8b7f173609553a62752358e38e706eaa0da83422ea3cd6923f87b8cceec5bde9",
+  "seconds": 13.284872,
+  "source_sha256": "ac0f52fdc756ab5da66aa293fd5dd11f261220ef10b9b0cd5bb0a79500eb283c",
+  "started_utc": "2026-12-02T18:01:21.067801+00:00"
+}

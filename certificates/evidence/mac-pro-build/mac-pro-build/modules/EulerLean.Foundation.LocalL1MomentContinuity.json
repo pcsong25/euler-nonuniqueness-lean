@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9c1d87bdaca1f07c27c22294c395dcc22a5abc9e083e5ff3506e356f7008b515",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/LocalL1MomentContinuity.olean",
+    "$PATH_1/project/EulerLean/Foundation/LocalL1MomentContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.LocalL1MomentContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.LocalL1MomentContinuity",
+  "object_sha256": "5ac1dce4f9496a6cf3f0832f1236bc706bf28bd3fafee64a2e678c0b58063a21",
+  "seconds": 10.584023,
+  "source_sha256": "ecf9b162d23720c848f7a495baa36922729140714784c59f1fdf0518e8537f04",
+  "started_utc": "2026-12-02T17:24:34.645230+00:00"
+}

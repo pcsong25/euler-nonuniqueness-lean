@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "df05620df3f05ed90611a22fd50e7d982ea328eb6a8e79522a3d100ca4eecae7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/OriginalSequenceSobolevFlow.olean",
+    "$PATH_1/project/EulerLean/Euler/OriginalSequenceSobolevFlow.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.OriginalSequenceSobolevFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.OriginalSequenceSobolevFlow",
+  "object_sha256": "9446dfc87790e23e19a079f8ac9a7d6e6060ed81cdca9a8b084744a25150e108",
+  "seconds": 14.084896,
+  "source_sha256": "513ef787d082bf387636174d6e2844ab25b716239dc22a5fc03e8911c4025d64",
+  "started_utc": "2026-12-02T17:46:22.673924+00:00"
+}

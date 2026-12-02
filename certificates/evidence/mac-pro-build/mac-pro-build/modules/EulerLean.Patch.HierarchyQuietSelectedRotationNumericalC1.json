@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ca398aa157a8ed889c03a3ead7ea9b7c5209529cc13feb54572b67aa5d4798a8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyQuietSelectedRotationNumericalC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyQuietSelectedRotationNumericalC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyQuietSelectedRotationNumericalC1.log",
+  "log_sha256": "838f1dd9642b57dc71f58cf768064dc4ea98224ad0876e3d9e1249f231078b8d",
+  "module": "EulerLean.Patch.HierarchyQuietSelectedRotationNumericalC1",
+  "object_sha256": "ee21f7aaadab5d6d9e5f9bf15bde185c3b26fcbe1d7710cf8ad59b2aba6decd7",
+  "seconds": 15.515069,
+  "source_sha256": "b45bfd301486505335d846798f55b226018162d1be35c720f4dc64193ec84b48",
+  "started_utc": "2026-12-02T18:26:19.677542+00:00"
+}

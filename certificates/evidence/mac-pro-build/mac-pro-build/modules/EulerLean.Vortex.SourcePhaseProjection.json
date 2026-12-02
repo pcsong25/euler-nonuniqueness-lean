@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "99050f7813430c9bf040a173119075e74a7eeea09d57ba994b174c1c8422c91e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SourcePhaseProjection.olean",
+    "$PATH_1/project/EulerLean/Vortex/SourcePhaseProjection.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SourcePhaseProjection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourcePhaseProjection",
+  "object_sha256": "2c2073784efe7b6591782ec5f0106b627e9f3f0af6506a71a64705edebb1d3e4",
+  "seconds": 14.549983,
+  "source_sha256": "c9077ea74f8a7b6e21eb39b64dde4e5bf574ce1b3c74e07a19910c4149fec989",
+  "started_utc": "2026-12-02T18:04:34.200850+00:00"
+}

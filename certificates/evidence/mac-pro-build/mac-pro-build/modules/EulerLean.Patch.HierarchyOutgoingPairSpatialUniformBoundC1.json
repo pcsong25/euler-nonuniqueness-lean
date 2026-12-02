@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d4abf3287bd5276da11b3c42573f0b3fdb4088d6dd2fb0761371615c2f268eca",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyOutgoingPairSpatialUniformBoundC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyOutgoingPairSpatialUniformBoundC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyOutgoingPairSpatialUniformBoundC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyOutgoingPairSpatialUniformBoundC1",
+  "object_sha256": "5f80dbfcd0ec4e7803614c061992e7eda72bc2df45327c71594f15e16c230d01",
+  "seconds": 14.281248,
+  "source_sha256": "3f6fd3926f93f9e82a9bfa3c4f0fbcb08d6b98a2bdf33aa76a9ebde2c9b3bbf9",
+  "started_utc": "2026-12-02T18:03:46.777418+00:00"
+}

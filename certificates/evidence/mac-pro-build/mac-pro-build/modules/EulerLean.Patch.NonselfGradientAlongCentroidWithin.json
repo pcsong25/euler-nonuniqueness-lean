@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4e621a5899babb5cc0201790c0dd5032303c689bb943f174761ed881da1d592e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/NonselfGradientAlongCentroidWithin.olean",
+    "$PATH_1/project/EulerLean/Patch/NonselfGradientAlongCentroidWithin.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.NonselfGradientAlongCentroidWithin.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfGradientAlongCentroidWithin",
+  "object_sha256": "ac8f3028a72ad6325949121f114263e4c7d81b9b63daf3fca8941221bdff1763",
+  "seconds": 16.035692,
+  "source_sha256": "8d5e52466bdcac94cee145eca7506d0534ceeab428268dca6d383a1db9f7ee5b",
+  "started_utc": "2026-12-02T17:48:16.922714+00:00"
+}

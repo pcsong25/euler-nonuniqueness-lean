@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "14000be01a8647ee5e40eebef4a023fe0c874ad49e4b69f8c58ef3921aff2d1d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalPairCompanionVelocityC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalPairCompanionVelocityC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalPairCompanionVelocityC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalPairCompanionVelocityC1",
+  "object_sha256": "f9e3dabc7a961a1233e023070f7af3e902bfa2c8c763848f045f5ad8b80ad4c8",
+  "seconds": 12.629187,
+  "source_sha256": "c9aae16b21c6adb5ab6488598a69ef8fd914c28ebfddc805958556ead169c129",
+  "started_utc": "2026-12-02T17:45:36.284215+00:00"
+}

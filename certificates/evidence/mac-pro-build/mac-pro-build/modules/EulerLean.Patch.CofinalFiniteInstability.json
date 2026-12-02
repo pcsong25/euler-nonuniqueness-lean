@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7ee5ccb21b5f6ab076b650b0b3c751bcfbedc620e285436acd68ef0452021bf3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CofinalFiniteInstability.olean",
+    "$PATH_1/project/EulerLean/Patch/CofinalFiniteInstability.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CofinalFiniteInstability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalFiniteInstability",
+  "object_sha256": "d7c7029d4a3a8b895236f4b015ef16726e7ac794979d747385f051ce4abf6abe",
+  "seconds": 13.940026,
+  "source_sha256": "7ebf28643448008b9269e1a918190ca603979bdffb77af48dd523a564a094587",
+  "started_utc": "2026-12-02T17:55:45.590469+00:00"
+}

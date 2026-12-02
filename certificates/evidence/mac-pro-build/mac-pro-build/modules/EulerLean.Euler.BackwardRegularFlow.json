@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2a08bb81c5877a1cf6361392e961d354b46c035b3c4609fce8851777b7566a2f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BackwardRegularFlow.olean",
+    "$PATH_1/project/EulerLean/Euler/BackwardRegularFlow.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BackwardRegularFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BackwardRegularFlow",
+  "object_sha256": "614d653f5ec4befeab1f8f803c79f29b155e893460969a6f62b8306303404655",
+  "seconds": 13.828907,
+  "source_sha256": "3188d440f90fd531d2fc40fa47459add1bfae203d6ebcb6060aac21e9b6e36a4",
+  "started_utc": "2026-12-02T17:44:14.644198+00:00"
+}

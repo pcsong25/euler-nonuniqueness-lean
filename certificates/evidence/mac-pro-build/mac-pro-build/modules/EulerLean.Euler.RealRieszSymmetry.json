@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "62dbb6d61393a90a9ef112e635b52128d1b6380543d10506fb02084bb3add231",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RealRieszSymmetry.olean",
+    "$PATH_1/project/EulerLean/Euler/RealRieszSymmetry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RealRieszSymmetry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RealRieszSymmetry",
+  "object_sha256": "3b78a53357ed1e50a6ec9b7e011cb93346e9e672627fc3e3fc4486bbd990cc47",
+  "seconds": 13.610575,
+  "source_sha256": "387fcc7730f876fd6400b0e2ba210ff68bb5f9f880ee783f8703591ef83849c7",
+  "started_utc": "2026-12-02T17:39:05.264067+00:00"
+}

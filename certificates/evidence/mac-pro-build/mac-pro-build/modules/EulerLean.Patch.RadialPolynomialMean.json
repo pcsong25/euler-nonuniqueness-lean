@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "602f8e41941421e080bb8537905c9a29924d0809ff3384eeffbf6fafffc8a12c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialPolynomialMean.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialPolynomialMean.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialPolynomialMean.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialPolynomialMean",
+  "object_sha256": "96d171bc508bd776ab55c939c46b67c669954bb5f712de27e182c5d5e280599d",
+  "seconds": 13.639241,
+  "source_sha256": "b0d1724af11d706311fc53ca3f33f7b880c6a8f2081c42d751f0262da25eddd3",
+  "started_utc": "2026-12-02T17:49:53.298425+00:00"
+}

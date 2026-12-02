@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d4684f30dab07907a443a5cd7e8428931357b0bbc6495dcaaf5e48de59175d98",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapChartGap.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapChartGap.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapChartGap.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapChartGap",
+  "object_sha256": "f621bd4590ecab088b50ee866506b4482ff63d9f9f5e69b61cbfdd4d55e6d48f",
+  "seconds": 16.627161,
+  "source_sha256": "fddf9bb18bb91fefa73634e721c3a2185b11e5bcac0dde656852ff6b9cec7f64",
+  "started_utc": "2026-12-02T19:03:45.658055+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "233df762533a43b5fe8a1bc5ccc1fc574b5b5a497c0340bcc8aadc9a8648e74c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/HolomorphicFamilyContinuity.olean",
+    "$PATH_1/project/EulerLean/Foundation/HolomorphicFamilyContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.HolomorphicFamilyContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.HolomorphicFamilyContinuity",
+  "object_sha256": "770bc5abaa2b938ae4ae456624ec344830b4a143be4f5bf5791a3d3567a4223f",
+  "seconds": 11.122694,
+  "source_sha256": "191b7d03eda8f09514bea3ad115c0bc4119bf3f2aa0db88954e0dd74ae190d61",
+  "started_utc": "2026-12-02T17:22:29.112068+00:00"
+}

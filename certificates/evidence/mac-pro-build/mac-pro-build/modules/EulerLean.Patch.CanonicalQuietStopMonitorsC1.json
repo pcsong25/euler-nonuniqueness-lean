@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ad44847415c4fd1dfadf3c3f2b3df56fbc0600c65d748f955d72fba57d790d74",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalQuietStopMonitorsC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalQuietStopMonitorsC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalQuietStopMonitorsC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalQuietStopMonitorsC1",
+  "object_sha256": "6cc5847be3d1b58f494fff72381b63c8a5441f36a51d35ca44e170b6af5a85aa",
+  "seconds": 13.136267,
+  "source_sha256": "b26ba648e5336f8d280e19a90cea62d5c513274746bcd324fc312c6bf1e11c31",
+  "started_utc": "2026-12-02T18:06:17.188072+00:00"
+}

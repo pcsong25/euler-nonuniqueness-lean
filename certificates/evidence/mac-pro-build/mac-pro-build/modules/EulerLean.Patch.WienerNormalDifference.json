@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1503961ff57ede7787c39bd43eace6946958ff7a41e78ed84dab7530195e27e2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerNormalDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerNormalDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerNormalDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerNormalDifference",
+  "object_sha256": "d025a33502bed4a478040fa2962997006b72b83aa3c8b60f3ae90cbd3a2a68e5",
+  "seconds": 13.765784,
+  "source_sha256": "a40080af3605d13f3e6a4018afbb0476c9c6081b82872cc3066cb546721bd189",
+  "started_utc": "2026-12-02T17:33:06.936263+00:00"
+}

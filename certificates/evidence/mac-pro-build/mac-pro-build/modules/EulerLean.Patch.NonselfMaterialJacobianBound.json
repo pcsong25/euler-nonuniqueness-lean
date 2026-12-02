@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8c068f1721bdd6ae06f6db747bff615ffedcbf63165fc8a67fbafdd7afffa938",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/NonselfMaterialJacobianBound.olean",
+    "$PATH_1/project/EulerLean/Patch/NonselfMaterialJacobianBound.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.NonselfMaterialJacobianBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfMaterialJacobianBound",
+  "object_sha256": "ba4ded8749db5eb25384df667fc6fdf1493a1a92826fbe54c9199c823d3432dd",
+  "seconds": 12.370694,
+  "source_sha256": "5febfb228f483947b23220689511d326dca16e5a5aff67d68cda96c285ac0d28",
+  "started_utc": "2026-12-02T17:48:45.033127+00:00"
+}

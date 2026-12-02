@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4d4872bcc6863bb7c895ae14784c74fecdcc3a43a0335870a47abb378e47fae0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapJointContact.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapJointContact.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapJointContact.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapJointContact",
+  "object_sha256": "4e7d1be0174e9c9c815617bea4bcf9376b6e2274d8cdac53afc30b1046e6f3bf",
+  "seconds": 15.474999,
+  "source_sha256": "864de91677608132a732f412ec0cf7cb86e8d4640878fbeeb89df36b5beebf63",
+  "started_utc": "2026-12-02T19:17:08.316965+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3085bbb1ebaa7b1f3b89ad6717548c0edb63cb1f07c3a0b2fc95ae7a4b623f15",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyWienerPhysicalVolterraC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyWienerPhysicalVolterraC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyWienerPhysicalVolterraC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyWienerPhysicalVolterraC1",
+  "object_sha256": "5e1d3649b481ec4b7a03bcb769edde1ebd0f4cc11bfcfc5cf3e3f6ed96283054",
+  "seconds": 14.881946,
+  "source_sha256": "29e8002636055c160874bf18560f97fcf308a6db9e0e29ef8ccfbf9cd2c13b55",
+  "started_utc": "2026-12-02T18:24:04.686828+00:00"
+}

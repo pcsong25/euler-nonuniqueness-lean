@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "38424eab0e429a519eab24197b26af6346e9e47903f0485a40186a35adbc77c4",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/MovingL1CarrierIntegral.olean",
+    "$PATH_1/project/EulerLean/Foundation/MovingL1CarrierIntegral.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.MovingL1CarrierIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.MovingL1CarrierIntegral",
+  "object_sha256": "d4562e2891fe053aa4577c737ee3c98b5c62cc18bdf49508906f9b67eba9d4bf",
+  "seconds": 10.99744,
+  "source_sha256": "d3a71c94cb2e6c3449c0e840aa1539ed4c716ead94d8807edc6c4914f2dba0e6",
+  "started_utc": "2026-12-02T17:24:23.644238+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "363a82254e2f8101f3d81bf410cd9be24754f6cac0a08729baa3f2dcc6da3022",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WeightedRadialObserverDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/WeightedRadialObserverDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WeightedRadialObserverDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WeightedRadialObserverDifference",
+  "object_sha256": "b831b1a0a8aeb52cafe0e8ef881f8163a3cce68bd8d223bb90aa700bce18640c",
+  "seconds": 14.613013,
+  "source_sha256": "e0b533f2b9037963434544c3e379446b7533dafe5e5c915f5cc79e615fd33ba9",
+  "started_utc": "2026-12-02T18:01:06.899612+00:00"
+}

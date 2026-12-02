@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1b7ccdb483dffed0e6a3dbcf2f66efabf3e6ab4280a7da270522f4b202a63bb7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerGalerkinInitialConfinement.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerGalerkinInitialConfinement.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerGalerkinInitialConfinement.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGalerkinInitialConfinement",
+  "object_sha256": "6b24d31e3425b45d7e3e9e365c1625aae891552b1c5a671562be124e64c25af9",
+  "seconds": 16.691643,
+  "source_sha256": "09d39875d79d0818009e8c017eb0b596e90c67f6b5763494a22edd472104d11b",
+  "started_utc": "2026-12-02T18:05:16.035208+00:00"
+}

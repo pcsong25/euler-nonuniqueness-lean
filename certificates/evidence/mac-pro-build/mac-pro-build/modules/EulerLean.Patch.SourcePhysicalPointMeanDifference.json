@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7279f208999190d542ba4472ad38338190c6397954b61694d71f6da548ccaa36",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourcePhysicalPointMeanDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/SourcePhysicalPointMeanDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourcePhysicalPointMeanDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourcePhysicalPointMeanDifference",
+  "object_sha256": "95f6dd5cd830a1d38272d7ee15112c85d7dac2d088c17251ebd18d43ab67c3ef",
+  "seconds": 11.532634,
+  "source_sha256": "aa11d429e8a6f2a1b762a1406e9580083d5f3c4982e3e084d48402a70fe6ddf6",
+  "started_utc": "2026-12-02T18:04:42.285997+00:00"
+}

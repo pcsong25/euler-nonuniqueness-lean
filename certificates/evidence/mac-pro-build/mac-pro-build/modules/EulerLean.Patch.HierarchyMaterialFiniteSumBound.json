@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d5fea23c87cdd79d4b7734274666bc89e6aa8e13c08ed65307823ca1ef83c0d1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyMaterialFiniteSumBound.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyMaterialFiniteSumBound.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyMaterialFiniteSumBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyMaterialFiniteSumBound",
+  "object_sha256": "6d6808c38fe2ea5c71e6c3d560f2c8845cb5ee1c46b03c98dde4d04ac18bdcd6",
+  "seconds": 11.701742,
+  "source_sha256": "3170cb52702d237713b0db693300b6f243436e1869bbad4a435af746185b5f6a",
+  "started_utc": "2026-12-02T17:37:43.718214+00:00"
+}

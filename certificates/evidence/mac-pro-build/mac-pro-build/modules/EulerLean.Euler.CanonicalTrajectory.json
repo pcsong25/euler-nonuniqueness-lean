@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9b778abb04f38b84fbeba43be718dcc88de1e61d102a8ea538e7ff386ecaaeb0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalTrajectory.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalTrajectory.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalTrajectory.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalTrajectory",
+  "object_sha256": "367ca2886016dbc0d471e0951f5bb7b4e5b2bde0666865739d135605d74a51e8",
+  "seconds": 11.135189,
+  "source_sha256": "00f7beed1a519895a7a2c0eb1eb41a1c4f2619d206df8e6095f37efcec7b46ff",
+  "started_utc": "2026-12-02T17:25:58.967604+00:00"
+}

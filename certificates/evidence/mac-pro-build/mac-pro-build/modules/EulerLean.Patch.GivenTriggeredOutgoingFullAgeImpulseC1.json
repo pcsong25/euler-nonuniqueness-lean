@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "efebd5a6340104685a4fe0a430a94e9d5792ab4a65ed9f2038025e9e73eb6955",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/GivenTriggeredOutgoingFullAgeImpulseC1.olean",
+    "$PATH_1/project/EulerLean/Patch/GivenTriggeredOutgoingFullAgeImpulseC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.GivenTriggeredOutgoingFullAgeImpulseC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.GivenTriggeredOutgoingFullAgeImpulseC1",
+  "object_sha256": "0ab34ca84896c74c0a2959f1934c5b0e32fd4228cd93f5e2ed2a449c9e32ae81",
+  "seconds": 18.66337,
+  "source_sha256": "cc046f57f91e66aded73b8ea96a86a2f591ba995d7b1fa231422dc560956b39b",
+  "started_utc": "2026-12-02T18:16:15.140073+00:00"
+}

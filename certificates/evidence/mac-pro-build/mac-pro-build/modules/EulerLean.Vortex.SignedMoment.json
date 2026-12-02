@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "414248d1184f3b2dfbd053fa015d0cd46f0e221910155d39da0bd599ca7afc77",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SignedMoment.olean",
+    "$PATH_1/project/EulerLean/Vortex/SignedMoment.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SignedMoment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SignedMoment",
+  "object_sha256": "65f9fb986cb34f2cda94004701080b475c29035670d8b6e42aa5b5276292d5f3",
+  "seconds": 15.72338,
+  "source_sha256": "b6661dcfc3db95acf19d96ec0388df6bbdfb266b7746db72b3f5e8abb61d2e7b",
+  "started_utc": "2026-12-02T17:56:44.497703+00:00"
+}

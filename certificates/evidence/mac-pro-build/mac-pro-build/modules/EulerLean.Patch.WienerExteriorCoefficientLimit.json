@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "da357d6cbcfd9540486304571b44a4b3d2120ce53009a53bef1b217e35a97ee6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerExteriorCoefficientLimit.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerExteriorCoefficientLimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerExteriorCoefficientLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerExteriorCoefficientLimit",
+  "object_sha256": "2d38217c561d78a5f8f7fcba12220ad8cd38716b1602996275a1f71bdc039442",
+  "seconds": 14.739333,
+  "source_sha256": "1476b05397e4b155b27dc17a19fe4f5e41f04a1f6c0f5d71e4d5a73616d3244d",
+  "started_utc": "2026-12-02T18:02:05.009347+00:00"
+}

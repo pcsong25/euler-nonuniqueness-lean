@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4aa44dedab9bd478f06193baad20764ea24ab02665c932dad4bb5cb0071f8895",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalPreflowEulerEvolution.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalPreflowEulerEvolution.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalPreflowEulerEvolution.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalPreflowEulerEvolution",
+  "object_sha256": "7c74488bee8ae4088a57da1800f7dcb03d650429dc2808d929abd1763e25c994",
+  "seconds": 14.753437,
+  "source_sha256": "df07007e26007517fd36abfaf35087695d80460c3a47739fdae91603bea42b1e",
+  "started_utc": "2026-12-02T17:47:03.829701+00:00"
+}

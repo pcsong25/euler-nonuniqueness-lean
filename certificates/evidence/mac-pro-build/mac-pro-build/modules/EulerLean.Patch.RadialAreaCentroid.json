@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "41f2c9192677e9bf68b8504e79502563e9de3cdcf73719e5c29b610865807e76",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialAreaCentroid.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialAreaCentroid.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialAreaCentroid.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialAreaCentroid",
+  "object_sha256": "31e7719bf016a0c56960213874bc8309cfc89f9a482e9305e70e2e8abd187d4e",
+  "seconds": 11.681512,
+  "source_sha256": "80bf5e877811743955bee94f552e8d910396a1d7413b418640aa65fbaa6760d6",
+  "started_utc": "2026-12-02T17:30:47.825381+00:00"
+}

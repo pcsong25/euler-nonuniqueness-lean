@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8dfb0d32b76bc5e32a6a0432daef7ba2099da5db6edfdeeb87dff89a2c67ac82",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/FinitePlaneACComparison.olean",
+    "$PATH_1/project/EulerLean/Foundation/FinitePlaneACComparison.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.FinitePlaneACComparison.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.FinitePlaneACComparison",
+  "object_sha256": "d07808cb74c2472961d02e7c08eadf1afbe04d63430fd5861d4aae81787841be",
+  "seconds": 10.898706,
+  "source_sha256": "18f7ecb3c87e90330681065e2790272d4d31d9bf617b2254c8f36f4072ae9085",
+  "started_utc": "2026-12-02T17:26:09.669458+00:00"
+}

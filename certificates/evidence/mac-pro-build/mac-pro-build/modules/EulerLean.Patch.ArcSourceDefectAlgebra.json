@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "571854249cb57e6324ff900943eb9ed98513ce529e332f5b59d2d8de0eaa5b6b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ArcSourceDefectAlgebra.olean",
+    "$PATH_1/project/EulerLean/Patch/ArcSourceDefectAlgebra.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ArcSourceDefectAlgebra.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ArcSourceDefectAlgebra",
+  "object_sha256": "275726938ff74473e0cad3a7322257f6808008eb4b0a45c0c6bf55ceccb06b1b",
+  "seconds": 12.146021,
+  "source_sha256": "26a6008f585e898ff78308595b0ec3fd7d918a61b6c94d2c317f27475f3b306e",
+  "started_utc": "2026-12-02T18:05:04.498097+00:00"
+}

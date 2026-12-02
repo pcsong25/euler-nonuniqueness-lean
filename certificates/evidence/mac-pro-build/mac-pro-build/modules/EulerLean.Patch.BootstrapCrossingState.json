@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4855846633cdd6fe6edac27302123c26ab9288f573e04843f3e111ea371bd55d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapCrossingState.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapCrossingState.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapCrossingState.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapCrossingState",
+  "object_sha256": "8c065add1fb5eac0ac386695d21898cdba2217189760bfa37900c50ff5efa9d2",
+  "seconds": 17.019396,
+  "source_sha256": "ea93d00fc81f4936c9f4c877d6538491ff46f7682e461174a2cc077dd619162b",
+  "started_utc": "2026-12-02T19:02:06.354746+00:00"
+}

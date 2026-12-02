@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "181c706ea0fa51ede990459957d72ec0e7542ef91cecd6835617f14b87181cee",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/AdaptedSelfMomentIntegral.olean",
+    "$PATH_1/project/EulerLean/Patch/AdaptedSelfMomentIntegral.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.AdaptedSelfMomentIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.AdaptedSelfMomentIntegral",
+  "object_sha256": "1127502e18f5e56258d248bdbc27f0e70df85ad183da5a02e8cf0594187d596c",
+  "seconds": 15.354146,
+  "source_sha256": "efb2543bbf4ba4c887494627d8e44a69596c936614e30d540b41dc4775d79904",
+  "started_utc": "2026-12-02T17:37:26.807959+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b7c49664d4bb07f535343f2c2d0b363ef4e75c8ea8d90c2f18d5549c72757987",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/FlowCurveODELimit.olean",
+    "$PATH_1/project/EulerLean/Euler/FlowCurveODELimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.FlowCurveODELimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FlowCurveODELimit",
+  "object_sha256": "e2a9e4365d867ea2287db4a9fc488b009ec3ac7fcf7c2286b87ec8412dd46a7f",
+  "seconds": 13.877798,
+  "source_sha256": "704aa3224c8caaa6765a0968920200ecc042e4ed34b121380473d548edddcb44",
+  "started_utc": "2026-12-02T17:45:21.040788+00:00"
+}

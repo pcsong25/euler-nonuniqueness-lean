@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4a188accf00e5401cfdc90ff899686acb26ac83ff9e1bf2b28fa048ba56893ec",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalFirstArcAngles.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalFirstArcAngles.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalFirstArcAngles.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalFirstArcAngles",
+  "object_sha256": "8d7a52702afb43da474016b94b3d9853f29a3f313e8dd4da2bb70857ac0c0258",
+  "seconds": 15.689094,
+  "source_sha256": "8941e1e7df27364e6181e64e931d228cae0f8feb632df788ad0eb1918c62266b",
+  "started_utc": "2026-12-02T18:57:52.684066+00:00"
+}

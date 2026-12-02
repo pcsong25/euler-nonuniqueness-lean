@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8c3b0f7412ca0d8dd94ca53e8cfcc206ae2016e27028cde99e452f12d51d4166",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/KernelEstimates.olean",
+    "$PATH_1/project/EulerLean/Foundation/KernelEstimates.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.KernelEstimates.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelEstimates",
+  "object_sha256": "6d65189a7bcb0e1722191bca7a3fa5a52d36537ce683a5400bafcf5a0f6d31ac",
+  "seconds": 10.687718,
+  "source_sha256": "595a1802f2ecf0ea67941431b1f8b9f63ff5cd13bffd3c7e9776bd873a9cc345",
+  "started_utc": "2026-12-02T17:24:14.699375+00:00"
+}

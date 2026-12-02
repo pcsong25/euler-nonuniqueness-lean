@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ffad2d1beaf0cae19ce957f0d7b5a3313c7fb016056083492b584aafe9ca037c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/ReceiverShootingPhaseInterval.olean",
+    "$PATH_1/project/EulerLean/Vortex/ReceiverShootingPhaseInterval.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.ReceiverShootingPhaseInterval.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.ReceiverShootingPhaseInterval",
+  "object_sha256": "85310cab4ffdd686927595f4f5bda005c8d831b2442e7f58f0b6ddc5578d9a63",
+  "seconds": 12.0773,
+  "source_sha256": "f756c93abc53bc2f84a2f4a2ca38ea46da180775a84e83453556e60ffb7811be",
+  "started_utc": "2026-12-02T18:03:19.418270+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b2c9cd63bb0317ac0f81b0aa0c4dce98a8fa7e7acf6f0e2cc3fc4ca0b2511759",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/IntervalCanonicalRegularFlow.olean",
+    "$PATH_1/project/EulerLean/Euler/IntervalCanonicalRegularFlow.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.IntervalCanonicalRegularFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.IntervalCanonicalRegularFlow",
+  "object_sha256": "ba2e574a2cb759ba64d563d9a19450f53adbbca6d21f18778ae8057e81424681",
+  "seconds": 11.302514,
+  "source_sha256": "a2849853910613da4cfd3e558c97e9ee2a8416432a8a7d7692c97c9c1e34d6f1",
+  "started_utc": "2026-12-02T17:32:06.572405+00:00"
+}

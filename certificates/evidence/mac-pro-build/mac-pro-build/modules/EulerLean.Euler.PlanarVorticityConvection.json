@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "275692912c573d6f87cf88235547c27123b28ac5da236eee52bc7b2278809ac3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/PlanarVorticityConvection.olean",
+    "$PATH_1/project/EulerLean/Euler/PlanarVorticityConvection.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.PlanarVorticityConvection.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PlanarVorticityConvection",
+  "object_sha256": "771e88b00a87acf044edf782878ded2fc9258195a0a000e5ba306bc0288188f2",
+  "seconds": 14.699256,
+  "source_sha256": "45cbc149cfc5c370c943396df34320ebf98d8127ad39789fae1547b5d3fa3130",
+  "started_utc": "2026-12-02T17:36:05.480653+00:00"
+}

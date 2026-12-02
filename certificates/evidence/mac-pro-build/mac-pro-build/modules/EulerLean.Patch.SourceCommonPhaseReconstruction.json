@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b15d118035e901ab09ebe8c0f2e4edfca8d4c5fe2685adb2e4d1bb3271e0a3ea",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceCommonPhaseReconstruction.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceCommonPhaseReconstruction.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceCommonPhaseReconstruction.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceCommonPhaseReconstruction",
+  "object_sha256": "9e6edb75ca186bd9f83755ba58046ea71722ae87564c0703dfb5efcd1f8daf19",
+  "seconds": 11.96279,
+  "source_sha256": "51f92665f31c88b2177f2c09aafe74b6ee45211e5df2c23acb54e55046faa399",
+  "started_utc": "2026-12-02T17:56:20.215537+00:00"
+}

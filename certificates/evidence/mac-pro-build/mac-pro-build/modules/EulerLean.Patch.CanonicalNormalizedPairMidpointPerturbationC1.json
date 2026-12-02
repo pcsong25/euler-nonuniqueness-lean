@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8227f1804bfb212a81d0e8f130d84d8dc3a26cfce7f019d49043c50b2031053e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CanonicalNormalizedPairMidpointPerturbationC1.olean",
+    "$PATH_1/project/EulerLean/Patch/CanonicalNormalizedPairMidpointPerturbationC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CanonicalNormalizedPairMidpointPerturbationC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CanonicalNormalizedPairMidpointPerturbationC1",
+  "object_sha256": "0dafbec16ff8f57e94d8b52c024dd940da645eb225250ba6e3dadd45415a1262",
+  "seconds": 13.438513,
+  "source_sha256": "6e74dc561164fa6c69779fd82ec0425aa101c1b31ec6f9acf7fe729fb69712eb",
+  "started_utc": "2026-12-02T17:56:20.779721+00:00"
+}

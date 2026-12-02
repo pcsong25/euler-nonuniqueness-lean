@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "71f4f58deeffa8d3fb0eeef721307dd071191b9befce7f6a1715d7d9fb85b30b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/PlanarACIntegralEquation.olean",
+    "$PATH_1/project/EulerLean/Euler/PlanarACIntegralEquation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.PlanarACIntegralEquation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PlanarACIntegralEquation",
+  "object_sha256": "aec13d5f811a92f121a03e554cd915a8912c15530871d2798db4942cb8781b06",
+  "seconds": 11.215724,
+  "source_sha256": "c8609c1be5903b6eff83dca947c592a8083af2561e72bf97e931cf6e700050a9",
+  "started_utc": "2026-12-02T17:25:05.151451+00:00"
+}

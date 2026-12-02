@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "690adc33412aff9d88cddaf5198f054d44ef2094292d92baff4ac1d4790a5cd3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Scales/DeepNeutralTail.olean",
+    "$PATH_1/project/EulerLean/Scales/DeepNeutralTail.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Scales.DeepNeutralTail.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Scales.DeepNeutralTail",
+  "object_sha256": "62049a43861ed89e615ab7316808c4dc9766df4d6bdd4baa5e179a28f4214773",
+  "seconds": 12.539782,
+  "source_sha256": "234fb586bd67081247e8b2759bfaa3d1e9f810e92c17b3c14fa31da497de394a",
+  "started_utc": "2026-12-02T17:34:06.787611+00:00"
+}

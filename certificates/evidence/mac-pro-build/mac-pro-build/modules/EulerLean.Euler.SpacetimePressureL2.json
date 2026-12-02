@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1a77a5741f5eee51b465fc16f957d7ce03729992037d9b9e17463790406b460a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/SpacetimePressureL2.olean",
+    "$PATH_1/project/EulerLean/Euler/SpacetimePressureL2.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.SpacetimePressureL2.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SpacetimePressureL2",
+  "object_sha256": "58d44d08d439fbf8e70bef7ac153e4b29dce6d6d9d6a9c131ba0056c10dc2d55",
+  "seconds": 12.19467,
+  "source_sha256": "dae698c4844aa4f7d19becb13f817adb475dec5235c8970c07afffce563f1436",
+  "started_utc": "2026-12-02T17:41:25.963307+00:00"
+}

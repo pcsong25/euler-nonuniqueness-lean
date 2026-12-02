@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6d346287c64f2a5327920d4d1849d535cbc6c1aae0732e5063f56d02324271fe",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ActualCurrentImpulseDipolePaymentC1.olean",
+    "$PATH_1/project/EulerLean/Patch/ActualCurrentImpulseDipolePaymentC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ActualCurrentImpulseDipolePaymentC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCurrentImpulseDipolePaymentC1",
+  "object_sha256": "853e4e71e56e17c9c517f84bc1e387270a91509b68039183902dfd2f172920f0",
+  "seconds": 16.662609,
+  "source_sha256": "8c5f9b27ac206118a2643728fa8339720a6aee029ba9e58f982b2ab71edca05f",
+  "started_utc": "2026-12-02T18:16:33.809456+00:00"
+}

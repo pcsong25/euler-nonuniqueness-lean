@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "13ccd20fd617fe99887385f45ae3d650d5a7037a690b4ad2b36fd583d1256621",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BoundedEulerClippedRadius.olean",
+    "$PATH_1/project/EulerLean/Patch/BoundedEulerClippedRadius.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BoundedEulerClippedRadius.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BoundedEulerClippedRadius",
+  "object_sha256": "e06ea32d3df08cdc434578d43e3977d8e2735dfc98bd14c693029a8cb27d062b",
+  "seconds": 11.71586,
+  "source_sha256": "e586e2d488348d42269ae6025d53987c96257cc57c4a88fbec1f6841472ba7b5",
+  "started_utc": "2026-12-02T17:58:16.004691+00:00"
+}

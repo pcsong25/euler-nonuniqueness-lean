@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f7fb98136883ed995613385ccba6a8a24b6ac06f2a6eb8e750a681925b3bbb50",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapArcCentroidJets.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapArcCentroidJets.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapArcCentroidJets.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapArcCentroidJets",
+  "object_sha256": "03ac6715b8615b1b9dbbb89f5a03f20855529ed96dd0e00bff8375622366b95a",
+  "seconds": 17.071455,
+  "source_sha256": "c747d1e352fe455a8b5aca63632dd6c9b5e75503e0631439292742ddf90b6209",
+  "started_utc": "2026-12-02T19:06:01.389355+00:00"
+}

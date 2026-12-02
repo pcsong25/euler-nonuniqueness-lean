@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "370f2b287db8d9dea13231ceb3085296e85bcc5f55b7eed29fb130e29e0c4865",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/LiteralSourceCoefficientBudgetC1.olean",
+    "$PATH_1/project/EulerLean/Patch/LiteralSourceCoefficientBudgetC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.LiteralSourceCoefficientBudgetC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LiteralSourceCoefficientBudgetC1",
+  "object_sha256": "c8e4233cae2fc58350e5b583574e3addeb8bf81f8485302b56c4432bb9a7f8d6",
+  "seconds": 11.658185,
+  "source_sha256": "7bed3fecf6b3edc119a89b858f694370d5ef9030c8660216612e61b1875b4b4a",
+  "started_utc": "2026-12-02T18:00:29.601686+00:00"
+}

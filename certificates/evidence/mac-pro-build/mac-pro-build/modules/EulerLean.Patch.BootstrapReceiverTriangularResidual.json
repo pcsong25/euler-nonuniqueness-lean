@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "34d85cc06c642fca0ba0020a4661f70bd69922ae2d7b51cd6570649435e1662d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapReceiverTriangularResidual.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapReceiverTriangularResidual.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapReceiverTriangularResidual.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapReceiverTriangularResidual",
+  "object_sha256": "a14475089297f33d04c4d23016f16c258c7a358cbbded72dee4a86e67bef3433",
+  "seconds": 19.646214,
+  "source_sha256": "0db88e11be2b6191769076f1f613d3efe9dafb8238777e61ac66277337323d52",
+  "started_utc": "2026-12-02T19:00:38.567183+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7d68252b740a7833bc88b78e86b700b98498cb53a7260877441fe5de5207a5b2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapUnitIntegralPrice.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapUnitIntegralPrice.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapUnitIntegralPrice.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapUnitIntegralPrice",
+  "object_sha256": "086c409c8f85dae143d14056317abd80e7b2334c695ef7eac04762b5f43040ba",
+  "seconds": 17.206853,
+  "source_sha256": "cba3c5b989220ca4e0264680eb3a7e134821879dafe330d4e497169ff9ce25a4",
+  "started_utc": "2026-12-02T19:09:03.410844+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ffc81c8498b829f73607aa30402741406a25c602e31ae804faf177e8aec49766",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/NeutralCanonicalL2Stability.olean",
+    "$PATH_1/project/EulerLean/Euler/NeutralCanonicalL2Stability.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.NeutralCanonicalL2Stability.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.NeutralCanonicalL2Stability",
+  "object_sha256": "94e22604e65698ed745cd76c14a19b908e695208d09da9db4f828119eeed80f2",
+  "seconds": 11.928627,
+  "source_sha256": "ff051708cd93de44b50a394747bb89ce0a1817677e97f6ba27fc8d26a6603667",
+  "started_utc": "2026-12-02T17:25:57.737133+00:00"
+}

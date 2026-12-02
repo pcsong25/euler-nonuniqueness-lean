@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "440209505d9de108100f6b690f09d6f3e13fa3cf5a7cf16308a4e7fcfbc3c3af",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BilinearWorkContinuity.olean",
+    "$PATH_1/project/EulerLean/Euler/BilinearWorkContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BilinearWorkContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BilinearWorkContinuity",
+  "object_sha256": "b982d3ed233faf46322b1854fcf76f70103f95b8b3fc92b58ed085c2d41325d0",
+  "seconds": 18.038856,
+  "source_sha256": "3636fbd11f7fe238619fba6d04ebc9f0cbc4338e6292e792a0da58c1630048d9",
+  "started_utc": "2026-12-02T17:29:48.610755+00:00"
+}

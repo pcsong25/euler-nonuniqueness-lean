@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ec30c9837b5f200ef4c22d2814ef5d910437e031414e9bc4d73f4814a2b7a26a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/CommonHilbertWeakSequence.olean",
+    "$PATH_1/project/EulerLean/Foundation/CommonHilbertWeakSequence.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.CommonHilbertWeakSequence.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.CommonHilbertWeakSequence",
+  "object_sha256": "fc96a3bdf5fc06250f4932da96796c4547c0462c3e4b04e0b6187a423ceaad63",
+  "seconds": 10.321188,
+  "source_sha256": "0f42797d90686a81bce9e93fac668430f8696fe72f867dc640d1c6d2d3d6e162",
+  "started_utc": "2026-12-02T17:22:38.762185+00:00"
+}

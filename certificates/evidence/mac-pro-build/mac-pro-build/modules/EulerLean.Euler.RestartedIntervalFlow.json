@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a3ab28c991b8a758f7bdf45ed39b04c3499da0509d0e9f9fb71695a009ce7ac1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RestartedIntervalFlow.olean",
+    "$PATH_1/project/EulerLean/Euler/RestartedIntervalFlow.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RestartedIntervalFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RestartedIntervalFlow",
+  "object_sha256": "9bebff0096fb129e8df216035d090b2bc13130ba2f5f685eb1b1faa4917486d1",
+  "seconds": 10.898193,
+  "source_sha256": "491c1c76be5bc7f8daf79df4c834b7151eb05fa37d62539aa8f6f851eb82810c",
+  "started_utc": "2026-12-02T17:22:21.313921+00:00"
+}

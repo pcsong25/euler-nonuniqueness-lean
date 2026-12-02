@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "750ca40537e51932eba0eda36cbd3123f93d0e3948874a02c51bff03cca4b445",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OffSourceMaterialSpatialContinuity.olean",
+    "$PATH_1/project/EulerLean/Patch/OffSourceMaterialSpatialContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OffSourceMaterialSpatialContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OffSourceMaterialSpatialContinuity",
+  "object_sha256": "a563c76da5c69654ed2a99299d876258e457ddd1c8579f8443afdd85e71a26dd",
+  "seconds": 13.763071,
+  "source_sha256": "ab34c69710de869d6ff85ecf1a992096f5607aa9f8f48abd85a625917d933511",
+  "started_utc": "2026-12-02T17:43:49.775567+00:00"
+}

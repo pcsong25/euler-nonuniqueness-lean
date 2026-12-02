@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f8ec00d3468f5143e8c98667a21af1328abee1683ab9c91c76ba733304a00816",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyOutgoingPairTensorMomentC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyOutgoingPairTensorMomentC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyOutgoingPairTensorMomentC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyOutgoingPairTensorMomentC1",
+  "object_sha256": "9172eb4bafc303ee950ea8deecf18ad29ec0459d8fdc005b915fc602303cd37f",
+  "seconds": 16.554067,
+  "source_sha256": "f62d8e4949f4b1cc558005adf9921b1439a844d7406fa1a75876cf40ab1f2c88",
+  "started_utc": "2026-12-02T18:16:55.628610+00:00"
+}

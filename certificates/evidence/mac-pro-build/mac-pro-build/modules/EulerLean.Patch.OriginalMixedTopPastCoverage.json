@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "539085a8e6e4af726062ce03f02f37fa8cda5b2cd360ec0015fcf18e983304ab",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalMixedTopPastCoverage.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalMixedTopPastCoverage.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalMixedTopPastCoverage.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalMixedTopPastCoverage",
+  "object_sha256": "f70b5296db7e999f0cfca52282517255b787e978340b0a1d61f6471c433a5c6c",
+  "seconds": 20.57798,
+  "source_sha256": "a1f40d69b02ef2255cfd98356047e839cb340513717e8e2d8004809b76af7da8",
+  "started_utc": "2026-12-02T18:52:16.879598+00:00"
+}

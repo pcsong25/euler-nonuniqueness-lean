@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "44d4fb37273dc8eb0aa29cb211124fc25c548b537a9cb52416cdb945074e40fe",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerGalerkinDerivativeContinuity.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerGalerkinDerivativeContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerGalerkinDerivativeContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerGalerkinDerivativeContinuity",
+  "object_sha256": "907c31875c0843a756914a6a0d91589beb3175db5db073c2bac9fa1d2b78e7fc",
+  "seconds": 15.976007,
+  "source_sha256": "7a3fadf64557316aa2026edc0aedcf27709ec226c679b8605f905b9e745c4937",
+  "started_utc": "2026-12-02T18:09:10.348111+00:00"
+}

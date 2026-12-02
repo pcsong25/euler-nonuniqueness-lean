@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bc776c7a6ace9dca964f19caee3a22d5ad59907affc5bc47dd9bc87697bed5cd",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CofinalInheritedMaterialAuxiliaryFamily.olean",
+    "$PATH_1/project/EulerLean/Patch/CofinalInheritedMaterialAuxiliaryFamily.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CofinalInheritedMaterialAuxiliaryFamily.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalInheritedMaterialAuxiliaryFamily",
+  "object_sha256": "0156a15a9514569901e1d543beddbc3aa87bb6f820392a0722022754838c43de",
+  "seconds": 26.714304,
+  "source_sha256": "8a77127116ebd5242c6a11f20f9407e12fd2b5af4d2ef85fdf73700ef6b1a539",
+  "started_utc": "2026-12-02T18:56:23.272406+00:00"
+}

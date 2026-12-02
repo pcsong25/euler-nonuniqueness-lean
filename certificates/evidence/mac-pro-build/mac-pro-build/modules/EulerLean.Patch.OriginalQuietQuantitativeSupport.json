@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6c59e3e4b7947a11af8adb933a9ff8e76c7f2e2de951dc925fd598f40dc90a27",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/OriginalQuietQuantitativeSupport.olean",
+    "$PATH_1/project/EulerLean/Patch/OriginalQuietQuantitativeSupport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.OriginalQuietQuantitativeSupport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.OriginalQuietQuantitativeSupport",
+  "object_sha256": "3da4627ab49d81045ab8c92afb3e269b5b38d1f48918d4d8f989a1588a45dfbc",
+  "seconds": 16.192187,
+  "source_sha256": "aea118a1057c3f0aa829906dde2f021a7baebb1810ec5b68424f48adda4da323",
+  "started_utc": "2026-12-02T18:52:25.881276+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d77c3d1ad2ba6823997888c0f6760082c3b3927f8c7956725eccdcc7c0be60a6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/OutgoingFeedbackDecayIntegrals.olean",
+    "$PATH_1/project/EulerLean/Foundation/OutgoingFeedbackDecayIntegrals.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.OutgoingFeedbackDecayIntegrals.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.OutgoingFeedbackDecayIntegrals",
+  "object_sha256": "e7f3d047b72880746ad7e1b32839825b06a4d509dd4abfbb10d7e291877e2e31",
+  "seconds": 11.357527,
+  "source_sha256": "a498359dd64bebb50d7f2f7b28622b111e39684a33f83f03c1c2cc91a6878a22",
+  "started_utc": "2026-12-02T17:23:34.702778+00:00"
+}

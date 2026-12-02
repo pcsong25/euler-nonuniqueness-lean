@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9e006344c4f75491b682c52724974267497b25dc9dcaf7c75360d2dfeb218038",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/SourceFourProbabilitySpatialFarfield.olean",
+    "$PATH_1/project/EulerLean/Patch/SourceFourProbabilitySpatialFarfield.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.SourceFourProbabilitySpatialFarfield.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.SourceFourProbabilitySpatialFarfield",
+  "object_sha256": "7f3869a0d958b58e882051e17499035bbdd435f482a2ea266af3997d59f21132",
+  "seconds": 18.521194,
+  "source_sha256": "b649e9a3dac10886c79e375f644805a79b3e7ebf12b3cb0daa3e06bd5a2e8c03",
+  "started_utc": "2026-12-02T18:10:12.720841+00:00"
+}

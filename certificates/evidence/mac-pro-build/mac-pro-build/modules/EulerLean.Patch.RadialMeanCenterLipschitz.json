@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2429b3098f7772d7f06c7fd534619ae430080e46a88cc832ecdb7cc6f5a9c92a",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialMeanCenterLipschitz.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialMeanCenterLipschitz.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialMeanCenterLipschitz.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialMeanCenterLipschitz",
+  "object_sha256": "091f9edd9b4e22c9ee071fed4b0fbd062373aacb66f45dd718847c15452a7bbb",
+  "seconds": 13.995579,
+  "source_sha256": "c9ad4b23693c3e983aa18b48e893fef1e7a9f033e0b26f45f58f4ce2169793ed",
+  "started_utc": "2026-12-02T17:50:56.389598+00:00"
+}

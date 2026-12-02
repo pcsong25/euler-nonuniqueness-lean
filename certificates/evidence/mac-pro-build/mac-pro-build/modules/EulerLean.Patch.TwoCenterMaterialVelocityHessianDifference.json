@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3cf9ebd10c49da6a176dbdbac4b21a2ed66d64ecff621c4babbb44868d3899a5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TwoCenterMaterialVelocityHessianDifference.olean",
+    "$PATH_1/project/EulerLean/Patch/TwoCenterMaterialVelocityHessianDifference.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TwoCenterMaterialVelocityHessianDifference.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TwoCenterMaterialVelocityHessianDifference",
+  "object_sha256": "7f04d728767e003485395f468945a139cb8508c04689b4fe03aed9c0945cc0b6",
+  "seconds": 22.879846,
+  "source_sha256": "a88de666762881585b21223c66afa4c0dc821f2645c0ad18836c6ab9e43d8c4f",
+  "started_utc": "2026-12-02T18:11:48.182703+00:00"
+}

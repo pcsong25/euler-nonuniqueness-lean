@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "f5bc173fd645317e4be7de8a697318ba97bd7ad588d1fae71bc721b3ba5890f3",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/MaterialJetUncurrying.olean",
+    "$PATH_1/project/EulerLean/Foundation/MaterialJetUncurrying.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.MaterialJetUncurrying.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.MaterialJetUncurrying",
+  "object_sha256": "57bc7d4a9380da4182f49ded0015032d818e645a6cde9d7cfd63de1fa7b1ec1e",
+  "seconds": 18.12035,
+  "source_sha256": "6dbca749835ba5a4cbe645cffb1b95d97c4da009a09be14b9c745966655bd7e9",
+  "started_utc": "2026-12-02T17:22:50.975367+00:00"
+}

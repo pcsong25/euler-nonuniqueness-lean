@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "7fe863ff830d000748af718b00112f770b1f5ee817a1e84135459b943241ecf9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/ClosedTimeSpatialExtension.olean",
+    "$PATH_1/project/EulerLean/Foundation/ClosedTimeSpatialExtension.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.ClosedTimeSpatialExtension.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ClosedTimeSpatialExtension",
+  "object_sha256": "5e8cc7116976c16aead2cffb9c9a0f169e790a38229c276f68cbb54eb9ba46cd",
+  "seconds": 8.369931,
+  "source_sha256": "f13ce07ba64f138febc701fc9d9ea66cb377a72ead387678df79e3d1a0dca213",
+  "started_utc": "2026-12-02T17:22:06.646818+00:00"
+}

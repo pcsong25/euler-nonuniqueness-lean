@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6ccf57e56b8780e0e041207b6330ce375f46ea32417c419115cad9b7b6ad1141",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/MaterialInitialStripEnergy.olean",
+    "$PATH_1/project/EulerLean/Patch/MaterialInitialStripEnergy.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.MaterialInitialStripEnergy.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.MaterialInitialStripEnergy",
+  "object_sha256": "e2e6e5bcff032d8f90212057f3dd5aba617d83d855fa51745f1f4c343bbcde72",
+  "seconds": 17.861189,
+  "source_sha256": "831a97740bab44521b0d5b40dd67fef174412ea39f74e8c6d5a8b85591c14f1d",
+  "started_utc": "2026-12-02T18:19:21.305149+00:00"
+}

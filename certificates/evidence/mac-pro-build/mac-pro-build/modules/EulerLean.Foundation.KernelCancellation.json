@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b2b440627eabafe35dd431951b4361d2562996b75fb37cf70c277457e45f67d5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/KernelCancellation.olean",
+    "$PATH_1/project/EulerLean/Foundation/KernelCancellation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.KernelCancellation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.KernelCancellation",
+  "object_sha256": "faf3c0ca02dae6cddcea7207f5bc9e6f544e9f57e76646c2b00116b2bb23d00e",
+  "seconds": 10.852237,
+  "source_sha256": "f692ef5fa3df65b9b67c90774668b20b2552143f39e76d6d253a6eec8b8059fe",
+  "started_utc": "2026-12-02T17:24:26.298738+00:00"
+}

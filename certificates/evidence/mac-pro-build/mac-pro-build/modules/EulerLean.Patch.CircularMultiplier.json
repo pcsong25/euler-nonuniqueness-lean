@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8a2aedff35e3f95ef122c2dd08ebdbd2ea14492650ca5a89e3e19ce51600195e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CircularMultiplier.olean",
+    "$PATH_1/project/EulerLean/Patch/CircularMultiplier.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CircularMultiplier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CircularMultiplier",
+  "object_sha256": "7d583b706c319b369f3fcd42d74b78f1df28a1adb893e5e48e3ddd4b1f5e7594",
+  "seconds": 9.719661,
+  "source_sha256": "3ecf1be05fe1d6a8463bb7886155e8dcf61ce0a4871a5a5db9c4be48ec07a09a",
+  "started_utc": "2026-12-02T17:28:31.040933+00:00"
+}

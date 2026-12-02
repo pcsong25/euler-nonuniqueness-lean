@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c9f90fe4bcd1f661e3adb3eedb09d051946449295894f3455df961dccb6625ea",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/CompactFamilyBound.olean",
+    "$PATH_1/project/EulerLean/Imported/LeanPDE/CompactFamilyBound.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Imported.LeanPDE.CompactFamilyBound.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.CompactFamilyBound",
+  "object_sha256": "825b8c87283effc726ae651793b864b1940b64841ca940f9bf22cd0257907851",
+  "seconds": 7.868732,
+  "source_sha256": "6c1d0b0a09f9822ace2a811c9db3388b216579fe6cb1f2ac0fc4cd0f0a7117c6",
+  "started_utc": "2026-12-02T17:27:00.098597+00:00"
+}

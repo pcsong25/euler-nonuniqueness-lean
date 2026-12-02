@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8bbdf882df842a0853c2dde40c04d239c74c2adf23b677fa7bb6432f3c4bebbe",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/WeightedLpInterpolation.olean",
+    "$PATH_1/project/EulerLean/Euler/WeightedLpInterpolation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.WeightedLpInterpolation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.WeightedLpInterpolation",
+  "object_sha256": "5e91b5b0e4c11a134662ef24287bfd88f6f47e68d644c7221cc9e175821280c1",
+  "seconds": 12.176762,
+  "source_sha256": "adf5f880ecc429947890cdb697ea6cdce85696ff0dbb1d6dd50bee602c110f91",
+  "started_utc": "2026-12-02T17:25:25.529655+00:00"
+}

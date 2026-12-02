@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c56e1d3ea7b1cb0c2ee8dab904c7f27fbc6123ff5af6ac421a867835d4a57c24",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/LocalPointEnergyTransport.olean",
+    "$PATH_1/project/EulerLean/Patch/LocalPointEnergyTransport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.LocalPointEnergyTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.LocalPointEnergyTransport",
+  "object_sha256": "27246a6b7e7ac02db1979518830b7c03f8b8639dd5f8571e9f9d5172232522ac",
+  "seconds": 12.230031,
+  "source_sha256": "78bb403ba2c8e6e23560535bc3563e91d4c256cdf5d650351961e7db815250a1",
+  "started_utc": "2026-12-02T17:39:51.781605+00:00"
+}

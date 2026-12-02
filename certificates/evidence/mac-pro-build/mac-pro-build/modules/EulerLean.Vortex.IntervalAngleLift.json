@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9e93bbccc14d039db8d9cc09e70a53ed680596d74ff0431d6c5265d9a3611607",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/IntervalAngleLift.olean",
+    "$PATH_1/project/EulerLean/Vortex/IntervalAngleLift.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.IntervalAngleLift.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.IntervalAngleLift",
+  "object_sha256": "cedcfdde591cfb9d14f5cc1190db8a3afad429d6ce8fcf6873b9ec6bec64cf8c",
+  "seconds": 11.033046,
+  "source_sha256": "00d06c74b8b4c5ad31f61e6436d9b28bbb196a67ac4c2a6d2d73f74cde0a987c",
+  "started_utc": "2026-12-02T17:31:33.786996+00:00"
+}

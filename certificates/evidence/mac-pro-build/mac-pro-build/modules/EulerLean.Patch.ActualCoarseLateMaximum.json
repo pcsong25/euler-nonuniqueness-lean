@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8d2a271ea7b4102fa0a85b1832c9c594e6eec7e28817943679fcf3a2cc37ac2b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ActualCoarseLateMaximum.olean",
+    "$PATH_1/project/EulerLean/Patch/ActualCoarseLateMaximum.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ActualCoarseLateMaximum.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCoarseLateMaximum",
+  "object_sha256": "887e8a6759ed76a8808bdb890cb077d591997363327d790d01dbb3c85be5c554",
+  "seconds": 21.373136,
+  "source_sha256": "83ab87d4ccdc65132face587b0acc0993d032e5691e5e1a1c8bd25135e66d6e3",
+  "started_utc": "2026-12-02T18:48:24.754918+00:00"
+}

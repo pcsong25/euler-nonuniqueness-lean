@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0705b7958056858435535d55caa432ca8bca5b3d809b0a4bb7a1b35d7da65fa5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/SpacetimeVorticityL2.olean",
+    "$PATH_1/project/EulerLean/Euler/SpacetimeVorticityL2.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.SpacetimeVorticityL2.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SpacetimeVorticityL2",
+  "object_sha256": "b3d3118ed4963d071170e6ed1ea743b0326a91dfd1b47cc0aa6b194de10e7f9e",
+  "seconds": 12.751678,
+  "source_sha256": "04cc538ce193ba9301fab3cafd53015320d53e15ca3e81b9ba75aee257e03ffa",
+  "started_utc": "2026-12-02T17:35:50.813904+00:00"
+}

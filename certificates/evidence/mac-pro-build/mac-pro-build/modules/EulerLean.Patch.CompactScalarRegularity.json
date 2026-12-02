@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "677d56de4d75782378d2fffdb61fef470549d2821c80fadd712c2048ac1e55c6",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CompactScalarRegularity.olean",
+    "$PATH_1/project/EulerLean/Patch/CompactScalarRegularity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CompactScalarRegularity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CompactScalarRegularity",
+  "object_sha256": "c3adc8f69a7b0d945aacc403f644f000bf4c720603f236dca61b69008468d9fc",
+  "seconds": 10.429696,
+  "source_sha256": "e9fa2df9434982d79e1fe4420f5eda849a509de1f6eb2a67fbd7d48bddf498ec",
+  "started_utc": "2026-12-02T17:28:50.310931+00:00"
+}

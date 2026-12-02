@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "afc89216f9c32790bb517c1a6075eb9f60cd36551dbb61ab48569d3ffc01de10",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/StaticMPComposition.olean",
+    "$PATH_1/project/EulerLean/Euler/StaticMPComposition.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.StaticMPComposition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.StaticMPComposition",
+  "object_sha256": "b328c2c4f72280b7eaad55c3d0c349f5d003597dc7657ddd4d6e5c0ec4be3366",
+  "seconds": 13.387335,
+  "source_sha256": "606d92dd91b258975f361beae4f8ae99d898b97677c65f2c63791cadef132b59",
+  "started_utc": "2026-12-02T17:43:58.919643+00:00"
+}

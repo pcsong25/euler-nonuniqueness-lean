@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6d7da35cd23dfc1175f54c20c63cb54ee55c0110737d0466ae1087a45decc1b9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/PreservedMiddleCanonicalHistory.olean",
+    "$PATH_1/project/EulerLean/Euler/PreservedMiddleCanonicalHistory.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.PreservedMiddleCanonicalHistory.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PreservedMiddleCanonicalHistory",
+  "object_sha256": "a092e497776951971ecfa4c3701e7cbf5dc1467e45d72bc3e585addb99faf078",
+  "seconds": 13.720515,
+  "source_sha256": "84fb8f608755673bef35f610f1d109539fa296a38611b16c3acc9c297e1b351e",
+  "started_utc": "2026-12-02T17:44:56.371596+00:00"
+}

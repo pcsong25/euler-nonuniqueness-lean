@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "899861605ab7a53d81008aeb13ad9ad76f81c562d4a28abff77206058aa69671",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/InteriorTestStream.olean",
+    "$PATH_1/project/EulerLean/Euler/InteriorTestStream.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.InteriorTestStream.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.InteriorTestStream",
+  "object_sha256": "3a053fb499a5a04f71efbc60af777ab9d255d276cf393f29ae9b476a9e237371",
+  "seconds": 10.891531,
+  "source_sha256": "16eec3962d11e2263e15045ef5b37f3fa32f254bfe659cee52cd81bce0b1d5b8",
+  "started_utc": "2026-12-02T17:27:57.014213+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0f282133fecc893858c80271a81b9767a632ff255303c42aa19f2f7536938ea8",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/LagrangianKernel.olean",
+    "$PATH_1/project/EulerLean/Euler/LagrangianKernel.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.LagrangianKernel.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.LagrangianKernel",
+  "object_sha256": "d49fa86025f526b439f1c774e07904954a451b1f5e8a6c41bac4a69a53580e0e",
+  "seconds": 10.801743,
+  "source_sha256": "97af46c1186602006828d0056d3dab3dc8beb52f2de9873bfdd0879b99c239dc",
+  "started_utc": "2026-12-02T17:26:12.438438+00:00"
+}

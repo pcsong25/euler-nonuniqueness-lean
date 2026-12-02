@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e46ac72035722a3e547aca200f6490cc1a3c6f99aed7f5a5c53fa76c7cc52102",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/FlowDriftCompositionLimit.olean",
+    "$PATH_1/project/EulerLean/Euler/FlowDriftCompositionLimit.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.FlowDriftCompositionLimit.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FlowDriftCompositionLimit",
+  "object_sha256": "44534df25b8007414141489ef283420345ea07f76fc2d5a91552b79b7da88c07",
+  "seconds": 13.805603,
+  "source_sha256": "8d7bf9ed0e594b8ed01d272991a9d658c81e827238cb29946daf14a7d8f5ce1a",
+  "started_utc": "2026-12-02T17:45:07.231935+00:00"
+}

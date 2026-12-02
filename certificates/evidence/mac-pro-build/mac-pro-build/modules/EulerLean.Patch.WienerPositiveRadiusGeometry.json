@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8f46717e7546b4c49dd76c5dccb0ba87496cb05d36cc0db1040511d98ecfed82",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerPositiveRadiusGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerPositiveRadiusGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerPositiveRadiusGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerPositiveRadiusGeometry",
+  "object_sha256": "2c43541d504d11a5096d51d9b85f2dcd9a8bfdf85b919fafcb80dd3520047c0d",
+  "seconds": 13.262998,
+  "source_sha256": "2759de68d0b205d574a36bf3076df4cba3d68094aafb3292e95e8ae1dc180883",
+  "started_utc": "2026-12-02T18:05:32.182741+00:00"
+}

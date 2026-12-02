@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9bf17b2bf25c850c7cacc629e4d40586b363e4c8a193d88aa49dca762b185ffa",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapAdjacentPhysicalGradient.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapAdjacentPhysicalGradient.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapAdjacentPhysicalGradient.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapAdjacentPhysicalGradient",
+  "object_sha256": "9fac81c43b86e7e0c3974054ceb7c70d34a4db39ec937755ede3fdeaa8786af0",
+  "seconds": 20.910774,
+  "source_sha256": "f3e6e23d984994444b0048fdae9be6d0bba0decce07d1c23d4b155ce9ca3389f",
+  "started_utc": "2026-12-02T19:08:45.043624+00:00"
+}

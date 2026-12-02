@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d258ec7edacb9125018e56ccd980472856717b822dc7cd0adde573ed0001823f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerSlowPhysicalEvolution.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerSlowPhysicalEvolution.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerSlowPhysicalEvolution.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerSlowPhysicalEvolution",
+  "object_sha256": "4fe6bac32487b4a339a9ec051baaf4f9b9203c8b45388ce3f60e15d6c3b6c059",
+  "seconds": 15.558982,
+  "source_sha256": "eceeea6f563580949914fc5cf4e9abf52123461cd7cdd05af0df60e46e7309c9",
+  "started_utc": "2026-12-02T18:14:42.623281+00:00"
+}

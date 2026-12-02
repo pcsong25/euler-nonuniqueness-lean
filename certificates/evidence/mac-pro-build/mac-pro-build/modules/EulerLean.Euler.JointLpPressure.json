@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "471fd775dc8eb926e4a735157ca259ac09442108f948daeb6f9f257df971c400",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/JointLpPressure.olean",
+    "$PATH_1/project/EulerLean/Euler/JointLpPressure.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.JointLpPressure.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.JointLpPressure",
+  "object_sha256": "398183bbb77a0bafd7a12e850ab550443354d673b96194efd41eb254cee3f9fe",
+  "seconds": 13.88147,
+  "source_sha256": "8bf52c3e8782c74eac5e1f38c6279f4a4cb881ddeb165f26f5783f6acb32d569",
+  "started_utc": "2026-12-02T17:41:49.906792+00:00"
+}

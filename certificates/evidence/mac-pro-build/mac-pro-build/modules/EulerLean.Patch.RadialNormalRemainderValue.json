@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4e87f233e313546821c7b97db56ead969a3ef44e0b2e253a4e93b18ca7cd4c01",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialNormalRemainderValue.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialNormalRemainderValue.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialNormalRemainderValue.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialNormalRemainderValue",
+  "object_sha256": "9df5e9a243ae9920d8b624b01171b6926d6e37ab3e024ac26a50d1bc60d25701",
+  "seconds": 13.835515,
+  "source_sha256": "e98f8cefcd9715411980cd3375124fe68616702eb5209fa23c463d577d9e0c47",
+  "started_utc": "2026-12-02T17:40:17.394479+00:00"
+}

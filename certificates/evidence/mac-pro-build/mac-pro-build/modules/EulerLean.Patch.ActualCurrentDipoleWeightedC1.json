@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "3487983557f4f90ee9b89bdff541187e07d40d191bdee1ff691fc5ef6c015838",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ActualCurrentDipoleWeightedC1.olean",
+    "$PATH_1/project/EulerLean/Patch/ActualCurrentDipoleWeightedC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ActualCurrentDipoleWeightedC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ActualCurrentDipoleWeightedC1",
+  "object_sha256": "942231bd9d103235969e1a65d970296cf9e192cfb1d5ab7a6316b730512e2346",
+  "seconds": 16.601175,
+  "source_sha256": "ca33d944ae62afa9faf0aae579cf9f825e616a6bb712cf4a3c2de932df839a89",
+  "started_utc": "2026-12-02T18:16:50.476993+00:00"
+}

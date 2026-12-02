@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "8b0c31133b4ad432f8006c02e40364d5152370c15ca97eb6050af8d3e065eb1d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapCompactArcOffset.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapCompactArcOffset.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapCompactArcOffset.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapCompactArcOffset",
+  "object_sha256": "09bafb4cca95106eb47ef0dd5747ff789bc4fb7a52c6a0d113e40d0cb3b593e2",
+  "seconds": 18.686093,
+  "source_sha256": "d1229350cce16cc830b400469a5f01b3f6e9d7f56444c51b92cf8580c7d0b98c",
+  "started_utc": "2026-12-02T19:06:27.184964+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "57a7005151d30dd39b1f057e6fb3c73b65cefdbd8689bf48a3f998332b631373",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapPrimitivePayment.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapPrimitivePayment.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapPrimitivePayment.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapPrimitivePayment",
+  "object_sha256": "136ec8439b79129b842da08d22043a4904bf106cc130f430d0ff8f3f8396c6f7",
+  "seconds": 18.86284,
+  "source_sha256": "bec6c98fe8552bdf7534f764e5dcb8eff9216977950a7e60849a76cbe3313fc7",
+  "started_utc": "2026-12-02T19:11:03.566657+00:00"
+}

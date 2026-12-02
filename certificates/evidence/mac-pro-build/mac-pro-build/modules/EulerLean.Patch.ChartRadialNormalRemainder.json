@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fe2a1f524f18ed3da6ee2b9b4ce14dc79bd43208d330e91148d4f14e7dd7b518",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/ChartRadialNormalRemainder.olean",
+    "$PATH_1/project/EulerLean/Patch/ChartRadialNormalRemainder.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.ChartRadialNormalRemainder.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.ChartRadialNormalRemainder",
+  "object_sha256": "80bce990a37ff2aaba98c7b6cba4c5b7b0fc36841f4e366e9588d138315dccfe",
+  "seconds": 16.000588,
+  "source_sha256": "9d15e1745892f050a2e6e33c47565df864d89412ea5cbb82b30dff60bce192fb",
+  "started_utc": "2026-12-02T17:48:05.012809+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "4595cbb2cd3c6652c0798ec18af79a956e53e917ccace15906b9ae57ea9da22b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/MovingL1CompactIntegral.olean",
+    "$PATH_1/project/EulerLean/Foundation/MovingL1CompactIntegral.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.MovingL1CompactIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.MovingL1CompactIntegral",
+  "object_sha256": "ac863bcae3073161d2065e3f85057259b38464290c4bf6607517a7828a8d1cc1",
+  "seconds": 10.730585,
+  "source_sha256": "000b4f4026661602ee761930d7825c722964c7a3581ce0aadb01fe395136ed49",
+  "started_utc": "2026-12-02T17:22:59.135574+00:00"
+}

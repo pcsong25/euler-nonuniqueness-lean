@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "12dd492aed458e9489c2c9480263224fd81c29cdbc16dc3516587ecee5799bd5",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/FourierReconstructionProduct.olean",
+    "$PATH_1/project/EulerLean/Patch/FourierReconstructionProduct.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.FourierReconstructionProduct.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.FourierReconstructionProduct",
+  "object_sha256": "380f0a000728426e76b582ff213bd4a8bd29fbe7fd6576fca2fb6d2dfa833daf",
+  "seconds": 11.94819,
+  "source_sha256": "c89247cb7036e0be033b57183defc8ab9a966ce2fba83a8cd3e0ac3df9d18cb2",
+  "started_utc": "2026-12-02T17:31:41.438419+00:00"
+}

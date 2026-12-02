@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "47d6d2fe88bcf3959853b8e200d1c97feceb7ba6f641199afb10ea724daf150c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/WienerReciprocalLaw.olean",
+    "$PATH_1/project/EulerLean/Patch/WienerReciprocalLaw.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.WienerReciprocalLaw.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.WienerReciprocalLaw",
+  "object_sha256": "6ef23d2f7b81fa27e0f7fac2b845863ec83595776031365c81903b71d3054748",
+  "seconds": 11.022018,
+  "source_sha256": "f9a7313ed9b235593e1a7d6433526843602ae8f200768fb0aca5cc2cb2781fd2",
+  "started_utc": "2026-12-02T17:32:41.425485+00:00"
+}

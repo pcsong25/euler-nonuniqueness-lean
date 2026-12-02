@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a31aee845a762012b96ed66af23488d45d58403f1f5fa773bff9c45d243ea75d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/OsgoodPicard.olean",
+    "$PATH_1/project/EulerLean/Euler/OsgoodPicard.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.OsgoodPicard.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.OsgoodPicard",
+  "object_sha256": "9261f5abdb20e76efd0b5d60a9b2298ec2a27057ae2256d22fc5bf03dd381301",
+  "seconds": 12.236275,
+  "source_sha256": "4d54fcb6583063a03d5d0fa5707e215305840b3c47fa4e192df70584c90a1e08",
+  "started_utc": "2026-12-02T17:25:46.727125+00:00"
+}

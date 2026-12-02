@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c8a33ab7e84ecfe828c7a3d7aa38a61cf54f98a70958bf132c9aefeed520f08c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/L2MultiplierCore.olean",
+    "$PATH_1/project/EulerLean/Imported/LeanPDE/L2MultiplierCore.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Imported.LeanPDE.L2MultiplierCore.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.L2MultiplierCore",
+  "object_sha256": "08ab385baf9c73fc7acfa5880a09e8f50741272e9e82ebf063c389a430b88430",
+  "seconds": 12.757357,
+  "source_sha256": "f871d50beac2ebbbf2a9b323b1f0dcc560a6d87264102ecd39221a6c321a9891",
+  "started_utc": "2026-12-02T17:27:17.556959+00:00"
+}

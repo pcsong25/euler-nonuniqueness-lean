@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "0c9a97f97e3cd45e61c020bb3538050828bd625af6312c96bcbd454cbddbbd3e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/SpatialJetMaterialDerivative.olean",
+    "$PATH_1/project/EulerLean/Foundation/SpatialJetMaterialDerivative.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.SpatialJetMaterialDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.SpatialJetMaterialDerivative",
+  "object_sha256": "670d111401e7877e5c2eba0c22f46ac8a2d5af4a399bc4774abe2db2dadc80ed",
+  "seconds": 12.072899,
+  "source_sha256": "05c739bd669e24334807540f1fd7a3c4629f289fb2a1195d84870b5c01504abf",
+  "started_utc": "2026-12-02T17:28:15.156372+00:00"
+}

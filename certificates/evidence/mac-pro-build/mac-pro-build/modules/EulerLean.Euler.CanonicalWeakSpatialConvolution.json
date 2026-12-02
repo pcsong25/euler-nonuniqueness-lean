@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9c9508f864ea2a21477f09a44c559bc0fc7d6f4a6fa87711382d0776fe886943",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalWeakSpatialConvolution.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalWeakSpatialConvolution.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalWeakSpatialConvolution.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalWeakSpatialConvolution",
+  "object_sha256": "21ca11cb5d1e18f477501f28f33dbf4279a97d51d0987fdf90ad10be72dfc2d6",
+  "seconds": 15.737703,
+  "source_sha256": "3065d515b39af0c37f2567ca35297746b6e432db6a1029ab1b8607fb24d6af5b",
+  "started_utc": "2026-12-02T17:44:41.298021+00:00"
+}

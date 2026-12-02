@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fb5fd587d5a79db95aecd0275ae6eea6daf49133c1801ae06baf05b83d55b190",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/NonselfSpatialAllDerivatives.olean",
+    "$PATH_1/project/EulerLean/Patch/NonselfSpatialAllDerivatives.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.NonselfSpatialAllDerivatives.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfSpatialAllDerivatives",
+  "object_sha256": "cc9b2f62d0db8879daf085cb9bd76e3ca1c8153b23aa67f0801e1121f39e1de8",
+  "seconds": 12.435467,
+  "source_sha256": "a8090000b00e5a8ea847e547f809348d7ee2cbbd40f7630b7a2a5b08e72d9f73",
+  "started_utc": "2026-12-02T17:38:09.352636+00:00"
+}

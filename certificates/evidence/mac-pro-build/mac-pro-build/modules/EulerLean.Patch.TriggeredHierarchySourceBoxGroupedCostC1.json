@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "564b7f5de04160972cead5658a97857779f10f0dbdd9f5ee7908db8599a1dd1f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/TriggeredHierarchySourceBoxGroupedCostC1.olean",
+    "$PATH_1/project/EulerLean/Patch/TriggeredHierarchySourceBoxGroupedCostC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.TriggeredHierarchySourceBoxGroupedCostC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.TriggeredHierarchySourceBoxGroupedCostC1",
+  "object_sha256": "37ba003bde3a2463719679f247029bb1a270497d4e417939409e181b4d328765",
+  "seconds": 15.279191,
+  "source_sha256": "a129731f6a3a619956064bdad83b771b3b254c7b967f302d1828a549a27e0df3",
+  "started_utc": "2026-12-02T18:07:45.243120+00:00"
+}

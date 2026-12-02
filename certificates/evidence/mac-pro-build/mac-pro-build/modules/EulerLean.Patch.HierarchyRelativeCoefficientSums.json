@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "98e6c65ec631a25076a2986b0303900f44fb0b9102ab5630b296f5aeb73800d1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyRelativeCoefficientSums.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyRelativeCoefficientSums.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyRelativeCoefficientSums.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyRelativeCoefficientSums",
+  "object_sha256": "7d5dc2429b3a3373c5a757a77e78fcbf63de88a1552940350b8e848bd4becfd3",
+  "seconds": 11.733956,
+  "source_sha256": "dacc9339aa8504320327cce26be95561e94f675818d83f392873a7704108646a",
+  "started_utc": "2026-12-02T17:35:19.702358+00:00"
+}

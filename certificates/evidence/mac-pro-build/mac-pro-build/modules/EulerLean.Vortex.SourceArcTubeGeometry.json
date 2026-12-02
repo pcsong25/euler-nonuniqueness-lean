@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fd4f59032c8032e0c1e195143d5dc6d160bfccec05cb8aca04cc42532569944c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SourceArcTubeGeometry.olean",
+    "$PATH_1/project/EulerLean/Vortex/SourceArcTubeGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SourceArcTubeGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourceArcTubeGeometry",
+  "object_sha256": "f1acab35e2237316ec0e71406bbbf1d222dc7b1cc64c5975918bef04fa4a24c1",
+  "seconds": 11.749612,
+  "source_sha256": "c6bb3d93ebb243754bfac863c20275e3d0759c9857fc89e153d15853ce3cb9d4",
+  "started_utc": "2026-12-02T18:02:09.339177+00:00"
+}

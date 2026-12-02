@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d97923c0a2de66a84aaa3c5999ce1491f3448b342766be7854cd0a4222619644",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/SmoothedResidualDifferentiation.olean",
+    "$PATH_1/project/EulerLean/Euler/SmoothedResidualDifferentiation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.SmoothedResidualDifferentiation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothedResidualDifferentiation",
+  "object_sha256": "c1420527390d9bb3f9fb136576d1b09e3498df01042cb057f8f9f5968becb11c",
+  "seconds": 11.918589,
+  "source_sha256": "91e5cd9adfca4ddd7b31350a1a2c651b5dd8bf56329456769bdc8e23cbd5f28b",
+  "started_utc": "2026-12-02T17:27:52.622656+00:00"
+}

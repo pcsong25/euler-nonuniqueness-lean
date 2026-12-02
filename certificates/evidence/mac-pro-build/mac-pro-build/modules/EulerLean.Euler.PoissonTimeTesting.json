@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "d172ec116132f1001c5b362c5282ed73c23e514221cce03a1c86b7a290b118a9",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/PoissonTimeTesting.olean",
+    "$PATH_1/project/EulerLean/Euler/PoissonTimeTesting.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.PoissonTimeTesting.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PoissonTimeTesting",
+  "object_sha256": "f112a1b9979fbe24207504572a6cfd2bcd2f914d78ab82373905796fa1e47dca",
+  "seconds": 16.062025,
+  "source_sha256": "03ed78daaa4645a4ca0e5e7c482e81d18bb2d0c360ba28476d1010330e575c44",
+  "started_utc": "2026-12-02T17:36:38.961158+00:00"
+}

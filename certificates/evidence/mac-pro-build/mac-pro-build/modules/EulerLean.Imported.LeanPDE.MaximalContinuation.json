@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c79eccbfe5b4fe29214f811747d530483c034b3943bfe9cfed2f3140ee1853fb",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/MaximalContinuation.olean",
+    "$PATH_1/project/EulerLean/Imported/LeanPDE/MaximalContinuation.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Imported.LeanPDE.MaximalContinuation.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.MaximalContinuation",
+  "object_sha256": "b20cddccb28bdd544979cbd55bd24ff163c48a3e04bc1f28393bd979c34f2b04",
+  "seconds": 9.87217,
+  "source_sha256": "2115f17e896587150efa9505f6da2af674b251f79e31e8ff1f256e859f811985",
+  "started_utc": "2026-12-02T17:27:57.389349+00:00"
+}

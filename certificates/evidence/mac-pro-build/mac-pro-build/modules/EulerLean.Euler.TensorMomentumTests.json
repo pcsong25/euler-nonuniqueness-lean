@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "551af743df2a0f6dec448bf3f6deda011c644382fb97d90cb5a60594fee72816",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/TensorMomentumTests.olean",
+    "$PATH_1/project/EulerLean/Euler/TensorMomentumTests.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.TensorMomentumTests.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.TensorMomentumTests",
+  "object_sha256": "b00bfe7afd07e4e88fd5b1285cde1854b166c833d8de8c218aea742a7956ee21",
+  "seconds": 12.228586,
+  "source_sha256": "9eaef35dc58a3a2d76d56e9e9040e3462230dfa80d05b7508f8dc9ff7bcf52ea",
+  "started_utc": "2026-12-02T17:24:03.602045+00:00"
+}

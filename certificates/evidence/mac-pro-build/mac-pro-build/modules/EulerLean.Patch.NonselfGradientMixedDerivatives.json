@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b3e6167a43bc9f819a0bc3dc089b2e1d0e4af099e36ca50def048971d3a1cac2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/NonselfGradientMixedDerivatives.olean",
+    "$PATH_1/project/EulerLean/Patch/NonselfGradientMixedDerivatives.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.NonselfGradientMixedDerivatives.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.NonselfGradientMixedDerivatives",
+  "object_sha256": "b6a689f01e641a36025dd83641bcb591ce4ed5607895e421450a4180c47a876c",
+  "seconds": 16.470014,
+  "source_sha256": "6e1c520c7fe41faa1a587a38e09ae3f7650f20795a843ff59d6381ba54c136fb",
+  "started_utc": "2026-12-02T17:47:44.139486+00:00"
+}

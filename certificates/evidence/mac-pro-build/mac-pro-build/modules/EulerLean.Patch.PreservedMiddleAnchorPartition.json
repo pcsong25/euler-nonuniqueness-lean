@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2815702b739e81f9a797ec2d2c4864833588119335cb37aa7abee9eb3007660d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PreservedMiddleAnchorPartition.olean",
+    "$PATH_1/project/EulerLean/Patch/PreservedMiddleAnchorPartition.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PreservedMiddleAnchorPartition.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PreservedMiddleAnchorPartition",
+  "object_sha256": "076dab093629bdda3bb6897d2611fb7cc7873d4d4b2d8b6bd7653e0ac01cb0d4",
+  "seconds": 12.369005,
+  "source_sha256": "761516ee47c56a18e15c40d3d3c04c5226da1fa85bb3499963f6b2f2e03fa7fe",
+  "started_utc": "2026-12-02T17:47:07.043174+00:00"
+}

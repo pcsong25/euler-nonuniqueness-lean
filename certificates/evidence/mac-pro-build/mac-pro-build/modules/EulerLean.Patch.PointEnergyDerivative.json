@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "1c85e41b3ccd77d5808d3e03fe72d9a53f2650df9527838a6b4afaf5091edcb1",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/PointEnergyDerivative.olean",
+    "$PATH_1/project/EulerLean/Patch/PointEnergyDerivative.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.PointEnergyDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.PointEnergyDerivative",
+  "object_sha256": "84522aa4a42025669c405967498a19f38f95d9ea2e1c6f694fc05afc81867233",
+  "seconds": 11.593591,
+  "source_sha256": "d72cc267c5cd5ac350eb41dd15e8927453734cc9e913f236817b917aaf754f72",
+  "started_utc": "2026-12-02T17:38:20.429193+00:00"
+}

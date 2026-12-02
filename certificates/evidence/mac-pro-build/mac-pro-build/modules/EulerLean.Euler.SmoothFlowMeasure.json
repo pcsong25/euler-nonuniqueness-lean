@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "2042f6ebe8590b50e6898561429fcbe1087a3cf271f53fc161d8c3b669695194",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/SmoothFlowMeasure.olean",
+    "$PATH_1/project/EulerLean/Euler/SmoothFlowMeasure.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.SmoothFlowMeasure.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothFlowMeasure",
+  "object_sha256": "f8be2a83c1b910f20e569acdb9fc29af1356cf8006105711bd7f8c1773a1614f",
+  "seconds": 10.767214,
+  "source_sha256": "471b475e493baa73e90a83021c77d222ef1da7f1eb7310d5cbe47d1868dcd06e",
+  "started_utc": "2026-12-02T17:28:43.251003+00:00"
+}

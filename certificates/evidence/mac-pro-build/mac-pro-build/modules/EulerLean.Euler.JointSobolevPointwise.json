@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "5d7bac8ef098001846fa42e24c440166db6bcb07b7bfe5a4e4c44d5b4096d4c7",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/JointSobolevPointwise.olean",
+    "$PATH_1/project/EulerLean/Euler/JointSobolevPointwise.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.JointSobolevPointwise.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.JointSobolevPointwise",
+  "object_sha256": "16a2f51cc1ea96c11c430ddcde7f54f1e59cbac5dcb0da618cdc0c8a48aa1ce5",
+  "seconds": 14.767708,
+  "source_sha256": "2ef2c4d87c0e81936cc178975f5870dcb29162b1866798667be03897af27a9c6",
+  "started_utc": "2026-12-02T17:43:07.716469+00:00"
+}

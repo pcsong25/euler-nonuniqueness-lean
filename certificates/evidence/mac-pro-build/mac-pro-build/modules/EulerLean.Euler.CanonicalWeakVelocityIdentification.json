@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "94e4667021f2c1cdca1d377c0b38a7ce332cddef189c423e5fd02d874ab1d800",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/CanonicalWeakVelocityIdentification.olean",
+    "$PATH_1/project/EulerLean/Euler/CanonicalWeakVelocityIdentification.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.CanonicalWeakVelocityIdentification.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.CanonicalWeakVelocityIdentification",
+  "object_sha256": "09f011a17f201cc11d492494dc7545da28aff4c7ee65cf0b2e105384e47264e2",
+  "seconds": 14.239065,
+  "source_sha256": "8fa0eec317d530b6f9d6fdf431654b6ae31b96244060f7f0eed714ef273bbcd6",
+  "started_utc": "2026-12-02T17:44:57.038653+00:00"
+}

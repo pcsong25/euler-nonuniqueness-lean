@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bc8f295bd12ed8c130204f2d0f9e6930ce9627f64e68f542d1ff502ac0401c97",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/FiniteDiskCrossingNeighborhood.olean",
+    "$PATH_1/project/EulerLean/Euler/FiniteDiskCrossingNeighborhood.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.FiniteDiskCrossingNeighborhood.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FiniteDiskCrossingNeighborhood",
+  "object_sha256": "b8d35796f876a8866bf372b1cb189eab020d512e4ec1f2a09e9e48454b001954",
+  "seconds": 15.046571,
+  "source_sha256": "44310b3fb5b67f25a0b1f0157b5d8084f7ae4a825a515a399c083498a03d1e36",
+  "started_utc": "2026-12-02T17:50:31.055417+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e0f83cfa4ccd1b6eeabc8cb0398296ad4e86e14a6b88646a098f8d9298d22fee",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/RieszGradientKernel.olean",
+    "$PATH_1/project/EulerLean/Euler/RieszGradientKernel.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.RieszGradientKernel.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.RieszGradientKernel",
+  "object_sha256": "48f540ac734733fdf01b9e332bd0923a94b361063598615e61e9cb6468346966",
+  "seconds": 17.500206,
+  "source_sha256": "2a173f7cc2cc502786e767b308bc6ee2b0d5c8387a39fba38f7781d8279810c8",
+  "started_utc": "2026-12-02T17:39:07.489288+00:00"
+}

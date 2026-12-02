@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "69bac0a635899e045cdb55665bc5fe0ba639497ea06b7d68c0d83a8cf6b5698e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/PressureClassContinuity.olean",
+    "$PATH_1/project/EulerLean/Euler/PressureClassContinuity.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.PressureClassContinuity.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.PressureClassContinuity",
+  "object_sha256": "45e45dce3101cda7e3c5db4d6cb36cacb5be579885a2f20a727a3df484c05556",
+  "seconds": 13.744775,
+  "source_sha256": "04100848beb0c44077abd865722767281930e43748a88b68de713297dd290a26",
+  "started_utc": "2026-12-02T17:35:57.785167+00:00"
+}

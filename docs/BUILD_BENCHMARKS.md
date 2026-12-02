@@ -1,45 +1,59 @@
 # Build benchmarks
 
-The reproduction method compiles Euler project sources with matching cached public dependencies. It does not rebuild Mathlib from source. Source compilation and kernel verification are separate workloads and have separate results.
+The reproduction method compiles Euler project sources against matching cached public dependencies; it does not rebuild Mathlib from source. Source compilation, named kernel verification, fresh imported-body replay and documentation rendering are separate workloads.
 
-## Completed fresh laptop build
+## Completed fresh source builds
 
-The observed MacBook Air build certificate reports **PASS: 2,744 modules in 4,767.596175 seconds (79.46 minutes)**, with two direct Lean compiler workers using `-j1`. Its source checkout was `ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121`, with an empty project output directory at launch, the nine pinned public dependency caches, and explicit private-library read denial. Lean was `4.33.0`; Mathlib was `db584cd6d46c92f209a44c0f1c829460d327499d`. The certificate spans `2026-12-02T17:15:24.950449Z` to `2026-12-02T18:34:52.530760Z` and records no build errors.
+Both machines completed all **2,744 modules** from empty project output directories using Lean `4.33.0` and the nine pinned public dependency caches. Their complete source/configuration SHA-256 dictionaries and all nine package revisions are exactly equal; Mathlib is `db584cd6d46c92f209a44c0f1c829460d327499d`. The independent Git snapshots differ: M4 `ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121`, Mac Pro `f2720e6fb4ce34b9e1cd764a24f6dbce90fd632b`. Both build certificates report PASS with no build errors.
 
-| Measurement | Observed value and scope |
-| --- | --- |
-| Hardware / OS | Apple M4, Mac16,13; 10 CPU cores (4 performance, 6 efficiency); 25,769,803,776 bytes RAM (24 GiB); macOS 26.6.2 build 25G83; Python 3.14.7 |
-| Project compilation | 2,743 registered modules plus the aggregate; 2,744 successful module receipts |
-| Builder wall time | 4,767.596175 seconds |
-| External command time | `/usr/bin/time -l`: 4,767.63 real, 5,873.64 user and 3,358.86 system seconds |
-| Largest-child resident-memory high-water mark | 5,799,247,872 bytes, reported by the build certificate and external resource summary; **not peak aggregate RAM** |
-| Command resource summary | Zero swaps recorded for this invocation; no host-wide swap-pressure measurement is claimed |
-| Project output footprint | 1,689,156 KiB allocated by `du -sk` after compilation at 18:44:58 UTC; excludes public caches and toolchain; not peak disk use |
-| Cache preparation and peak aggregate RAM | Not measured |
-
-Original local evidence is retained under `.lake/reproductions/macbook/evidence/`, with the external resource record at `.lake/reproductions/macbook/resource.log`. Those raw local artifacts can contain private filesystem prefixes and must be sanitized with distinct original/export hashes before distribution.
-
-This build used the earlier runner whose compile receipts bind main `.olean` bytes only. They are explicitly legacy receipts. Current verification snapshots exported/server/private object parts before and after checks; those verification-time snapshots must not be relabelled as contemporaneous all-part compilation receipts. The newer runner records all emitted parts for future builds. See [the kernel evidence explanation](KERNEL_CERTIFICATE.md).
-
-The complete laptop verification `verification-v4` passed in **185.541998 seconds** (external wall time 185.63 seconds), with a largest-child resident-memory high-water mark of 5,149,474,816 bytes and zero swaps recorded for that command. It checked all 12,377 public declarations, all 36 results/50 mapped names, all four root closures and the 85,904-declaration union, three named kernel replays and four negative controls. All 36,290 project/public/toolchain kernel input files (9,167,226,904 bytes) were unchanged before/after checking. Named replay does not independently replay imported bodies. [Sanitized evidence](../certificates/evidence/macbook/README.md) retains distinct original/export fingerprints.
-
-Three earlier verifier attempts remain PARTIAL: header/tactic classification (2.505825 seconds), unsupported predicate-printer option (113.931191 seconds), and universe-decorated axiom display names (103.598578 seconds). The corrected canonical-context comparison reproduces the complete original dependency TSV exactly and records the aggregate's 19 owner changes separately. No source build was restarted to correct these harness issues.
-
-## Other runs at this checkpoint
-
-| Machine | Configuration | Observed status |
+| Measurement | MacBook Air M4 | Intel Mac Pro |
 | --- | --- | --- |
-| Intel Mac Pro | MacPro7,1; Intel Xeon W-3275M at 2.50 GHz; 56 logical CPUs; 824,633,720,832 bytes RAM (768 GiB); macOS 15.0.1 build 24A348; independent sanitized snapshot `f2720e6fb4ce34b9e1cd764a24f6dbce90fd632b`; eight direct compiler workers | Source build RUNNING; final count, duration and resources pending. Updated audit tools are installed; fresh aggregate verification is queued. |
-| GitHub-hosted Linux | Conservative one-worker source build; minimum 6 GiB RAM and 22 GiB free disk; public dependency caches only | No completed full source/kernel benchmark. Run `46935672227` stopped after 174 modules because of the same header-classifier defect. Superseded runs were cancelled. The final corrected named-mode run is `46946168843` at `90ff2ec`; its actual result is pending. |
+| Hardware | Mac16,13; 10 CPU cores (4 performance, 6 efficiency); 25,769,803,776 bytes RAM (24 GiB) | MacPro7,1; Xeon W-3275M at 2.50 GHz; 56 logical CPUs; 824,633,720,832 bytes RAM (768 GiB) |
+| OS / Python | macOS 26.6.2 build 25G83; Python 3.14.7 | macOS 15.0.1 build 24A348; Python 3.9.6 |
+| Direct compiler workers | 2, each using `-j1` | 8, each using `-j1` |
+| Successful project modules | 2,744, including the aggregate | 2,744, including the aggregate |
+| Builder wall time | 4,767.596175 seconds (79.46 minutes) | 7,016.92454 seconds (116.95 minutes) |
+| Certificate start UTC | 2026-12-02 17:15:24.950449 | 2026-12-02 17:21:30.643929 |
+| Certificate finish UTC | 2026-12-02 18:34:52.530760 | 2026-12-02 19:18:27.746521 |
+| External `/usr/bin/time -l` | 4,767.63 real / 5,873.64 user / 3,358.86 system seconds | 7,017.00 real / 16,841.45 user / 25,634.40 system seconds |
+| Largest-child resident-memory high-water mark | 5,799,247,872 bytes | 4,447,502,336 bytes |
+| Swaps reported for the command | 0 | 0 |
 
-The remote cache's initial attempt hit a 256-open-file soft limit. Retrying the same pinned download with a process-local limit of 8192 succeeded: the retry reported no files remaining to download and successful decompression of 4,887 cached files in 23.646 seconds. This is retry/extraction time, not total cold cache preparation time.
+These are different hardware, architecture, OS, Python and worker configurations. **This is not a worker-scaling benchmark.** Their elapsed-time difference does not isolate the effect of changing the worker count. Largest-child RSS is not peak aggregate RAM, and zero command swaps is not a host-wide swap-pressure measurement. Total cache-preparation time and peak simultaneous memory were not measured.
 
-At setup, the laptop filesystem reported about 153 GiB free and the remote data volume about 473 GiB free. These are initial free-space observations, not peak disk-use measurements. Serial numbers, hardware UUIDs, SSH addresses and personal paths are excluded.
+The M4 build used explicit private-library read denial. Its [sanitized build receipt and resources](../certificates/evidence/macbook/README.md) retain separate original/export fingerprints; raw local evidence remains under `.lake/reproductions/macbook/`. Downloaded raw Mac Pro evidence is under `.lake/reproductions/mac-pro-build-20261202/`, including `evidence/build-certificate.json`, `resource.log` and `build-driver.log`. Its sanitized publication export is pending. Raw artifacts can contain private filesystem prefixes and must retain distinct original/export hashes when published.
 
-## Historical comparison and hardware guidance
+Both completed builds have 2,744 legacy compilation receipts binding main `.olean` files only; the downloaded remote records also contain no all-part compile fingerprints. Complete before/after verification snapshots bind exported/server/private input parts at verification time; they do not retroactively create all-part compilation receipts. The current runner records every emitted part for subsequent builds. See [the kernel evidence explanation](KERNEL_CERTIFICATE.md) for the actual per-run qualification.
 
-The original manuscript snapshot records 2,744 source modules and 5,643.115 seconds for its final two-worker invocation. Its logs contain no dependency compilation lines, but its `seconds_this_invocation` field does not establish whether an earlier invocation compiled a prefix. It lacks the instrumentation needed for a fully fresh benchmark; no speedup over that historical run is inferred.
+## Disk observations
 
-The laptop result supports starting with two source workers on a 24 GiB machine. For 16 GiB, start with one worker; for 32–64 GiB, begin with two and increase only after observing memory pressure. Keep fresh replay sequential initially. The eight-worker Mac Pro run has not yet supplied a completed performance result.
+| Observation | Measured value and scope |
+| --- | --- |
+| M4 project output | `du -sk`: 1,689,156 KiB after compilation at 2026-12-02 18:44:58 UTC; excludes public caches and toolchain |
+| Mac Pro project output | `du -sk`: 1,689,156 KiB at 2026-12-02 19:23:04.430634 UTC |
+| Mac Pro public packages | `du -sk`: 7,845,316 KiB at the same observation; includes package sources, Git data and caches |
+| Mac Pro filesystem free space | 494,703,161,344 bytes at the same observation |
 
-Plan for tens of gigabytes of working disk. A former full Lake output tree occupied about 9.2 GiB and its public packages about 7.8 GiB, excluding toolchain storage; these are not measurements of the new direct build's peak footprint. Cache preparation, clean compilation, incremental rebuilding, named replay, fresh aggregate replay and blueprint rendering must retain separate timings and certificates.
+The Mac Pro snapshot was taken **after the source build completed while stronger verification was active**. These are allocated-block and free-space observations, not peak working disk or unique physical-storage measurements. The raw record is `post-build-disk.json` in the downloaded Mac Pro evidence directory. Setup free-space observations were about 153 GiB on the laptop and 473 GiB on the remote data volume; they also are not peak disk-use measurements. Serial numbers, hardware UUIDs, SSH addresses and personal paths are excluded.
+
+## Verification and CI workloads
+
+The complete M4 `verification-v4` passed in **185.541998 seconds** (external wall time 185.63 seconds), with largest-child RSS 5,149,474,816 bytes and zero command swaps. It checked all 12,377 public declarations, all 36 results / 50 mapped names, 51 expanded predicates, four root closures and the 85,904-declaration union, three named kernel replays and four negative controls. All 36,290 project/public/toolchain kernel input files, totaling 9,167,226,904 bytes, were unchanged before/after checking. Named replay does not independently replay imported bodies.
+
+The Mac Pro's stronger full audit is **RUNNING** after its successful source build. The latest observation had reached toolchain/snapshot checks, public axioms and the first supplemental inspection. Fresh aggregate replay is requested as part of that audit, but no completed remote verifier or fresh-replay PASS is available yet. Its verification time, final resource summary and imported-body result remain pending.
+
+| CI workload | Latest observed result |
+| --- | --- |
+| Hosted Linux source and named kernel | One source worker with public caches; run `46946168843` at `90ff2ec` is still compiling project sources. No completed full source/kernel benchmark or PASS is claimed. |
+| Proof-green documentation | Run `46949190711` at `3ad084b` SUCCESS; downloaded artifact under `.lake/ci/46949190711/` |
+| Qualified semantic/blueprint gate | Run `46949197973` at `3ad084b` SUCCESS |
+
+Earlier harness failures remain preserved separately; they did not require restarting the successful M4 source build. Cache setup, source compilation, named replay, fresh aggregate replay and blueprint rendering retain separate timings and receipts.
+
+## Historical context and limits
+
+The original manuscript snapshot records 2,744 modules and 5,643.115 seconds for its final two-worker invocation. Its logs contain no dependency-compilation lines, but `seconds_this_invocation` does not establish whether an earlier invocation compiled a prefix. It is not an instrumented fully fresh benchmark, and no speedup over it is inferred.
+
+The remote cache's initial download encountered a 256-open-file soft limit. A retry with a process-local limit of 8192 completed, reporting no files left to download and decompression of 4,887 cached files in 23.646 seconds. That is retry/extraction time, not total cold-cache preparation time.
+
+Two source workers completed on the 24 GiB M4 and eight completed on the 768 GiB Mac Pro. These observations do not establish a minimum memory requirement or a controlled concurrency recommendation for other machines. Fresh imported-body replay has a separate resource profile and remains unmeasured here.

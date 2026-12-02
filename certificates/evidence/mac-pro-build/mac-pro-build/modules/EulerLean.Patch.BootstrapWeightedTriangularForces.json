@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "12f3a07c1addc1c086429802960c8b04941ce9ef9552bcaaa74872b063fc587f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapWeightedTriangularForces.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapWeightedTriangularForces.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapWeightedTriangularForces.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapWeightedTriangularForces",
+  "object_sha256": "b1b69dfe8ceabdf5b42a64d42d99952a08c81e36944eb0b45776a3101e19eac8",
+  "seconds": 19.848088,
+  "source_sha256": "d21caaa628d3ee170b1dfb16dfe91067a55ad7e4657c53562f4509c1a6dfbaf8",
+  "started_utc": "2026-12-02T19:11:54.394396+00:00"
+}

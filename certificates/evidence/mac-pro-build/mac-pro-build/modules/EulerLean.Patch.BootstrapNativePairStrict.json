@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "96aa0435f9fac24e11101e301b243db1be2bff36d6c8bdee61a64084033590cc",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/BootstrapNativePairStrict.olean",
+    "$PATH_1/project/EulerLean/Patch/BootstrapNativePairStrict.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.BootstrapNativePairStrict.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.BootstrapNativePairStrict",
+  "object_sha256": "9b022bd23602ac78a16d0a8888d240f691079bd251b409b085c07a9c3ef7ec96",
+  "seconds": 16.953149,
+  "source_sha256": "51ca04e212ba980ed503d5e14a603643232f53011235e54b073c734d575ec559",
+  "started_utc": "2026-12-02T19:11:22.459227+00:00"
+}

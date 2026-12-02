@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "dbd15837c6c952c37ed9aa4e6c3a3252ea47acc5aaca2562eb156b0dfa79647b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CofinalInheritedMaterialDonorWindows.olean",
+    "$PATH_1/project/EulerLean/Patch/CofinalInheritedMaterialDonorWindows.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CofinalInheritedMaterialDonorWindows.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalInheritedMaterialDonorWindows",
+  "object_sha256": "aac839aaafe483642d6d35a261685e7d2df5f9591ccfcad05578bc89631d36a0",
+  "seconds": 90.145988,
+  "source_sha256": "284801975894f888320ec658275832c1a07935a124e31553b5a4d87a9ae33773",
+  "started_utc": "2026-12-02T18:56:50.038880+00:00"
+}

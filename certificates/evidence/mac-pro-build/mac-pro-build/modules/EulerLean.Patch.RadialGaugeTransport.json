@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "443c23ca3254bd5c5737bf102cb006b2c3528f903513f8d3d84e5b313a15372f",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialGaugeTransport.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialGaugeTransport.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialGaugeTransport.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialGaugeTransport",
+  "object_sha256": "9fcd07c8d70cdc0cb34ccdf8de2b606c2365b0451a11378079f21891f54ae607",
+  "seconds": 11.075774,
+  "source_sha256": "fb4506382341376085afa2157e3070c70d58c98480098aa3ac87763805bb3850",
+  "started_utc": "2026-12-02T17:31:03.055405+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "e9af18ce2b8da03c45e6d7b922e8b461ed4d994b6c9910d9de946242366e785c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/FiniteEulerInverseToFlow.olean",
+    "$PATH_1/project/EulerLean/Euler/FiniteEulerInverseToFlow.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.FiniteEulerInverseToFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.FiniteEulerInverseToFlow",
+  "object_sha256": "aee4b689e1d7e33c459dd33061032209b239d16dd6189da56630d513e2d930fd",
+  "seconds": 14.015746,
+  "source_sha256": "99db62785faf0e508e4646cd2b42e82090389c14f1dd58201ab1a64e4f128a28",
+  "started_utc": "2026-12-02T17:45:50.854044+00:00"
+}

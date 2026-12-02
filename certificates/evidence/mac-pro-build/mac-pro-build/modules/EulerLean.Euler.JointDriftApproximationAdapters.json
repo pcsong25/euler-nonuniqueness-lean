@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "fb0cdd25892eedf68b650d9e7f0207004a4a0dbffb097bc2840c932a64232c94",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/JointDriftApproximationAdapters.olean",
+    "$PATH_1/project/EulerLean/Euler/JointDriftApproximationAdapters.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.JointDriftApproximationAdapters.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.JointDriftApproximationAdapters",
+  "object_sha256": "c0aa7cc9dca4b10870f050e50a37b324b715b9d4a1eeae8ede79388bf5dfedbe",
+  "seconds": 13.576342,
+  "source_sha256": "bad507dde56920db32e52aebc2b6ff39eb741426bea135eee4d089c68441e03d",
+  "started_utc": "2026-12-02T17:44:53.652634+00:00"
+}

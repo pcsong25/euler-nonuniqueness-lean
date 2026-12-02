@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "6c047ff1c948f5e3017963ba2c7cfafef216ad9901946491b74f0fd8e51a9553",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CompactScalarExtension.olean",
+    "$PATH_1/project/EulerLean/Patch/CompactScalarExtension.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CompactScalarExtension.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CompactScalarExtension",
+  "object_sha256": "40466a646f74e4a8ea790e2ae0d67bfa5843824529d75407202da2fc0c29b3a2",
+  "seconds": 11.427252,
+  "source_sha256": "0ce259fe19ba8ff48ccdf2159aa5f41ebf74578aca3f62e144347794816039e3",
+  "started_utc": "2026-12-02T17:28:38.299142+00:00"
+}

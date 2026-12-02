@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "584690df3dec11ca0a6c13c38139c3cc045d40668141419101b86b0459e853df",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialSelfMomentKernel.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialSelfMomentKernel.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialSelfMomentKernel.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialSelfMomentKernel",
+  "object_sha256": "84a74019cbb2b23dc7c71bdf110b239ab558bc2fd3beedfef364eecbc9de3456",
+  "seconds": 19.685773,
+  "source_sha256": "0b59842ffe3e1ebec4003596d477300615f0616f6435a5d91e4b998f7d86832e",
+  "started_utc": "2026-12-02T17:37:07.118849+00:00"
+}

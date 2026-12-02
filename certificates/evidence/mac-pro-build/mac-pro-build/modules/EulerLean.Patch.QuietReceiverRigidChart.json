@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "07d664dad15f8eaf4165d8ec98d6746a4d3c6edd5f90d934552cae7c1cf5226b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/QuietReceiverRigidChart.olean",
+    "$PATH_1/project/EulerLean/Patch/QuietReceiverRigidChart.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.QuietReceiverRigidChart.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.QuietReceiverRigidChart",
+  "object_sha256": "ef525f2de8c54a812f49d22c2ab2e08d7ff8705796e17b9c254acff7eff107d0",
+  "seconds": 18.119313,
+  "source_sha256": "4f09b370a3497ab06cb03497dca9ce2711294b038c88d5c67c05e601d2d0fd6f",
+  "started_utc": "2026-12-02T18:49:18.874363+00:00"
+}

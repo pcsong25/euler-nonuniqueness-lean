@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c48801af8b17dfd50abd8554da07e6b3d06dd72c2287f61966e62270740b343e",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Imported/LeanPDE/CompactParametricIntegral.olean",
+    "$PATH_1/project/EulerLean/Imported/LeanPDE/CompactParametricIntegral.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Imported.LeanPDE.CompactParametricIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Imported.LeanPDE.CompactParametricIntegral",
+  "object_sha256": "041955c6b72ae2958ab75833b3a49a9f55fc8b419cd373e6d5cdeb2df07c6a19",
+  "seconds": 11.043553,
+  "source_sha256": "765ff600cc666b0f7666a783565c6c469beb3877de81aedeb427b9ba32ebbed3",
+  "started_utc": "2026-12-02T17:27:10.967013+00:00"
+}

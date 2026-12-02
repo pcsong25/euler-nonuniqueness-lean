@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9a7be0a3fe3c610308ac9d3ba656e20ff3b7b306d1c756802bc0582f16317942",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchyNonselfGradientSplitC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchyNonselfGradientSplitC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchyNonselfGradientSplitC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchyNonselfGradientSplitC1",
+  "object_sha256": "bb4f45f4b8cd44e1f910f10bad32921126aa2bcdd845f62d7f654e9072758777",
+  "seconds": 13.902276,
+  "source_sha256": "094d79121a27c14077693e332deb781ee5eea2eb87632f46576406aa23f9a943",
+  "started_utc": "2026-12-02T18:03:27.649559+00:00"
+}

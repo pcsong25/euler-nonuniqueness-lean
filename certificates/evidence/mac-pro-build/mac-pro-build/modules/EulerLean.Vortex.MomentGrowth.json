@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "db044f9c0e86686dbe90f2f068fb0600048f826c8d40a1b17a29fa502111c4d0",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/MomentGrowth.olean",
+    "$PATH_1/project/EulerLean/Vortex/MomentGrowth.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.MomentGrowth.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.MomentGrowth",
+  "object_sha256": "487e09ac9c6a715320cc2fd932f92cd71e13adaf2e41ab548640bafc8194257c",
+  "seconds": 14.013231,
+  "source_sha256": "0fe827b41c9bad75f37dec04d5bc9e7b60d037db2ecaaadcdb88d4fe4ae9ce71",
+  "started_utc": "2026-12-02T17:57:07.278959+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bbc93c55c3cdc32d57c3d38bd884e764422044948fd7b40f1c03779864da0fc2",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/CurrentWeightedDifferenceIntegral.olean",
+    "$PATH_1/project/EulerLean/Foundation/CurrentWeightedDifferenceIntegral.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.CurrentWeightedDifferenceIntegral.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.CurrentWeightedDifferenceIntegral",
+  "object_sha256": "c05082e3d5ffe53306a123a95309a45ff9379981de250c5c578da22b5772c438",
+  "seconds": 11.423152,
+  "source_sha256": "f6738275d8aea454dc04673111812cb5dc66c181b6e7e96a223fe4c2b40893aa",
+  "started_utc": "2026-12-02T17:22:43.858536+00:00"
+}

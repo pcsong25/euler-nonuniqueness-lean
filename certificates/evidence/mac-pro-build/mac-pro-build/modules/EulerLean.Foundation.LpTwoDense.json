@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ce7a8780827323279bca8c6f76a5dd06c1b899537a2d281a1980ffc28fad335b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/LpTwoDense.olean",
+    "$PATH_1/project/EulerLean/Foundation/LpTwoDense.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.LpTwoDense.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.LpTwoDense",
+  "object_sha256": "b5e6cba345ba2d82d87787a09af69916e51678127e6b0b2cfbb979a53e2e4e71",
+  "seconds": 9.647421,
+  "source_sha256": "6075b24f79cb7768313d72557b27324fd109939e3a97dc512977e8397ed5295c",
+  "started_utc": "2026-12-02T17:22:49.485210+00:00"
+}

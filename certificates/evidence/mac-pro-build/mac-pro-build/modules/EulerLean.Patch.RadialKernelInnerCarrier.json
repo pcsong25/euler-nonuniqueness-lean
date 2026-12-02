@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a63078af93d668e1e6226f68633a390f76ca1bf079c8e664ea04a9a1b9f13214",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/RadialKernelInnerCarrier.olean",
+    "$PATH_1/project/EulerLean/Patch/RadialKernelInnerCarrier.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.RadialKernelInnerCarrier.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.RadialKernelInnerCarrier",
+  "object_sha256": "69bd95417f7686ef70877feb43c12aad8959b7727efce546999e1e8e77f63586",
+  "seconds": 14.845452,
+  "source_sha256": "139d570c2c0db7cfa0f7ddaec1f059c1e468818cf6e832644d685461c647f115",
+  "started_utc": "2026-12-02T18:10:44.289502+00:00"
+}

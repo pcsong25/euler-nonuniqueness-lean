@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ec63c1a120fa9d3245ed3cf95cf703951b0932270010cfb54129c28b036ab978",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Foundation/ReverseTimeSpaceDerivative.olean",
+    "$PATH_1/project/EulerLean/Foundation/ReverseTimeSpaceDerivative.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Foundation.ReverseTimeSpaceDerivative.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Foundation.ReverseTimeSpaceDerivative",
+  "object_sha256": "2d795cd28fdb5e02d2a784ed33111acbda37d473c7cdfa289cd96b613e26dda0",
+  "seconds": 11.126411,
+  "source_sha256": "5460553955f69d8046a886b90a9db4f1b03fae20da0b23d2f57ed3fd6e2b60dc",
+  "started_utc": "2026-12-02T17:28:04.091835+00:00"
+}

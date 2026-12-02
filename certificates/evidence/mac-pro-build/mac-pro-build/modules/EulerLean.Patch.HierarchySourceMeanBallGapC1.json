@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "9e74cdca3d52010d3515dd40f58417dad800580ace46c95ea6845399ded56d62",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/HierarchySourceMeanBallGapC1.olean",
+    "$PATH_1/project/EulerLean/Patch/HierarchySourceMeanBallGapC1.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.HierarchySourceMeanBallGapC1.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.HierarchySourceMeanBallGapC1",
+  "object_sha256": "192dbf762d1e7d8838c6e4af68916487eef54439781d812b3fb4cdd82d56f7c7",
+  "seconds": 11.713124,
+  "source_sha256": "376619fa7cfa3d98eae25e750a93768ac291c53a8eaefaba09ad57c48395c8d9",
+  "started_utc": "2026-12-02T18:03:50.158755+00:00"
+}

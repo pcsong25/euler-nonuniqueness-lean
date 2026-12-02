@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "300d574851f0f71ceb3d22d8bff396b2389d87b5d4276a3c3b77db17f6f11c98",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/SmoothTranslationLp.olean",
+    "$PATH_1/project/EulerLean/Euler/SmoothTranslationLp.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.SmoothTranslationLp.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.SmoothTranslationLp",
+  "object_sha256": "10174ee80a46bc091e74f899446011b8fae8583ae7de895bf30e1f7a9913836f",
+  "seconds": 11.7366,
+  "source_sha256": "cb8104d5f20c9326d611d44a5aac5a8d560ba34851a2fa9fadd5653fd237d457",
+  "started_utc": "2026-12-02T17:27:34.452985+00:00"
+}

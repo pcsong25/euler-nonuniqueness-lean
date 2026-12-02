@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "da7d94465ee8ce1c32c7e284b93a473449e8eb730419addd6db2fcd1d9bf6460",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Vortex/SourcePairStageGeometry.olean",
+    "$PATH_1/project/EulerLean/Vortex/SourcePairStageGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Vortex.SourcePairStageGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Vortex.SourcePairStageGeometry",
+  "object_sha256": "62375f9a9c9be8a793fd8d739ec285de20f5060b7bf1513fdc1c1fdc1a3d432d",
+  "seconds": 16.569427,
+  "source_sha256": "a969338b55c0ac73c92a79a6c60245da4b9462605f1544c2f4cf19f6c3eb43b1",
+  "started_utc": "2026-12-02T18:02:45.734592+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "b439c9bef4842c05b53c0ecf5c8f0c4574624b32d5f91566169bea16fa89ab7c",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Patch/CofinalMaterialOrdinaryGeometry.olean",
+    "$PATH_1/project/EulerLean/Patch/CofinalMaterialOrdinaryGeometry.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Patch.CofinalMaterialOrdinaryGeometry.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Patch.CofinalMaterialOrdinaryGeometry",
+  "object_sha256": "6bd98204e9adb56db75a9be876905e1bfc4eb7211d66b6f5ecd3a0e3452d0fcd",
+  "seconds": 82.186445,
+  "source_sha256": "9d9f8148140f211352f703f6a081c966ffcb8f314e318e6fc8a122467b337508",
+  "started_utc": "2026-12-02T18:56:32.979591+00:00"
+}

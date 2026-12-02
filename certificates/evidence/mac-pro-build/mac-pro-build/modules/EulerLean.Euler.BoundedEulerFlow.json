@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a0fc394278980041d46c16de6169814b6a762fe4a2267958320da0485873a47d",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/BoundedEulerFlow.olean",
+    "$PATH_1/project/EulerLean/Euler/BoundedEulerFlow.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.BoundedEulerFlow.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.BoundedEulerFlow",
+  "object_sha256": "af10c0f1b70f64c9b24bab1ec872e60c67d86bfdc81d126dd0c251ba6b9a98d2",
+  "seconds": 12.162212,
+  "source_sha256": "e90c458d86c9512d66bc5673befa76636f66c7953a32f2602e79d22783542a0f",
+  "started_utc": "2026-12-02T17:35:05.428767+00:00"
+}

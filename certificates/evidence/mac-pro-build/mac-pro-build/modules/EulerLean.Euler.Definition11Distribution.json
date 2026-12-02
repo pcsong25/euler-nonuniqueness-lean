@@ -1,0 +1,30 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "a347851ff3435b8a6c4191c3290f2e19b1c6a5f51e33180212f28c0624c01b73",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "$PATH_1/project",
+    "-o",
+    "$PATH_1/project/.lake/build/lib/lean/EulerLean/Euler/Definition11Distribution.olean",
+    "$PATH_1/project/EulerLean/Euler/Definition11Distribution.lean"
+  ],
+  "cwd": "$PATH_1/project",
+  "exit": 0,
+  "log": "$PATH_1/evidence/modules/EulerLean.Euler.Definition11Distribution.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "EulerLean.Euler.Definition11Distribution",
+  "object_sha256": "a2b54468aa78169de5d2e6c612cc6b1afe89769eb63dc5de96b509bcf54b770c",
+  "seconds": 11.972793,
+  "source_sha256": "9a2903a8c102f89cd37be32756f9d1a8853b64505ae92c837ef36fff04f82d11",
+  "started_utc": "2026-12-02T17:42:21.817749+00:00"
+}
