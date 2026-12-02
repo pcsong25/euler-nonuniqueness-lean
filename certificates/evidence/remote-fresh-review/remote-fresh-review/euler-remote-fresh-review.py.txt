@@ -1,0 +1,358 @@
+#!/usr/bin/env python3
+"""Offline, read-only consistency review of downloaded actual remote fresh evidence."""
+from pathlib import Path
+from collections import Counter
+import csv
+import datetime
+import gzip
+import hashlib
+import io
+import json
+import re
+import subprocess
+import sys
+import time
+import traceback
+
+ROOT = Path.cwd()
+BASE = ROOT / '.lake/reproductions/mac-pro-verify-20261202/verification'
+BUILD = ROOT / '.lake/reproductions/mac-pro-build-20261202/evidence'
+M4 = ROOT / '.lake/reproductions/macbook/verification-v4'
+OUTPUT = Path('$PATH_2')
+EXPECTED_COMMIT = 'f2720e6fb4ce34b9e1cd764a24f6dbce90fd632b'
+FROZEN = 'be1e0bd72a02c235be7976cf669f308792eea52a'
+ALLOWED = {'Classical.choice', 'Quot.sound', 'propext'}
+started = time.monotonic()
+receipt = {'schema_version': 1, 'status': 'PARTIAL', 'errors': [],
+    'started_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+    'scope': 'Independent offline consistency review of actual downloaded remote build/verifier evidence. No new Lean execution, SSH, source edit or commit. This review checks downloaded receipts and snapshots, not current remote files or an OS filesystem-denial policy.',
+    'remote_verification_path': '.lake/reproductions/mac-pro-verify-20261202/verification',
+    'remote_build_path': '.lake/reproductions/mac-pro-build-20261202/evidence',
+    'm4_named_verification_path': '.lake/reproductions/macbook/verification-v4',
+    'commands': []}
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with path.open('rb') as stream:
+        for part in iter(lambda: stream.read(1024 * 1024), b''):
+            h.update(part)
+    return h.hexdigest()
+
+
+def structured_hash(value):
+    return sha((json.dumps(value, sort_keys=True, separators=(',', ':')) + '\n').encode())
+
+
+def run(argv):
+    result = subprocess.run(argv, cwd=ROOT, capture_output=True, text=True)
+    receipt['commands'].append({'argv': argv, 'cwd': '$PROJECT', 'exit': result.returncode,
+        'stdout_sha256': sha(result.stdout.encode()), 'stderr_sha256': sha(result.stderr.encode())})
+    assert result.returncode == 0
+    return result.stdout
+
+
+def inventory(data):
+    reader = csv.DictReader(io.StringIO(data.decode()), delimiter='\t')
+    assert reader.fieldnames == ['module', 'kind', 'declaration']
+    rows = list(reader)
+    assert rows and len(rows) == len({r['declaration'] for r in rows})
+    assert all(set(r) == {'module', 'kind', 'declaration'} and all(r.values()) for r in rows)
+    assert not any(r['module'] == 'Scratch' or r['module'].startswith('Scratch.') for r in rows)
+    return rows
+
+
+def axioms(text):
+    rows = {}
+    for name, body in re.findall(r"^'([^']+)' depends on axioms:\s*\[([^\]]*)\]", text, re.M):
+        assert name not in rows
+        rows[name] = {a.strip() for a in body.split(',') if a.strip()}
+    for name in re.findall(r"^'([^']+)' does not depend on any axioms", text, re.M):
+        assert name not in rows
+        rows[name] = set()
+    return rows
+
+
+try:
+    certificate_path = BASE / 'verification-certificate.json'
+    certificate = json.loads(certificate_path.read_text())
+    build_path = BUILD / 'build-certificate.json'
+    build = json.loads(build_path.read_text())
+    m4 = json.loads((M4 / 'verification-certificate.json').read_text())
+    assert certificate['status'] == build['status'] == m4['status'] == 'PASS'
+    assert certificate['errors'] == build['errors'] == m4['errors'] == []
+    assert certificate['build_source_commit'] == certificate['verification_source_commit'] == build['source_commit'] == EXPECTED_COMMIT
+    assert certificate['build_certificate_sha256'] == digest(build_path)
+    assert certificate['lean_toolchain'] == build['lean_toolchain'] == 'leanprover/lean4:v4.33.0'
+
+    actual_artifacts = {p.relative_to(BASE).as_posix(): digest(p) for p in BASE.rglob('*')
+                        if p.is_file() and p != certificate_path}
+    assert actual_artifacts == certificate['artifacts_sha256'] and len(actual_artifacts) == 34
+    tools = certificate['audit_tool_sha256']
+    assert set(tools) == {'release_verify.py', 'release_build.py', 'declaration_inventory.py', 'trust_scan.py'}
+    assert all(digest(ROOT / 'scripts' / name) == expected for name, expected in tools.items())
+    assert certificate['verifier_sha256'] == tools['release_verify.py']
+    receipt['certificate_sha256'] = digest(certificate_path)
+    receipt['artifact_hashes_verified'] = actual_artifacts
+    receipt['current_audit_tool_sha256'] = tools
+
+    manifest_path = ROOT / 'certificates/SOURCE_MANIFEST.json'
+    manifest = json.loads(manifest_path.read_text())
+    assert manifest['original_certified_revision'] == FROZEN
+    frozen = {r['path']: r['export_sha256'] for r in manifest['files'] if r['path'].endswith('.lean')}
+    sources = certificate['included_lean_source_sha256']
+    assert len(sources) == certificate['included_lean_files_checked'] == 2748
+    assert sources == frozen == m4['included_lean_source_sha256']
+    tracked = set(run(['git', 'ls-files', '--', '*.lean']).splitlines())
+    extra_audits = tracked - set(sources)
+    assert set(sources) <= tracked and extra_audits == {'blueprint/CheckDeclarations.lean'}
+    checklist_path = ROOT / 'blueprint/CheckDeclarations.lean'
+    checklist = checklist_path.read_text()
+    assert all(not line.strip() or line.startswith(('--', 'import ', '#check ')) for line in checklist.splitlines())
+    assert all(digest(ROOT / path) == expected for path, expected in sources.items())
+    m4_build = json.loads((ROOT / '.lake/reproductions/macbook/evidence/build-certificate.json').read_text())
+    assert build['source_sha256'] == m4_build['source_sha256']
+    assert all(digest(ROOT / path) == expected for path, expected in build['source_sha256'].items())
+    pins = {p['name']: p['rev'] for p in json.loads((ROOT / 'lake-manifest.json').read_text())['packages']}
+    assert len(pins) == 9 and certificate['packages'] == build['packages'] == m4['packages'] == pins
+    receipt['source_identity'] = {
+        'remote_source_commit': EXPECTED_COMMIT, 'frozen_proof_revision': FROZEN,
+        'm4_build_source_commit': m4['build_source_commit'],
+        'source_manifest_sha256': digest(manifest_path),
+        'included_lean_sources': 2748, 'included_source_hash_map_sha256': structured_hash(sources),
+        'remote_m4_current_frozen_export_Lean_hashes_identical': True,
+        'additional_current_audit_only_source': {'path': 'blueprint/CheckDeclarations.lean',
+            'sha256': digest(checklist_path), 'covered_by_remote_verifier': False,
+            'scope': 'Later generated standalone imports/#check checklist only; outside both old build/verifier baselines and the frozen proof manifest, not a production proof dependency.'},
+        'build_source_configuration_entries': len(build['source_sha256']),
+        'build_source_configuration_hash_map_sha256': structured_hash(build['source_sha256']),
+        'remote_m4_current_build_source_configuration_hashes_identical': True,
+        'public_package_pins': pins,
+        'qualification': 'Remote Git commit identity is recorded in the linked actual build/verifier receipts; no remote Git fetch or SSH was performed. Exact exported source/configuration hashes independently match the M4 build and current frozen source manifest.'}
+
+    before_path, after_path = BASE / 'kernel-inputs-before.json', BASE / 'kernel-inputs-after.json'
+    before, after = json.loads(before_path.read_text()), json.loads(after_path.read_text())
+    objects = certificate['kernel_input_objects']
+    assert before == after and before_path.read_bytes() == after_path.read_bytes()
+    assert digest(before_path) == objects['before_snapshot_sha256'] == objects['after_snapshot_sha256'] == digest(after_path)
+    assert before['files'] == after['files']
+    owners = Counter(key.split('::', 1)[0] for key in before['files'])
+    expected_owners = {'project', 'toolchain'} | {'package:' + name for name in pins}
+    assert set(before['owners']) == expected_owners
+    assert all(before['owners'][owner] == owners[owner] for owner in expected_owners)
+    assert sum(before['owners'].values()) == len(before['files']) == objects['file_count'] == before['file_count'] == 36277
+    assert objects['owners'] == before['owners'] and objects['bytes'] == before['bytes'] == 9165678536
+    assert objects['unchanged'] is True and objects['snapshot_timing']
+    for key, value in before['files'].items():
+        assert re.fullmatch('[0-9a-f]{64}', value)
+        assert key.endswith(('.olean', '.olean.server', '.olean.private'))
+        if key.endswith(('.olean.server', '.olean.private')):
+            main = key.rsplit('.', 1)[0]
+            assert main in before['files'] and main + '.server' in before['files'] and main + '.private' in before['files']
+    assert 'not retrospective' in certificate['project_compile_receipt_coverage']['qualification']
+    assert certificate['project_compile_receipt_coverage']['legacy_main_only_modules'] == 2744
+    assert certificate['project_compile_receipt_coverage']['all_emitted_parts_modules'] == 0
+
+    assert build['compiled_modules'] == build['modules'] == certificate['compiled_modules'] == 2744
+    assert len(build['module_records_sha256']) == 2744
+    main_keys = set()
+    remote_cwd = None
+    for name, expected in build['module_records_sha256'].items():
+        path = BUILD / 'modules' / (name + '.json')
+        assert digest(path) == expected
+        row = json.loads(path.read_text())
+        assert row['exit'] == 0 and row['module'] == name
+        assert digest(BUILD / 'modules' / (name + '.log')) == row['log_sha256']
+        relative = name.replace('.', '/')
+        assert row['source_sha256'] == sources[relative + '.lean']
+        assert 'object_parts_sha256' not in row
+        key = 'project::' + relative + '.olean'
+        main_keys.add(key)
+        assert before['files'][key] == row['object_sha256']
+        remote_cwd = remote_cwd or row['cwd']
+        assert row['cwd'] == remote_cwd
+        assert row['command'] == ['lake', 'env', 'lean', '-j1', '-DautoImplicit=false', '-DrelaxedAutoImplicit=false',
+            '-R', remote_cwd, '-o', remote_cwd + '/.lake/build/lib/lean/' + relative + '.olean', remote_cwd + '/' + relative + '.lean']
+    extra_project_parts = sorted(key for key in before['files'] if key.startswith('project::') and key not in main_keys)
+    assert extra_project_parts == [
+        'project::EulerLean/Imported/LeanPDE/MaximalContinuation.olean.private',
+        'project::EulerLean/Imported/LeanPDE/MaximalContinuation.olean.server']
+    receipt['build_and_kernel_input_binding'] = {
+        'build_certificate_sha256': digest(build_path), 'build_seconds': build['seconds'], 'build_workers': build['workers'],
+        'successful_module_stamps_and_actual_logs_verified': 2744,
+        'module_record_hash_map_sha256': structured_hash(build['module_records_sha256']),
+        'all_module_source_hashes_and_exact_compiler_commands_checked': True,
+        'all_2744_main_object_hashes_match_before_verification_snapshot': True,
+        'project_split_parts_not_in_legacy_main_stamps': extra_project_parts,
+        'before_after_snapshot_sha256': digest(before_path), 'unchanged_file_set_and_hashes': True,
+        'kernel_input_file_count': 36277, 'recorded_total_object_bytes': before['bytes'], 'owners': before['owners'],
+        'compile_part_qualification': certificate['project_compile_receipt_coverage'],
+        'limits': 'Downloaded snapshot maps, compiled main-object stamp hashes and receipt links were checked. Actual remote object files were not downloaded or rehashed in this offline review. Cached package and toolchain split parts were first bound at verification time; old main-only compile receipts remain qualified.'}
+
+    commands = certificate['commands']
+    assert len(commands) == len({r['label'] for r in commands}) == 17
+    command_map = {r['label']: r for r in commands}
+    assert set(command_map) == {'pinned-toolchain-prefix', 'production-source-scan', 'public-axioms',
+        'supplemental-lean-0', 'canonical-theorem-closure', 'exact-theorem-type',
+        'all-result-types-and-axioms', 'expanded-custom-predicates', 'checked-body-traversal',
+        'kernel-fresh-aggregate', 'kernel-named-EulerLean.Euler.Theorem12Actual',
+        'kernel-named-EulerLean.Euler.Definition11Distribution', 'kernel-named-EulerLean.Patch.Proposition46',
+        'negative-type-mismatch', 'negative-sorry', 'negative-custom-axiom', 'negative-unsafe-body'}
+    for command in commands:
+        assert command['cwd'] == '$PROJECT'
+        assert command['log'] == '$EVIDENCE/' + command['label'] + '.log'
+        assert digest(BASE / (command['label'] + '.log')) == command['log_sha256']
+        expected_exit = 1 if command['label'] in {'negative-type-mismatch', 'negative-unsafe-body'} else 0
+        assert command['exit'] == expected_exit and command['seconds'] >= 0
+    replays = certificate['kernel_replays']
+    assert len(replays) == 4
+    for replay in replays:
+        original = command_map[replay['label']]
+        assert {k: v for k, v in replay.items() if k not in {'module', 'fresh_imports'}} == original
+        expected = ['lake', 'env', 'leanchecker'] + (['--fresh'] if replay['fresh_imports'] else []) + ['-v', replay['module']]
+        assert replay['command'] == expected and replay['exit'] == 0
+        marker = 'replaying ' + replay['module'] + (' with --fresh' if replay['fresh_imports'] else '')
+        assert marker in (BASE / (replay['label'] + '.log')).read_text()
+    assert certificate['kernel_replay_mode'] == 'fresh'
+    assert certificate['imported_body_replay_requested'] is True and certificate['imported_bodies_independently_replayed'] is True
+    assert sum(r['fresh_imports'] is True for r in replays) == 1
+    assert command_map['kernel-fresh-aggregate']['command'] == ['lake', 'env', 'leanchecker', '--fresh', '-v', 'EulerLean']
+    assert command_map['kernel-fresh-aggregate']['seconds'] == 1176.918574
+    assert 'Type mismatch' in (BASE / 'negative-type-mismatch.log').read_text()
+    assert 'Unsafe or partial dependency release_negative_unsafe' in (BASE / 'negative-unsafe-body.log').read_text()
+    assert axioms((BASE / 'negative-sorry.log').read_text()) == {'release_negative_sorry': {'sorryAx'}}
+    assert axioms((BASE / 'negative-custom-axiom.log').read_text()) == {'release_negative_custom': {'release_negative_custom'}}
+    assert certificate['negative_controls'] == {'type_mismatch': True, 'sorry': True, 'custom-axiom': True, 'unsafe_body': True}
+    receipt['observed_verifier_commands'] = commands
+    receipt['observed_kernel_replays'] = replays
+    receipt['negative_control_checks'] = {'status': 'PASS', 'controls': certificate['negative_controls'],
+        'expected_exit_one_controls': ['negative-type-mismatch', 'negative-unsafe-body'],
+        'zero_exit_exposure_then_rejection_controls': ['negative-sorry', 'negative-custom-axiom']}
+
+    mapping_path = ROOT / 'reports/RESULT_MAP.json'
+    mapping = json.loads(mapping_path.read_text())
+    assert certificate['result_map_sha256'] == digest(mapping_path)
+    results = [{'label': r['label'], 'declarations': [d['name'] for d in r['declarations']]} for r in mapping['results']]
+    assert certificate['results'] == results and len(results) == certificate['named_results_checked'] == 36
+    names = {name for row in results for name in row['declarations']}
+    assert len(names) == certificate['named_declarations_checked'] == 50
+    assert set(re.findall(r'^#check (\S+)$', checklist, re.M)) == names
+    checklist_receipt_path = ROOT / '.lake/blueprint-current-check/receipt.json'
+    checklist_receipt = json.loads(checklist_receipt_path.read_text())
+    checklist_log = ROOT / '.lake/blueprint-current-check/checks.log'
+    assert checklist_receipt['exit'] == 0
+    assert checklist_receipt['source_sha256'] == digest(checklist_path)
+    assert checklist_receipt['log_sha256'] == digest(checklist_log)
+    assert checklist_receipt['command'] == ['lake', 'env', 'lean', '-j1', str(checklist_path)]
+    checklist_text = checklist_log.read_text()
+    assert all(len(re.findall(r'^' + re.escape(name) + r'(?=\s|:|\.\{|$)', checklist_text, re.M)) == 1 for name in names)
+    receipt['source_identity']['additional_current_audit_only_source']['separate_actual_M4_check'] = {
+        'original_receipt_sha256': digest(checklist_receipt_path), 'exit': 0,
+        'command': ['lake', 'env', 'lean', '-j1', '$PROJECT/blueprint/CheckDeclarations.lean'],
+        'cwd': '$M4_BUILT_PROJECT', 'source_sha256': digest(checklist_path),
+        'log': '.lake/blueprint-current-check/checks.log', 'log_sha256': digest(checklist_log),
+        'seconds': checklist_receipt['seconds'], 'all_50_actual_type_outputs_present_once': True,
+        'qualification': 'Separately executed by parent against completed M4 objects; read and hash-checked here. This is not remote-verifier coverage or a new command executed by this reviewer. Path tokens are display encodings; hashes cover original unchanged receipt/log bytes.'}
+    named = axioms((BASE / 'all-result-types-and-axioms.log').read_text())
+    assert set(named) == names and all(value == ALLOWED for value in named.values())
+    assert {name: sorted(value) for name, value in named.items()} == certificate['named_axioms']
+    public = axioms((BASE / 'public-axioms.log').read_text())
+    assert len(public) == certificate['public_declarations'] == 12377
+    assert sum(not value for value in public.values()) == certificate['axiom_free_public_declarations'] == 6
+    assert all(value <= ALLOWED for value in public.values())
+    assert re.search(r'^EulerLean\.Euler\.theorem12 : EulerLean\.Euler\.Theorem12Target$',
+                     (BASE / 'exact-theorem-type.log').read_text(), re.M)
+    closure_data = {}
+    for label, expected in certificate['closures'].items():
+        path = BASE / 'inventories' / (label + '.tsv')
+        rows = inventory(path.read_bytes())
+        axes = {r['declaration'] for r in rows if r['kind'] == 'axiom'}
+        assert axes == ALLOWED == set(expected['axioms'])
+        assert len(rows) == expected['declarations']
+        assert dict(Counter(r['kind'] for r in rows)) == expected['kinds']
+        assert len({r['module'] for r in rows}) == expected['modules']
+        assert len({r['module'] for r in rows if r['module'].startswith('EulerLean.')}) == expected['project_modules']
+        assert digest(path) == expected['sha256']
+        assert path.read_bytes() == (M4 / 'inventories' / (label + '.tsv')).read_bytes()
+        closure_data[label] = {k: v for k, v in expected.items() if k != 'path'}
+    assert set(closure_data) == {'theorem12', 'definition11', 'proposition46', 'realize46', 'all36-union'}
+
+    canonical_path = BASE / 'theorem12-canonical.tsv'
+    reviewed_path = ROOT / 'reports/THEOREM12_DEPENDENCIES.tsv.gz'
+    canonical_data = canonical_path.read_bytes()
+    assert canonical_data == gzip.decompress(reviewed_path.read_bytes())
+    canonical = certificate['canonical_theorem_inventory']
+    assert canonical['sha256'] == canonical['reviewed_decompressed_sha256'] == digest(canonical_path)
+    assert canonical['reviewed_gzip_sha256'] == digest(reviewed_path) and canonical['matches_reviewed_bytes'] is True
+    assert canonical['source'] == 'Scratch/FinalTheoremDependencyAudit.lean'
+    assert canonical['source_sha256'] == sources[canonical['source']]
+    assert canonical['command'] == command_map['canonical-theorem-closure']
+    old = {r['declaration']: r for r in inventory(canonical_data)}
+    new = {r['declaration']: r for r in inventory((BASE / 'inventories/theorem12.tsv').read_bytes())}
+    assert {n: r['kind'] for n, r in old.items()} == {n: r['kind'] for n, r in new.items()}
+    changes = [{'declaration': n, 'kind': old[n]['kind'], 'canonical_module': old[n]['module'], 'aggregate_module': new[n]['module']}
+               for n in sorted(old) if old[n]['module'] != new[n]['module']]
+    comparison_path = BASE / 'theorem12-module-relocations.json'
+    comparison = json.loads(comparison_path.read_text())
+    assert comparison['names_and_kinds_identical'] is True and comparison['declarations'] == 82189
+    assert comparison['owner_changes'] == changes and comparison['owner_change_count'] == len(changes) == 19
+    assert comparison['canonical_sha256'] == digest(canonical_path)
+    assert comparison['aggregate_sha256'] == digest(BASE / 'inventories/theorem12.tsv')
+    assert certificate['theorem_inventory_comparison'] == {**comparison, 'receipt_sha256': digest(comparison_path)}
+    reconstructed = {n: dict(row) for n, row in old.items()}
+    for change in changes:
+        reconstructed[change['declaration']]['module'] = change['aggregate_module']
+    reconstructed_data = ('module\tkind\tdeclaration\n' + '\n'.join(sorted('\t'.join(row[k] for k in ['module', 'kind', 'declaration'])
+                            for row in reconstructed.values())) + '\n').encode()
+    assert sha(reconstructed_data) == comparison['aggregate_sha256']
+    receipt['coverage'] = {'named_results': 36, 'named_declarations': 50,
+        'all_50_actual_named_axiom_sets_equal': sorted(ALLOWED),
+        'public_declarations': 12377, 'axiom_free_public_declarations': 6,
+        'closure_inventories': closure_data,
+        'canonical_complete_bytes_match_reviewed': True, 'canonical_bytes': len(canonical_data),
+        'canonical_sha256': digest(canonical_path), 'aggregate_owner_changes': changes,
+        'aggregate_reconstructed_from_complete_relocations': True,
+        'canonical_command_exit': canonical['command']['exit']}
+
+    compare_files = ['ELABORATED_TYPES.txt', 'all-result-types-and-axioms.log', 'expanded-custom-predicates.log',
+                     'exact-theorem-type.log', 'theorem12-canonical.tsv', 'theorem12-module-relocations.json']
+    comparisons = {}
+    for relative in compare_files:
+        remote_data, m4_data = (BASE / relative).read_bytes(), (M4 / relative).read_bytes()
+        assert remote_data == m4_data
+        comparisons[relative] = {'byte_identical': True, 'bytes': len(remote_data), 'sha256': sha(remote_data)}
+    assert certificate['elaborated_types_sha256'] == comparisons['ELABORATED_TYPES.txt']['sha256']
+    assert certificate['audit_tool_sha256'] == m4['audit_tool_sha256']
+    assert certificate['printed_semantic_predicates'] == m4['printed_semantic_predicates']
+    receipt['M4_comparison'] = {'source_hashes_identical': True, 'tool_hashes_identical': True,
+        'public_package_pins_identical': True, 'all_five_closure_TSVs_byte_identical': True,
+        'files': comparisons, 'ELABORATED_TYPES_differences': []}
+    assert certificate['seconds'] == 1953.855019 and certificate['largest_child_maxrss_bytes'] == 5539094528
+    assert 'not simultaneous aggregate memory' in certificate['memory_measurement']
+    receipt['observed_resources'] = {'verification_seconds': certificate['seconds'],
+        'fresh_aggregate_replay_seconds': command_map['kernel-fresh-aggregate']['seconds'],
+        'named_replay_seconds': {r['module']: r['seconds'] for r in replays if not r['fresh_imports']},
+        'largest_child_maxrss_bytes': certificate['largest_child_maxrss_bytes'],
+        'memory_measurement': certificate['memory_measurement'], 'recorded_machine': certificate['machine']}
+    receipt['accepted_scope'] = {'fresh_aggregate_replay_observed': True, 'imported_bodies_independently_replayed': True,
+        'named_replays_observed': 3, 'negative_controls_observed': 4,
+        'OS_filesystem_private_library_denial_asserted': False,
+        'semantic_statement_correspondence': 'Separate source-correspondence reviews; not inferred from kernel replay.'}
+    receipt['status'] = 'PASS'
+except Exception as error:
+    receipt['errors'].append(type(error).__name__ + ': ' + str(error))
+    frame = traceback.extract_tb(error.__traceback__)[-1]
+    receipt['failure_location'] = {'file': Path(frame.filename).name, 'line': frame.lineno, 'code': frame.line}
+
+receipt['commands'].insert(0, {'argv': [sys.executable, '/private/tmp/euler-remote-fresh-review.py'],
+    'cwd': '$PROJECT', 'source_sha256': digest(Path(__file__)), 'exit': 0 if receipt['status'] == 'PASS' else 1,
+    'seconds': round(time.monotonic() - started, 6)})
+receipt['finished_utc'] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+OUTPUT.write_text(json.dumps(receipt, indent=2, sort_keys=True) + '\n')
+print(json.dumps({'status': receipt['status'], 'errors': receipt['errors'], 'receipt': str(OUTPUT),
+    'receipt_sha256': digest(OUTPUT), 'bytes': OUTPUT.stat().st_size}, indent=2))
+sys.exit(0 if receipt['status'] == 'PASS' else 1)

@@ -1,0 +1,7 @@
+# Completed fresh-environment kernel audit
+
+The [actual verification receipt](mac-pro-verify/verification-certificate.json) records PASS in 1,953.855019 seconds. It covers all 36 results and 50 declarations, all public axiom requests, exact canonical dependency bytes, all four root closures and the full-result union, one successful fresh aggregate replay including imported proof terms, three successful named replays and four negative controls. All 36,277 snapshotted input parts were unchanged before and after checking.
+
+[The evidence index](EVIDENCE_INDEX.json) records original and exported byte hashes and path encodings. Embedded artifact/log fingerprints refer to raw originals; sanitized JSON objects carry separate export provenance. The top-level primary kernel certificate preserves the observed fields and adds publication provenance. Generated inspection and negative-control Lean inputs use `.lean.txt` so they are not production sources. Raw originals remain unchanged locally.
+
+The aggregate replay itself took 1,176.918574 seconds; total audit time also includes source/stamp validation, axiom/type printing, body traversal, named replay, controls and hashing. The resource record's largest-child RSS is not aggregate peak memory. This run rechecks terms using the official Lean 4.33.0 kernel in a fresh environment; it does not rebuild public dependency sources or use an independently implemented external kernel. The source build's older main-only compile receipts remain explicitly qualified.

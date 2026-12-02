@@ -8,7 +8,7 @@ Formalisation accompanying *Nonuniqueness of the 2D Euler Evolutions with L¹ �
 
 For every finite real `p > 1`, one real compactly supported initial vorticity in `L¹ ∩ Lᵖ` admits two distinct canonical unforced Euler evolutions on `[0,1]`, with strong vorticity continuity and exact measure-preserving Lagrangian transport. One fixed smooth compactly supported observable detects a positive signed gap at a positive time.
 
-**A fresh 2,744-module source build and the complete named-mode release audit passed.** The [actual certificate](certificates/KERNEL_CERTIFICATE.json) covers all 36 results, transitive body/axiom checks, three named kernel replays and four negative controls. Named replay trusts imported checked environments; the separate stronger remote replay is still pending. Publication preparation remains in progress; [the readiness report](RELEASE_READINESS_REPORT.md) records each build, review and CI result.
+**Two clean 2,744-module builds and the complete fresh-environment release audit passed.** The [actual certificate](certificates/KERNEL_CERTIFICATE.json) covers all 36 results, transitive body/axiom checks, one aggregate replay including imported proof terms, three named kernel replays and four negative controls. These checks use Lean 4.33.0's kernel. Final source CI is still running; [the readiness report](RELEASE_READINESS_REPORT.md) records each build, review and CI result.
 
 The theorem is preserved from certified source `be1e0bd72a02c235be7976cf669f308792eea52a`. The adversarial review identified a Proposition 4.6 scope qualification, now [explicitly clarified by the author](reports/AUTHOR_SCOPE_CLARIFICATION.md). The original certificate is retained separately as historical evidence.
 

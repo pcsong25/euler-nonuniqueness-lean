@@ -1,0 +1,17 @@
+EulerLean.Euler.theorem12 : EulerLean.Euler.Theorem12Target
+'EulerLean.Euler.theorem12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerLean.Euler.definition11_iff_distribution_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerLean.Patch.proposition_4_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerLean.Patch.Proposition46.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+EulerLean.Euler.theorem12: 82189 checked declarations, 3970 modules, 52 opaque bodies, axioms [propext,
+ Classical.choice,
+ Quot.sound]
+EulerLean.Euler.definition11_iff_distribution_momentum: 59092 checked declarations, 1922 modules, 48 opaque bodies, axioms [propext,
+ Classical.choice,
+ Quot.sound]
+EulerLean.Patch.proposition_4_6: 79970 checked declarations, 3940 modules, 52 opaque bodies, axioms [propext,
+ Classical.choice,
+ Quot.sound]
+EulerLean.Patch.Proposition46.realize: 71669 checked declarations, 2977 modules, 52 opaque bodies, axioms [propext,
+ Classical.choice,
+ Quot.sound]

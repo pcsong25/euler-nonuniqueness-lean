@@ -1,0 +1,392 @@
+{
+  "created_utc": "2026-12-02T19:56:54.715903+00:00",
+  "excluded": [],
+  "export_completed": true,
+  "exporter_sha256": "d82a61649cd7edfe6622a7418235295fa23e22b7acb139f024ba4c87f3b7717a",
+  "files": [
+    {
+      "bytes_changed": false,
+      "exported_bytes": 2474519,
+      "exported_sha256": "846320981566f36e1809080af0c1a5aabda220c6192424c9d6cd25b805ba29f5",
+      "original_bytes": 2474519,
+      "original_sha256": "846320981566f36e1809080af0c1a5aabda220c6192424c9d6cd25b805ba29f5",
+      "path": "mac-pro-verify/ELABORATED_TYPES.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 2625,
+      "exported_sha256": "ed7b8a4cfd2a1d9c3b25deb46f7973feb74e6848fca4438cea46454eb2f596d6",
+      "original_bytes": 2625,
+      "original_sha256": "ed7b8a4cfd2a1d9c3b25deb46f7973feb74e6848fca4438cea46454eb2f596d6",
+      "path": "mac-pro-verify/ExpandedPredicates.lean.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 107,
+      "exported_sha256": "a5cd42b7857a40a68381609bac024e725da7f32bbfcfc4ae41ffb9841f11afa5",
+      "original_bytes": 107,
+      "original_sha256": "a5cd42b7857a40a68381609bac024e725da7f32bbfcfc4ae41ffb9841f11afa5",
+      "path": "mac-pro-verify/Negative-custom-axiom.lean.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 119,
+      "exported_sha256": "f75e8fac3a5348d575075e0b3fd810d5afa41da1b7cbb817a90bb7022c352024",
+      "original_bytes": 119,
+      "original_sha256": "f75e8fac3a5348d575075e0b3fd810d5afa41da1b7cbb817a90bb7022c352024",
+      "path": "mac-pro-verify/Negative-sorry.lean.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 84,
+      "exported_sha256": "f662a87b56451acea7af73a067105d9efabb9dab3fd22d7aa3e393d23c6b45fe",
+      "original_bytes": 84,
+      "original_sha256": "f662a87b56451acea7af73a067105d9efabb9dab3fd22d7aa3e393d23c6b45fe",
+      "path": "mac-pro-verify/NegativeType.lean.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 2962,
+      "exported_sha256": "b51ddab699b62b2a9b852afe6faf7c1739512a4e68f4bb7f13034de9927b50d2",
+      "original_bytes": 2962,
+      "original_sha256": "b51ddab699b62b2a9b852afe6faf7c1739512a4e68f4bb7f13034de9927b50d2",
+      "path": "mac-pro-verify/NegativeUnsafe.lean.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 5342,
+      "exported_sha256": "6ee0287036247b653e3c1ab98d222bdc8ade54976aef9d0eb00dbf57ff76325f",
+      "original_bytes": 5342,
+      "original_sha256": "6ee0287036247b653e3c1ab98d222bdc8ade54976aef9d0eb00dbf57ff76325f",
+      "path": "mac-pro-verify/ReleaseClosures.lean.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 6920,
+      "exported_sha256": "4cf0c519c4b56e029e46804844e92c55449b2b511c2d7e165af1ff447e80f4bf",
+      "original_bytes": 6920,
+      "original_sha256": "4cf0c519c4b56e029e46804844e92c55449b2b511c2d7e165af1ff447e80f4bf",
+      "path": "mac-pro-verify/ReleaseTypes.lean.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 1970519,
+      "exported_sha256": "dc205f8024e7c79bad5d8e90ea49550579e24058034592f71082dac1d462ec48",
+      "original_bytes": 1970519,
+      "original_sha256": "dc205f8024e7c79bad5d8e90ea49550579e24058034592f71082dac1d462ec48",
+      "path": "mac-pro-verify/all-result-types-and-axioms.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 114,
+      "exported_sha256": "97846c481d71942202678f64717fc59ce307fa78a48c5fa84d6d2f4aa89eaacd",
+      "original_bytes": 114,
+      "original_sha256": "97846c481d71942202678f64717fc59ce307fa78a48c5fa84d6d2f4aa89eaacd",
+      "path": "mac-pro-verify/canonical-theorem-closure.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 479,
+      "exported_sha256": "4ee6967c2f95dfa7cbbfc70305345e9b3599df37d183677d9425105c9a2a6422",
+      "original_bytes": 479,
+      "original_sha256": "4ee6967c2f95dfa7cbbfc70305345e9b3599df37d183677d9425105c9a2a6422",
+      "path": "mac-pro-verify/checked-body-traversal.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 6148,
+      "exported_sha256": "d79d01c198487ca9a6146a28d400ac872fe16ce640bb17f9db75e55e5635cea7",
+      "original_bytes": 6148,
+      "original_sha256": "d79d01c198487ca9a6146a28d400ac872fe16ce640bb17f9db75e55e5635cea7",
+      "path": "mac-pro-verify/exact-theorem-type.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 497718,
+      "exported_sha256": "ddce0a59eb1e132da4cdfc86e245c588a22b02a2859a1056c0e917a80f511b61",
+      "original_bytes": 497718,
+      "original_sha256": "ddce0a59eb1e132da4cdfc86e245c588a22b02a2859a1056c0e917a80f511b61",
+      "path": "mac-pro-verify/expanded-custom-predicates.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 33,
+      "exported_sha256": "40394ffa4899d76fae9fd1926c54845456810c61234a554d92cd5555db8d89d6",
+      "original_bytes": 33,
+      "original_sha256": "40394ffa4899d76fae9fd1926c54845456810c61234a554d92cd5555db8d89d6",
+      "path": "mac-pro-verify/kernel-fresh-aggregate.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 5026246,
+      "exported_sha256": "94ac999ee4145ae00e836dc3a696276f6dcdc3f147be63787df9326807804195",
+      "original_bytes": 5025949,
+      "original_sha256": "1063653fbe13de615680cfbc922054219ea1a219e25c452ebc54ec65568c9238",
+      "path": "mac-pro-verify/kernel-inputs-after.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 5026246,
+      "exported_sha256": "94ac999ee4145ae00e836dc3a696276f6dcdc3f147be63787df9326807804195",
+      "original_bytes": 5025949,
+      "original_sha256": "1063653fbe13de615680cfbc922054219ea1a219e25c452ebc54ec65568c9238",
+      "path": "mac-pro-verify/kernel-inputs-before.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 51,
+      "exported_sha256": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
+      "original_bytes": 51,
+      "original_sha256": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
+      "path": "mac-pro-verify/kernel-named-EulerLean.Euler.Definition11Distribution.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 42,
+      "exported_sha256": "bad488063b20af5a3a3cab69b20fdc4608def54538cfd8e3c27ac8d6202c8390",
+      "original_bytes": 42,
+      "original_sha256": "bad488063b20af5a3a3cab69b20fdc4608def54538cfd8e3c27ac8d6202c8390",
+      "path": "mac-pro-verify/kernel-named-EulerLean.Euler.Theorem12Actual.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 40,
+      "exported_sha256": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
+      "original_bytes": 40,
+      "original_sha256": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
+      "path": "mac-pro-verify/kernel-named-EulerLean.Patch.Proposition46.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 71,
+      "exported_sha256": "3b9a50e11916e192110de680086cec9cb91154b1f1503b6ab5391ddfaa528b63",
+      "original_bytes": 71,
+      "original_sha256": "3b9a50e11916e192110de680086cec9cb91154b1f1503b6ab5391ddfaa528b63",
+      "path": "mac-pro-verify/negative-custom-axiom.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 129,
+      "exported_sha256": "4b34335fd5afac84a0c6b6408bb56be6152bf58af3d35995f8a2d6f51656d7d1",
+      "original_bytes": 129,
+      "original_sha256": "4b34335fd5afac84a0c6b6408bb56be6152bf58af3d35995f8a2d6f51656d7d1",
+      "path": "mac-pro-verify/negative-sorry.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 169,
+      "exported_sha256": "1b91ad49d2c8663073c101c7da7144995c05f10ff44e206b904b96b25214845f",
+      "original_bytes": 169,
+      "original_sha256": "1b91ad49d2c8663073c101c7da7144995c05f10ff44e206b904b96b25214845f",
+      "path": "mac-pro-verify/negative-type-mismatch.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 101,
+      "exported_sha256": "b2c64fc9722823c2daaf7277a196c632899603af5341952fa2f650d870463d5f",
+      "original_bytes": 101,
+      "original_sha256": "b2c64fc9722823c2daaf7277a196c632899603af5341952fa2f650d870463d5f",
+      "path": "mac-pro-verify/negative-unsafe-body.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 56,
+      "exported_sha256": "701f2babc3ae310b79b53436a3453006230be87e18e87a4c1f11874f1aa39622",
+      "original_bytes": 60,
+      "original_sha256": "2de26ec13100042d9a1e54cbb4ea2e6c97ad50028012499dbe5aaae27776e55c",
+      "path": "mac-pro-verify/pinned-toolchain-prefix.log",
+      "path_redactions": 1,
+      "transformation": "UTF-8 path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 68,
+      "exported_sha256": "0a97b448a28fe1678c9621751c19db1d69a4747b1aabd4605809ee165e5e4195",
+      "original_bytes": 68,
+      "original_sha256": "0a97b448a28fe1678c9621751c19db1d69a4747b1aabd4605809ee165e5e4195",
+      "path": "mac-pro-verify/production-source-scan.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 1483519,
+      "exported_sha256": "d9fd27d215dc750d004a612c8aaa2caa550c8195629d1750af2e48709d50dac4",
+      "original_bytes": 1483519,
+      "original_sha256": "d9fd27d215dc750d004a612c8aaa2caa550c8195629d1750af2e48709d50dac4",
+      "path": "mac-pro-verify/public-axioms.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 1046,
+      "exported_sha256": "ac3ac19633c5ebbc112a0bb3082166aeeea47bcb3d34749956c77ce856b42284",
+      "original_bytes": 1046,
+      "original_sha256": "ac3ac19633c5ebbc112a0bb3082166aeeea47bcb3d34749956c77ce856b42284",
+      "path": "mac-pro-verify/supplemental-lean-0.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 7090707,
+      "exported_sha256": "c572bf7cd9e6b4574c103cd7b259045aeee1e82138c6c9fb8fdfe5404e838076",
+      "original_bytes": 7090707,
+      "original_sha256": "c572bf7cd9e6b4574c103cd7b259045aeee1e82138c6c9fb8fdfe5404e838076",
+      "path": "mac-pro-verify/theorem12-canonical.tsv",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 5729,
+      "exported_sha256": "d1cfa83de5c627d7c03755017b85214e3d60a639030fa94a304613deaa8764ff",
+      "original_bytes": 5432,
+      "original_sha256": "94dcb4f573d3d38786ee919b069dc44b0dbdc502ff7980905dc43b50437c48b2",
+      "path": "mac-pro-verify/theorem12-module-relocations.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 384593,
+      "exported_sha256": "bd0c1e5a1c4ade8e0b3e9299085f892268f6581767a06807a2acde9c1e16ff0d",
+      "original_bytes": 384296,
+      "original_sha256": "a6280cb7de0b03324fef61fb69307253a190ede251f39e8b9d7ebf46554c30a8",
+      "path": "mac-pro-verify/verification-certificate.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 7507702,
+      "exported_sha256": "f4e33a46f35d6106bad957ef7f225d43472c88ceab6a2f7a6103f5d61cbdc32e",
+      "original_bytes": 7507702,
+      "original_sha256": "f4e33a46f35d6106bad957ef7f225d43472c88ceab6a2f7a6103f5d61cbdc32e",
+      "path": "mac-pro-verify/inventories/all36-union.tsv",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 4635335,
+      "exported_sha256": "85f681f77315362d009e1f3138365673bf31a84f95aa761f7578b18bc117e4ad",
+      "original_bytes": 4635335,
+      "original_sha256": "85f681f77315362d009e1f3138365673bf31a84f95aa761f7578b18bc117e4ad",
+      "path": "mac-pro-verify/inventories/definition11.tsv",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 6811055,
+      "exported_sha256": "42528cd23103b38fb0eeb34bde0274af90a1ccbb862b1741b88c21168b0ecc24",
+      "original_bytes": 6811055,
+      "original_sha256": "42528cd23103b38fb0eeb34bde0274af90a1ccbb862b1741b88c21168b0ecc24",
+      "path": "mac-pro-verify/inventories/proposition46.tsv",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 5886745,
+      "exported_sha256": "d9b7da97d511bc1aa34db68f79dfabe8876b17fd32086ca129cc4f7912ab807b",
+      "original_bytes": 5886745,
+      "original_sha256": "d9b7da97d511bc1aa34db68f79dfabe8876b17fd32086ca129cc4f7912ab807b",
+      "path": "mac-pro-verify/inventories/realize46.tsv",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 7090685,
+      "exported_sha256": "22f5b219df51c8f45fbc40e04fefbfabb77e3f0e01a4a1c8fef9e664ff7b2457",
+      "original_bytes": 7090685,
+      "original_sha256": "22f5b219df51c8f45fbc40e04fefbfabb77e3f0e01a4a1c8fef9e664ff7b2457",
+      "path": "mac-pro-verify/inventories/theorem12.tsv",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 65,
+      "exported_sha256": "932a724d176e5400690b65a0e2a0cc501b3d7bef03945b1931b8305e3e6b6b60",
+      "original_bytes": 65,
+      "original_sha256": "932a724d176e5400690b65a0e2a0cc501b3d7bef03945b1931b8305e3e6b6b60",
+      "path": "mac-pro-verify-resources/verification-driver.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 777,
+      "exported_sha256": "16aa2a7d66b2938be34143659abc2d408bd50c75ac012c2b4e1749f2f97af4d1",
+      "original_bytes": 777,
+      "original_sha256": "16aa2a7d66b2938be34143659abc2d408bd50c75ac012c2b4e1749f2f97af4d1",
+      "path": "mac-pro-verify-resources/verification-resource.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    }
+  ],
+  "hash_reference": "Each original_sha256 hashes the unmodified source bytes; each exported_sha256 hashes the actual published bytes",
+  "operation": "sanitized_evidence_export",
+  "redaction_tokens": [
+    "$PATH_1",
+    "$PATH_2",
+    "$SOURCE_mac-pro-verify",
+    "$SOURCE_mac-pro-verify-resources"
+  ],
+  "schema_version": 1,
+  "scope": "Artifact redaction/provenance only; embedded verification statuses are copied unchanged",
+  "sources": [
+    "mac-pro-verify",
+    "mac-pro-verify-resources"
+  ]
+}

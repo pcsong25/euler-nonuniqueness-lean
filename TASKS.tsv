@@ -2,18 +2,19 @@ TASK	STATUS	NEXT_ACTION
 Frozen source and closure	VERIFIED_STATIC	Preserve be1e0bd; all 2752 original source-manifest fingerprints matched; no mathematical changes
 Dependencies and attribution	VERIFIED_STATIC	Retain pinned public packages and browser component licenses/notices/source in the documentation checkpoint
 M4 source build	PASS	2744 modules; 4767.596175 seconds; two workers; baseline ea5bcf0; retain legacy main-only receipt qualification
-M4 integrated verification	PASS_NAMED	verification-v4 completed in 185.541998 seconds; actual KERNEL certificate promoted; imported-body replay remains false
+M4 integrated verification	PASS_NAMED_RETAINED	185.541998 seconds; preserved MACBOOK_NAMED_KERNEL_CERTIFICATE.json; imported-body replay remains false
 Canonical inventory and owner comparison	PASS_EXACT	82189 canonical declarations match frozen bytes; 19 aggregate owner changes preserve exact type/proof expressions
 Remote source build	PASS	2744 modules; 7016.92454 seconds; eight workers; f2720e6 snapshot; source hashes and all nine pins match M4
-Remote stronger verification	RUNNING_FRESH_REQUESTED	Prefix/snapshot/public axioms/supplemental inspection observed; no completed full-audit or imported-body replay PASS yet
+Remote stronger verification	PASS_FRESH	1953.855019 seconds; aggregate fresh replay 1176.918574 seconds; three named replays and four negatives PASS; primary KERNEL promoted
 Statement correspondence	PASS_QUALIFIED_36_OF_36	Retain prepared-family, InitialGap, measured-phase, stopped-prefix and companion-formulation qualifications
-Blueprint declaration/proof coverage	PASS_NAMED_RECEIPT	36 statement and 34 nondefinition proof marks pass; compiled 50-name check passed; retain replay-scope legend
-Local blueprint artifacts	PASS_BUILT_AND_REVIEWED	14-page PDF/web/graph and rendered review complete; all four local receipt commands PASS; exported evidence certificates/evidence/blueprint-final
-Private GitHub	DOC_CHECKPOINT_PUSHED	Documentation/CI checkpoint 3ad084b0fb7f3fc104f5d51c940d50f67424ec68; final source-CI input remains 90ff2ec; remote evidence checkpoint next
-Documentation CI	PASS_PROOF_GREEN	46949190711 at 3ad084b SUCCESS; artifact downloaded under .lake/ci/46949190711
-Semantic CI	PASS_QUALIFIED_STATEMENTS	46949197973 at 3ad084b SUCCESS; distinct from pending source-CI and fresh imported-body replay
-Source and named kernel CI	RUNNING	46946168843 at 90ff2ec last observed Fresh project source build; 46943435110 cancelled; await actual result
+Blueprint declaration/proof coverage	PASS_FRESH_RECEIPT	36 statement and 34 nondefinition proof marks authorized by actual fresh coverage; retain manual-review limits
+Local blueprint artifacts	PASS_FRESH_BUILD_REVIEW_PENDING	Fresh-scope PDF/web/graph and all four commands PASS; final page-count/rendered review pending; .lake/blueprint-local-fresh-final
+Private GitHub	FRESH_CERTIFICATE_CHECKPOINT_PENDING	Primary fresh receipt, retained M4 named receipt and remote verification evidence prepared; source-CI input remains 90ff2ec
+Documentation CI	PREVIOUS_PASS_FRESH_SCOPE_PENDING	46949190711 at 3ad084b SUCCESS; final fresh-scope docs CI pending
+Semantic CI	PASS_QUALIFIED_STATEMENTS	46949197973 at 3ad084b SUCCESS; fresh-scope checkpoint gate to be observed separately
+Source and named kernel CI	RUNNING	46946168843 at 90ff2ec still project source compilation around 20:00 UTC; sole remaining source/kernel execution gate
 Tooling regressions	PASS_66_TESTS	All 66 tests passed with actual promoted certificate; preserve strict canonical and trust negative controls
 M4 evidence export	PASS_SANITIZED	5531 original/export hash pairs independently verified; 33 raw artifact hashes and certificate fields exact; privacy PASS; fixtures .lean.txt; transcript matches receipt
-Remote build evidence export	PENDING_SANITIZED_EXPORT	Raw completed build/resource/disk evidence downloaded; post-build disk snapshot is not peak use; preserve original/export hashes
-Private RC readiness	NOT_READY	Await remote stronger verification/fresh replay, final source CI, remote evidence export and final candidate gates
+Remote build evidence export	PASS_INDEXED_5496_FILES	Sanitized remote build index complete; retain post-build disk and legacy main-only receipt qualifications
+Remote verification evidence export	PASS_SANITIZED_37_FILES	Actual fresh audit exported with original/export hashes and privacy PASS; types byte-identical to M4
+Private RC readiness	NOT_READY	Await source CI, final fresh-scope docs CI/rendered review, final candidate checks and private tag

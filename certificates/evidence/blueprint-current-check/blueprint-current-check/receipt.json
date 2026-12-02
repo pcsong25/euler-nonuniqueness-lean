@@ -1,0 +1,24 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "77fb69a2d807e886c01a773882803d56d5d2c7167ccca06da1efd03ded1efdff",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "$PATH_1/publication/euler-nonuniqueness-lean/blueprint/CheckDeclarations.lean"
+  ],
+  "cwd": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/reproductions/macbook/project",
+  "exit": 0,
+  "log": "$PATH_1/publication/euler-nonuniqueness-lean/.lake/blueprint-current-check/checks.log",
+  "log_sha256": "ab16970a57f81a566f86c67979cacccb7bae5a2a9b8c293d402ed775f9620247",
+  "scope": "Current generated50-name audit-only source checked against the completed freshM4project; not a production proof dependency",
+  "seconds": 17.097809,
+  "source": "blueprint/CheckDeclarations.lean",
+  "source_sha256": "f888c0e0860887ada4af0e66eead67a031d4a64321c64b3753d526fe264d2f04",
+  "started_utc": "2026-12-02T20:03:25.112320+00:00"
+}

@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-12-02T19:59:43.133862+00:00",
+  "excluded": [],
+  "export_completed": true,
+  "exporter_sha256": "d82a61649cd7edfe6622a7418235295fa23e22b7acb139f024ba4c87f3b7717a",
+  "files": [
+    {
+      "bytes_changed": false,
+      "exported_bytes": 5112,
+      "exported_sha256": "a6a3184ae386eef65f3038446f88b9fef0dd8361c067b04e2d724178751e1970",
+      "original_bytes": 5112,
+      "original_sha256": "a6a3184ae386eef65f3038446f88b9fef0dd8361c067b04e2d724178751e1970",
+      "path": "blueprint-fresh-final/complete-gate.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 6823,
+      "exported_sha256": "2b0791c5b589ce0745deb9bbbeefc359e1924bc6d7fb079caf4fc0ee5d355233",
+      "original_bytes": 7503,
+      "original_sha256": "cff36fc7b0224b5ce7d1b1c923c85581c69322ceecc9354896ea5d82243fd298",
+      "path": "blueprint-fresh-final/pdf.log",
+      "path_redactions": 14,
+      "transformation": "UTF-8 path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 66,
+      "exported_sha256": "cba74d20c6a7e0f092edd8fdb8d30b905727681b95c52484662a651195d62f73",
+      "original_bytes": 66,
+      "original_sha256": "cba74d20c6a7e0f092edd8fdb8d30b905727681b95c52484662a651195d62f73",
+      "path": "blueprint-fresh-final/source-and-notices.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 3049,
+      "exported_sha256": "627af696d5d292eaf406ce53e73a6f27b71d99c9b15c1a3a57f8842e4009f03b",
+      "original_bytes": 3200,
+      "original_sha256": "75525ad60c9c3cde39b833d941789370b7853c1051bc971062232512e4a11da9",
+      "path": "blueprint-fresh-final/verification.json",
+      "path_redactions": 8,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 2997,
+      "exported_sha256": "af06a19acfd771d8a436f51f9adbc9198e7a5e3fe2c2813d71d0ed80076ee907",
+      "original_bytes": 3041,
+      "original_sha256": "addb6f8f5d7bfdad036424ad468350ed6bd7bf282990d99467031feb182c2f87",
+      "path": "blueprint-fresh-final/web.log",
+      "path_redactions": 11,
+      "transformation": "UTF-8 path redaction"
+    }
+  ],
+  "hash_reference": "Each original_sha256 hashes the unmodified source bytes; each exported_sha256 hashes the actual published bytes",
+  "operation": "sanitized_evidence_export",
+  "redaction_tokens": [
+    "$PATH_1",
+    "$PATH_2",
+    "$SOURCE_blueprint-fresh-final"
+  ],
+  "schema_version": 1,
+  "scope": "Artifact redaction/provenance only; embedded verification statuses are copied unchanged",
+  "sources": [
+    "blueprint-fresh-final"
+  ]
+}

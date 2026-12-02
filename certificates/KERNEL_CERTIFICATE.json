@@ -5,8 +5,8 @@
     "Negative-custom-axiom.lean": "a5cd42b7857a40a68381609bac024e725da7f32bbfcfc4ae41ffb9841f11afa5",
     "Negative-sorry.lean": "f75e8fac3a5348d575075e0b3fd810d5afa41da1b7cbb817a90bb7022c352024",
     "NegativeType.lean": "f662a87b56451acea7af73a067105d9efabb9dab3fd22d7aa3e393d23c6b45fe",
-    "NegativeUnsafe.lean": "37ddd3ba964467373b084c1216e6e460c22839abff921429496df3d76f9346e5",
-    "ReleaseClosures.lean": "7f9c3d22f6ef6f75a50470813e463fbe53c71a40e722acdfe0b7aa2e0f466031",
+    "NegativeUnsafe.lean": "b51ddab699b62b2a9b852afe6faf7c1739512a4e68f4bb7f13034de9927b50d2",
+    "ReleaseClosures.lean": "6ee0287036247b653e3c1ab98d222bdc8ade54976aef9d0eb00dbf57ff76325f",
     "ReleaseTypes.lean": "4cf0c519c4b56e029e46804844e92c55449b2b511c2d7e165af1ff447e80f4bf",
     "all-result-types-and-axioms.log": "dc205f8024e7c79bad5d8e90ea49550579e24058034592f71082dac1d462ec48",
     "canonical-theorem-closure.log": "97846c481d71942202678f64717fc59ce307fa78a48c5fa84d6d2f4aa89eaacd",
@@ -18,16 +18,17 @@
     "inventories/proposition46.tsv": "42528cd23103b38fb0eeb34bde0274af90a1ccbb862b1741b88c21168b0ecc24",
     "inventories/realize46.tsv": "d9b7da97d511bc1aa34db68f79dfabe8876b17fd32086ca129cc4f7912ab807b",
     "inventories/theorem12.tsv": "22f5b219df51c8f45fbc40e04fefbfabb77e3f0e01a4a1c8fef9e664ff7b2457",
-    "kernel-inputs-after.json": "a07533f51d907d4e623981c36de8a4627ce5c228cd84ca1fae58c44ed5dc2e70",
-    "kernel-inputs-before.json": "a07533f51d907d4e623981c36de8a4627ce5c228cd84ca1fae58c44ed5dc2e70",
+    "kernel-fresh-aggregate.log": "40394ffa4899d76fae9fd1926c54845456810c61234a554d92cd5555db8d89d6",
+    "kernel-inputs-after.json": "1063653fbe13de615680cfbc922054219ea1a219e25c452ebc54ec65568c9238",
+    "kernel-inputs-before.json": "1063653fbe13de615680cfbc922054219ea1a219e25c452ebc54ec65568c9238",
     "kernel-named-EulerLean.Euler.Definition11Distribution.log": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
     "kernel-named-EulerLean.Euler.Theorem12Actual.log": "bad488063b20af5a3a3cab69b20fdc4608def54538cfd8e3c27ac8d6202c8390",
     "kernel-named-EulerLean.Patch.Proposition46.log": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
     "negative-custom-axiom.log": "3b9a50e11916e192110de680086cec9cb91154b1f1503b6ab5391ddfaa528b63",
-    "negative-sorry.log": "a7eb66373d61e87ba93ca7756cb55bd650ec42e6e75bfe487a09e45780a14302",
-    "negative-type-mismatch.log": "a1d2d964d374973f391862079f98e2004de015fe833081f2370ece68f8661292",
-    "negative-unsafe-body.log": "7eeda7fa2afb692068e526690ccf5a898100464395c21dede423c450afd0ef70",
-    "pinned-toolchain-prefix.log": "59c970c5d6743ede0e415843d17cb7ec1ad52529edf5f65b4dbe4c3d1279bb71",
+    "negative-sorry.log": "4b34335fd5afac84a0c6b6408bb56be6152bf58af3d35995f8a2d6f51656d7d1",
+    "negative-type-mismatch.log": "1b91ad49d2c8663073c101c7da7144995c05f10ff44e206b904b96b25214845f",
+    "negative-unsafe-body.log": "b2c64fc9722823c2daaf7277a196c632899603af5341952fa2f650d870463d5f",
+    "pinned-toolchain-prefix.log": "2de26ec13100042d9a1e54cbb4ea2e6c97ad50028012499dbe5aaae27776e55c",
     "production-source-scan.log": "0a97b448a28fe1678c9621751c19db1d69a4747b1aabd4605809ee165e5e4195",
     "public-axioms.log": "d9fd27d215dc750d004a612c8aaa2caa550c8195629d1750af2e48709d50dac4",
     "supplemental-lean-0.log": "ac3ac19633c5ebbc112a0bb3082166aeeea47bcb3d34749956c77ce856b42284",
@@ -41,8 +42,8 @@
     "trust_scan.py": "3b0c61bce668c62b0ed818c7fdc06c93595c2fa0c3c9837fdb7a1df5259acfcc"
   },
   "axiom_free_public_declarations": 6,
-  "build_certificate_sha256": "44ee7f27a22fd0981f462f77049192afaf53fbcfd2cb430e66d4eb3fb9af1f8d",
-  "build_source_commit": "ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121",
+  "build_certificate_sha256": "c91dff8bff6aa99877b8a48c7f4423555b5ce74be63c850ffa88a445cb27614a",
+  "build_source_commit": "f2720e6fb4ce34b9e1cd764a24f6dbce90fd632b",
   "canonical_theorem_inventory": {
     "axioms": [
       "Classical.choice",
@@ -66,8 +67,8 @@
       "label": "canonical-theorem-closure",
       "log": "$EVIDENCE/canonical-theorem-closure.log",
       "log_sha256": "97846c481d71942202678f64717fc59ce307fa78a48c5fa84d6d2f4aa89eaacd",
-      "seconds": 12.620605,
-      "started_utc": "2026-12-02T18:58:50.706411+00:00"
+      "seconds": 52.98886,
+      "started_utc": "2026-12-02T19:23:15.511910+00:00"
     },
     "declarations": 82189,
     "kinds": {
@@ -214,13 +215,13 @@
       "exit": 0,
       "label": "pinned-toolchain-prefix",
       "log": "$EVIDENCE/pinned-toolchain-prefix.log",
-      "log_sha256": "59c970c5d6743ede0e415843d17cb7ec1ad52529edf5f65b4dbe4c3d1279bb71",
-      "seconds": 0.421845,
-      "started_utc": "2026-12-02T18:57:39.908576+00:00"
+      "log_sha256": "2de26ec13100042d9a1e54cbb4ea2e6c97ad50028012499dbe5aaae27776e55c",
+      "seconds": 3.5273,
+      "started_utc": "2026-12-02T19:18:52.660363+00:00"
     },
     {
       "command": [
-        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
         "$PROJECT/scripts/trust_scan.py"
       ],
       "cwd": "$PROJECT",
@@ -228,8 +229,8 @@
       "label": "production-source-scan",
       "log": "$EVIDENCE/production-source-scan.log",
       "log_sha256": "0a97b448a28fe1678c9621751c19db1d69a4747b1aabd4605809ee165e5e4195",
-      "seconds": 2.304022,
-      "started_utc": "2026-12-02T18:57:52.155730+00:00"
+      "seconds": 14.127142,
+      "started_utc": "2026-12-02T19:19:34.085411+00:00"
     },
     {
       "command": [
@@ -248,8 +249,8 @@
       "label": "public-axioms",
       "log": "$EVIDENCE/public-axioms.log",
       "log_sha256": "d9fd27d215dc750d004a612c8aaa2caa550c8195629d1750af2e48709d50dac4",
-      "seconds": 16.157862,
-      "started_utc": "2026-12-02T18:57:56.677938+00:00"
+      "seconds": 33.558822,
+      "started_utc": "2026-12-02T19:20:02.726663+00:00"
     },
     {
       "command": [
@@ -268,8 +269,8 @@
       "label": "supplemental-lean-0",
       "log": "$EVIDENCE/supplemental-lean-0.log",
       "log_sha256": "ac3ac19633c5ebbc112a0bb3082166aeeea47bcb3d34749956c77ce856b42284",
-      "seconds": 35.502368,
-      "started_utc": "2026-12-02T18:58:15.203622+00:00"
+      "seconds": 144.944343,
+      "started_utc": "2026-12-02T19:20:50.570835+00:00"
     },
     {
       "command": [
@@ -288,8 +289,8 @@
       "label": "canonical-theorem-closure",
       "log": "$EVIDENCE/canonical-theorem-closure.log",
       "log_sha256": "97846c481d71942202678f64717fc59ce307fa78a48c5fa84d6d2f4aa89eaacd",
-      "seconds": 12.620605,
-      "started_utc": "2026-12-02T18:58:50.706411+00:00"
+      "seconds": 52.98886,
+      "started_utc": "2026-12-02T19:23:15.511910+00:00"
     },
     {
       "command": [
@@ -308,8 +309,8 @@
       "label": "exact-theorem-type",
       "log": "$EVIDENCE/exact-theorem-type.log",
       "log_sha256": "d79d01c198487ca9a6146a28d400ac872fe16ce640bb17f9db75e55e5635cea7",
-      "seconds": 2.373344,
-      "started_utc": "2026-12-02T18:59:03.328146+00:00"
+      "seconds": 13.537814,
+      "started_utc": "2026-12-02T19:24:08.501739+00:00"
     },
     {
       "command": [
@@ -320,16 +321,16 @@
         "-DautoImplicit=false",
         "-DrelaxedAutoImplicit=false",
         "-R",
-        "../verification-v4",
-        "../verification-v4/ReleaseTypes.lean"
+        "../verification",
+        "../verification/ReleaseTypes.lean"
       ],
       "cwd": "$PROJECT",
       "exit": 0,
       "label": "all-result-types-and-axioms",
       "log": "$EVIDENCE/all-result-types-and-axioms.log",
       "log_sha256": "dc205f8024e7c79bad5d8e90ea49550579e24058034592f71082dac1d462ec48",
-      "seconds": 3.622064,
-      "started_utc": "2026-12-02T18:59:05.702139+00:00"
+      "seconds": 16.527124,
+      "started_utc": "2026-12-02T19:24:22.040747+00:00"
     },
     {
       "command": [
@@ -340,16 +341,16 @@
         "-DautoImplicit=false",
         "-DrelaxedAutoImplicit=false",
         "-R",
-        "../verification-v4",
-        "../verification-v4/ExpandedPredicates.lean"
+        "../verification",
+        "../verification/ExpandedPredicates.lean"
       ],
       "cwd": "$PROJECT",
       "exit": 0,
       "label": "expanded-custom-predicates",
       "log": "$EVIDENCE/expanded-custom-predicates.log",
       "log_sha256": "ddce0a59eb1e132da4cdfc86e245c588a22b02a2859a1056c0e917a80f511b61",
-      "seconds": 2.987719,
-      "started_utc": "2026-12-02T18:59:09.326436+00:00"
+      "seconds": 15.169243,
+      "started_utc": "2026-12-02T19:24:38.576685+00:00"
     },
     {
       "command": [
@@ -360,16 +361,33 @@
         "-DautoImplicit=false",
         "-DrelaxedAutoImplicit=false",
         "-R",
-        "../verification-v4",
-        "../verification-v4/ReleaseClosures.lean"
+        "../verification",
+        "../verification/ReleaseClosures.lean"
       ],
       "cwd": "$PROJECT",
       "exit": 0,
       "label": "checked-body-traversal",
       "log": "$EVIDENCE/checked-body-traversal.log",
       "log_sha256": "4ee6967c2f95dfa7cbbfc70305345e9b3599df37d183677d9425105c9a2a6422",
-      "seconds": 43.64343,
-      "started_utc": "2026-12-02T18:59:12.330311+00:00"
+      "seconds": 170.162176,
+      "started_utc": "2026-12-02T19:24:53.790232+00:00"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--fresh",
+        "-v",
+        "EulerLean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "label": "kernel-fresh-aggregate",
+      "log": "$EVIDENCE/kernel-fresh-aggregate.log",
+      "log_sha256": "40394ffa4899d76fae9fd1926c54845456810c61234a554d92cd5555db8d89d6",
+      "seconds": 1176.918574,
+      "started_utc": "2026-12-02T19:27:47.569424+00:00"
     },
     {
       "command": [
@@ -384,8 +402,8 @@
       "label": "kernel-named-EulerLean.Euler.Theorem12Actual",
       "log": "$EVIDENCE/kernel-named-EulerLean.Euler.Theorem12Actual.log",
       "log_sha256": "bad488063b20af5a3a3cab69b20fdc4608def54538cfd8e3c27ac8d6202c8390",
-      "seconds": 9.748654,
-      "started_utc": "2026-12-02T18:59:57.020938+00:00"
+      "seconds": 51.432165,
+      "started_utc": "2026-12-02T19:47:24.454241+00:00"
     },
     {
       "command": [
@@ -400,8 +418,8 @@
       "label": "kernel-named-EulerLean.Euler.Definition11Distribution",
       "log": "$EVIDENCE/kernel-named-EulerLean.Euler.Definition11Distribution.log",
       "log_sha256": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
-      "seconds": 8.891147,
-      "started_utc": "2026-12-02T19:00:06.769887+00:00"
+      "seconds": 38.667301,
+      "started_utc": "2026-12-02T19:48:15.885742+00:00"
     },
     {
       "command": [
@@ -416,8 +434,8 @@
       "label": "kernel-named-EulerLean.Patch.Proposition46",
       "log": "$EVIDENCE/kernel-named-EulerLean.Patch.Proposition46.log",
       "log_sha256": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
-      "seconds": 9.299283,
-      "started_utc": "2026-12-02T19:00:15.661344+00:00"
+      "seconds": 49.272289,
+      "started_utc": "2026-12-02T19:48:54.552618+00:00"
     },
     {
       "command": [
@@ -428,16 +446,16 @@
         "-DautoImplicit=false",
         "-DrelaxedAutoImplicit=false",
         "-R",
-        "../verification-v4",
-        "../verification-v4/NegativeType.lean"
+        "../verification",
+        "../verification/NegativeType.lean"
       ],
       "cwd": "$PROJECT",
       "exit": 1,
       "label": "negative-type-mismatch",
       "log": "$EVIDENCE/negative-type-mismatch.log",
-      "log_sha256": "a1d2d964d374973f391862079f98e2004de015fe833081f2370ece68f8661292",
-      "seconds": 2.374223,
-      "started_utc": "2026-12-02T19:00:24.961125+00:00"
+      "log_sha256": "1b91ad49d2c8663073c101c7da7144995c05f10ff44e206b904b96b25214845f",
+      "seconds": 17.936786,
+      "started_utc": "2026-12-02T19:49:43.824617+00:00"
     },
     {
       "command": [
@@ -448,16 +466,16 @@
         "-DautoImplicit=false",
         "-DrelaxedAutoImplicit=false",
         "-R",
-        "../verification-v4",
-        "../verification-v4/Negative-sorry.lean"
+        "../verification",
+        "../verification/Negative-sorry.lean"
       ],
       "cwd": "$PROJECT",
       "exit": 0,
       "label": "negative-sorry",
       "log": "$EVIDENCE/negative-sorry.log",
-      "log_sha256": "a7eb66373d61e87ba93ca7756cb55bd650ec42e6e75bfe487a09e45780a14302",
-      "seconds": 0.578755,
-      "started_utc": "2026-12-02T19:00:27.335828+00:00"
+      "log_sha256": "4b34335fd5afac84a0c6b6408bb56be6152bf58af3d35995f8a2d6f51656d7d1",
+      "seconds": 3.732063,
+      "started_utc": "2026-12-02T19:50:01.762083+00:00"
     },
     {
       "command": [
@@ -468,16 +486,16 @@
         "-DautoImplicit=false",
         "-DrelaxedAutoImplicit=false",
         "-R",
-        "../verification-v4",
-        "../verification-v4/Negative-custom-axiom.lean"
+        "../verification",
+        "../verification/Negative-custom-axiom.lean"
       ],
       "cwd": "$PROJECT",
       "exit": 0,
       "label": "negative-custom-axiom",
       "log": "$EVIDENCE/negative-custom-axiom.log",
       "log_sha256": "3b9a50e11916e192110de680086cec9cb91154b1f1503b6ab5391ddfaa528b63",
-      "seconds": 0.569562,
-      "started_utc": "2026-12-02T19:00:27.915051+00:00"
+      "seconds": 3.610651,
+      "started_utc": "2026-12-02T19:50:05.495141+00:00"
     },
     {
       "command": [
@@ -488,24 +506,24 @@
         "-DautoImplicit=false",
         "-DrelaxedAutoImplicit=false",
         "-R",
-        "../verification-v4",
-        "../verification-v4/NegativeUnsafe.lean"
+        "../verification",
+        "../verification/NegativeUnsafe.lean"
       ],
       "cwd": "$PROJECT",
       "exit": 1,
       "label": "negative-unsafe-body",
       "log": "$EVIDENCE/negative-unsafe-body.log",
-      "log_sha256": "7eeda7fa2afb692068e526690ccf5a898100464395c21dede423c450afd0ef70",
-      "seconds": 2.580016,
-      "started_utc": "2026-12-02T19:00:28.485148+00:00"
+      "log_sha256": "b2c64fc9722823c2daaf7277a196c632899603af5341952fa2f650d870463d5f",
+      "seconds": 14.53392,
+      "started_utc": "2026-12-02T19:50:09.106920+00:00"
     }
   ],
   "compiled_modules": 2744,
   "elaborated_types_sha256": "846320981566f36e1809080af0c1a5aabda220c6192424c9d6cd25b805ba29f5",
   "errors": [],
-  "finished_utc": "2026-12-02T19:00:41.326042+00:00",
-  "imported_bodies_independently_replayed": false,
-  "imported_body_replay_requested": false,
+  "finished_utc": "2026-12-02T19:51:05.830493+00:00",
+  "imported_bodies_independently_replayed": true,
+  "imported_body_replay_requested": true,
   "included_lean_files_checked": 2748,
   "included_lean_source_sha256": {
     "EulerLean.lean": "ba305688a6d3e2173ba7d177e6de34113c743b763d7ce3141c1e5f805af01103",
@@ -3258,18 +3276,18 @@
     "Scratch/FinalTheoremDependencyAudit.lean": "c468efc20563b36755ec436379687095c638dac1a53a8c5f06c0c13a6abc3fe6"
   },
   "kernel_input_objects": {
-    "after_snapshot_sha256": "a07533f51d907d4e623981c36de8a4627ce5c228cd84ca1fae58c44ed5dc2e70",
-    "before_snapshot_sha256": "a07533f51d907d4e623981c36de8a4627ce5c228cd84ca1fae58c44ed5dc2e70",
-    "bytes": 9167226904,
-    "file_count": 36290,
+    "after_snapshot_sha256": "1063653fbe13de615680cfbc922054219ea1a219e25c452ebc54ec65568c9238",
+    "before_snapshot_sha256": "1063653fbe13de615680cfbc922054219ea1a219e25c452ebc54ec65568c9238",
+    "bytes": 9165678536,
+    "file_count": 36277,
     "owners": {
       "package:Cli": 0,
       "package:LeanSearchClient": 12,
       "package:Qq": 42,
       "package:aesop": 396,
-      "package:batteries": 577,
+      "package:batteries": 576,
       "package:importGraph": 30,
-      "package:mathlib": 24958,
+      "package:mathlib": 24946,
       "package:plausible": 39,
       "package:proofwidgets": 39,
       "project": 2746,
@@ -3281,8 +3299,27 @@
     "toolchain_provenance": "Pinned installed Lean toolchain; object bytes bound before and after verification.",
     "unchanged": true
   },
-  "kernel_replay_mode": "named",
+  "kernel_replay_mode": "fresh",
   "kernel_replays": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--fresh",
+        "-v",
+        "EulerLean"
+      ],
+      "cwd": "$PROJECT",
+      "exit": 0,
+      "fresh_imports": true,
+      "label": "kernel-fresh-aggregate",
+      "log": "$EVIDENCE/kernel-fresh-aggregate.log",
+      "log_sha256": "40394ffa4899d76fae9fd1926c54845456810c61234a554d92cd5555db8d89d6",
+      "module": "EulerLean",
+      "seconds": 1176.918574,
+      "started_utc": "2026-12-02T19:27:47.569424+00:00"
+    },
     {
       "command": [
         "lake",
@@ -3298,8 +3335,8 @@
       "log": "$EVIDENCE/kernel-named-EulerLean.Euler.Theorem12Actual.log",
       "log_sha256": "bad488063b20af5a3a3cab69b20fdc4608def54538cfd8e3c27ac8d6202c8390",
       "module": "EulerLean.Euler.Theorem12Actual",
-      "seconds": 9.748654,
-      "started_utc": "2026-12-02T18:59:57.020938+00:00"
+      "seconds": 51.432165,
+      "started_utc": "2026-12-02T19:47:24.454241+00:00"
     },
     {
       "command": [
@@ -3316,8 +3353,8 @@
       "log": "$EVIDENCE/kernel-named-EulerLean.Euler.Definition11Distribution.log",
       "log_sha256": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
       "module": "EulerLean.Euler.Definition11Distribution",
-      "seconds": 8.891147,
-      "started_utc": "2026-12-02T19:00:06.769887+00:00"
+      "seconds": 38.667301,
+      "started_utc": "2026-12-02T19:48:15.885742+00:00"
     },
     {
       "command": [
@@ -3334,18 +3371,18 @@
       "log": "$EVIDENCE/kernel-named-EulerLean.Patch.Proposition46.log",
       "log_sha256": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f",
       "module": "EulerLean.Patch.Proposition46",
-      "seconds": 9.299283,
-      "started_utc": "2026-12-02T19:00:15.661344+00:00"
+      "seconds": 49.272289,
+      "started_utc": "2026-12-02T19:48:54.552618+00:00"
     }
   ],
-  "largest_child_maxrss_bytes": 5149474816,
+  "largest_child_maxrss_bytes": 5539094528,
   "lean_toolchain": "leanprover/lean4:v4.33.0",
   "machine": {
-    "logical_cpus": 10,
-    "machine": "arm64",
-    "physical_memory_bytes": 25769803776,
-    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
-    "python": "3.14.7"
+    "logical_cpus": 56,
+    "machine": "x86_64",
+    "physical_memory_bytes": 824633720832,
+    "platform": "macOS-15.0.1-x86_64-i386-64bit",
+    "python": "3.9.6"
   },
   "memory_measurement": "largest child high-water mark, not simultaneous aggregate memory",
   "named_axioms": {
@@ -3680,12 +3717,13 @@
   "public_declarations": 12377,
   "publication_provenance": {
     "audit_tools_publication_commit": "90ff2ec4334788c18f7ee5185a701a06c328d0f4",
-    "evidence_index": "evidence/macbook/EVIDENCE_INDEX.json",
+    "evidence_index": "evidence/mac-pro-verify/EVIDENCE_INDEX.json",
+    "isolation_qualification": "Independent clean curated checkout with only the nine public dependency packages; no OS read-denial policy is claimed for this remote run. The separately retained laptop run used private-library read denial.",
     "manuscript_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
     "original_certified_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
-    "private_library_reads_denied": true,
-    "qualification": "Observed named-mode verifier fields copied unchanged; added publication provenance does not alter replay scope. The evidence index identifies every original and sanitized exported byte hash.",
-    "raw_receipt_sha256": "8d4e510c173f61b92c67c84d29548629b19cf617d3522ca573a98674b37e6590",
+    "private_library_installation_required": false,
+    "qualification": "Observed fresh-mode verifier fields copied unchanged; added provenance does not alter actual replay scope. The evidence index will retain distinct original/export byte hashes.",
+    "raw_receipt_sha256": "a6280cb7de0b03324fef61fb69307253a190ede251f39e8b9d7ebf46554c30a8",
     "source_manifest": "SOURCE_MANIFEST.json"
   },
   "record_path_encoding": "$PROJECT and $EVIDENCE replace absolute directory prefixes; log hashes cover original unchanged bytes",
@@ -3923,8 +3961,8 @@
     }
   ],
   "scope": "Observed kernel/trust checks; independent mathematical semantic review remains separate",
-  "seconds": 185.541998,
-  "started_utc": "2026-12-02T18:57:35.777567+00:00",
+  "seconds": 1953.855019,
+  "started_utc": "2026-12-02T19:18:31.865263+00:00",
   "status": "PASS",
   "supplemental_lean_sources_checked": [
     "Scratch/FinalManuscriptDependencyAudit.lean",
@@ -4058,6 +4096,6 @@
     "reviewed_gzip_sha256": "6dc8c5d519188025e41322164cbf7761cc0ecbdaa339d558bb47e0b3f516fbb1"
   },
   "theorem_inventory_matches_reviewed": true,
-  "verification_source_commit": "ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121",
+  "verification_source_commit": "f2720e6fb4ce34b9e1cd764a24f6dbce90fd632b",
   "verifier_sha256": "e416c2ad304d5c18043529e4d1331e91a9ebdaa0a293dba2029cc1c5f560beba"
 }

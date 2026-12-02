@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-12-02T20:06:04.395842+00:00",
+  "excluded": [],
+  "export_completed": true,
+  "exporter_sha256": "d82a61649cd7edfe6622a7418235295fa23e22b7acb139f024ba4c87f3b7717a",
+  "files": [
+    {
+      "bytes_changed": false,
+      "exported_bytes": 142412,
+      "exported_sha256": "ab16970a57f81a566f86c67979cacccb7bae5a2a9b8c293d402ed775f9620247",
+      "original_bytes": 142412,
+      "original_sha256": "ab16970a57f81a566f86c67979cacccb7bae5a2a9b8c293d402ed775f9620247",
+      "path": "blueprint-current-check/checks.log",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 1087,
+      "exported_sha256": "2db241f5de10618a9c5f0bf61cfc5e1d71c6cb79a4a1be0490d0f7e460214ab3",
+      "original_bytes": 958,
+      "original_sha256": "77fb69a2d807e886c01a773882803d56d5d2c7167ccca06da1efd03ded1efdff",
+      "path": "blueprint-current-check/receipt.json",
+      "path_redactions": 3,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    }
+  ],
+  "hash_reference": "Each original_sha256 hashes the unmodified source bytes; each exported_sha256 hashes the actual published bytes",
+  "operation": "sanitized_evidence_export",
+  "redaction_tokens": [
+    "$PATH_1",
+    "$SOURCE_blueprint-current-check"
+  ],
+  "schema_version": 1,
+  "scope": "Artifact redaction/provenance only; embedded verification statuses are copied unchanged",
+  "sources": [
+    "blueprint-current-check"
+  ]
+}

@@ -1,0 +1,3 @@
+import Lean.Util.CollectAxioms
+axiom release_negative_custom : False
+#print axioms release_negative_custom

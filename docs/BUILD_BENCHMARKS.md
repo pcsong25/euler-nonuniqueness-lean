@@ -21,7 +21,7 @@ Both machines completed all **2,744 modules** from empty project output director
 
 These are different hardware, architecture, OS, Python and worker configurations. **This is not a worker-scaling benchmark.** Their elapsed-time difference does not isolate the effect of changing the worker count. Largest-child RSS is not peak aggregate RAM, and zero command swaps is not a host-wide swap-pressure measurement. Total cache-preparation time and peak simultaneous memory were not measured.
 
-The M4 build used explicit private-library read denial. Its [sanitized build receipt and resources](../certificates/evidence/macbook/README.md) retain separate original/export fingerprints; raw local evidence remains under `.lake/reproductions/macbook/`. Downloaded raw Mac Pro evidence is under `.lake/reproductions/mac-pro-build-20261202/`, including `evidence/build-certificate.json`, `resource.log` and `build-driver.log`. Its sanitized publication export is pending. Raw artifacts can contain private filesystem prefixes and must retain distinct original/export hashes when published.
+The M4 build used explicit private-library read denial. Its [sanitized build receipt and resources](../certificates/evidence/macbook/README.md) retain separate original/export fingerprints; raw local evidence remains under `.lake/reproductions/macbook/`. Downloaded raw Mac Pro evidence is under `.lake/reproductions/mac-pro-build-20261202/`, including `evidence/build-certificate.json`, `resource.log` and `build-driver.log`. Its [5,496-file sanitized build export](../certificates/evidence/mac-pro-build/EVIDENCE_INDEX.json) is complete. Raw artifacts can contain private filesystem prefixes and must retain distinct original/export hashes when published.
 
 Both completed builds have 2,744 legacy compilation receipts binding main `.olean` files only; the downloaded remote records also contain no all-part compile fingerprints. Complete before/after verification snapshots bind exported/server/private input parts at verification time; they do not retroactively create all-part compilation receipts. The current runner records every emitted part for subsequent builds. See [the kernel evidence explanation](KERNEL_CERTIFICATE.md) for the actual per-run qualification.
 
@@ -38,14 +38,25 @@ The Mac Pro snapshot was taken **after the source build completed while stronger
 
 ## Verification and CI workloads
 
-The complete M4 `verification-v4` passed in **185.541998 seconds** (external wall time 185.63 seconds), with largest-child RSS 5,149,474,816 bytes and zero command swaps. It checked all 12,377 public declarations, all 36 results / 50 mapped names, 51 expanded predicates, four root closures and the 85,904-declaration union, three named kernel replays and four negative controls. All 36,290 project/public/toolchain kernel input files, totaling 9,167,226,904 bytes, were unchanged before/after checking. Named replay does not independently replay imported bodies.
+The M4 `verification-v4` passed in **185.541998 seconds** (external wall time 185.63 seconds), with largest-child RSS 5,149,474,816 bytes and zero command swaps. It checked all 12,377 public declarations, all 36 results / 50 mapped names, 51 expanded predicates, four root closures and the 85,904-declaration union, three named kernel replays and four negative controls. All 36,290 project/public/toolchain kernel input files, totaling 9,167,226,904 bytes, were unchanged before/after checking. Its retained [M4 certificate](../certificates/MACBOOK_NAMED_KERNEL_CERTIFICATE.json) has named scope and does not independently replay imported bodies.
 
-The Mac Pro's stronger full audit is **RUNNING** after its successful source build. The latest observation had reached toolchain/snapshot checks, public axioms and the first supplemental inspection. Fresh aggregate replay is requested as part of that audit, but no completed remote verifier or fresh-replay PASS is available yet. Its verification time, final resource summary and imported-body result remain pending.
+The Mac Pro's stronger complete audit is **PASS in 1,953.855019 seconds (32.56 minutes)**, from `2026-12-02T19:18:31.865263Z` to `2026-12-02T19:51:05.830493Z`. Its actual fresh-mode receipt is now the [primary kernel certificate](../certificates/KERNEL_CERTIFICATE.json). It covers all 36 results / 50 names, 51 predicates, the exact canonical 82,189-declaration inventory, the 85,904-declaration union, only the three permitted axioms, and all four negative controls. Its elaborated-type transcript is byte-identical to M4's 2,474,519-byte output.
+
+| Remote verification measurement | Observed value and scope |
+| --- | --- |
+| Aggregate fresh replay | `leanchecker --fresh -v EulerLean`: PASS, 1,176.918574 seconds; safe, nonpartial imported/local declarations replayed into a fresh environment |
+| Subsequent named replays | Theorem12Actual: 51.432165 seconds; Definition11Distribution: 38.667301 seconds; Proposition46: 49.272289 seconds; all PASS |
+| External command time | 1,954.15 real / 1,610.64 user / 218.35 system seconds |
+| Largest-child RSS | 5,539,094,528 bytes; not peak aggregate RAM |
+| Command swaps | 0; not a host-wide swap-pressure measurement |
+| Stable verification inputs | 36,277 project/public-package/toolchain object parts, 9,165,678,536 bytes; unchanged before/after |
+
+[The 37-file sanitized verification export](../certificates/evidence/mac-pro-verify/EVIDENCE_INDEX.json) passes privacy screening and retains original/export hashes. Raw verification, driver and resource logs remain under `.lake/reproductions/mac-pro-verify-20261202/`. Fresh replay is an actual completed check using the pinned Lean kernel, not a separate kernel implementation or a claim that every mathematical proof body was manually reread. The per-machine input counts describe their respective object trees; they are not interchangeable snapshots.
 
 | CI workload | Latest observed result |
 | --- | --- |
 | Hosted Linux source and named kernel | One source worker with public caches; run `46946168843` at `90ff2ec` is still compiling project sources. No completed full source/kernel benchmark or PASS is claimed. |
-| Proof-green documentation | Run `46949190711` at `3ad084b` SUCCESS; downloaded artifact under `.lake/ci/46949190711/` |
+| Prior named-scope proof-green documentation | Run `46949190711` at `3ad084b` SUCCESS; downloaded artifact under `.lake/ci/46949190711/`. Final fresh-scope documentation CI remains pending. |
 | Qualified semantic/blueprint gate | Run `46949197973` at `3ad084b` SUCCESS |
 
 Earlier harness failures remain preserved separately; they did not require restarting the successful M4 source build. Cache setup, source compilation, named replay, fresh aggregate replay and blueprint rendering retain separate timings and receipts.
@@ -56,4 +67,4 @@ The original manuscript snapshot records 2,744 modules and 5,643.115 seconds for
 
 The remote cache's initial download encountered a 256-open-file soft limit. A retry with a process-local limit of 8192 completed, reporting no files left to download and decompression of 4,887 cached files in 23.646 seconds. That is retry/extraction time, not total cold-cache preparation time.
 
-Two source workers completed on the 24 GiB M4 and eight completed on the 768 GiB Mac Pro. These observations do not establish a minimum memory requirement or a controlled concurrency recommendation for other machines. Fresh imported-body replay has a separate resource profile and remains unmeasured here.
+Two source workers completed on the 24 GiB M4 and eight completed on the 768 GiB Mac Pro. These observations do not establish a minimum memory requirement or a controlled concurrency recommendation for other machines. Fresh imported-body replay has its own measured remote workload above; that result does not establish its memory requirement on other hosts.

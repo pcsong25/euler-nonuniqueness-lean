@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-12-02T20:06:32.846557+00:00",
+  "excluded": [],
+  "export_completed": true,
+  "exporter_sha256": "d82a61649cd7edfe6622a7418235295fa23e22b7acb139f024ba4c87f3b7717a",
+  "files": [
+    {
+      "bytes_changed": true,
+      "exported_bytes": 33409,
+      "exported_sha256": "3aa12b7281e2003a49b789ae31ab9b86a579d2158beb3f65ad0ae540abe2037d",
+      "original_bytes": 33112,
+      "original_sha256": "18233f692d166a608827608d3392b94df755f33a2cd115db22e906e929f8a639",
+      "path": "remote-fresh-review/euler-remote-fresh-review.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 24662,
+      "exported_sha256": "07b7cc334834f56fc388a00970860e5c297c610ea4062f078e2ce39ad8a7e4a8",
+      "original_bytes": 24698,
+      "original_sha256": "e6d846958caa12a67a4ff3d285a623aa0d135822be82e39cf69a369b81099f7f",
+      "path": "remote-fresh-review/euler-remote-fresh-review.py.txt",
+      "path_redactions": 1,
+      "transformation": "UTF-8 path redaction"
+    }
+  ],
+  "hash_reference": "Each original_sha256 hashes the unmodified source bytes; each exported_sha256 hashes the actual published bytes",
+  "operation": "sanitized_evidence_export",
+  "redaction_tokens": [
+    "$PATH_1",
+    "$PATH_2",
+    "$SOURCE_remote-fresh-review"
+  ],
+  "schema_version": 1,
+  "scope": "Artifact redaction/provenance only; embedded verification statuses are copied unchanged",
+  "sources": [
+    "remote-fresh-review"
+  ]
+}
