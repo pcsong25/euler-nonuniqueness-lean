@@ -42,3 +42,5 @@ An independent reviewer matched all 2,752 original-file fingerprints against the
 - Artifact privacy: the upload gate now covers Linux as well as Mac home paths. GitHub service exceptions are restricted to a verified hosted Linux context and the repository-derived workspace plus the pinned toolchain/public cache subtrees. Other home paths and traversal/lookalike paths remain rejected.
 
 These are audit/input-binding improvements; neither required a mathematical source change. Their negative controls and complete test results are recorded with the release tooling checks. New full source and kernel execution remains pending, so the machine certificate stays PARTIAL.
+
+The publication reviewers were Codex agents in separate contexts, with primary-agent integration. Their recorded statement decisions do not represent endorsements by external human referees. The four mathematical review reports and author clarification expose the exact scope for independent assessment.

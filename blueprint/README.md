@@ -21,6 +21,8 @@ python3 scripts/check_blueprint.py
 
 The second generator invocation ensures the local source lookup accompanies the generated web. Outputs are `print/print.pdf`, `web/index.html` and `web/dep_graph_document.html`. Serve `web/` on localhost to view the graph's WebAssembly assets; no public hosting is configured. The standard web theme may fetch MathJax from its configured CDN.
 
+The pinned `plastexdepgraph` browser runtime is retained unchanged. Its virtual filesystem and upstream build strings are covered by exact path-and-byte fingerprint exceptions in the [CI privacy policy](../docs/CI.md); this does not exempt personal paths in other output files.
+
 `SOURCE_LINKS.json` and `web/source/` are a local declaration-to-source lookup. LeanBlueprint's Lean buttons resolve there; this is explicitly source navigation, not a claimed doc-gen API site.
 
 To check compiled name existence against an already built locked checkout:

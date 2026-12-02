@@ -139,3 +139,5 @@ Finally [`EulerLean.Euler.theorem12_witness`](../EulerLean/Euler/Theorem12Actual
 ## What remains for an independent referee
 
 The combined source-level reviews approve all 36 expanded statements in their documented scopes, including the author-confirmed inherited scope of Proposition 4.6. They do not independently establish every estimate in all reachable project and imported proof bodies or replace a closure-wide trust audit. Kernel replay and transitive axiom auditing establish a different claim: the displayed Lean propositions follow from the permitted axioms within the recorded replay scope. A publication claim needs both that formal evidence and the mathematical statement-correspondence judgment, with the qualifications above retained.
+
+The publication-preparation comparisons were performed by Codex in separate review contexts and checked by the primary agent, with the author clarification recorded separately. They are not external human-referee endorsements. The explicit Lean types, source fingerprints and comparison records let referees assess the mappings themselves.

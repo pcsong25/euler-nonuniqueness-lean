@@ -30,6 +30,15 @@ Evidence under `certificates/runs/ci-*` is retained on success or failure. Befor
 
 [docs.yml](../.github/workflows/docs.yml) does not install Lean or use Lean caches. It runs the static release checker and all Python tests, regenerates the blueprint's tracked sources, rejects regeneration differences and checks its source/declaration/result mapping. It installs maintained Ubuntu TeX/Graphviz packages and the exact upstream leanblueprint revision in [blueprint/requirements.txt](../blueprint/requirements.txt), then builds PDF and web outputs. The venv's executable directory is on `PATH` because leanblueprint launches `plastex` as a subprocess. Both outputs must exist and be nonempty. Rendered documents and logs are uploaded as artifacts after the same privacy checks. They are not published as a website.
 
+The public browser graph runtime supplied by pinned [`plastexdepgraph==0.0.5`](https://pypi.org/project/plastexdepgraph/0.0.5/) contains Emscripten's virtual `web_user` home and upstream build paths. The virtual directory is created inside the browser filesystem; see [`createDefaultDirectories` in Emscripten 3.1.55](https://raw.githubusercontent.com/emscripten-core/emscripten/3.1.55/src/library_fs.js). Rendered copies were compared byte for byte with the installed distribution's `plastexdepgraph/static/` assets. The artifact screen permits only these exact relative paths and SHA-256 values:
+
+| Rendered relative path | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `js/hpcc.min.js` | 117,436 | `5b89eaba7e26acaf24e50279dde60ef33a1833e037ea18dd3b465ba49456c369` |
+| `js/graphvizlib.wasm` | 1,099,314 | `d0b94b72100d77383de7e2f2afc344c3f613d1cd453e9cbf264759d7d2c62d86` |
+
+A changed byte at either path fails the fingerprint check. Identical bytes at another path receive ordinary privacy screening, and all other files retain the home-directory policy. The runtime files are retained unchanged so the interactive dependency graph continues to work; no home-directory string is globally exempted.
+
 The static command can be run before downloading any Lean caches:
 
 ```sh
@@ -63,6 +72,6 @@ The workflows use exact full commit pins:
 
 This review covers the action metadata and the invoked Lean installation/configuration scripts; it is not formal verification of bundled JavaScript or every installer dependency. The pinned Lean action still downloads the elan installer from `elan/master`, and Ubuntu/Python package infrastructure remains a mutable bootstrap input. The toolchain string, public Git source revisions and release source fingerprints are locked; the entire CI installation chain is not claimed to be hermetic. Changing action pins or enabling project caches/builders requires reviewing those behavior changes.
 
-Source/kernel runs are triggered by Lean source, locked inputs, proof/audit tooling, tests and the result/source manifests. Documentation-only pushes run their documentation and semantic checks without repeating the unchanged expensive proof build. This is not a new source-proof PASS for the documentation commit: the recorded checked revision and source hashes remain authoritative. Manual dispatch can always recheck a selected revision.
+Source/kernel runs are triggered by Lean source, locked inputs, the four build/kernel-audit tools and their tests, and the result/source manifests. Artifact privacy, blueprint presentation and documentation changes run their own checks without recompiling unchanged proof sources. Documentation-only pushes run their documentation and semantic checks without repeating the unchanged expensive proof build. This is not a new source-proof PASS for the documentation commit: the recorded checked revision and source hashes remain authoritative. Manual dispatch can always recheck a selected revision.
 
 The first run with strict Linux-home screening built the documents but rejected log paths split across lines by TeX/plasTeX. Rendering now uses an exact-commit disposable checkout at a short temporary path, with its own virtual environment; only the generated PDF/web outputs and raw logs return to the original workspace. The privacy detector is unchanged. This avoids ambiguous wrapped service paths without broadening allowed home directories or rewriting hashed logs.

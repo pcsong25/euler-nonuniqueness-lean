@@ -28,6 +28,12 @@ LOCK_HASHES = {
     'lakefile.toml': '5c32c3e4568775b35d7ba538e1a90107efd948c68da36652cdce29702345d267',
     'lake-manifest.json': '23f2da0f937dbca608a9c5dd1cc960bbc37b4cdac2a969d57a7f655132d8cf79',
 }
+# Unchanged public plastexdepgraph 0.0.5 runtimes contain a virtual home directory
+# or upstream build paths. See docs/CI.md for source and byte evidence.
+PUBLIC_RUNTIME_ASSETS = {
+    'js/hpcc.min.js': '5b89eaba7e26acaf24e50279dde60ef33a1833e037ea18dd3b465ba49456c369',
+    'js/graphvizlib.wasm': 'd0b94b72100d77383de7e2f2afc344c3f613d1cd453e9cbf264759d7d2c62d86',
+}
 PERSONAL_PATH = re.compile(r"/(?:Users|Volumes|home)/[^/\s\"'<>()[\]{},;:]+(?:/[^\s\"'<>()[\]{},;:]*)?")
 IMPORT = re.compile(r'^\s*(?:(?:public|private|meta)\s+)*import\s+(?:all\s+)?([^\n]+)', re.M)
 
@@ -185,10 +191,17 @@ def check_artifacts(directory):
         if path.is_file():
             if '.git' in path.relative_to(directory).parts:
                 raise ValueError('Git metadata cannot be uploaded as evidence')
-            for match in PERSONAL_PATH.finditer(path.read_bytes().decode('utf-8', errors='ignore')):
-                candidate = PurePosixPath(match.group())
-                if '..' in candidate.parts or not any(candidate.is_relative_to(prefix) for prefix in allowed):
-                    raise ValueError('Personal absolute path in artifact: ' + str(path.relative_to(directory)))
+            relative = path.relative_to(directory).as_posix()
+            content = path.read_bytes()
+            expected_public = PUBLIC_RUNTIME_ASSETS.get(relative)
+            if expected_public is not None:
+                if hashlib.sha256(content).hexdigest() != expected_public:
+                    raise ValueError('Public runtime asset fingerprint mismatch: ' + relative)
+            else:
+                for match in PERSONAL_PATH.finditer(content.decode('utf-8', errors='ignore')):
+                    candidate = PurePosixPath(match.group())
+                    if '..' in candidate.parts or not any(candidate.is_relative_to(prefix) for prefix in allowed):
+                        raise ValueError('Personal absolute path in artifact: ' + relative)
             count += 1
     return count
 

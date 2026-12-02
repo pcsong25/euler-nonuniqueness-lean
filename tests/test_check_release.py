@@ -9,6 +9,8 @@ import unittest
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
+PUBLIC_RUNTIME_FIXTURE = b'virtualFS.create("/' + b'home/web_user");\n'
+PUBLIC_RUNTIME_FIXTURE_SHA256 = '7c84b32a9aa946f098f8083fe9e28e41c148d982ba100195051e631fb4c47fc8'
 
 
 def checker():
@@ -205,6 +207,57 @@ class ReleaseIntegrityTests(unittest.TestCase):
                 with patch.dict(os.environ, context, clear=True):
                     with self.assertRaisesRegex(ValueError, 'path|private|personal'):
                         checker().check_artifacts(root)
+
+    def test_exact_known_public_runtime_bytes_are_accepted(self):
+        module = checker()
+        approved = {'js/hpcc.min.js': PUBLIC_RUNTIME_FIXTURE_SHA256}
+        with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ, {}, clear=True):
+            root = Path(temp)
+            (root / 'js').mkdir()
+            (root / 'js/hpcc.min.js').write_bytes(PUBLIC_RUNTIME_FIXTURE)
+            with patch.object(module, 'PUBLIC_RUNTIME_ASSETS', approved, create=True):
+                try:
+                    count = module.check_artifacts(root)
+                except ValueError as error:
+                    self.fail('Exact approved public runtime bytes were rejected: ' + str(error))
+                self.assertEqual(count, 1)
+
+    def test_changed_known_public_runtime_bytes_are_rejected(self):
+        module = checker()
+        approved = {'js/hpcc.min.js': PUBLIC_RUNTIME_FIXTURE_SHA256}
+        for changed in [PUBLIC_RUNTIME_FIXTURE + b' ', b'public runtime with no home directory literal;\n']:
+            with self.subTest(changed=changed), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                (root / 'js').mkdir()
+                (root / 'js/hpcc.min.js').write_bytes(changed)
+                with patch.object(module, 'PUBLIC_RUNTIME_ASSETS', approved, create=True):
+                    with self.assertRaisesRegex(ValueError, 'fingerprint|hash|asset'):
+                        module.check_artifacts(root)
+
+    def test_known_public_runtime_bytes_cannot_be_relabelled(self):
+        module = checker()
+        approved = {'js/hpcc.min.js': PUBLIC_RUNTIME_FIXTURE_SHA256}
+        for name in ['js/other.min.js', 'other/hpcc.min.js']:
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                target = root / name
+                target.parent.mkdir()
+                target.write_bytes(PUBLIC_RUNTIME_FIXTURE)
+                with patch.object(module, 'PUBLIC_RUNTIME_ASSETS', approved, create=True):
+                    with self.assertRaisesRegex(ValueError, 'path|private|personal'):
+                        module.check_artifacts(root)
+
+    def test_public_runtime_exception_does_not_allow_other_personal_paths(self):
+        module = checker()
+        approved = {'js/hpcc.min.js': PUBLIC_RUNTIME_FIXTURE_SHA256}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'js').mkdir()
+            (root / 'js/hpcc.min.js').write_bytes(PUBLIC_RUNTIME_FIXTURE)
+            (root / 'private.log').write_text('/' + 'home/alice/private/Source.lean\n')
+            with patch.object(module, 'PUBLIC_RUNTIME_ASSETS', approved, create=True):
+                with self.assertRaisesRegex(ValueError, 'private\\.log'):
+                    module.check_artifacts(root)
 
 
 if __name__ == '__main__':
