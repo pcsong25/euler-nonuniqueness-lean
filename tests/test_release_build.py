@@ -1,0 +1,102 @@
+"""Behavior checks for release graph validation and fail-closed build recording."""
+import importlib.util
+import json
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def builder():
+    path = ROOT / 'scripts/release_build.py'
+    if not path.exists():
+        raise AssertionError('The project-only release runner is not implemented')
+    spec = importlib.util.spec_from_file_location('release_build', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+class ReleaseBuildTests(unittest.TestCase):
+    def test_comments_do_not_create_dependencies(self):
+        b = builder()
+        text = '/- import EulerLean.Missing /- nested -/ -/\nimport EulerLean.A Mathlib.Data.Real.Basic -- import EulerLean.No\n'
+        self.assertEqual(b.imports(text), ['EulerLean.A', 'Mathlib.Data.Real.Basic'])
+
+    def test_missing_local_source_is_rejected_before_compiling(self):
+        b = builder()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'EulerLean.lean').write_text('import EulerLean.Missing\n')
+            with self.assertRaisesRegex(ValueError, 'Missing.*EulerLean.Missing'):
+                b.dependency_graph(root)
+
+    def test_cycle_is_rejected_before_compiling(self):
+        b = builder()
+        with self.assertRaisesRegex(ValueError, 'cycle'):
+            b.topological_order({'EulerLean': {'EulerLean.A'}, 'EulerLean.A': {'EulerLean'}})
+
+    def test_existing_objects_are_rejected(self):
+        b = builder()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = root / '.lake/build/lib/lean/EulerLean.olean'
+            path.parent.mkdir(parents=True)
+            path.write_text('cached')
+            with self.assertRaisesRegex(ValueError, 'empty'):
+                b.require_empty_build(root)
+            self.assertEqual(path.read_text(), 'cached')
+
+    def test_success_requires_produced_object_and_dependency_order(self):
+        b = builder()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'EulerLean').mkdir()
+            (root / 'EulerLean/A.lean').write_text('-- prerequisite\n')
+            (root / 'EulerLean.lean').write_text('import EulerLean.A\n')
+            tool = root / 'compiler.py'
+            tool.write_text('''import pathlib,sys
+args=sys.argv[1:]
+out=pathlib.Path(args[args.index('-o')+1])
+source=pathlib.Path(args[-1])
+if source.name == 'EulerLean.lean' and not (out.parent/'EulerLean/A.olean').exists():
+ sys.exit(7)
+out.write_text('compiled '+source.name)
+''')
+            logdir = root / 'evidence'
+            logdir.mkdir()
+            result = b.run_modules(root, b.dependency_graph(root), logdir, 2, [sys.executable, str(tool)])
+            self.assertEqual(set(result), {'EulerLean', 'EulerLean.A'})
+            record = json.loads((logdir / 'EulerLean.json').read_text())
+            self.assertEqual(record['exit'], 0)
+            self.assertTrue(record['object_sha256'])
+            self.assertIn('-DautoImplicit=false', record['command'])
+
+    def test_compiler_failure_does_not_make_success_certificate(self):
+        b = builder()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'EulerLean.lean').write_text('-- fails\n')
+            logdir = root / 'evidence'
+            logdir.mkdir()
+            with self.assertRaisesRegex(RuntimeError, 'EulerLean'):
+                b.run_modules(root, {'EulerLean': set()}, logdir, 2, [sys.executable, '-c', 'import sys;sys.exit(9)'])
+            record = json.loads((logdir / 'EulerLean.json').read_text())
+            self.assertEqual(record['exit'], 9)
+            self.assertFalse((logdir / 'certificate.json').exists())
+
+    def test_zero_exit_without_object_is_failure(self):
+        b = builder()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'EulerLean.lean').write_text('-- no object\n')
+            logdir = root / 'evidence'
+            logdir.mkdir()
+            with self.assertRaisesRegex(RuntimeError, 'object'):
+                b.run_modules(root, {'EulerLean': set()}, logdir, 1, [sys.executable, '-c', 'pass'])
+
+
+if __name__ == '__main__':
+    unittest.main()
