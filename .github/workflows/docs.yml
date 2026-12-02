@@ -36,20 +36,35 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install --yes --no-install-recommends graphviz libgraphviz-dev pkg-config latexmk texlive-latex-extra texlive-fonts-recommended texlive-xetex python3-venv
+      - name: Prepare an exact short-path rendering checkout
+        shell: bash
+        run: |
+          EULER_DOCS_WORKTREE=$(mktemp -d /tmp/euler-blueprint.XXXXXX)
+          git clone --quiet --no-hardlinks "$GITHUB_WORKSPACE" "$EULER_DOCS_WORKTREE"
+          git -C "$EULER_DOCS_WORKTREE" checkout --quiet --detach "$GITHUB_SHA"
+          test "$(git -C "$EULER_DOCS_WORKTREE" rev-parse HEAD)" = "$GITHUB_SHA"
+          printf 'EULER_DOCS_WORKTREE=%s\n' "$EULER_DOCS_WORKTREE" >> "$GITHUB_ENV"
       - name: Install the pinned blueprint generator
         shell: bash
         run: |
+          cd "$EULER_DOCS_WORKTREE"
           python3 -m venv .venv
           .venv/bin/python -m pip install --requirement blueprint/requirements.txt
       - name: Build PDF and web blueprint
         shell: bash
         run: |
           set -o pipefail
+          cd "$EULER_DOCS_WORKTREE"
+          python3 blueprint/generate.py
+          git diff --exit-code -- blueprint
           export PATH="$PWD/.venv/bin:$PATH"
-          .venv/bin/leanblueprint pdf 2>&1 | tee certificates/runs/ci-docs-pdf.log
-          .venv/bin/leanblueprint web 2>&1 | tee certificates/runs/ci-docs-web.log
+          .venv/bin/leanblueprint pdf 2>&1 | tee "$GITHUB_WORKSPACE/certificates/runs/ci-docs-pdf.log"
+          .venv/bin/leanblueprint web 2>&1 | tee "$GITHUB_WORKSPACE/certificates/runs/ci-docs-web.log"
           test -s blueprint/print/print.pdf
           test -s blueprint/web/index.html
+          mkdir -p "$GITHUB_WORKSPACE/blueprint/print" "$GITHUB_WORKSPACE/blueprint/web"
+          cp -a blueprint/print/. "$GITHUB_WORKSPACE/blueprint/print/"
+          cp -a blueprint/web/. "$GITHUB_WORKSPACE/blueprint/web/"
       - name: Reject personal paths in evidence and rendered documents
         id: artifact-privacy
         if: always()
