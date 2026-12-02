@@ -1,0 +1,118 @@
+{
+  "clean_build": {
+    "all_current_project_dependency_sources_match": true,
+    "audit_log_sha256": {
+      "aggregate": "48abb9ce3a2fce960e2aa9bf17ff9744845aff8a0e2ce8968b0028d486ab3cc0",
+      "leaves": "d9fd27d215dc750d004a612c8aaa2caa550c8195629d1750af2e48709d50dac4",
+      "main": "d79d01c198487ca9a6146a28d400ac872fe16ce640bb17f9db75e55e5635cea7"
+    },
+    "axiom_free_public_declarations": 6,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "clean_build_modules_with_aggregate": 2744,
+    "clean_public_declarations": 12377,
+    "clean_registered_modules": 2743,
+    "closure_declarations": 82189,
+    "closure_kind_counts": {
+      "axiom": 3,
+      "constructor": 1241,
+      "definition": 14112,
+      "inductive": 1131,
+      "opaque-with-value": 52,
+      "quotient": 4,
+      "recursor": 315,
+      "theorem": 65331
+    },
+    "closure_modules": 3970,
+    "closure_project_declarations": 14334,
+    "closure_project_modules": 1871,
+    "closure_tsv_sha256": "c572bf7cd9e6b4574c103cd7b259045aeee1e82138c6c9fb8fdfe5404e838076",
+    "input_sha256": "4c214fed97fa685f9b2884fd7611f44907fd2a794544089ac253f27ca6ba8509",
+    "kernel_replayed_module": "EulerLean.Euler.Theorem12Actual",
+    "lean_toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "proof_commit": "be1e0bd72a02c235be7976cf669f308792eea52a",
+    "theorem": "EulerLean.Euler.theorem12",
+    "type": "EulerLean.Euler.Theorem12Target"
+  },
+  "clean_release_audit_log_sha256": "ac3ac19633c5ebbc112a0bb3082166aeeea47bcb3d34749956c77ce856b42284",
+  "full_build_stamp_sha256": "578164af16054ad9089474dfbb1117eaac86467202bf8d112578700a902ca4ed",
+  "independent_proposition46_report_sha256": "7daf3825aa574d126f5fd914eb0fced50cc67c5202211a78f3983e3f4d23df2c",
+  "manuscript": "arXiv:2610.40553v1, 92-page supplied PDF",
+  "named_continuation_project_modules": 1865,
+  "named_manuscript_results": {
+    "audited": 36,
+    "blocked": 0,
+    "partial": 0,
+    "proved_pending_review": 0,
+    "unstarted": 0
+  },
+  "package_revisions": {
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
+  },
+  "pdf_sha256": "cd8b2f88c5a4be282cc967b8aea80a217043018fedc9aaaf56918a551def52f2",
+  "private_checkout_clean": true,
+  "private_revision": "188c7213dc6d05ac2eb37bfaa612fac638d51d4e",
+  "proof_commit": "be1e0bd72a02c235be7976cf669f308792eea52a",
+  "registered_sources_and_locks_match": 2776,
+  "release_audit_sha256": "47b21157a8d0ecdc268f081041d948f79bbeed857d6e35d781d20f8b1eb4d505",
+  "release_roots": {
+    "EulerLean.Euler.definition11_iff_distribution_momentum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "declarations": 59092,
+      "modules": 1922,
+      "opaque_with_checked_body": 48
+    },
+    "EulerLean.Euler.theorem12": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "declarations": 82189,
+      "modules": 3970,
+      "opaque_with_checked_body": 52
+    },
+    "EulerLean.Patch.Proposition46.realize": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "declarations": 71669,
+      "modules": 2977,
+      "opaque_with_checked_body": 52
+    },
+    "EulerLean.Patch.proposition_4_6": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "declarations": 79970,
+      "modules": 3940,
+      "opaque_with_checked_body": 52
+    }
+  },
+  "reviewed_kernel_manifest_sha256": "6dc8c5d519188025e41322164cbf7761cc0ecbdaa339d558bb47e0b3f516fbb1",
+  "supplementary_kernel_replays": {
+    "EulerLean.Euler.Definition11Distribution": "f88a504dec017c33f0eef2986d06dbbe1d3ea5dadd7b30165cdf24733bbd5cc8",
+    "EulerLean.Patch.Proposition46": "891c4213338c3a9ed206d124dff5fd05a628394da40b40b26f7a7431d1a9950f"
+  },
+  "unchanged_audited_private_sources": 57
+}

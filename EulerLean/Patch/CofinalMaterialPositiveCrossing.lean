@@ -1,0 +1,94 @@
+import EulerLean.Patch.CofinalMaterialSignedGrowth
+import EulerLean.Patch.SelectedMaterialPositiveCrossing
+
+/-! On the original quiet and triggered families, a scheduled receiver
+with a covered donor interval reaches its positive expanding face with
+scaled impulse at most one half. One scale serves every finite cutoff. -/
+set_option autoImplicit false
+noncomputable section
+namespace EulerLean.Patch.CofinalMaterialPositiveCrossing
+open Set Filter Euler Vortex Scales ReceiverShootingPhaseInterval
+open HierarchyQuietSelectedTriggeredInitializationC1 HierarchyQuietSelectedAlignedMeanC1
+open HierarchyQuietSelectedInitialMeanC1 HierarchyQuietSelectedInitialAlignmentC1 HierarchyQuietSelectedInitialComparisonC1
+open HierarchyQuietSelectedCurrentWeightedC1 HierarchyQuietSelectedAuxiliaryEntranceC1 HierarchyQuietSelectedCurrentConcentrationC1
+open HierarchyQuietSelectedScaledPhaseC1 HierarchyQuietSelectedStableRateC1 HierarchyQuietSelectedAngularPatchC1
+open SelectedFineTriangularWeightedRemainderHelper SelectedMaterialAuxiliaryComparison
+open HierarchyQuietSelectedCoarseComparisonC1 HierarchyQuietSelectedNeutralUpperC1 HierarchyMatchedLowerCoordinatePhaseC1
+open QuietHierarchyEulerParameterFamily (Parameters)
+
+/-- Fix the small donor discrepancy and the normalized remainder
+tolerance before the scale. The original phase family at each finite
+cutoff then has a positive crossing on the logarithmic horizon on each
+covered donor window satisfying the simultaneous geometric guards. -/
+theorem exists_family {q Cfr hStar c rn ap δ : ℝ} (hq : 3 ≤ q)
+    (hCfr : max 1 HierarchySourceDefectBoundC1.shapeConstant ≤ Cfr) (hStarPos : 0 < hStar)
+    (hc : 0 < c) (hcmax : c ≤ 1/4) (ε : ℝ) (hε : 0 < ε) (hδ : 0 < δ) (hδmax : δ ≤ 1/64)
+    (hrn : 0 < rn) (hap : 0 < ap) (hapmax : ap ≤ 1/2) (hrnmax : rn ≤ ap/64) (degrees : Finset ℕ) (Lbase : ℝ) :
+    ∃ CQ ≥ (1:ℝ), ∃ η₀ ∈ Ioo (0:ℝ) 1,
+    let B := HierarchyQuietUnstableFacesC1.referenceConstant (2*CQ)
+    ∃ Rpair > 0, Rpair < 3*rn/4 ∧ Rpair ≤ (ap/2)/32 ∧ ∃ Cpair ≥ (1:ℝ), ∃ Cstar ≥ (1:ℝ), ∃ K ≥ (16:ℝ),
+    ∃ a < 0, ∃ u : ℝ → VortexState, ∃ C₀ > 0, TriggeredHierarchyTopInitializationUniformC1.SelectedSourceData K a C₀ u ∧
+    ∃ Λ > 0, ∃ sEnt > 0, ∃ Cr > 0, ∃ CbStable ≥ (1:ℝ),
+    ∀ Cgeo ≥ (0:ℝ), ∃ Cz ≥ (1:ℝ), ∃ Mr > 0, ∃ ent > 0, ∃ A ≥ (1:ℝ),
+    let ζ₀ := mStar/(32*Cz)
+    let tol := mStar/(32*(1+2*A))
+    0 < ζ₀ ∧ 0 < tol ∧ ∀ Csched ≥ (0:ℝ), ∀ Lrequest : ℝ,
+    ∃ L ≥ max Lbase Lrequest, QuietNumericalData q L B ε δ rn η₀ (2*CQ) degrees ∧
+    CurrentWeightedCapability q L Cfr hStar sEnt CW cw c δ rn CQ Cr ∧ AuxiliaryData q L sEnt u ∧
+    ∀ N : ℕ,
+    let hq₀ : 1 < q := lt_of_lt_of_le (by norm_num : (1:ℝ)<3) hq
+    ∃ eQ : ∀ p : Parameters q L B N, LagrangianEulerEvolution q hq₀ (QuietHierarchyEulerParameterFamily.initial q L B p),
+    ∃ p : Parameters q L B N, QuietData q L B δ rn CQ N eQ p ∧
+    ∃ eT : ∀ ψ : ℝ, LagrangianEulerEvolution q hq₀ (TriggeredHierarchyInitialData.initial q L B p (u 0) ψ),
+    TriggeredHierarchyTopInitializationUniformC1.TopInitializationData q L B rn ap Rpair Cpair Cstar K N p u eT ∧
+    LowerMatchingData q L B N p u eQ eT ∧ InitialMeanData q L B N p u eT ∧
+    HierarchyQuietSelectedAdjacentLineC1.AdjacentLineCapability q L B δ c N p u eT ∧
+    InitialAlignmentData q L B N p u eT ∧ InitialComparisonData q L B N p u eQ eT ∧
+    SelectedCurrentConcentrationCapability q L B δ rn c CQ Cfr hStar sEnt N p u eQ eT ∧
+    QuietStableData q L (2*CQ) CbStable N (QuietHierarchyInitialCarrier.tag eQ p) ∧
+    QuietOffsetGrowthData q L (eventConstant (2*CQ)) N (QuietHierarchyInitialCarrier.tag eQ p) ∧
+    QuietPatchBudgetData q L δ rn (2*CQ) N (eQ p).vorticity (QuietHierarchyInitialCarrier.tag eQ p) ∧
+    SelectedMaterialPositiveCrossing.OnFamily q L B K ap δ rn CQ Λ Cpair Cstar Cgeo Cgeo Csched
+      Cz Mr ent A (2*A) hStar tol N p u eQ eT := by
+  obtain ⟨CQ,hCQ,η₀,hη,Rp,hR,hRrn,hRap,Cpair,hPair,Ctop,hTop,K,hK,a,ha,u,C₀,hC₀,hSource,
+    Λ,hΛ,J,hJ,Cg,hCg,τStar,hτStar,hStrip,Cphase,hPhase,Cres,hRes,sEnt,hEnt,Cr,hCr,Cb,hCb,
+    Cs,hCs,Cp,hCp,Cc,hCc,Ccentral,hCent,Cqs,hqs,Cqp,hqp,hStatic,Cfine,hFine,Cshape,hShape,Cy,hy,CphaseLower,hPhL,
+    Cproj,hProj,CpMean,hMean,Cchart,hChart,Cpatch,hPatch,Clinear,hLin,Csh,hSh,Cph,hPh,Caction,hAct,Cu,hu,CuP,huP,hChoice⟩ :=
+    CofinalMaterialAuxiliaryFamily.exists_family hq hCfr hStarPos.le hc hcmax ε hε hδ hδmax hrn hap hapmax hrnmax degrees Lbase
+  refine ⟨CQ,hCQ,η₀,hη,Rp,hR,hRrn,hRap,Cpair,hPair,Ctop,hTop,K,hK,a,ha,u,C₀,hC₀,hSource,
+    Λ,hΛ,sEnt,hEnt,Cr,hCr,Cb,hCb,?_⟩
+  intro Cgeo hGeo
+  obtain ⟨bound,hBound,rateBound,hRateBound,hSelect⟩ := hChoice Cgeo hGeo
+  obtain ⟨Cf,hf,hJac⟩ := exists_shape_jacobian_bounds
+  let B := HierarchyQuietUnstableFacesC1.referenceConstant (2*CQ)
+  have hrn' : rn ≤ 1/32 := by linarith only [hrnmax,hapmax]
+  have hrn₁ : rn ≤ 1/16 := hrn'.trans (by norm_num)
+  obtain ⟨Cz,hCz,Mr,hMr,ent,hE,A,hA,hGrowth⟩ := SelectedMaterialSignedGrowth.on_selected_stage
+    (B:=B) (Cres:=Cres) (Cb:=Cb) hq hK ha hC₀ hap hapmax hδ hδmax hrn hrn₁ hCQ hPhase.le
+    hf hJac hqs.le hShape.le (zero_le_one.trans hy) hτStar hStatic (zero_le_one.trans hPair) hTop hGeo le_rfl u hSource
+  have hUnit := SelectedOriginalUnitImpulseImprovement.from_stopped_estimate (B:=B) (Cgeo:=Cgeo)
+    hq hδ hδmax hrn hrn' hap hK hCQ hf hJac hShape.le hqs.le hPhL.le hqp.le (zero_le_one.trans hy) hStatic
+    (zero_le_one.trans hCg) hMean.le hSh.le hPh.le (zero_le_one.trans hAct) (zero_le_one.trans hPatch)
+    hCs.le hCp.le (zero_le_one.trans hCc) (zero_le_one.trans hCent) (zero_le_one.trans hLin) (zero_le_one.trans hFine) hτStar
+  let tol := mStar/(32*(1+2*A))
+  have hm := ReceiverShootingPhaseInterval.properties.1
+  have hTol : 0 < tol := div_pos hm (by positivity)
+  refine ⟨Cz,hCz,Mr,hMr,ent,hE,A,hA,div_pos hm (by positivity),hTol,?_⟩
+  intro Csched hSched Lreq
+  obtain ⟨L₀,h₀⟩ := eventually_atTop.1 ((hGrowth (2*A) le_rfl hStar hStarPos bound hBound Csched hSched tol hTol).and
+    ((hUnit hStar hStarPos.le Csched hSched).and (MaterialGrowthComparisonInputs.remote_margin hq hδ)))
+  have hEntry : 0 < mStar/16 := div_pos hm (by norm_num)
+  obtain ⟨L,hL,hNum,hWeighted,hAux,hFamilies⟩ := hSelect (mStar/16) hEntry Csched hSched (max L₀ Lreq)
+  have hR := (le_max_right _ _).trans hL
+  obtain ⟨hG,hU,hRemote⟩ := h₀ L ((le_max_left _ _).trans hR)
+  refine ⟨L,max_le ((le_max_left _ _).trans hL) ((le_max_right _ _).trans hR),hNum,hWeighted,hAux,?_⟩
+  intro N
+  obtain ⟨eQ,p,hQ,eT,hInit,hMatch,hMeans,hLine,hAlign,hComp,hConc,hStable,hOffset,hBud,hNeutral,hUpper,hStopped⟩ := hFamilies N
+  have hGrowthN := hG degrees hNum p eQ eT hQ hInit.2.1 hMatch hNeutral hUpper hBud hStable hOffset hStopped
+  have hUnitN := hU degrees hNum p u eQ eT hQ hInit.2.1 hMatch hStable hOffset hStopped
+  have hAlt := SelectedMaterialFirstContact.from_original_family hq hNum.1 hE.le hStarPos le_rfl hGrowthN
+  refine ⟨eQ,p,hQ,eT,hInit,hMatch,hMeans,hLine,hAlign,hComp,hConc,hStable,hOffset,hBud,?_⟩
+  exact SelectedMaterialPositiveCrossing.on_original_windows hq ha hSource hK hTop (zero_le_one.trans hPair)
+    hGeo le_rfl hδ hδmax hrn₁ hapmax hRemote degrees hNum hInit.2.1 hAlt hUnitN
+
+end EulerLean.Patch.CofinalMaterialPositiveCrossing

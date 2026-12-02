@@ -1,0 +1,84 @@
+/-
+Source-only common compactness for the actual SMALL-speed finite family.
+The genuine SmallThresholdProducer is called ONCE before ALL cutoffs.
+Its original gamma, exact v=(3/2)*(32768*|epsilon|*eStop+B)+eStop and
+literal kappa-v*t weighted bound are retained through the same shape/
+centroid extraction. No old coarse-speed estimate or alternate finite
+trajectory is used. Initial physical coefficients and center are proved.
+
+The kappa/8 reference limit supplies common physical coefficient limits;
+WienerMovingRadiusRecovery can then recover ANY strict target below the
+available kappa from these SAME exported moving bounds. This does not
+infer continuity at a larger radius from pointwise membership or reverse
+a restriction. Time dynamics, physical transport and source-uniform
+analytic continuation remain separate applications.
+-/
+import EulerLean.Patch.WienerGalerkinSmallThresholdProducer
+import EulerLean.Patch.WienerSmallThresholdFamilyCompactness
+
+noncomputable section
+namespace EulerLean.Patch.WienerSmallThresholdCommonCompactness
+open Set Filter Metric Euler CircularMultiplier WeightedWienerSpace WienerCoupledGalerkin WienerRealGalerkinState
+open WienerGalerkinDiskState WienerFiniteRadiusLift WienerFiniteRadiusLinear WienerTimeCompactness
+open scoped Topology NNReal BoundedContinuousFunction
+local notation "E"=>Space ℤ
+
+theorem exists_common_subsequence (ε:ℝ) {κ:ℝ} (hκ:0<κ) (hκmax:κ≤1/4)
+    (g₀:E) (hReal:WienerReality.reality g₀=g₀) (hHigh:WienerProjections.low g₀=0) {P:ℝ} (hP:0<P)
+    {S:Set Plane} (hS:IsOpen S) (hconv:Convex ℝ S) {V:ℝ→Plane→Plane}
+    (hV:ContinuousOn (Function.uncurry V) (Icc 0 P ×ˢ S))
+    (hDV:∀t∈Icc 0 P,DifferentiableOn ℝ (V t) S)
+    (hdiv:∀t∈Icc 0 P,∀x∈S,PlanarDivCurl.divergenceMap (fderiv ℝ (V t) x)=0)
+    (hcurl:∀t∈Icc 0 P,∀x∈S,PlanarConvection.curlMap (fderiv ℝ (V t) x)=0)
+    {b:Plane} {r R A η eStop:ℝ} (hr:0<r) (hR:0<R) (hA0:0≤A)
+    (hballs:∀c∈closedBall b r,closedBall c R⊆S)
+    (hA:∀t∈Icc 0 P,∀x∈S,‖fderiv ℝ (V t) x‖≤A)
+    (hη:0<η) (hηR:η≤R/4) (hStop0:0<eStop)
+    (hStopCap:eStop≤min (r/8) (1/1024:ℝ)) (hInitial:‖g₀‖≤eStop/8):
+    ∃(T:ℝ) (hT:0<T),η^2*T≤P ∧ ∃v>0,
+      v=(3/2:ℝ)*(32768*|ε| *eStop+2000*A*η^2)+eStop ∧
+      (∀t∈Icc (0:ℝ) T,κ/2≤κ-v*t ∧ κ-v*t≤κ) ∧ ∃γ:(N:ℕ)→ℝ→states N,
+      (∀N,γ N 0=WienerGalerkinInitialCurve.initialState N b
+          (WienerRadiusRestriction.radiusOperator hκ.le 1 g₀)
+          (WienerChartRadiusCompatibility.preserves_reality hκ.le g₀ hReal) ∧
+        ContDiffOn ℝ 1 (γ N) (Icc (0:ℝ) T) ∧
+        ∀t∈Icc (0:ℝ) T,
+          HasDerivAt (γ N) (realField (by norm_num : (0:ℝ)≤0) η ε V N t (γ N t)) t ∧
+          ‖((γ N t:State N).2:E)‖<eStop ∧ ‖(γ N t:State N).1-b‖<r ∧
+          ‖lift (κ-v*t) N ((γ N t:State N).2:E)‖≤‖g₀‖+2000*A*η^2*t ∧
+          ‖lift (κ-v*t) N ((γ N t:State N).2:E)‖<eStop) ∧
+    ∃z:Time T→ᵇ E,∃c:Time T→ᵇ Plane,∃φ:ℕ→ℕ,StrictMono φ ∧
+      (∀t,Summable (fun m=>weight (κ/8) 2 m*‖coefficients (weight (κ/8) 2) (z t) m‖) ∧
+        wienerNorm (κ/8) 2 (coefficients (weight (κ/8) 2) (z t))=‖z t‖) ∧
+      (∀m,TendstoUniformly (fun n (t:Time T)=>coefficients (weight 0 1)
+        ((γ (φ n) t:State (φ n)).2:E) m) (fun t=>coefficients (weight (κ/8) 2) (z t) m) atTop) ∧
+      TendstoUniformly (fun n (t:Time T)=>WienerDerivativeGain.operator
+        (show κ/8<κ/4 from div_lt_div_of_pos_left hκ (by norm_num) (by norm_num)) 1
+        (lift (κ/4) (φ n) ((γ (φ n) t:State (φ n)).2:E))) z atTop ∧
+      TendstoUniformly (fun n (t:Time T)=>(γ (φ n) t:State (φ n)).1) c atTop ∧
+      Continuous (fun t:Time T=>WienerGalerkinLimitGeometry.toBase
+        (show 0≤κ/8 from div_nonneg hκ.le (by norm_num)) (z t)) ∧
+      (∀t,WienerReality.reality (WienerGalerkinLimitGeometry.toBase
+          (show 0≤κ/8 from div_nonneg hκ.le (by norm_num)) (z t))=
+          WienerGalerkinLimitGeometry.toBase (show 0≤κ/8 from div_nonneg hκ.le (by norm_num)) (z t) ∧
+        WienerProjections.low (WienerGalerkinLimitGeometry.toBase
+          (show 0≤κ/8 from div_nonneg hκ.le (by norm_num)) (z t))=0 ∧
+        ‖WienerGalerkinLimitGeometry.toBase (show 0≤κ/8 from div_nonneg hκ.le (by norm_num)) (z t)‖≤eStop) ∧
+      WienerGalerkinLimitGeometry.toBase (show 0≤κ/8 from div_nonneg hκ.le (by norm_num))
+        (z ⟨0,le_rfl,hT.le⟩)=WienerRadiusRestriction.radiusOperator hκ.le 1 g₀ ∧ c ⟨0,le_rfl,hT.le⟩=b:=by
+  obtain ⟨T,hT,hTP,v,hv,hSpeed,hStrip,hCurves⟩:=
+    WienerGalerkinSmallThresholdProducer.exists_uniform_curves ε hκ hκmax g₀ hReal hP
+      hS hconv hV hDV hdiv hcurl hr hR hA0 hballs hA hη hηR hStop0 hStopCap hInitial
+  choose γ hγ₀ hγC hγ using hCurves
+  have hStop64:eStop≤1/64:=hStopCap.trans ((min_le_right _ _).trans (by norm_num))
+  have hC (N:ℕ):ContDiffOn ℝ 1 (γ N) (Icc (0:ℝ) T):=(hγC N).mono (by
+    intro t ht
+    constructor <;> linarith only [ht.1,ht.2])
+  have hCap (N:ℕ) (t:ℝ) (ht:t∈Icc (0:ℝ) T):‖lift (κ/2) N ((γ N t:State N).2:E)‖≤eStop:=
+    ((norm_lift_mono (hStrip t ht).1 N _).trans_lt (hγ N t ht).2.2.2.2).le
+  have hCommon:=WienerSmallThresholdFamilyCompactness.exists_common_subsequence hκ hκmax hT.le
+    hStop0.le hStop64 ε g₀ hReal hHigh hS hconv hV hDV hdiv hcurl hR hA0 hballs hA hη hηR hTP
+    γ hγ₀ (fun N t ht=>⟨(hγ N t ht).1,(hγ N t ht).2.2.1⟩) hCap
+  exact ⟨T,hT,hTP,v,hv,hSpeed,hStrip,γ,(fun N=>⟨hγ₀ N,hC N,hγ N⟩),hCommon⟩
+
+end EulerLean.Patch.WienerSmallThresholdCommonCompactness
