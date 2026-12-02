@@ -1,0 +1,9 @@
+# Targeted19 declaration comparison
+
+The original current workspace loads successfully. With only `EulerLean.Euler.Theorem12Actual` imported, its19selected declaration owners reproduce the frozen inventory exactly. All19 are closed safe theorems with stored proof values. Their exact type/proof `Expr` representations, parameter lists, structural hashes, owners and axiom arrays are byte-identical to the corresponding fresh-project canonical-import output:455495bytes, SHA256a58a540a5cd83cecc3b7d7ca47ebdb08071a9591aa9ca830aa9a434f5d77175b.
+
+In that same fresh object tree, importing the complete `EulerLean` aggregate instead yields all19owners from the new aggregate inventory. The only changed field for every selected declaration is `owner`. Exact type/proof expressions and every other captured field remain unchanged. This directly establishes an import-context-dependent ownership attribution for these19rows; it does not rely on blind module-name normalization or explain unrelated differences.
+
+The serialized proof expressions use Lean4.33's derived structural `Repr Expr`, retaining metadata and binder/universe names. No reduction or alpha-normalization was applied, and hash equality alone was not used. The companion receipt lists scripts, command outcomes and all artifact fingerprints.
+
+The original workspace is HEAD022a13ff, while the fresh built project is ea5bcf0e; both use the same4.33toolchain and identical Lake manifest. Current original tracked production Lean source has no diff from frozenbe1e0bd. Nevertheless, this review does not assert that every original object byte has a separately authenticated compilation receipt from that frozen commit. Exact current object fingerprints and this provenance limitation are preserved. No build, object output, production edit, commit or full-closure kernel replay was performed.

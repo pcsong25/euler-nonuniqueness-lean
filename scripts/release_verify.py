@@ -5,6 +5,8 @@ from collections import Counter
 from datetime import datetime, timezone
 import csv
 import gzip
+import hashlib
+import io
 import json
 import os
 from pathlib import Path
@@ -30,6 +32,7 @@ KERNEL_MODULES = ('EulerLean.Euler.Theorem12Actual', 'EulerLean.Euler.Definition
                   'EulerLean.Patch.Proposition46')
 AXIOM_ROW = re.compile(r"^'([^']+)' depends on axioms:\s*\[([^\]]*)\]", re.M)
 FREE_ROW = re.compile(r"^'([^']+)' does not depend on any axioms", re.M)
+CANONICAL_AUDIT_SOURCE = 'Scratch/FinalTheoremDependencyAudit.lean'
 
 
 SEMANTIC_PREDICATES = (
@@ -302,14 +305,81 @@ run_cmd do
 '''
 
 
+def inventory_rows(data):
+    reader = csv.DictReader(io.StringIO(data.decode('utf-8')), delimiter='\t')
+    require(reader.fieldnames == ['module', 'kind', 'declaration'], 'Invalid closure inventory columns')
+    rows = list(reader)
+    require(rows and all(set(row) == {'module', 'kind', 'declaration'} and
+                        all(isinstance(value, str) and value for value in row.values()) for row in rows),
+            'Invalid or empty closure inventory')
+    require(len(rows) == len({r['declaration'] for r in rows}), 'Duplicate closure declarations')
+    require(not any(r['module'] == 'Scratch' or r['module'].startswith('Scratch.') for r in rows),
+            'Scratch reached from production')
+    return rows
+
+
+def validate_inventory_comparison(canonical_data, comparison):
+    """Reconstruct the aggregate inventory from every recorded ownership change.
+
+    This checks receipt consistency, not equality of proof expressions. The
+    canonical byte equality and the executed body/kernel audits remain separate.
+    """
+    rows = {row['declaration']: row for row in inventory_rows(canonical_data)}
+    require(comparison.get('canonical_sha256') == hashlib.sha256(canonical_data).hexdigest(),
+            'Canonical inventory comparison fingerprint differs')
+    require(comparison.get('names_and_kinds_identical') is True and
+            comparison.get('declarations') == len(rows), 'Aggregate declaration names/kinds differ')
+    changes = comparison.get('owner_changes')
+    require(isinstance(changes, list) and comparison.get('owner_change_count') == len(changes),
+            'Incomplete module relocation receipt')
+    seen = set()
+    for change in changes:
+        require(isinstance(change, dict) and set(change) == {
+            'declaration', 'kind', 'canonical_module', 'aggregate_module'}, 'Invalid module relocation row')
+        name = change['declaration']
+        require(isinstance(name, str) and name in rows and name not in seen, 'Unknown or duplicate module relocation')
+        seen.add(name)
+        row = rows[name]
+        require(row['kind'] == change['kind'] and row['module'] == change['canonical_module'],
+                'Canonical owner/kind differs in module relocation')
+        module = change['aggregate_module']
+        require(isinstance(module, str) and module and not any(c in module for c in '\t\r\n') and
+                module != row['module'] and module != 'Scratch' and not module.startswith('Scratch.'),
+                'Invalid aggregate module relocation')
+        row['module'] = module
+    serialized = ('module\tkind\tdeclaration\n' + '\n'.join(sorted(
+        '\t'.join(row[key] for key in ('module', 'kind', 'declaration')) for row in rows.values())) + '\n').encode()
+    require(comparison.get('aggregate_sha256') == hashlib.sha256(serialized).hexdigest(),
+            'Aggregate fingerprint cannot be reconstructed from the complete module relocation receipt')
+
+
+def compare_theorem_inventories(canonical_path, aggregate_path, historical_path):
+    canonical_data = canonical_path.read_bytes()
+    reviewed = gzip.decompress(historical_path.read_bytes())
+    require(canonical_data == reviewed, 'Canonical theorem inventory differs byte-for-byte from reviewed inventory')
+    canonical = {r['declaration']: r for r in inventory_rows(canonical_data)}
+    aggregate_data = aggregate_path.read_bytes()
+    aggregate = {r['declaration']: r for r in inventory_rows(aggregate_data)}
+    require({n: r['kind'] for n, r in canonical.items()} == {n: r['kind'] for n, r in aggregate.items()},
+            'Aggregate theorem declaration names/kinds differ from canonical inventory')
+    changes = [{'declaration': name, 'kind': canonical[name]['kind'],
+                'canonical_module': canonical[name]['module'], 'aggregate_module': aggregate[name]['module']}
+               for name in sorted(canonical) if canonical[name]['module'] != aggregate[name]['module']]
+    result = {'canonical_sha256': hashlib.sha256(canonical_data).hexdigest(),
+              'reviewed_decompressed_sha256': hashlib.sha256(reviewed).hexdigest(),
+              'reviewed_gzip_sha256': build_tools.digest(historical_path),
+              'aggregate_sha256': hashlib.sha256(aggregate_data).hexdigest(),
+              'names_and_kinds_identical': True, 'declarations': len(canonical),
+              'owner_change_count': len(changes), 'owner_changes': changes,
+              'qualification': 'Module ownership is recorded for each import context. No proof-expression identity claim follows from this comparison.'}
+    validate_inventory_comparison(canonical_data, result)
+    return result
+
+
 def inventory_summary(path):
-    with path.open() as source:
-        rows = list(csv.DictReader(source, delimiter='\t'))
-    require(rows and set(rows[0]) == {'module', 'kind', 'declaration'}, f'Invalid closure inventory {path}')
-    require(len(rows) == len({r['declaration'] for r in rows}), f'Duplicate closure declarations {path}')
+    rows = inventory_rows(path.read_bytes())
     axes = {r['declaration'] for r in rows if r['kind'] == 'axiom'}
     require(axes <= ALLOWED, f'Unapproved inventory axioms {path}')
-    require(not any(r['module'] == 'Scratch' or r['module'].startswith('Scratch.') for r in rows), 'Scratch reached from production')
     return {'declarations': len(rows), 'modules': len({r['module'] for r in rows}),
             'project_modules': len({r['module'] for r in rows if r['module'].startswith('EulerLean.')}),
             'kinds': dict(Counter(r['kind'] for r in rows)), 'axioms': sorted(axes),
@@ -384,10 +454,20 @@ def verify(project, build_path, output, result_map=None, kernel_mode='named'):
         compiled_sources = {name.replace('.', '/') + '.lean' for name in build_tools.dependency_graph(project)}
         supplemental = sorted(set(tracked_lean) - compiled_sources - {'EulerLean/Audit/Main.lean', 'EulerLean/Audit/Leaves.lean'})
         certificate['supplemental_lean_sources_checked'] = []
+        canonical_path = output / 'theorem12-canonical.tsv'
+        canonical_record = None
+        require(CANONICAL_AUDIT_SOURCE in supplemental, 'Missing frozen canonical theorem audit source')
         inherited_closure_output = os.environ.pop('EULER_THEOREM_CLOSURE', None)
         try:
             for index, name in enumerate(supplemental):
-                run('supplemental-lean-' + str(index), lean_command(project, project / name))
+                if name == CANONICAL_AUDIT_SOURCE:
+                    os.environ['EULER_THEOREM_CLOSURE'] = os.path.relpath(canonical_path, project)
+                    try:
+                        canonical_record, _ = run('canonical-theorem-closure', lean_command(project, project / name))
+                    finally:
+                        os.environ.pop('EULER_THEOREM_CLOSURE', None)
+                else:
+                    run('supplemental-lean-' + str(index), lean_command(project, project / name))
                 certificate['supplemental_lean_sources_checked'].append(name)
         finally:
             if inherited_closure_output is not None:
@@ -400,7 +480,7 @@ def verify(project, build_path, output, result_map=None, kernel_mode='named'):
         require(bool(re.search(r'^EulerLean\.Euler\.theorem12 : EulerLean\.Euler\.Theorem12Target$', main_text, re.M)), 'Missing exact theorem type evidence')
         type_source = output / 'ReleaseTypes.lean'
         type_source.write_text('import EulerLean\nset_option pp.universes true\nset_option pp.explicit true\n' +
-                               '\n'.join('#check @' + n + '\n#print axioms ' + n for n in names) + '\n')
+                               '\n'.join('#check @' + n + '\nset_option pp.universes false in\n#print axioms ' + n for n in names) + '\n')
         _, types = run('all-result-types-and-axioms', lean_command(project, type_source))
         predicate_source = output / 'ExpandedPredicates.lean'
         predicate_source.write_text('import EulerLean\nset_option pp.all true\nset_option pp.deepTerms true\nset_option pp.maxSteps 10000000\n' + '\n'.join('#print ' + name for name in SEMANTIC_PREDICATES) + '\n')
@@ -426,7 +506,16 @@ def verify(project, build_path, output, result_map=None, kernel_mode='named'):
         for name, label in RELEASE_ROOTS.items():
             require(set(certificate['closures'][label]['axioms']) == ALLOWED, f'Incorrect closure axiom set for {name}')
         historical = project / 'reports/THEOREM12_DEPENDENCIES.tsv.gz'
-        require((inventory_dir / 'theorem12.tsv').read_bytes() == gzip.decompress(historical.read_bytes()), 'Theorem dependency identities differ from reviewed inventory')
+        comparison = compare_theorem_inventories(canonical_path, inventory_dir / 'theorem12.tsv', historical)
+        certificate['canonical_theorem_inventory'] = {
+            **inventory_summary(canonical_path), 'matches_reviewed_bytes': True,
+            'reviewed_decompressed_sha256': comparison['reviewed_decompressed_sha256'],
+            'reviewed_gzip_sha256': comparison['reviewed_gzip_sha256'],
+            'source': CANONICAL_AUDIT_SOURCE, 'source_sha256': all_lean_hashes[CANONICAL_AUDIT_SOURCE],
+            'command': encode_record_paths(canonical_record, project, output)}
+        build_tools.write_json(output / 'theorem12-module-relocations.json', comparison)
+        certificate['theorem_inventory_comparison'] = {
+            **comparison, 'receipt_sha256': build_tools.digest(output / 'theorem12-module-relocations.json')}
         certificate['theorem_inventory_matches_reviewed'] = True
         if kernel_mode == 'fresh':
             record, text = run('kernel-fresh-aggregate', ['lake', 'env', 'leanchecker', '--fresh', '-v', FRESH_KERNEL_MODULE])

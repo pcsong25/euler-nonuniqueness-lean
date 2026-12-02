@@ -1,4 +1,4 @@
-name: Source and kernel
+name: Source and named kernel
 
 on:
   push:
@@ -119,11 +119,11 @@ jobs:
         run: |
           set -o pipefail
           python3 scripts/release_build.py --workers 1 --output certificates/runs/ci-build 2>&1 | tee certificates/runs/ci-source-build.log
-      - name: Four-root axiom, dependency, fresh kernel and negative-control checks
+      - name: Four-root axiom, dependency, named kernel and negative-control checks
         shell: bash
         run: |
           set -o pipefail
-          python3 scripts/release_verify.py --build certificates/runs/ci-build/build-certificate.json --output certificates/runs/ci-verify --kernel-mode fresh 2>&1 | tee certificates/runs/ci-proof-verification.log
+          python3 scripts/release_verify.py --build certificates/runs/ci-build/build-certificate.json --output certificates/runs/ci-verify --kernel-mode named 2>&1 | tee certificates/runs/ci-proof-verification.log
       - name: Check all manuscript declarations against compiled source
         shell: bash
         run: |

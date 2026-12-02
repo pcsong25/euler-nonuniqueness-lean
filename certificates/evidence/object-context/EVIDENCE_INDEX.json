@@ -1,0 +1,130 @@
+{
+  "created_utc": "2026-12-02T18:56:15.352265+00:00",
+  "excluded": [],
+  "export_completed": true,
+  "exporter_sha256": "d82a61649cd7edfe6622a7418235295fa23e22b7acb139f024ba4c87f3b7717a",
+  "files": [
+    {
+      "bytes_changed": false,
+      "exported_bytes": 1851,
+      "exported_sha256": "44e83a09fc5dcf20e2168358d6cd8c317637d87ebdf754e798edf79f87082a47",
+      "original_bytes": 1851,
+      "original_sha256": "44e83a09fc5dcf20e2168358d6cd8c317637d87ebdf754e798edf79f87082a47",
+      "path": "object-context/FINDINGS.md",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 11396,
+      "exported_sha256": "cbb9f1f648efcb64bd2a026e548f8ba64e91358c9884b0b7ad5afef7aecc04c0",
+      "original_bytes": 11099,
+      "original_sha256": "c112beb9e69cf82f755c13faef6f852364091597b3eeb0ec16fc8859205c6683",
+      "path": "object-context/OBJECT_PROVENANCE.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 4581,
+      "exported_sha256": "d0315812a1ff991fda53de133bf26ffbcc68213315b7826769f64205f3d37cce",
+      "original_bytes": 4284,
+      "original_sha256": "bf0479d32e10e618d814ff7639b12c8f91692b64f4f3b7101c0ef0f7fa7af725",
+      "path": "object-context/TARGETED_EXPR_COMPARISON_RECEIPT.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 6876,
+      "exported_sha256": "9aa324c197af532d24fcf74ae44b3dddec64e8686486e480286142ba7eb21801",
+      "original_bytes": 6579,
+      "original_sha256": "ea7150b5fe738fddd4830022fb57d57aad8dd9c3af1feb4e5922b75fbaef906b",
+      "path": "object-context/aggregate-comparison.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 2635,
+      "exported_sha256": "c0cf0be066f67fc0e2f6a40f4a9a369f9eb82be203c3bfd5497912ac5e412f8e",
+      "original_bytes": 2635,
+      "original_sha256": "c0cf0be066f67fc0e2f6a40f4a9a369f9eb82be203c3bfd5497912ac5e412f8e",
+      "path": "object-context/aggregate.lean.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 455473,
+      "exported_sha256": "a7751f827c54ecaf3c792585a55d0b9435f39b636656db266f065d4804f62ef6",
+      "original_bytes": 455473,
+      "original_sha256": "a7751f827c54ecaf3c792585a55d0b9435f39b636656db266f065d4804f62ef6",
+      "path": "object-context/fresh-aggregate.json.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 455495,
+      "exported_sha256": "a58a540a5cd83cecc3b7d7ca47ebdb08071a9591aa9ca830aa9a434f5d77175b",
+      "original_bytes": 455495,
+      "original_sha256": "a58a540a5cd83cecc3b7d7ca47ebdb08071a9591aa9ca830aa9a434f5d77175b",
+      "path": "object-context/fresh-theorem.json.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 455495,
+      "exported_sha256": "a58a540a5cd83cecc3b7d7ca47ebdb08071a9591aa9ca830aa9a434f5d77175b",
+      "original_bytes": 455495,
+      "original_sha256": "a58a540a5cd83cecc3b7d7ca47ebdb08071a9591aa9ca830aa9a434f5d77175b",
+      "path": "object-context/original-theorem.json.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 8323,
+      "exported_sha256": "43a71de9e7608201867c2c0587bd6c8bacf86d6251f9233d2826b640941635b3",
+      "original_bytes": 8323,
+      "original_sha256": "43a71de9e7608201867c2c0587bd6c8bacf86d6251f9233d2826b640941635b3",
+      "path": "object-context/relocations.json.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "bytes_changed": true,
+      "exported_bytes": 402,
+      "exported_sha256": "017d40eb66f413685c4aef87398e271d1cdb53b0085d95779a252a66e7b4f71a",
+      "original_bytes": 105,
+      "original_sha256": "550e77ec33f95731e6549706c843e2b2c35ddf794df9f10f25b3e3cd07395495",
+      "path": "object-context/same-import-comparison.json",
+      "path_redactions": 0,
+      "transformation": "JSON with explicit original-receipt provenance and path redaction"
+    },
+    {
+      "bytes_changed": false,
+      "exported_bytes": 2657,
+      "exported_sha256": "3cfb3d246acba8fad80e7af426894f21424966f9a6295bef403089d664a09877",
+      "original_bytes": 2657,
+      "original_sha256": "3cfb3d246acba8fad80e7af426894f21424966f9a6295bef403089d664a09877",
+      "path": "object-context/theorem.lean.txt",
+      "path_redactions": 0,
+      "transformation": "unchanged bytes"
+    }
+  ],
+  "hash_reference": "Each original_sha256 hashes the unmodified source bytes; each exported_sha256 hashes the actual published bytes",
+  "operation": "sanitized_evidence_export",
+  "redaction_tokens": [
+    "$PATH_1",
+    "$PATH_2",
+    "$SOURCE_object-context"
+  ],
+  "schema_version": 1,
+  "scope": "Artifact redaction/provenance only; embedded verification statuses are copied unchanged",
+  "sources": [
+    "object-context"
+  ]
+}

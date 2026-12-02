@@ -2,6 +2,10 @@
 
 Formalisation accompanying *Nonuniqueness of the 2D Euler Evolutions with L¹ ∩ Lᵖ Vorticity*, by Thomas Y. Hou, Xiang Qin, Peicong Song and Wenhan Zhang. [Manuscript, frozen v1](https://arxiv.org/abs/2610.40553v1).
 
+[![Source and named kernel](https://github.com/pcsong25/euler-nonuniqueness-lean/actions/workflows/source-proof.yml/badge.svg?branch=release-preparation)](https://github.com/pcsong25/euler-nonuniqueness-lean/actions/workflows/source-proof.yml)
+[![Documentation and blueprint](https://github.com/pcsong25/euler-nonuniqueness-lean/actions/workflows/docs.yml/badge.svg?branch=release-preparation)](https://github.com/pcsong25/euler-nonuniqueness-lean/actions/workflows/docs.yml)
+[![Statement correspondence](https://github.com/pcsong25/euler-nonuniqueness-lean/actions/workflows/semantic.yml/badge.svg?branch=release-preparation)](https://github.com/pcsong25/euler-nonuniqueness-lean/actions/workflows/semantic.yml)
+
 For every finite real `p > 1`, one real compactly supported initial vorticity in `L¹ ∩ Lᵖ` admits two distinct canonical unforced Euler evolutions on `[0,1]`, with strong vorticity continuity and exact measure-preserving Lagrangian transport. One fixed smooth compactly supported observable detects a positive signed gap at a positive time.
 
 **Publication preparation is in progress.** The source theorem is preserved from certified revision `be1e0bd72a02c235be7976cf669f308792eea52a`; the independent publication audit found a Proposition 4.6 scope qualification, now [explicitly clarified by the author](reports/AUTHOR_SCOPE_CLARIFICATION.md). The original certificate is retained as historical evidence. Fresh build, replay, semantic and CI results are reported individually in [RELEASE_READINESS_REPORT.md](RELEASE_READINESS_REPORT.md).

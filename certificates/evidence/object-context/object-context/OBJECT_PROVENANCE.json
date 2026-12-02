@@ -1,0 +1,230 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "c112beb9e69cf82f755c13faef6f852364091597b3eeb0ec16fc8859205c6683",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "fresh": {
+    "git_head": "ea5bcf0e4119f96ad575cc1d71d9bc2d4a9bf121",
+    "lake_manifest_sha256": "23f2da0f937dbca608a9c5dd1cc960bbc37b4cdac2a969d57a7f655132d8cf79",
+    "objects": {
+      "EulerLean": {
+        "main": "62648fe444a5b35b21ba2975640bbb6ff378d94263939263b9438632589d1389"
+      },
+      "EulerLean.Euler.CanonicalSpatialFlowScaling": {
+        "main": "84022b27d9ae4b91f710748eaeaa8960426dbf36ae80b328770a76611ce2da5f"
+      },
+      "EulerLean.Euler.FlowSupport": {
+        "main": "0f57dcc7943c2c1062ca205edecd55ac0b5aecc65b6461932ab114538acc69b8"
+      },
+      "EulerLean.Euler.Incompressibility": {
+        "main": "d81905a1da34d54a19de8c507c250c782130220c91e89b076e0b40156e312887"
+      },
+      "EulerLean.Euler.LocalDriftL1Convergence": {
+        "main": "7d644ad6195de2a2556221fd0dac21f1f52c776927d7f4017ed92395d33794c5"
+      },
+      "EulerLean.Euler.QuadraticConvectionConvergence": {
+        "main": "c4da32e6e1572a1db61f9713c907f394523866a1afd5bec5870caa05269f3851"
+      },
+      "EulerLean.Euler.StreamTestDerivatives": {
+        "main": "eb98c1156259f4e1b3a611c0140b00990be63019d75fc1e1116141abdd523161"
+      },
+      "EulerLean.Euler.Theorem12Actual": {
+        "main": "464a70c1f9771fe7a8b0eb0e1643b20b7004671d9e07afffe7c24f477d7ac99a"
+      },
+      "EulerLean.Euler.WeakIntegrability": {
+        "main": "21f99227a55c72034211d589b8d9af95cf777a8e2199cb9095d457b41d039126"
+      },
+      "EulerLean.Patch.ClusterSourceEnergyRate": {
+        "main": "afdffdd6d3d56e3af66cbf933968a086e488e99fe400bf54de0a238f79f178ea"
+      },
+      "EulerLean.Patch.DiskExteriorMean": {
+        "main": "9fb2c68915fe8b3619b23c96f82429b2da4acb24a04d4f4476292e6cf415c75e"
+      },
+      "EulerLean.Patch.FiniteDiskBounds": {
+        "main": "7be2cf1adc58d9d3255f033bb2d90d52ab4396e81a732b6ceafdd6885d240cd6"
+      },
+      "EulerLean.Patch.HierarchyPhysicalConcentrationC1": {
+        "main": "9e158aae0bf206baf8573945e091bf0db57db924ebd4b71707769f6cedec2aba"
+      },
+      "EulerLean.Patch.NeutralPairSourceNorms": {
+        "main": "6a8c0f3fc6f37cce609bb4de32942c7b734f4f8c49a94b407546672c5cc592e2"
+      },
+      "EulerLean.Patch.PairVariance": {
+        "main": "0b6f760660dccec3a177ac2cf7e935dedf058c6ae06b5e95a73cce739b48f51a"
+      },
+      "EulerLean.Patch.PhysicalHierarchySourceMaterialNormC1": {
+        "main": "3096c033f444f0ca8432a9e53042c0256c957912f965bb53feaa4eef7e22bd5d"
+      },
+      "EulerLean.Patch.QuietHierarchyInitialNonUPrefixC1": {
+        "main": "e57581747a7500754c8b131daf9f6b97efc62f933ee0eb2b2319f884906389a2"
+      },
+      "EulerLean.Patch.RadialMomentDifference": {
+        "main": "a829e742e15bf12df1d523d595064340c11b10b02b5a0f98d488d3f7ca08b5cb"
+      },
+      "EulerLean.Patch.RegularLogRemainderDifference": {
+        "main": "3ed7137d5cfa3dbcd19f376b1d23bff7348f1c6e4ed33c3da17aee864ea5af76"
+      },
+      "EulerLean.Patch.RegularLogRemainderIntegral": {
+        "main": "ec1fc1faa0149fe084eaae1271d4e552772ccc2b842395ffdbe71727662bd58a"
+      },
+      "EulerLean.Patch.SourceCoefficientMeasurability": {
+        "main": "80093515360f0d43371d0fc03285f52821e0aa3c26a93da532c50c4fa6314487"
+      },
+      "EulerLean.Patch.SourceExteriorNormRegularity": {
+        "main": "f21c1ed3125887b131d688fc53861f6d0e6bfa0c24aac4b2a17a488bb250fdae"
+      },
+      "EulerLean.Patch.SourceNormalizationExteriorC1": {
+        "main": "57cf3f08e350447d4d5db2d6432443c861c8924874d20bc6399d94321bc4ea7a"
+      },
+      "EulerLean.Patch.SourceNormalizationFrame": {
+        "main": "c066740381e760d015af9774d557dba8f4227e2ee8ea62b17584bc6f6c969dab"
+      },
+      "EulerLean.Patch.SpatialDensityMoments": {
+        "main": "1c10e7fd9bc7ecb7846204d39865c5f1288da38a682b30a3175d2212caa05ee1"
+      },
+      "EulerLean.Patch.TransportedDiskSupport": {
+        "main": "924528456faab8bc8684fefbb504619350749eeb2794042b4e4c68faba979e9a"
+      },
+      "EulerLean.Patch.TransportedHierarchyCentroidSpeed": {
+        "main": "98267855ec671cadf3976c2bec9b5ec7ddd34b8da5321d08788e55810d3f1a12"
+      },
+      "EulerLean.Patch.TriggeredFixedArcEntryImpulseC1": {
+        "main": "0fac5faa44f5794a86e31381006909b0b452cdfc25d749f98f986be3b7fc99f4"
+      },
+      "EulerLean.Patch.WienerAngularEvaluation": {
+        "main": "4694a088252313c9562fc605c6e095de9cd8c3fcc43be111e6d29150eed4aac2"
+      },
+      "EulerLean.Patch.WienerLogEvaluation": {
+        "main": "56fe80be587370cbac11ebbcd0b65fdb028100da826510392af419399232b2fa"
+      },
+      "EulerLean.Scales.HierarchyNeutralTailClock": {
+        "main": "dde42a0d606809cf4836f48c1ee01c8d4d18767ce7e3ceac745288bb5606bb9c"
+      },
+      "Mathlib.Analysis.SpecialFunctions.Complex.Circle": {
+        "main": "dbca49cc00773691954b4d781653db613d4f746e1631f17f68cc06e0b33093e6",
+        "private": "a3133e43be0b456f6956d591d4fb0b45ca3b46504218fb7255f8ca682be57ee4",
+        "server": "99594e8e7a46bbb1ebb1701ec25c49714b6e41cc8b10b945770d07b9615b1d5e"
+      },
+      "Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic": {
+        "main": "484897470b655d7a517e9a2c0ff1e11ec0d692c148c65f535868e30a8ba221dc",
+        "private": "3710fa9d3e4e8a28a0b2e8a98398315bee7e731d85042ffcfafa60cd2e8b8bf4",
+        "server": "f447ad7a9c2f82f7fb0b5ae8f9989880da2cf783ffc01cab27db36f18578cd79"
+      }
+    },
+    "toolchain": "leanprover/lean4:v4.33.0"
+  },
+  "original": {
+    "git_head": "022a13ff1b895f94fea35f0b0c8840b9be8c0b67",
+    "lake_manifest_sha256": "23f2da0f937dbca608a9c5dd1cc960bbc37b4cdac2a969d57a7f655132d8cf79",
+    "objects": {
+      "EulerLean": {
+        "main": "55ab85d2b87915baa5332ba1af2a7526a7f3ad1ccdecc0f27d5d2dcbf47996f5"
+      },
+      "EulerLean.Euler.CanonicalSpatialFlowScaling": {
+        "main": "cce965563a45c4f14a9a28bc02361b158cbd73faaf719efa77f2ff1fb6770f4c"
+      },
+      "EulerLean.Euler.FlowSupport": {
+        "main": "4cb72b122474b8d806f1277f7cd13a88db46341e94e3ed73854bf4f31a48dc69"
+      },
+      "EulerLean.Euler.Incompressibility": {
+        "main": "10ffb8bf83c828c1ff65f8ec0300074a6406dc9d87057909174898b04f3110dd"
+      },
+      "EulerLean.Euler.LocalDriftL1Convergence": {
+        "main": "b63fc820f291ab848ad37b319e6043fcc239055dabc833ef2dc0024628b4f96e"
+      },
+      "EulerLean.Euler.QuadraticConvectionConvergence": {
+        "main": "b41b0487f565263673472641c4428adffd3111e17ec718e1384327030c59a74b"
+      },
+      "EulerLean.Euler.StreamTestDerivatives": {
+        "main": "08ae0ffb4dbbe8282d3960d2fbccbaf21406445b2391e047545f13199dcc644f"
+      },
+      "EulerLean.Euler.Theorem12Actual": {
+        "main": "c4d7460c656e47e50b7c7d4c26e8f9ce0cf6b4dd9aafe783d79b56cb5d5434f9"
+      },
+      "EulerLean.Euler.WeakIntegrability": {
+        "main": "621f17769e26660714e8d6f038f74a08ee881d437f953d5b1dea7fdd140bc735"
+      },
+      "EulerLean.Patch.ClusterSourceEnergyRate": {
+        "main": "3760241957e5ab752ab65576e8e8cfc9f23e0ae26bcd421881ee29b60ba84289"
+      },
+      "EulerLean.Patch.DiskExteriorMean": {
+        "main": "8ac47c93991ee71548a221387f788903ca807952c5e8e82ede85ec44c7bbbd11"
+      },
+      "EulerLean.Patch.FiniteDiskBounds": {
+        "main": "d5d803db6582da0fcd786d0d386a4ddd20a7b8e32f9b717270cacd807d21b224"
+      },
+      "EulerLean.Patch.HierarchyPhysicalConcentrationC1": {
+        "main": "ef417b64bbf30d5dfcd50ccfd72f087305a93000a3beda03f88ff36b4aa96192"
+      },
+      "EulerLean.Patch.NeutralPairSourceNorms": {
+        "main": "d5706af3813875b9b7dd6a36cc22efb13af2e8c4de1e9a823b341a44e3719bcb"
+      },
+      "EulerLean.Patch.PairVariance": {
+        "main": "802313ba8464d25369c2a33ac410bbe4aede2442ca85bece3482f43332985a27"
+      },
+      "EulerLean.Patch.PhysicalHierarchySourceMaterialNormC1": {
+        "main": "1c803966bc1991c916d69501364e73b39bbb6b6ff61b22bc9084d819add4c293"
+      },
+      "EulerLean.Patch.QuietHierarchyInitialNonUPrefixC1": {
+        "main": "52557a61daa208eeb290a714582e88f0e2ac400d6e182535ea2ad19286de4779"
+      },
+      "EulerLean.Patch.RadialMomentDifference": {
+        "main": "6cabff141bd3a70f857cc0f93bdc6ef1114458750c8c1aa4971ed9bb7c79f659"
+      },
+      "EulerLean.Patch.RegularLogRemainderDifference": {
+        "main": "ca69cc0d300c89226cc6abbf01b828d669bfdfd0e75d76ef0060e8bfc606c2d1"
+      },
+      "EulerLean.Patch.RegularLogRemainderIntegral": {
+        "main": "d4fd0bb5a92aac6c742ba31fead9521c4f0a083f4bb6f0bb0197debabd143d6d"
+      },
+      "EulerLean.Patch.SourceCoefficientMeasurability": {
+        "main": "d18432bde19e50efcfebf3831c0fd8e91607dba744caa9edcf66b2fa3f72a080"
+      },
+      "EulerLean.Patch.SourceExteriorNormRegularity": {
+        "main": "b685396c13e79ff470c6a72e392483bd88b166d88ed49a4210c874b2fd97ff07"
+      },
+      "EulerLean.Patch.SourceNormalizationExteriorC1": {
+        "main": "c458b4a9a9fb0c0486d81a1d1737fac31e9ec4a314045e1f58bcd1a296661d9f"
+      },
+      "EulerLean.Patch.SourceNormalizationFrame": {
+        "main": "9b5fcdb7234397c24ac390db0ee679d667aa7884772954b6e28f9f3c93947cc5"
+      },
+      "EulerLean.Patch.SpatialDensityMoments": {
+        "main": "8db3aa96273c513e82210be71056d8673594217de5ff2a784639f7a555fdba9b"
+      },
+      "EulerLean.Patch.TransportedDiskSupport": {
+        "main": "567e7618fc2412352e995928372304ac85c6f3a336234caf34a6ebe0b5a69fa1"
+      },
+      "EulerLean.Patch.TransportedHierarchyCentroidSpeed": {
+        "main": "0e9836de17fd2215ba23debda6fcfe6d4396d8c87f7cfc75ed2bf0ce0b2a3ea5"
+      },
+      "EulerLean.Patch.TriggeredFixedArcEntryImpulseC1": {
+        "main": "90b75effede50e1474d1133cd4badb256a78738c23535a36aef3df3a3e7584d2"
+      },
+      "EulerLean.Patch.WienerAngularEvaluation": {
+        "main": "88c8f05307b6f530871fea7a92b2958a53767cb7f04d89171fe2a1054b593270"
+      },
+      "EulerLean.Patch.WienerLogEvaluation": {
+        "main": "c5e3a53b9632076b2637ce32d12b764ef30f99c56d70c54355b94c9658e8410b"
+      },
+      "EulerLean.Scales.HierarchyNeutralTailClock": {
+        "main": "6c81335f05fa5c1b63c4fb28b588c8c2a6eb70302209656d87cb35b8db33d0bf"
+      },
+      "Mathlib.Analysis.SpecialFunctions.Complex.Circle": {
+        "main": "dbca49cc00773691954b4d781653db613d4f746e1631f17f68cc06e0b33093e6",
+        "private": "a3133e43be0b456f6956d591d4fb0b45ca3b46504218fb7255f8ca682be57ee4",
+        "server": "99594e8e7a46bbb1ebb1701ec25c49714b6e41cc8b10b945770d07b9615b1d5e"
+      },
+      "Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic": {
+        "main": "484897470b655d7a517e9a2c0ff1e11ec0d692c148c65f535868e30a8ba221dc",
+        "private": "3710fa9d3e4e8a28a0b2e8a98398315bee7e731d85042ffcfafa60cd2e8b8bf4",
+        "server": "f447ad7a9c2f82f7fb0b5ae8f9989880da2cf783ffc01cab27db36f18578cd79"
+      }
+    },
+    "toolchain": "leanprover/lean4:v4.33.0"
+  },
+  "original_tracked_production_Lean_differences_vs_frozen": [],
+  "provenance_qualification": "Original probe loads current workspace objects, not a newly recreated frozen checkout; current object ownership reproduces frozen19rows and full targeted raw Exprs exactly match the fresh objects. Object fingerprints are recorded. No cryptographic claim that all original object bytes were compiled at the frozen Git revision is made here."
+}

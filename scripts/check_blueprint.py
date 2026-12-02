@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import gzip
 import json
 from pathlib import Path
 import re
@@ -87,6 +88,42 @@ def kernel_proof_coverage(root: Path, mapping: dict) -> dict:
                 "included Lean source changed: " + relative)
         if relative in frozen:
             require(expected_hash == frozen[relative], "frozen source receipt mismatch: " + relative)
+    # Preserve the exact historical import context. Aggregate module ownership
+    # may select a different lazily generated theorem copy, and is recorded
+    # separately without weakening this byte-for-byte canonical gate.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from release_verify import CANONICAL_AUDIT_SOURCE, lean_command, validate_inventory_comparison
+    reviewed_path = root / "reports/THEOREM12_DEPENDENCIES.tsv.gz"
+    reviewed_gzip = reviewed_path.read_bytes()
+    reviewed = gzip.decompress(reviewed_gzip)
+    reviewed_hash = hashlib.sha256(reviewed).hexdigest()
+    canonical = certificate.get("canonical_theorem_inventory", {})
+    require(canonical.get("matches_reviewed_bytes") is True and
+            canonical.get("sha256") == reviewed_hash == canonical.get("reviewed_decompressed_sha256") and
+            canonical.get("reviewed_gzip_sha256") == hashlib.sha256(reviewed_gzip).hexdigest(),
+            "canonical theorem inventory does not match the complete reviewed bytes")
+    require(canonical.get("source") == CANONICAL_AUDIT_SOURCE and
+            canonical.get("source_sha256") == hashes.get(CANONICAL_AUDIT_SOURCE) == frozen.get(CANONICAL_AUDIT_SOURCE),
+            "canonical audit source differs from frozen source")
+    command = canonical.get("command", {})
+    require(command.get("label") == "canonical-theorem-closure" and command.get("exit") == 0 and
+            command.get("command") == lean_command(root, root / CANONICAL_AUDIT_SOURCE) and
+            isinstance(command.get("log"), str) and command["log"] and
+            bool(re.fullmatch(r"[0-9a-f]{64}", command.get("log_sha256", ""))) and
+            certificate.get("commands", []).count(command) == 1,
+            "canonical inventory lacks its successful exact-source command/log receipt")
+    comparison = certificate.get("theorem_inventory_comparison", {})
+    try:
+        validate_inventory_comparison(reviewed, comparison)
+    except ValueError as error:
+        raise BlueprintError("invalid kernel proof receipt: " + str(error)) from error
+    require(comparison.get("aggregate_sha256") == closures["theorem12"]["sha256"] and
+            comparison.get("declarations") == closures["theorem12"]["declarations"],
+            "aggregate inventory receipt differs from audited closure")
+    receipt_data = {key: value for key, value in comparison.items() if key != "receipt_sha256"}
+    require(comparison.get("receipt_sha256") == hashlib.sha256(
+        (json.dumps(receipt_data, indent=2, sort_keys=True) + "\n").encode()).hexdigest(),
+        "module relocation receipt fingerprint differs")
     replays = certificate.get("kernel_replays", [])
     require(KERNEL_MODULES <= {r.get("module") for r in replays if r.get("exit") == 0},
             "missing successful named kernel replays")
@@ -128,6 +165,8 @@ def kernel_proof_coverage(root: Path, mapping: dict) -> dict:
             "build_source_commit": certificate["build_source_commit"],
             "verification_source_commit": certificate["verification_source_commit"],
             "kernel_input_objects_unchanged": True,
+            "canonical_theorem_inventory_sha256": reviewed_hash,
+            "aggregate_owner_changes": comparison["owner_change_count"],
             "project_compile_receipt_coverage": compile_coverage,
             "scope": "Compiled mapped terms, transitive body/axiom audit and recorded kernel replay scope; manual proof-body rereading not asserted"}
 

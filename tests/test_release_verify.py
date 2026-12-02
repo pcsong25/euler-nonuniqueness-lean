@@ -1,6 +1,8 @@
 """Fail-closed checks for observed release evidence, not historical status prose."""
 import importlib.util
 import inspect
+import gzip
+import hashlib
 import json
 from pathlib import Path
 import tempfile
@@ -20,6 +22,61 @@ def verifier():
 
 
 class ReleaseVerifyTests(unittest.TestCase):
+    def test_canonical_inventory_remains_byte_exact_while_owner_changes_are_recorded(self):
+        v = verifier()
+        self.assertTrue(hasattr(v, 'compare_theorem_inventories'), 'Separate canonical inventory gate is missing')
+        canonical = b'module\tkind\tdeclaration\nEulerLean.Old\ttheorem\tEulerLean.f.eq_1\n'
+        aggregate = b'module\tkind\tdeclaration\nEulerLean.New\ttheorem\tEulerLean.f.eq_1\n'
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'canonical.tsv').write_bytes(canonical)
+            (root / 'aggregate.tsv').write_bytes(aggregate)
+            (root / 'reviewed.gz').write_bytes(gzip.compress(canonical))
+            result = v.compare_theorem_inventories(root / 'canonical.tsv', root / 'aggregate.tsv', root / 'reviewed.gz')
+            self.assertTrue(result['names_and_kinds_identical'])
+            self.assertEqual(result['canonical_sha256'], hashlib.sha256(canonical).hexdigest())
+            self.assertEqual(result['aggregate_sha256'], hashlib.sha256(aggregate).hexdigest())
+            self.assertEqual(result['owner_changes'], [{'declaration': 'EulerLean.f.eq_1', 'kind': 'theorem',
+                'canonical_module': 'EulerLean.Old', 'aggregate_module': 'EulerLean.New'}])
+            (root / 'canonical.tsv').write_bytes(aggregate)
+            with self.assertRaisesRegex(ValueError, 'canonical|reviewed'):
+                v.compare_theorem_inventories(root / 'canonical.tsv', root / 'aggregate.tsv', root / 'reviewed.gz')
+
+    def test_aggregate_changed_kind_added_missing_or_duplicate_declarations_are_rejected(self):
+        v = verifier()
+        self.assertTrue(hasattr(v, 'compare_theorem_inventories'), 'Separate canonical inventory gate is missing')
+        canonical = b'module\tkind\tdeclaration\nEulerLean.Old\ttheorem\tEulerLean.f.eq_1\n'
+        variants = [canonical.replace(b'theorem', b'definition'),
+                    canonical + b'EulerLean.New\ttheorem\tEulerLean.extra\n',
+                    b'module\tkind\tdeclaration\n', canonical + canonical.split(b'\n', 1)[1]]
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'canonical.tsv').write_bytes(canonical)
+            (root / 'reviewed.gz').write_bytes(gzip.compress(canonical))
+            for data in variants:
+                with self.subTest(data=data):
+                    (root / 'aggregate.tsv').write_bytes(data)
+                    with self.assertRaises(ValueError):
+                        v.compare_theorem_inventories(root / 'canonical.tsv', root / 'aggregate.tsv', root / 'reviewed.gz')
+
+    def test_relocation_receipt_cannot_omit_or_forge_owner_changes(self):
+        v = verifier()
+        self.assertTrue(hasattr(v, 'validate_inventory_comparison'), 'Relocation receipt consistency gate is missing')
+        canonical = b'module\tkind\tdeclaration\nEulerLean.Old\ttheorem\tEulerLean.f.eq_1\n'
+        aggregate = b'module\tkind\tdeclaration\nEulerLean.New\ttheorem\tEulerLean.f.eq_1\n'
+        result = {'canonical_sha256': hashlib.sha256(canonical).hexdigest(),
+                  'aggregate_sha256': hashlib.sha256(aggregate).hexdigest(),
+                  'names_and_kinds_identical': True, 'declarations': 1, 'owner_change_count': 1,
+                  'owner_changes': [{'declaration': 'EulerLean.f.eq_1', 'kind': 'theorem',
+                                     'canonical_module': 'EulerLean.Old', 'aggregate_module': 'EulerLean.New'}]}
+        v.validate_inventory_comparison(canonical, result)
+        changed = dict(result, owner_changes=[], owner_change_count=0)
+        with self.assertRaisesRegex(ValueError, 'aggregate|relocation'):
+            v.validate_inventory_comparison(canonical, changed)
+        result['owner_changes'][0]['canonical_module'] = 'EulerLean.Wrong'
+        with self.assertRaisesRegex(ValueError, 'owner|relocation'):
+            v.validate_inventory_comparison(canonical, result)
+
     def test_unapproved_axiom_cannot_be_a_success(self):
         v = verifier()
         output = "'EulerLean.Euler.theorem12' depends on axioms: [propext, Classical.choice, Quot.sound, sorryAx]\n"

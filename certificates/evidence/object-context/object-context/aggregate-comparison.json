@@ -1,0 +1,185 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "ea7150b5fe738fddd4830022fb57d57aad8dd9c3af1feb4e5922b75fbaef906b",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "all_aggregate_owners_match_inventory": true,
+  "all_proofs_exact": true,
+  "all_types_exact": true,
+  "compared": 19,
+  "differences": [
+    {
+      "aggregate_owner": "EulerLean.Euler.CanonicalSpatialFlowScaling",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Euler.CanonicalSpatialRescaling.density.eq_1",
+      "expected_owner": "EulerLean.Euler.CanonicalSpatialFlowScaling",
+      "old_owner": "EulerLean.Patch.SpatialDensityMoments"
+    },
+    {
+      "aggregate_owner": "EulerLean.Euler.QuadraticConvectionConvergence",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Euler.LocalSpacetimeVelocityConvergence.localMeasure.eq_1",
+      "expected_owner": "EulerLean.Euler.QuadraticConvectionConvergence",
+      "old_owner": "EulerLean.Euler.LocalDriftL1Convergence"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.PairVariance",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.CorrectedEnergyStatic.center.eq_1",
+      "expected_owner": "EulerLean.Patch.PairVariance",
+      "old_owner": "EulerLean.Patch.ClusterSourceEnergyRate"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.SourceExteriorNormRegularity",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.PrescribedExteriorTransport.sourcePointVelocity.congr_simp",
+      "expected_owner": "EulerLean.Patch.SourceExteriorNormRegularity",
+      "old_owner": "EulerLean.Patch.SourceNormalizationFrame"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.DiskExteriorMean",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.RadialMonomialMean.momentCoefficient.eq_1",
+      "expected_owner": "EulerLean.Patch.DiskExteriorMean",
+      "old_owner": "EulerLean.Patch.RadialMomentDifference"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.RegularLogRemainderIntegral",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.RegularLogRemainderVelocity.tangent.eq_1",
+      "expected_owner": "EulerLean.Patch.RegularLogRemainderIntegral",
+      "old_owner": "EulerLean.Patch.RegularLogRemainderDifference"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.RegularLogRemainderIntegral",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.RegularLogRemainderVelocity.velocityCoefficients.eq_1",
+      "expected_owner": "EulerLean.Patch.RegularLogRemainderIntegral",
+      "old_owner": "EulerLean.Patch.RegularLogRemainderDifference"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.NeutralPairSourceNorms",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.SourceExteriorNormIdentification.materialNorm.congr_simp",
+      "expected_owner": "EulerLean.Patch.NeutralPairSourceNorms",
+      "old_owner": "EulerLean.Patch.PhysicalHierarchySourceMaterialNormC1"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.SourceCoefficientMeasurability",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.SourceMeanCenter.mean.eq_1",
+      "expected_owner": "EulerLean.Patch.SourceCoefficientMeasurability",
+      "old_owner": "EulerLean.Patch.SourceNormalizationFrame"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.SourceNormalizationExteriorC1",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.SourceNormalizationJetsC1.time.eq_1",
+      "expected_owner": "EulerLean.Patch.SourceNormalizationExteriorC1",
+      "old_owner": "EulerLean.Patch.SourceNormalizationFrame"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.FiniteDiskBounds",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.TranslatedDiskLp.density.eq_1",
+      "expected_owner": "EulerLean.Patch.FiniteDiskBounds",
+      "old_owner": "EulerLean.Patch.TransportedDiskSupport"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.WienerLogEvaluation",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Patch.WienerLogSeries.coefficientPower.eq_2",
+      "expected_owner": "EulerLean.Patch.WienerLogEvaluation",
+      "old_owner": "EulerLean.Patch.WienerAngularEvaluation"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.HierarchyPhysicalConcentrationC1",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Scales.a.eq_1",
+      "expected_owner": "EulerLean.Patch.HierarchyPhysicalConcentrationC1",
+      "old_owner": "EulerLean.Patch.QuietHierarchyInitialNonUPrefixC1"
+    },
+    {
+      "aggregate_owner": "EulerLean.Scales.HierarchyNeutralTailClock",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Scales.positionRatio.eq_1",
+      "expected_owner": "EulerLean.Scales.HierarchyNeutralTailClock",
+      "old_owner": "EulerLean.Patch.TriggeredFixedArcEntryImpulseC1"
+    },
+    {
+      "aggregate_owner": "EulerLean.Patch.TransportedHierarchyCentroidSpeed",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.Scales.tau.eq_1",
+      "expected_owner": "EulerLean.Patch.TransportedHierarchyCentroidSpeed",
+      "old_owner": "EulerLean.Patch.TriggeredFixedArcEntryImpulseC1"
+    },
+    {
+      "aggregate_owner": "EulerLean.Euler.Incompressibility",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.WeakEquation.spacetimeSlab.eq_1",
+      "expected_owner": "EulerLean.Euler.Incompressibility",
+      "old_owner": "EulerLean.Euler.FlowSupport"
+    },
+    {
+      "aggregate_owner": "EulerLean.Euler.Incompressibility",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.WeakEquation.spacetimeVolume.eq_1",
+      "expected_owner": "EulerLean.Euler.Incompressibility",
+      "old_owner": "EulerLean.Euler.FlowSupport"
+    },
+    {
+      "aggregate_owner": "EulerLean.Euler.WeakIntegrability",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "EulerLean.WeakEquation.timeTestDerivative.eq_1",
+      "expected_owner": "EulerLean.Euler.WeakIntegrability",
+      "old_owner": "EulerLean.Euler.StreamTestDerivatives"
+    },
+    {
+      "aggregate_owner": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+      "changed_fields": [
+        "owner"
+      ],
+      "declaration": "Function.Periodic.lift.congr_simp",
+      "expected_owner": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+      "old_owner": "Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic"
+    }
+  ]
+}

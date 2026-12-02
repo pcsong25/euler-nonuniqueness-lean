@@ -1,0 +1,29 @@
+import EulerLean
+
+import Lean.Util.CollectAxioms
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let some output ← IO.getEnv "EULER_RELOCATION_OUTPUT" | throwError "Missing temporary evidence destination"
+  let names : Array Name := #[`EulerLean.Euler.CanonicalSpatialRescaling.density.eq_1, `EulerLean.Euler.LocalSpacetimeVelocityConvergence.localMeasure.eq_1, `EulerLean.Patch.CorrectedEnergyStatic.center.eq_1, `EulerLean.Patch.PrescribedExteriorTransport.sourcePointVelocity.congr_simp, `EulerLean.Patch.RadialMonomialMean.momentCoefficient.eq_1, `EulerLean.Patch.RegularLogRemainderVelocity.tangent.eq_1, `EulerLean.Patch.RegularLogRemainderVelocity.velocityCoefficients.eq_1, `EulerLean.Patch.SourceExteriorNormIdentification.materialNorm.congr_simp, `EulerLean.Patch.SourceMeanCenter.mean.eq_1, `EulerLean.Patch.SourceNormalizationJetsC1.time.eq_1, `EulerLean.Patch.TranslatedDiskLp.density.eq_1, `EulerLean.Patch.WienerLogSeries.coefficientPower.eq_2, `EulerLean.Scales.a.eq_1, `EulerLean.Scales.positionRatio.eq_1, `EulerLean.Scales.tau.eq_1, `EulerLean.WeakEquation.spacetimeSlab.eq_1, `EulerLean.WeakEquation.spacetimeVolume.eq_1, `EulerLean.WeakEquation.timeTestDerivative.eq_1, `Function.Periodic.lift.congr_simp]
+  let mut rows : Array Json := #[]
+  for name in names do
+    let some info := env.checked.get.find? name | throwError "Missing checked declaration {name}"
+    let some index := env.getModuleIdxFor? name | throwError "Missing owner {name}"
+    let owner := env.header.moduleNames[index.toNat]!
+    let some value := info.value? true | throwError "Missing stored proof value {name}"
+    let .thmInfo _ := info | throwError "Selected declaration is not a theorem {name}"
+    if info.isUnsafe || info.isPartial || info.type.hasMVar || info.type.hasFVar || value.hasMVar || value.hasFVar then
+      throwError "Unsafe, partial or open selected declaration {name}"
+    let axes ← collectAxioms name
+    let row := Json.mkObj [
+      ("declaration", toJson name.toString), ("owner", toJson owner.toString),
+      ("kind", toJson "theorem"), ("unsafe", toJson info.isUnsafe), ("partial", toJson info.isPartial),
+      ("type_hash", toJson (toString info.type.hash)), ("value_hash", toJson (toString value.hash)),
+      ("type_repr", toJson (reprStr info.type)), ("value_repr", toJson (reprStr value)),
+      ("level_params_repr", toJson (reprStr info.levelParams)),
+      ("axioms", toJson (axes.map Name.toString))]
+    rows := rows.push row
+  IO.FS.writeFile output (Json.arr rows |>.compress)
+  logInfo m!"RELOCATED_EXPR_AUDIT {rows.size} closed safe theorem types and stored values serialized"

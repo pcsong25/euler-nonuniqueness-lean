@@ -1,0 +1,123 @@
+{
+  "_evidence_export": {
+    "hash_reference": "original artifacts; exported byte hashes are in EVIDENCE_INDEX.json",
+    "original_document_sha256": "bf0479d32e10e618d814ff7639b12c8f91692b64f4f3b7101c0ef0f7fa7af725",
+    "raw_verifier_input": false,
+    "verification_status_unchanged": true
+  },
+  "artifacts": {
+    "OBJECT_PROVENANCE.json": {
+      "bytes": 11099,
+      "sha256": "c112beb9e69cf82f755c13faef6f852364091597b3eeb0ec16fc8859205c6683"
+    },
+    "aggregate-comparison.json": {
+      "bytes": 6579,
+      "sha256": "ea7150b5fe738fddd4830022fb57d57aad8dd9c3af1feb4e5922b75fbaef906b"
+    },
+    "aggregate.lean": {
+      "bytes": 2635,
+      "sha256": "c0cf0be066f67fc0e2f6a40f4a9a369f9eb82be203c3bfd5497912ac5e412f8e"
+    },
+    "fresh-aggregate.json": {
+      "bytes": 455473,
+      "sha256": "a7751f827c54ecaf3c792585a55d0b9435f39b636656db266f065d4804f62ef6"
+    },
+    "fresh-theorem.json": {
+      "bytes": 455495,
+      "sha256": "a58a540a5cd83cecc3b7d7ca47ebdb08071a9591aa9ca830aa9a434f5d77175b"
+    },
+    "original-theorem.json": {
+      "bytes": 455495,
+      "sha256": "a58a540a5cd83cecc3b7d7ca47ebdb08071a9591aa9ca830aa9a434f5d77175b"
+    },
+    "relocations.json": {
+      "bytes": 8323,
+      "sha256": "43a71de9e7608201867c2c0587bd6c8bacf86d6251f9233d2826b640941635b3"
+    },
+    "same-import-comparison.json": {
+      "bytes": 105,
+      "sha256": "550e77ec33f95731e6549706c843e2b2c35ddf794df9f10f25b3e3cd07395495"
+    },
+    "theorem.lean": {
+      "bytes": 2657,
+      "sha256": "3cfb3d246acba8fad80e7af426894f21424966f9a6295bef403089d664a09877"
+    }
+  },
+  "canonical_full_inventory_read_only_comparison": {
+    "byte_identical": true,
+    "bytes": 7090707,
+    "fresh_path": ".lake/reproductions/macbook/verification-v4-smoke/theorem12-canonical.tsv",
+    "frozen_path": "reports/THEOREM12_DEPENDENCIES.tsv.gz",
+    "scope": "Independently compared existing files; Lean full-inventory generation was performed by parent, not repeated here.",
+    "sha256": "c572bf7cd9e6b4574c103cd7b259045aeee1e82138c6c9fb8fdfe5404e838076"
+  },
+  "checks": {
+    "aggregate_only_changed_field": "owner",
+    "aggregate_owners_match_new_inventory19": true,
+    "canonical_original_fresh_JSON_byte_identical": true,
+    "exact_raw_proof_value_repr_matches": 19,
+    "exact_raw_type_repr_matches": 19,
+    "exact_universe_parameter_repr_matches": 19,
+    "original_canonical_owners_match_frozen19": true,
+    "original_current_objects_load": true,
+    "selected_unsafe_partial_open_types_or_values": 0
+  },
+  "commands": [
+    {
+      "argv": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        "$TMP",
+        "$TMP/theorem.lean"
+      ],
+      "context": "original canonical",
+      "cwd_role": "original workspace",
+      "exit": 0,
+      "output": "original-theorem.json"
+    },
+    {
+      "argv": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        "$TMP",
+        "$TMP/theorem.lean"
+      ],
+      "context": "fresh canonical",
+      "cwd_role": "fresh built project",
+      "exit": 0,
+      "output": "fresh-theorem.json"
+    },
+    {
+      "argv": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-R",
+        "$TMP",
+        "$TMP/aggregate.lean"
+      ],
+      "context": "fresh aggregate",
+      "cwd_role": "fresh built project",
+      "exit": 0,
+      "output": "fresh-aggregate.json"
+    }
+  ],
+  "frozen_revision": "be1e0bd72a02c235be7976cf669f308792eea52a",
+  "limits": "Targeted selected theorem declarations and raw expressions only. No source build, production edit, imported-body replay or transitive proof-correctness inference was performed. Original current object provenance is qualified in OBJECT_PROVENANCE.json; those objects reproduce frozen ownership and selected exact expressions, while original tracked production Lean sources have no diff against frozen Git revision.",
+  "pinned_toolchain": "leanprover/lean4:v4.33.0",
+  "scope": "Targeted exact stored-Expr comparison for19 historical-versus-aggregate module-owner relocations; not a new full-closure kernel replay",
+  "serialization": "Lean4.33 derived Repr Expr via reprStr, no pretty-printer, no reduction, no alpha-renaming, no metadata stripping; exact JSON strings compared. Structural Expr.hash also captured, but conclusion does not rely on hash equality alone."
+}

@@ -2,6 +2,7 @@
 import copy
 import importlib.util
 import hashlib
+import gzip
 import json
 from pathlib import Path
 import shutil
@@ -112,7 +113,8 @@ class BlueprintGateTests(unittest.TestCase):
                      "blueprint/lean_decls", "blueprint/CheckDeclarations.lean",
                      "certificates/SOURCE_MANIFEST.json", "lake-manifest.json",
                      "scripts/release_verify.py", "scripts/release_build.py",
-                     "scripts/declaration_inventory.py", "scripts/trust_scan.py"]
+                     "scripts/declaration_inventory.py", "scripts/trust_scan.py",
+                     "reports/THEOREM12_DEPENDENCIES.tsv.gz"]
             paths += [r["evidence"] for r in self.status["results"]
                       if r["status"] == "statement_approved"]
             paths += ["reports/AUTHOR_SCOPE_CLARIFICATION.md"]
@@ -164,6 +166,28 @@ class BlueprintGateTests(unittest.TestCase):
                     "qualification": "Legacy receipts bind main objects only; verification snapshots cover all current parts."},
                 audit_tool_sha256={name: hashlib.sha256((root / "scripts" / name).read_bytes()).hexdigest()
                                    for name in ["release_verify.py", "release_build.py", "declaration_inventory.py", "trust_scan.py"]})
+            reviewed = gzip.decompress((root / "reports/THEOREM12_DEPENDENCIES.tsv.gz").read_bytes())
+            reviewed_hash = hashlib.sha256(reviewed).hexdigest()
+            canonical_command = {"label": "canonical-theorem-closure", "exit": 0,
+                "command": ["lake", "env", "lean", "-j1", "-DautoImplicit=false", "-DrelaxedAutoImplicit=false",
+                            "-R", ".", "Scratch/FinalTheoremDependencyAudit.lean"],
+                "log": "$EVIDENCE/canonical-theorem-closure.log", "log_sha256": "8" * 64}
+            certificate["commands"] = [canonical_command]
+            certificate["canonical_theorem_inventory"] = {
+                "source": "Scratch/FinalTheoremDependencyAudit.lean",
+                "source_sha256": source_hashes["Scratch/FinalTheoremDependencyAudit.lean"],
+                "sha256": reviewed_hash, "matches_reviewed_bytes": True,
+                "reviewed_decompressed_sha256": reviewed_hash,
+                "reviewed_gzip_sha256": hashlib.sha256((root / "reports/THEOREM12_DEPENDENCIES.tsv.gz").read_bytes()).hexdigest(),
+                "command": canonical_command}
+            certificate["closures"]["theorem12"].update(
+                declarations=len(reviewed.splitlines()) - 1, sha256=reviewed_hash)
+            certificate["theorem_inventory_comparison"] = {
+                "canonical_sha256": reviewed_hash, "aggregate_sha256": reviewed_hash,
+                "names_and_kinds_identical": True, "declarations": len(reviewed.splitlines()) - 1,
+                "owner_change_count": 0, "owner_changes": []}
+            certificate["theorem_inventory_comparison"]["receipt_sha256"] = hashlib.sha256(
+                (json.dumps(certificate["theorem_inventory_comparison"], indent=2, sort_keys=True) + "\n").encode()).hexdigest()
             content = checker.PROOF_RE.sub("", self.content).replace(r"\end{theorem}",
                 "\\end{theorem}\n\\begin{proof}\n\\proves{thm:1.2}\n\\leanok\n"
                 "Compiled term and observed closure/replay record.\n\\end{proof}", 1)
@@ -197,6 +221,20 @@ class BlueprintGateTests(unittest.TestCase):
             self.assertNotEqual(invoke(forged).returncode, 0)
             forged = copy.deepcopy(certificate)
             forged["audit_tool_sha256"]["release_verify.py"] = "0" * 64
+            self.assertNotEqual(invoke(forged).returncode, 0)
+            for field, value in [("canonical_theorem_inventory", {}), ("commands", []),
+                                 ("theorem_inventory_comparison", {})]:
+                forged = copy.deepcopy(certificate)
+                forged[field] = value
+                self.assertNotEqual(invoke(forged).returncode, 0, field)
+            forged = copy.deepcopy(certificate)
+            forged["canonical_theorem_inventory"]["sha256"] = "0" * 64
+            self.assertNotEqual(invoke(forged).returncode, 0)
+            forged = copy.deepcopy(certificate)
+            forged["canonical_theorem_inventory"]["command"]["exit"] = 1
+            self.assertNotEqual(invoke(forged).returncode, 0)
+            forged = copy.deepcopy(certificate)
+            forged["theorem_inventory_comparison"]["names_and_kinds_identical"] = False
             self.assertNotEqual(invoke(forged).returncode, 0)
             self.assertNotEqual(invoke(certificate, content + r"\leanok").returncode, 0)
 
